@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-435942",
+  "name": "斗虫数据直播间可视化",
+  "link": "435942",
+  "from": "greasyfork",
+  "description": "在高能榜上显示总人数，拿来估直播间同接",
+  "category": "userscript-live",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "听说有人想要把高能榜当同接参考？",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 2560,
+      "dailyInstalls": 0,
+      "rating": 43.8,
+      "goodRatings": 3,
+      "version": "0.4",
+      "createdAt": "2021-11-23",
+      "pushedAt": "2023-11-05",
+      "author": "eric2788",
+      "supportUrl": null
+    }
+  }
+}

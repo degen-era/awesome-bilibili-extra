@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-406048",
+  "name": "B站直播间挂机助手",
+  "link": "406048",
+  "from": "greasyfork",
+  "description": "直播间挂机用的油猴脚本，看直播省点事",
+  "category": "userscript-live",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "Enhancing the experience of watching Bilibili live streaming.",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 90416,
+      "dailyInstalls": 1,
+      "rating": 91.3,
+      "goodRatings": 394,
+      "version": "7.4.1",
+      "createdAt": "2020-06-25",
+      "pushedAt": "2026-12-15",
+      "author": "K Means",
+      "supportUrl": "https://github.com/andywang425/BLTH/issues"
+    }
+  }
+}

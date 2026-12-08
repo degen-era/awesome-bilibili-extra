@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "hfrost0-bilix",
+  "name": "bilix",
+  "link": "HFrost0/bilix",
+  "from": "github",
+  "description": "下载B站视频主打一个快，异步并发拉取",
+  "category": "download",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/HFrost0/bilix",
+    "images": [],
+    "summary": "[](https://github.com/HFrost0/bilix/blob/master/LICENSE)\n\n⚡️Lightning-fast asynchronous download tool for bilibili and more",
+    "features": [],
+    "install": {
+      "title": "Install",
+      "text": "for macOS, you can also install bilix by brew",
+      "code": "pip install bilix"
+    },
+    "stats": {
+      "stars": 1774,
+      "forks": 184,
+      "openIssues": 27,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "async",
+        "asyncio",
+        "cli",
+        "download",
+        "m3u8",
+        "python"
+      ],
+      "homepage": null,
+      "createdAt": "2022-04-03",
+      "pushedAt": "2024-09-20",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/41108330?v=4",
+      "latestRelease": {
+        "tag": "0.18.9",
+        "publishedAt": "2024-09-20",
+        "url": "https://github.com/HFrost0/bilix/releases/tag/0.18.9"
+      }
+    }
+  }
+}

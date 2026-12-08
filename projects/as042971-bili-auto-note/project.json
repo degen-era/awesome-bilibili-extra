@@ -1,0 +1,46 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "as042971-bili-auto-note",
+  "name": "Bilibili 自动打轴助手",
+  "link": "AS042971/bili-auto-note",
+  "from": "github",
+  "description": "把统一时间轴换算到各份录播笔记的打轴工具",
+  "category": "up-tools",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/AS042971/bili-auto-note",
+    "images": [
+      "https://raw.githubusercontent.com/AS042971/bili-auto-note/main/demo.png",
+      "https://raw.githubusercontent.com/AS042971/bili-auto-note/main/colors.png"
+    ],
+    "summary": "通过本工具可以将统一的时间轴自动转换到不同的录播笔记。\n\n首先，请确保准备好配置文件和数据文件。通过执行根目录的 init.cmd 或 init.sh 可展开示例数据。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 7,
+      "forks": 2,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-03-20",
+      "pushedAt": "2023-04-21",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/89232529?v=4",
+      "latestRelease": null
+    }
+  }
+}

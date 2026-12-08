@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "phy-lei-bili-live-machine",
+  "name": "bili-live-machine",
+  "link": "phy-lei/bili-live-machine",
+  "from": "github",
+  "description": "直播姬和弹幕姬合一的直播辅助工具",
+  "category": "live-tools",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/phy-lei/bili-live-machine",
+    "images": [],
+    "summary": "An Electron application with React and TypeScript\n\nVSCode + ESLint + Prettier",
+    "features": [],
+    "install": {
+      "title": "Install",
+      "text": "",
+      "code": "$ npm install"
+    },
+    "stats": {
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-04-17",
+      "pushedAt": "2023-07-28",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/58167763?v=4",
+      "latestRelease": null
+    }
+  }
+}

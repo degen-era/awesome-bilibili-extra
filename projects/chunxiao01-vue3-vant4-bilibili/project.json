@@ -1,0 +1,43 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "chunxiao01-vue3-vant4-bilibili",
+  "name": "vue3-vant4-bilibili",
+  "link": "chunxiao01/vue3-vant4-bilibili",
+  "from": "github",
+  "description": "照着B站小程序的样子，用Vue3和Vant复刻了一版",
+  "category": "third-party-clients",
+  "icons": [
+    "vue"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/chunxiao01/vue3-vant4-bilibili",
+    "images": [],
+    "summary": "基于Vue3.x和Vant4.x模仿bilibili小程序",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 2,
+      "forks": 2,
+      "openIssues": 0,
+      "language": "Vue",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-05-10",
+      "pushedAt": "2022-05-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/12861187?v=4",
+      "latestRelease": null
+    }
+  }
+}

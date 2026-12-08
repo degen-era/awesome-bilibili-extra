@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-528706",
+  "name": "Bilibili 账号已注销修正",
+  "link": "528706",
+  "from": "greasyfork",
+  "description": "已注销账号的主页打不开时，改跳到他的投稿列表",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "修正Bilibili 账户已注销的主页链接，修改为 https://www.bilibili.com/list/$UID",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 448,
+      "dailyInstalls": 0,
+      "rating": 39.6,
+      "goodRatings": 3,
+      "version": "3.2.1",
+      "createdAt": "2025-03-04",
+      "pushedAt": "2026-10-27",
+      "author": "kaixinol",
+      "supportUrl": null
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "qianjiachun-bilibili-danmaku-tracker",
+  "name": "Bilibili弹幕查询发送者",
+  "link": "qianjiachun/bilibili-danmaku-tracker",
+  "from": "github",
+  "description": "浏览器插件，查一条弹幕到底是谁发的",
+  "category": "browser-extension-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/qianjiachun/bilibili-danmaku-tracker",
+    "images": [
+      "https://z3.ax1x.com/2021/11/02/IisfLd.png"
+    ],
+    "summary": "bilibili弹幕查询发送者插件",
+    "features": [],
+    "install": {
+      "title": "安装地址（Release）",
+      "text": "1. greasyfork发布页",
+      "code": ""
+    },
+    "stats": {
+      "stars": 188,
+      "forks": 10,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": "https://greasyfork.org/zh-CN/scripts/434334",
+      "createdAt": "2021-10-21",
+      "pushedAt": "2026-07-09",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/43806319?v=4",
+      "latestRelease": null
+    }
+  }
+}

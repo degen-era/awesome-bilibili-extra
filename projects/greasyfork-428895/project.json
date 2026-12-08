@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-428895",
+  "name": "关注管理器",
+  "link": "428895",
+  "from": "greasyfork",
+  "description": "关注列表能排序筛选，不想看的 UP 一键取关",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "快速排序和筛选你的关注列表，一键取关不再关注的UP等",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 16872,
+      "dailyInstalls": 2,
+      "rating": 88.8,
+      "goodRatings": 79,
+      "version": "0.2.27",
+      "createdAt": "2021-07-04",
+      "pushedAt": "2025-11-23",
+      "author": "CKylinMC",
+      "supportUrl": "https://github.com/CKylinMC/UserJS"
+    }
+  }
+}

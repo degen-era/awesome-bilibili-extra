@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "fanghean-bilibili-dynamic-wordcloud",
+  "name": "爬取B站动态关键词并绘制词云图",
+  "link": "FangHean/bilibili-dynamic-wordcloud",
+  "from": "github",
+  "description": "爬某人的动态，统计高频词画成词云图",
+  "category": "data-analysis",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/FangHean/bilibili-dynamic-wordcloud",
+    "images": [],
+    "summary": "通过访问B站动态的api获得某个用户的动态文本内容，过滤无关内容，通过jieba分词，输出词云图。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 4,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-07-22",
+      "pushedAt": "2025-12-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/222276098?v=4",
+      "latestRelease": null
+    }
+  }
+}

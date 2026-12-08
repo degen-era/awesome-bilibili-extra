@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-429205",
+  "name": "哔哩哔哩番剧出差助手",
+  "link": "429205",
+  "from": "greasyfork",
+  "description": "动态页里也能看到番剧出差的动态，不用另找",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "为动态页面增加显示哔哩哔哩番剧出差动态功能",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 10847,
+      "dailyInstalls": 0,
+      "rating": 78.1,
+      "goodRatings": 17,
+      "version": "2.4.7",
+      "createdAt": "2021-07-11",
+      "pushedAt": "2024-04-28",
+      "author": "hayatesa",
+      "supportUrl": null
+    }
+  }
+}

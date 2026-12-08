@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-418195",
+  "name": "高亮个别用户的弹幕",
+  "link": "418195",
+  "from": "greasyfork",
+  "description": "把某个人的弹幕高亮出来，直播间里找人方便",
+  "category": "userscript-live",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "高亮个别用户的弹幕, 有时候找一些特殊人物(其他直播主出现在直播房间)用",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 3692,
+      "dailyInstalls": 0,
+      "rating": 79.1,
+      "goodRatings": 18,
+      "version": "0.7.26",
+      "createdAt": "2020-12-06",
+      "pushedAt": "2025-08-31",
+      "author": "eric2788",
+      "supportUrl": null
+    }
+  }
+}

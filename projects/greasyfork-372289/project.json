@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-372289",
+  "name": "哔哩哔哩查看原图",
+  "link": "372289",
+  "from": "greasyfork",
+  "description": "动态和专栏里的图片，点开看原图大图",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "方便在B站内查看各种图片的原图，支持动态、专栏",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 5428,
+      "dailyInstalls": 0,
+      "rating": 90.1,
+      "goodRatings": 35,
+      "version": "3.1.1",
+      "createdAt": "2018-09-17",
+      "pushedAt": "2025-10-18",
+      "author": "神代綺凛",
+      "supportUrl": null
+    }
+  }
+}

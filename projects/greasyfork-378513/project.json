@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-378513",
+  "name": "Bilibili CC字幕工具",
+  "link": "378513",
+  "from": "greasyfork",
+  "description": "油猴脚本，给视频挂外挂字幕，也能下 CC 字幕",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "可下载B站的CC字幕，旧版B站播放器可启用CC字幕",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 43740,
+      "dailyInstalls": 2,
+      "rating": 92.3,
+      "goodRatings": 95,
+      "version": "0.5.48",
+      "createdAt": "2019-02-28",
+      "pushedAt": "2026-10-18",
+      "author": "indefined",
+      "supportUrl": "https://github.com/indefined/UserScripts/issues"
+    }
+  }
+}

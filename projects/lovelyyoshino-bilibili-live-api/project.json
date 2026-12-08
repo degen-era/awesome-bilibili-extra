@@ -1,0 +1,41 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lovelyyoshino-bilibili-live-api",
+  "name": "Bilibili-Live-API",
+  "link": "lovelyyoshino/Bilibili-Live-API",
+  "from": "github",
+  "description": "整理好的 B 站直播和番剧接口文档，查 API 用",
+  "category": "development",
+  "icons": [],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lovelyyoshino/Bilibili-Live-API",
+    "images": [],
+    "summary": "第一个项目被B站举报了，跑路了......",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 1337,
+      "forks": 142,
+      "openIssues": 0,
+      "language": null,
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2018-03-02",
+      "pushedAt": "2026-08-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/21984530?v=4",
+      "latestRelease": null
+    }
+  }
+}

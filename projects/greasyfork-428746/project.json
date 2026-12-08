@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-428746",
+  "name": "解锁b站vip视频+弹幕字幕移植",
+  "link": "428746",
+  "from": "greasyfork",
+  "description": "油猴脚本，试着绕开大会员限制看番剧和放映厅",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "解除B站大会员观影限制，理论支持番剧和放映厅，不支持的视频请反馈留地址让我修复，或自行在代码搜索‘大会员’并添加识别div与语句。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 62170,
+      "dailyInstalls": 0,
+      "rating": 90.4,
+      "goodRatings": 116,
+      "version": "1.13.4.1",
+      "createdAt": "2021-07-01",
+      "pushedAt": "2021-08-27",
+      "author": "yoaan",
+      "supportUrl": null
+    }
+  }
+}

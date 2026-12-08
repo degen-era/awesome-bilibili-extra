@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-438461",
+  "name": "B站动态首页展示所有正在直播列表",
+  "link": "438461",
+  "from": "greasyfork",
+  "description": "动态首页列出全部在播的关注 UP，不止默认十个",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "直接在动态首页展示所有的正在直播名单，而不是默认10个",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 463,
+      "dailyInstalls": 0,
+      "rating": 30.1,
+      "goodRatings": 3,
+      "version": "0.2.4",
+      "createdAt": "2022-01-13",
+      "pushedAt": "2022-05-13",
+      "author": "吞吞",
+      "supportUrl": null
+    }
+  }
+}

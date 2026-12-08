@@ -1,0 +1,43 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lucaslee99-youlive2bili",
+  "name": "youlive2bili",
+  "link": "LucasLee99/youlive2bili",
+  "from": "github",
+  "description": "盯着 YouTube 直播，自动转推到 B 站",
+  "category": "up-tools",
+  "icons": [
+    "shell"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/LucasLee99/youlive2bili",
+    "images": [],
+    "summary": "wget -c http://ghproxy.com/https://github.com/LucasLee99/youlive2bili/blob/main/you2bili.sh && chmod +x you2bili.sh && ./you2bili.sh",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Shell",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-03-11",
+      "pushedAt": "2023-03-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/126792973?v=4",
+      "latestRelease": null
+    }
+  }
+}

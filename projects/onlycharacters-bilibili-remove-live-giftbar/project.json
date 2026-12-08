@@ -1,0 +1,43 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "onlycharacters-bilibili-remove-live-giftbar",
+  "name": "Bilibili-Remove-Live-Giftbar",
+  "link": "OnlyCharacters/Bilibili-Remove-Live-Giftbar",
+  "from": "github",
+  "description": "油猴脚本，删掉直播间礼物条，画面更干净",
+  "category": "userscript-live",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/OnlyCharacters/Bilibili-Remove-Live-Giftbar",
+    "images": [],
+    "summary": "移除b站直播间礼物条",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-06-14",
+      "pushedAt": "2023-06-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/96123138?v=4",
+      "latestRelease": null
+    }
+  }
+}

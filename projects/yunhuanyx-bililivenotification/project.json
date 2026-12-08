@@ -1,0 +1,51 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "yunhuanyx-bililivenotification",
+  "name": "biliLiveNotification",
+  "link": "yunhuanyx/biliLiveNotification",
+  "from": "github",
+  "description": "关注的主播一开播，马上提醒你去看",
+  "category": "live-tools",
+  "icons": [
+    "py",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/yunhuanyx/biliLiveNotification",
+    "images": [],
+    "summary": "b站直播开播提醒",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 24,
+      "forks": 2,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-live"
+      ],
+      "homepage": null,
+      "createdAt": "2022-06-08",
+      "pushedAt": "2023-11-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/95404593?v=4",
+      "latestRelease": {
+        "tag": "v1.3.4",
+        "publishedAt": "2023-11-24",
+        "url": "https://github.com/yunhuanyx/biliLiveNotification/releases/tag/v1.3.4"
+      }
+    }
+  }
+}

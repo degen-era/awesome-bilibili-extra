@@ -1,0 +1,44 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "yezc-bilibili",
+  "name": "bilibili",
+  "link": "YeZC/bilibili",
+  "from": "github",
+  "description": "高仿B站手机端界面的前端练手项目",
+  "category": "third-party-clients",
+  "icons": [
+    "kotlin",
+    "android"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/YeZC/bilibili",
+    "images": [],
+    "summary": "高仿Bilibili",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 2,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Kotlin",
+      "license": "Apache-2.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-05-20",
+      "pushedAt": "2022-07-06",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/36982380?v=4",
+      "latestRelease": null
+    }
+  }
+}
