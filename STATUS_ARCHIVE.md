@@ -132,38 +132,38 @@
 | [BiliBili-EasyCopy](https://github.com/SynRGB/BiliBili-EasyCopy) | 篡改猴脚本/主站脚本 | [新地址](https://github.com/MehverSynRGB/BiliBili-EasyCopy)；github&#95;permanent&#95;id&#95;redirect（HTTP 200） |
 | [Bilibili🎶音乐姬](https://github.com/Ocyss/bilibili-music) | 篡改猴脚本/主站脚本 | [新地址](https://github.com/Ocyss/wasm-music)；github&#95;permanent&#95;id&#95;redirect（HTTP 200） |
 
-## 未找到公开记录，待复核（28）
+## 多次未找到公开记录（28）
 
 | 项目 | 原分类 | 依据 |
 | --- | --- | --- |
-| [Bilibili-downloader](https://github.com/ZhelinCheng/bilibili-downloader) | 下载工具 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [bilibili-webhook](https://github.com/LJason77/bilibili-webhook) | 下载工具 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [BilibiliVideoDownload](https://github.com/MunMunMiao/BilibiliVideoDownload) | 下载工具 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [bili-video-merger](https://github.com/ZiAzusa/bili-video-merger) | 下载工具 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [bilidown](https://github.com/iuroc/bilidown) | 下载工具 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [bili-short-url](https://github.com/xlzy520/bili-short-url) | 其他 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [Bilink](https://github.com/Kaguya233qwq/Bilink) | 其他 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [bilibili](https://github.com/CuteReimu/bilibili) | 开发 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [BiliMonitor](https://github.com/114514ns/BiliMonitor) | 数据分析 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [Bilibili AI Summary](https://github.com/fan3838abd/BilibiliAISummary) | 数据分析 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [BiliBili Summarize &#124; AI 视频深度分析助手](https://github.com/Xuuuuu04/BiliBiliSummary) | 数据分析 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [🎵 媒体播放检测扩展](https://github.com/pldz1/browser-bilibili-monitor-plugin) | 浏览器扩展/主站扩展 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [YouTube 同步显示 Bilibili 弹幕](https://github.com/ahaduoduoduo/bilibili-youtube-danmaku) | 浏览器扩展/主站扩展 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [bilibili-img-uploader](https://github.com/xlzy520/bilibili-img-uploader) | 浏览器扩展/全站扩展 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [mirai-plugins-bilibili](https://github.com/Nekoer/mirai-plugins-bilibili) | 监听与推送 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [bilibili-live-push-qq](https://github.com/xuejianxianzun/bilibili-live-push-qq) | 监听与推送 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [nonebot&#95;plugin&#95;bilibili&#95;viode](https://github.com/ASTWY/nonebot_plugin_bilibili_viode) | 监听与推送 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [B站长视频监控系统](https://github.com/CHOSENX-GPU/bili-recommend) | 监听与推送 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [bilibili-live-chat](https://github.com/Tsuk1ko/bilibili-live-chat) | 直播相关工具 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [picgo-plugin-bilibili](https://github.com/xlzy520/picgo-plugin-bilibili) | 相关插件 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [typora-plugin-bilibili](https://github.com/xlzy520/typora-plugin-bilibili) | 相关插件 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [BiliHub](https://github.com/LeonNOV/BiliHub) | 第三方客户端 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [B站直播间 × LX Music 点歌系统](https://github.com/fssdyql/bili-lx) | 第三方客户端 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [Bili You](https://github.com/Mooeantoal/bili_own) | 第三方客户端 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [Bilibili 动态批量删除工具](https://github.com/hatanokokosa/bilibili-dynamic-cleaner) | 篡改猴脚本/主站脚本 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [读弹幕 - B站弹幕语音阅读](https://github.com/zoubenjia/bilibili-danmu-reader) | 篡改猴脚本/主站脚本 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [bili-senior-newbie-qa](https://github.com/HCLonely/bili-senior-newbie-qa) | 篡改猴脚本/全站脚本 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
-| [bilibili&#95;live-assistant](https://github.com/isma123HH/bilibili_live-assistant) | 篡改猴脚本/直播脚本 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10 |
+| [Bilibili-downloader](https://github.com/ZhelinCheng/bilibili-downloader) | 下载工具 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [bilibili-webhook](https://github.com/LJason77/bilibili-webhook) | 下载工具 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [BilibiliVideoDownload](https://github.com/MunMunMiao/BilibiliVideoDownload) | 下载工具 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [bili-video-merger](https://github.com/ZiAzusa/bili-video-merger) | 下载工具 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [bilidown](https://github.com/iuroc/bilidown) | 下载工具 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [bili-short-url](https://github.com/xlzy520/bili-short-url) | 其他 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [Bilink](https://github.com/Kaguya233qwq/Bilink) | 其他 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [bilibili](https://github.com/CuteReimu/bilibili) | 开发 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [BiliMonitor](https://github.com/114514ns/BiliMonitor) | 数据分析 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [Bilibili AI Summary](https://github.com/fan3838abd/BilibiliAISummary) | 数据分析 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [BiliBili Summarize &#124; AI 视频深度分析助手](https://github.com/Xuuuuu04/BiliBiliSummary) | 数据分析 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [🎵 媒体播放检测扩展](https://github.com/pldz1/browser-bilibili-monitor-plugin) | 浏览器扩展/主站扩展 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [YouTube 同步显示 Bilibili 弹幕](https://github.com/ahaduoduoduo/bilibili-youtube-danmaku) | 浏览器扩展/主站扩展 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [bilibili-img-uploader](https://github.com/xlzy520/bilibili-img-uploader) | 浏览器扩展/全站扩展 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [mirai-plugins-bilibili](https://github.com/Nekoer/mirai-plugins-bilibili) | 监听与推送 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [bilibili-live-push-qq](https://github.com/xuejianxianzun/bilibili-live-push-qq) | 监听与推送 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [nonebot&#95;plugin&#95;bilibili&#95;viode](https://github.com/ASTWY/nonebot_plugin_bilibili_viode) | 监听与推送 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [B站长视频监控系统](https://github.com/CHOSENX-GPU/bili-recommend) | 监听与推送 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [bilibili-live-chat](https://github.com/Tsuk1ko/bilibili-live-chat) | 直播相关工具 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [picgo-plugin-bilibili](https://github.com/xlzy520/picgo-plugin-bilibili) | 相关插件 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [typora-plugin-bilibili](https://github.com/xlzy520/typora-plugin-bilibili) | 相关插件 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [BiliHub](https://github.com/LeonNOV/BiliHub) | 第三方客户端 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [B站直播间 × LX Music 点歌系统](https://github.com/fssdyql/bili-lx) | 第三方客户端 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [Bili You](https://github.com/Mooeantoal/bili_own) | 第三方客户端 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [Bilibili 动态批量删除工具](https://github.com/hatanokokosa/bilibili-dynamic-cleaner) | 篡改猴脚本/主站脚本 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [读弹幕 - B站弹幕语音阅读](https://github.com/zoubenjia/bilibili-danmu-reader) | 篡改猴脚本/主站脚本 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [bili-senior-newbie-qa](https://github.com/HCLonely/bili-senior-newbie-qa) | 篡改猴脚本/全站脚本 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+| [bilibili&#95;live-assistant](https://github.com/isma123HH/bilibili_live-assistant) | 篡改猴脚本/直播脚本 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
 
 ## 暂不能核实（1）
 

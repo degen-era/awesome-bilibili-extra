@@ -33,7 +33,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:12345-mcpython/bilibili-console": {
       "status": "active",
@@ -172,7 +173,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:ahcorn/bilibili-auto-quality": {
       "status": "active",
@@ -304,7 +306,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:azusemst/discord-bilibili-embed": {
       "status": "active",
@@ -667,7 +670,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:chuiba/bilibilitask_3": {
       "status": "active",
@@ -799,7 +803,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:cwuom/bilibiliunfollowinglistener": {
       "status": "archived",
@@ -1037,7 +1042,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:fanghean/bilibili-dynamic-wordcloud": {
       "status": "active",
@@ -1176,7 +1182,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:fython/userscript-enhance-bilibili-player": {
       "status": "active",
@@ -1400,13 +1407,15 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:hclonely/bili-senior-newbie-qa": {
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:hclonely/hexo-bilibili-bangumi": {
       "status": "active",
@@ -1643,7 +1652,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:itkelis/mpv-play-bilibili-comments": {
       "status": "active",
@@ -1663,7 +1673,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:iyear/biligo": {
       "status": "active",
@@ -1844,7 +1855,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:kaixinol/bilicache2mp4": {
       "status": "active",
@@ -2075,7 +2087,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:liangyuxuan/bilibili-live-helper": {
       "status": "active",
@@ -2158,7 +2171,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:lkeme/bilihelper-personal": {
       "status": "active",
@@ -2542,7 +2556,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:moraxyc/bililiveauto": {
       "status": "archived",
@@ -2625,7 +2640,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:mwxmmy/biliupforjava": {
       "status": "active",
@@ -2687,7 +2703,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:nemo2011/bilibili-api": {
       "status": "archived",
@@ -2938,7 +2955,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:posartor/bilibili_live": {
       "status": "active",
@@ -3693,7 +3711,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:tuntun0609/tun-bili-tool": {
       "status": "active",
@@ -4105,25 +4124,29 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:xlzy520/bilibili-img-uploader": {
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:xlzy520/picgo-plugin-bilibili": {
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:xlzy520/typora-plugin-bilibili": {
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:xmcp/pakku.js": {
       "status": "active",
@@ -4136,13 +4159,15 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:xuuuuu04/bilibilisummary": {
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:xuzhb24/biliplayer": {
       "status": "active",
@@ -4365,7 +4390,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:zhimingshenjun/dd_monitor": {
       "status": "active",
@@ -4385,7 +4411,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:zimoyin/bilibiliapi": {
       "status": "active",
@@ -4412,7 +4439,8 @@
       "status": "not_found",
       "reason": "public_metadata_not_found",
       "httpStatus": 404,
-      "firstNotFoundDay": "2026-12-10"
+      "firstNotFoundDay": "2026-12-10",
+      "recheckedDay": "2026-12-13"
     },
     "github:zsakvo/bili-screenshot-helper": {
       "status": "active",
