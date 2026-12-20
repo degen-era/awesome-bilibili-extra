@@ -3379,11 +3379,12 @@
       "canonicalUrl": "https://github.com/sgpublic/BiliBangumiDownloader"
     },
     "github:shadow403/nonebot_plugin_bilirequestall": {
-      "status": "active",
-      "reason": "public_repository",
-      "httpStatus": 200,
+      "status": "not_found",
+      "reason": "public_metadata_not_found",
+      "httpStatus": 404,
       "projectId": "544810995",
-      "canonicalUrl": "https://github.com/Shadow403/nonebot_plugin_BiliRequestAll"
+      "canonicalUrl": "https://github.com/Shadow403/nonebot_plugin_BiliRequestAll",
+      "firstNotFoundDay": "2026-12-20"
     },
     "github:shanmiteko/lotteryautoscript": {
       "status": "active",

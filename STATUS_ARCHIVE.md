@@ -2,7 +2,7 @@
 
 [返回推荐清单](README.md) · [查看逐项状态](PROJECT_STATUS.json) · [判定规则](PROJECT_STATUS_GUIDE.md)
 
-共核对 682 条清单记录（681 个不同来源）；547 条公开元数据正常。可访问不等于功能可用，未更新也不等于停更。
+共核对 682 条清单记录（681 个不同来源）；546 条公开元数据正常。可访问不等于功能可用，未更新也不等于停更。
 
 仅平台明确归档、禁用、标记删除或有维护者明确停维公告的项目移出推荐表；原始分类和条目均保留。迁移、404/410、网络错误及限流不能单独触发归档。
 
@@ -164,6 +164,12 @@
 | [读弹幕 - B站弹幕语音阅读](https://github.com/zoubenjia/bilibili-danmu-reader) | 篡改猴脚本/主站脚本 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
 | [bili-senior-newbie-qa](https://github.com/HCLonely/bili-senior-newbie-qa) | 篡改猴脚本/全站脚本 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
 | [bilibili&#95;live-assistant](https://github.com/isma123HH/bilibili_live-assistant) | 篡改猴脚本/直播脚本 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-10，复核 2026-12-13 |
+
+## 未找到公开记录，待复核（1）
+
+| 项目 | 原分类 | 依据 |
+| --- | --- | --- |
+| [nonebot&#95;plugin&#95;BiliRequestAll](https://github.com/Shadow403/nonebot_plugin_BiliRequestAll) | 监听与推送 | public&#95;metadata&#95;not&#95;found（HTTP 404）；首次 2026-12-20 |
 
 ## 暂不能核实（1）
 
