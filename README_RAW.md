@@ -5,17 +5,19 @@
 [![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](LICENSE)
 [![在线清单](https://img.shields.io/badge/在线清单-GitHub%20Pages-2ea44f.svg)](https://degenerate-era.github.io/awesome-bilibili-extra/)
 
-> 收集让我们在使用哔哩哔哩时更加方便的浏览器扩展、油猴脚本与程序，按用途分类，持续巡检维护。
+> B 站的浏览器扩展、油猴脚本和第三方客户端，收在这里。去广告、下载视频、刷直播、换个客户端看，按用途翻就行。
 >
-> A curated list of browser extensions, userscripts and tools that make Bilibili better to use, grouped by purpose and kept up to date with regular checks.
+> Browser extensions, userscripts and third-party clients for Bilibili, grouped by what they do.
 
-## 在线清单
+## 看清单
 
 **<https://degenerate-era.github.io/awesome-bilibili-extra/>**
 
-## 数据结构
+项目只列在站点上，README 里不放。超过 90 天没更新的项目会先藏起来，恢复更新后自动回来；每个项目都有自己的详情页。
 
-每个项目一个目录，元数据与资产自包含：
+## 数据怎么放
+
+每个项目一个目录，元数据和图片都放在里面：
 
 ```text
 projects/
@@ -30,31 +32,31 @@ src/
   validate-projects.js     # 数据校验（CI 运行）
 ```
 
-`slug` 全局唯一且与目录名一致；项目改名或迁移时只更新 `project.json` 的 `link`/`name`，不改 slug，保证详情页 URL 稳定。
+`slug` 全局唯一，和目录名一致。项目改名或换仓库时只改 `project.json` 里的 `link`/`name`，slug 不动，详情页链接就不会变。
 
-## 收录标准
+## 什么项目能收
 
-- 与哔哩哔哩使用体验直接相关：扩展、脚本、客户端、下载与直播工具、开发库等；
-- 项目真实维护中：未归档、未停维，有可用的说明文档；
-- 开源并有明确许可证；
-- 与已有条目不重复，描述一句话说清用途。
+- 跟 B 站有关：扩展、脚本、客户端、下载和直播工具、开发库都行；
+- 还在维护：没归档、没停更，说明文档能看；
+- 开源，有明确的许可证；
+- 没收过。描述一句话说清是干什么的。
 
-## 维护方式
+## 怎么维护
 
-- 数据源为 `projects/<slug>/project.json`，站点由 GitHub Actions 从数据源生成；
-- 定期巡检全部条目：已删库、已归档的项目直接移除，不保留历史；迁移或改名的项目更新链接与名称；
-- 上游超过 90 天未更新的项目在在线清单中下架隐藏（详情页保留并标注），恢复更新后自动重新显示；
-- 新项目经核验后以 PR 提审，合并后自动更新在线清单；
-- 本 README 由模板 `README_RAW.md` 渲染生成，请勿直接编辑 README。
+- 数据在 `projects/<slug>/project.json`，站点由 GitHub Actions 生成；
+- 定期把全部条目查一遍：删库、归档的直接删，不留历史；改名、迁移的改链接和名称；
+- 上游超过 90 天没更新的先在清单里藏起来（详情页还在，会标注），恢复更新后自动回来；
+- 新项目核验过再合并，合并后站点自动更新；
+- 这份 README 由 `README_RAW.md` 生成，别直接改 README。
 
-## 贡献
+## 想加一个项目
 
-请查看[贡献指南](CONTRIBUTING.md)。简而言之：在 `projects/` 下新建 `<slug>/` 目录，复制 `projects/_template/` 填写 `project.json`，PR 标题使用 `添加项目：项目名`。
+看[贡献指南](CONTRIBUTING.md)。简单说：在 `projects/` 下新建 `<slug>/` 目录，照着 `projects/_template/` 填 `project.json`，PR 标题写 `添加项目：项目名`。
 
 ## 许可证
 
-本清单以 [Unlicense](LICENSE) 发布；各收录项目遵循其自身许可证。
+清单本身用 [Unlicense](LICENSE)；收录的项目各用各的许可证。
 
 ## 致谢
 
-本仓库源自 [HCLonely/awesome-bilibili-extra](https://github.com/HCLonely/awesome-bilibili-extra)，感谢原作者与所有贡献者。
+这个仓库源自 [HCLonely/awesome-bilibili-extra](https://github.com/HCLonely/awesome-bilibili-extra)。谢谢原作者，也谢谢提交过项目的人。
