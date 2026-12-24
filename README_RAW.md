@@ -1,15 +1,15 @@
 # Awesome Bilibili Extra
 
-[![Awesome](https://awesome.re/badge.svg)](https://github.com/xinvxueyuan/awesome-bilibili-extra)
-[![项目状态巡检](https://github.com/xinvxueyuan/awesome-bilibili-extra/actions/workflows/project-status.yml/badge.svg)](https://github.com/xinvxueyuan/awesome-bilibili-extra/actions/workflows/project-status.yml)
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/degenerate-era/awesome-bilibili-extra)
+[![项目状态巡检](https://github.com/degenerate-era/awesome-bilibili-extra/actions/workflows/project-status.yml/badge.svg)](https://github.com/degenerate-era/awesome-bilibili-extra/actions/workflows/project-status.yml)
 [![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](LICENSE)
-[![在线清单](https://img.shields.io/badge/在线清单-GitHub%20Pages-2ea44f.svg)](https://xinvxueyuan.github.io/awesome-bilibili-extra/)
+[![在线清单](https://img.shields.io/badge/在线清单-GitHub%20Pages-2ea44f.svg)](https://degenerate-era.github.io/awesome-bilibili-extra/)
 
 > 收集让我们在使用哔哩哔哩时更加方便的浏览器扩展、油猴脚本与程序，按用途分类，持续巡检维护。
 >
 > A curated list of browser extensions, userscripts and tools that make Bilibili better to use, grouped by purpose and kept up to date with regular checks.
 >
-> 各分类内项目使用 JavaScript `Array.prototype.sort()` 排序，无其他意义。在线版清单支持搜索与分类过滤：<https://xinvxueyuan.github.io/awesome-bilibili-extra/>
+> 各分类内项目使用 JavaScript `Array.prototype.sort()` 排序，无其他意义。在线版清单支持搜索与分类过滤：<https://degenerate-era.github.io/awesome-bilibili-extra/>
 {{ PROJECT_STATUS_ARCHIVE }}
 
 <details>
