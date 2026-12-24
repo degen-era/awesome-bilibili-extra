@@ -100,6 +100,57 @@
         "string",
         "null"
       ]
+    },
+    "detail": {
+      "description": "详情页填充数据，由 src/enrich-projects.js 自动抓取，勿手改",
+      "type": "object",
+      "properties": {
+        "fetchedAt": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "hero": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "images": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "summary": {
+          "type": "string"
+        },
+        "features": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "install": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "text": {
+              "type": "string"
+            },
+            "code": {
+              "type": "string"
+            }
+          }
+        },
+        "stats": {
+          "type": "object"
+        }
+      }
     }
   },
   "required": [

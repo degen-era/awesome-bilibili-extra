@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "增强直播屏蔽功能, 提高直播观看体验",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 9570,
+      "dailyInstalls": 0,
+      "rating": 5,
+      "goodRatings": 94,
+      "version": "4.3.14",
+      "createdAt": "2016-07-16",
+      "pushedAt": "2026-12-11",
+      "author": "lzgfzr",
+      "supportUrl": "https://github.com/lzghzr/GreasemonkeyJS/issues"
+    }
   }
 }

@@ -58,6 +58,18 @@ for (const entry of fs.readdirSync(path.join(root, 'projects'), { withFileTypes:
     err(`${slug}: status 非法 (${p.status})`);
   for (const k of ['addedAt', 'updatedAt', 'migratedAt'])
     if (p[k] != null && !DATE.test(p[k])) err(`${slug}: ${k} 应为 YYYY-MM-DD 或 null`);
+  if (p.detail != null) {
+    const d = p.detail;
+    if (typeof d !== 'object' || Array.isArray(d)) err(`${slug}: detail 应为对象`);
+    else {
+      if (d.fetchedAt != null && !DATE.test(d.fetchedAt))
+        err(`${slug}: detail.fetchedAt 应为 YYYY-MM-DD`);
+      for (const k of ['images', 'features'])
+        if (d[k] != null && !Array.isArray(d[k])) err(`${slug}: detail.${k} 应为数组`);
+      if (d.summary != null && typeof d.summary !== 'string')
+        err(`${slug}: detail.summary 应为字符串`);
+    }
+  }
   const assetsDir = path.join(root, 'projects', slug, 'assets');
   if (!fs.existsSync(assetsDir)) err(`${slug}: 缺少 assets/ 目录`);
   const a = p.assets || {};

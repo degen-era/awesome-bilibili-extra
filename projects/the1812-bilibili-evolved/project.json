@@ -17,5 +17,43 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/the1812/Bilibili-Evolved",
+    "images": [
+      "https://raw.githubusercontent.com/the1812/Bilibili-Evolved/master/images/v2/settings-panel.jpg",
+      "https://raw.githubusercontent.com/the1812/Bilibili-Evolved/master/images/compressed/afdian.jpg",
+      "https://raw.githubusercontent.com/the1812/Bilibili-Evolved/master/images/compressed/wechat.jpg"
+    ],
+    "summary": "📕 文档站点 文档站点由 Waua 开发, 点此进入 GitHub 仓库.\n\n需要浏览器装有 Tampermonkey 或 Violentmonkey 插件, 下方表格中挑一个链接安装.\n\n注意事项 ⚠ 使用正式版 (GitHub 源) 和预览版须翻墙. 默认不预装任何组件, 需要在按设置中的说明添加感兴趣的功能. 这个是一个综合性的脚本, 如果只是想下载视频建议去 GreasyFork 找个更专业的. 对性能有较大影响, 详见配置要求. 默认不对未登录的状态做适配. 新版本一旦正式发布, 就不再对旧版本做任何技术支持. 使用外部网站的链接时 (如将下载任务发送到自己的服务器 / 使用链接安装组件等) 可能会提示\"脚本试图访问跨域资源\", 请选择\"始终允许\" 避免下次还提示.\n\n| 正式版 (jsDelivr 源) | 正式版 (GitHub 源) | 预览版 | | -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | | 安装 | 安装 | 安装 |",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "需要浏览器装有 Tampermonkey 或 Violentmonkey 插件, 下方表格中挑一个链接安装. 注意事项 - ⚠ 使用正式版 (GitHub 源) 和预览版须翻墙. - 默认不预装任何组件, 需要在按设置中的说明添加感兴趣的功能. - 这个是一个综合性的脚本, 如果只是想下载视频建议去 GreasyFork 找个更专业的. - 对性能有较大影响, 详见配置要求. - 默认不对未登录的状态做适配. - 新版本一旦正式发布, 就不再对旧版本做任何技术支持. - 使用外部网站的链接时 (如将下载任务发送到自己的服务器 / 使用链接安装组件等) 可能会提示\"脚本试图访问跨域资源\", 请选择\"始终允许\" 避免下次还提示. | 正式版 (jsDelivr 源) | 正式版 (GitHub 源) | 预览版 | | -------------------------------------------------------------------------------------------------------- | ------------------------------",
+      "code": ""
+    },
+    "stats": {
+      "stars": 31462,
+      "forks": 1849,
+      "openIssues": 491,
+      "language": "TypeScript",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "tampermonkey",
+        "userscript"
+      ],
+      "homepage": null,
+      "createdAt": "2018-07-16",
+      "pushedAt": "2026-12-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/26504152?v=4",
+      "latestRelease": {
+        "tag": "v2.12.1",
+        "publishedAt": "2026-12-12",
+        "url": "https://github.com/the1812/Bilibili-Evolved/releases/tag/v2.12.1"
+      }
+    }
   }
 }

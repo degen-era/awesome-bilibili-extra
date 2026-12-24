@@ -20,5 +20,49 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/xfangfang/wiliwili",
+    "images": [
+      "https://raw.githubusercontent.com/xfangfang/wiliwili/yoga/docs/images/screenshot-3.jpg",
+      "https://raw.githubusercontent.com/xfangfang/wiliwili/yoga/docs/images/screenshot-4.jpg"
+    ],
+    "summary": "一个专为手柄用户设计的第三方 B站 客户端 特点 | 安装 | 文档 | 开发\n\n[](https://github.com/xfangfang/wiliwili/releases) [](https://crowdin.com/project/wiliwili) [](https://copr.fedorainfracloud.org/coprs/mochaa/wiliwili/) [](https://scoop.sh//apps?q=wiliwili) [](https://aur.archlinux.org/packages/wiliwili/) [](https://flathub.org/apps/cn.xfangfang.wiliwili) [](https://nightly.link/xfangfang/wiliwili/workflows/build.yaml/dev) [](https://github.com/xfangfang/wiliwilitheme)\n\nwiliwili 拥有非常接近官方PC客户端的B站浏览体验 同时支持触屏、鼠标、键盘 与 手柄操控 无论是电脑还是游戏掌机都能获得全新的使用体验",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "Nintendo Switch 1. 下载 wiliwili-NintendoSwitch.zip：wiliwili releases 2. 将 wiliwili.nro 放置在内存卡 switch 目录下。 3. 在主页 按住 R键打开任意游戏进入 hbmenu，在列表中选择 wiliwili 点击打开即可。 4. [可选] 在应用内安装桌面图标，入口：设置/实用工具/使用教程 桌面图标会优先尝试打开 switch/wiliwili.nro，如果其不存在，则尝试打开 switch/wiliwili/wiliwili.nro，如果这两个路径都不存在，则打开 hbmenu 自行选择路径。 默认提供的为 OpenGL 版本，最高只能播放 4k@30，你也可以下载到支持原生图形 api 的 deko3d 版本，可以流畅播放 4k@60，不过可能会偶尔崩溃。 PSVita 下载 wiliwili-PSVita.vpk 安装即可：wiliwili releases 开启硬解后可以流畅播放 720P 横屏视频，480P 竖屏视频，部分直播 1080P 原画。 PS4 下载 wiliwili-PS4",
+      "code": ""
+    },
+    "stats": {
+      "stars": 5889,
+      "forks": 312,
+      "openIssues": 140,
+      "language": "C++",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili",
+        "mpv",
+        "nanovg",
+        "nintendo-switch",
+        "nintendo-switch-homebrew",
+        "opencc",
+        "opengl",
+        "ps4",
+        "psv",
+        "xbox"
+      ],
+      "homepage": "https://xfangfang.github.io/wiliwili",
+      "createdAt": "2021-01-17",
+      "pushedAt": "2026-10-31",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/16631584?v=4",
+      "latestRelease": {
+        "tag": "v1.6.0",
+        "publishedAt": "2026-04-25",
+        "url": "https://github.com/xfangfang/wiliwili/releases/tag/v1.6.0"
+      }
+    }
   }
 }
