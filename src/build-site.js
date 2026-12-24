@@ -80,7 +80,20 @@ const html = `<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Awesome Bilibili Extra · 在线清单</title>
-<meta name="description" content="收集让我们在使用哔哩哔哩时更加方便的浏览器扩展、油猴脚本与程序。">
+<meta name="description" content="收集让我们在使用哔哩哔哩时更加方便的浏览器扩展、油猴脚本与程序，共 ${total} 条，持续巡检维护。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Bilibili Extra">
+<meta property="og:title" content="Awesome Bilibili Extra · 在线清单">
+<meta property="og:description" content="收集让我们在使用哔哩哔哩时更加方便的浏览器扩展、油猴脚本与程序，共 ${total} 条，持续巡检维护。">
+<meta property="og:url" content="https://degenerate-era.github.io/awesome-bilibili-extra/">
+<meta property="og:image" content="https://degenerate-era.github.io/awesome-bilibili-extra/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Awesome Bilibili Extra · 让哔哩哔哩更好用的扩展、脚本、程序清单">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Awesome Bilibili Extra · 在线清单">
+<meta name="twitter:description" content="收集让我们在使用哔哩哔哩时更加方便的浏览器扩展、油猴脚本与程序，共 ${total} 条，持续巡检维护。">
+<meta name="twitter:image" content="https://degenerate-era.github.io/awesome-bilibili-extra/og.png">
 <style>
 :root{color-scheme:light dark;--bg:#fff;--fg:#1f2328;--muted:#656d76;--card:#f6f8fa;--border:#d0d7de;--accent:#fb7299}
 @media(prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6edf3;--muted:#8b949e;--card:#161b22;--border:#30363d}}
@@ -136,4 +149,6 @@ input.addEventListener('input',()=>{
 
 fs.mkdirSync(path.join(root, '_site'), { recursive: true });
 fs.writeFileSync(path.join(root, '_site', 'index.html'), html);
+const ogSrc = path.join(root, 'assets', 'og.png');
+if (fs.existsSync(ogSrc)) fs.copyFileSync(ogSrc, path.join(root, '_site', 'og.png'));
 console.log(`built _site/index.html with ${total} entries`);
