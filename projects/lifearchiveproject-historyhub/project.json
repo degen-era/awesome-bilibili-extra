@@ -20,5 +20,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/LifeArchiveProject/HistoryHub",
+    "images": [
+      "https://raw.githubusercontent.com/LifeArchiveProject/HistoryHub/master/logo.png"
+    ],
+    "summary": "个人历史记录中心。获取 B 站观看历史，通过 Chrome 扩展同步网页访问记录，在本地或自托管服务中保存、搜索和查看。\n\nB 站历史：扫码登录、获取历史记录、同步新增记录，保存为 SQLite 数据和按日期归档的 JSON。 网页历史：通过 Chrome 扩展导入浏览器当前保留的访问记录，并持续同步新增访问。 历史查询：搜索历史记录、按时间查看、滚动加载、打开原始链接。\n\n网页访问记录包含网址、标题和访问时间，不代表视频播放完成或文章阅读完成。手机 App 内的历史需要该平台单独提供，不能由 Chrome 历史接口读取。",
+    "features": [
+      "B 站历史：扫码登录、获取历史记录、同步新增记录，保存为 SQLite 数据和按日期归档的 JSON。",
+      "网页历史：通过 Chrome 扩展导入浏览器当前保留的访问记录，并持续同步新增访问。",
+      "历史查询：搜索历史记录、按时间查看、滚动加载、打开原始链接。"
+    ],
+    "install": {
+      "title": "Docker 部署",
+      "text": "在仓库根目录配置 config/config.yaml，然后执行： - 管理页面：http://localhost:5173 - 后端：http://localhost:8899 - API 文档：http://localhost:8899/docs Chrome 扩展中的地址必须是浏览器能够访问的后端地址。自托管时填写对应服务的地址。",
+      "code": "docker compose up -d --build"
+    },
+    "stats": {
+      "stars": 1242,
+      "forks": 67,
+      "openIssues": 2,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "browser-history",
+        "chrome-extension",
+        "self-hosted"
+      ],
+      "homepage": "https://github.com/LifeArchiveProject/HistoryHub/tree/master/frontend",
+      "createdAt": "2024-10-05",
+      "pushedAt": "2026-11-09",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/223821982?v=4",
+      "latestRelease": {
+        "tag": "v1.7.2",
+        "publishedAt": "2026-06-21",
+        "url": "https://github.com/LifeArchiveProject/HistoryHub/releases/tag/v1.7.2"
+      }
+    }
   }
 }

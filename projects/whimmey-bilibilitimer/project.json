@@ -17,5 +17,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Whimmey/BiliBiliTimer",
+    "images": [
+      "https://raw.githubusercontent.com/Whimmey/BiliBiliTimer/main/img/editable_mark.gif",
+      "https://raw.githubusercontent.com/Whimmey/BiliBiliTimer/main/img/quick_cal.gif"
+    ],
+    "summary": "本拓展用于在Bilibili视频播放页面计算分集/合集视频区间内总时长和分集视频标记.\n\n🍟 欢迎大家在Github/Issues或拓展选项页的反馈中提出建议和bug(v2.0.2+可用)\n\n❗ 注意：v3.0.0+版本支持Bilibili视频播放页面-分集视频、合集视频(https://www.bilibili.com/video/)\n\n❗ ❗ 由于B站修改了页面元素，因此v2.1.1及以前版本出现无法使用的情况，解决方法参见：Issues9\n\nBilibili Video Timer - 安装 - 使用 - 右键菜单-关于视频选集标记功能 - 右键菜单-关于右键计算到此时长 更新日志 - ✨v3.0.0 | 2024/6/22 - ✨v2.1.0 | 2023/11/9 - v2.0.2 | 2023/8/9 - v2.0.1 | 2023/8/4 - ✨v2.0.0 | 2023/6/29 - v1.1.0 | 2023/6/14 - v1.0.0 | 2023/4/13 目录结构（v3.0.0前）\n\n本项目已经上架微软商店. 点击右侧About中的microsoftedge链接可直接跳转到免费安装（由于审核速度问题，版本会比Git滞后）.",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "本项目已经上架微软商店. 点击右侧About中的microsoftedge链接可直接跳转到免费安装（由于审核速度问题，版本会比Git滞后）. 点击Release，下载本代码。在浏览器中进入扩展管理界面，选择加载解压缩的扩展，打开Bili-extension文件夹，即可安装. 也可以去release中下载最新版本的crx文件，进入扩展管理界面，将crx文件拖入即可安装.",
+      "code": ""
+    },
+    "stats": {
+      "stars": 116,
+      "forks": 1,
+      "openIssues": 4,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [
+        "extension-edge-chrome",
+        "javascript-applications"
+      ],
+      "homepage": "https://microsoftedge.microsoft.com/addons/detail/bilibili-video-timer/kjginbekfcfdnfjhnophpcdjoojnfabn",
+      "createdAt": "2023-04-12",
+      "pushedAt": "2024-11-05",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/46125181?v=4",
+      "latestRelease": {
+        "tag": "v3.0.0",
+        "publishedAt": "2024-06-22",
+        "url": "https://github.com/Whimmey/BiliBiliTimer/releases/tag/v3.0.0"
+      }
+    }
   }
 }

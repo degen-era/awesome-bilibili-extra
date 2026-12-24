@@ -18,5 +18,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Koril33/bilix",
+    "images": [
+      "https://raw.githubusercontent.com/Koril33/bilix/main/src/djhx_bilix/assets/bilix-128.png"
+    ],
+    "summary": "Bilibili 视频下载器，提供命令行及 PySide6 图形界面，支持扫码登录、批量与多 P 下载、清晰度/编码/音轨选择，以及下载后的媒体校验。\n\n项目主页 · GitHub · PyPI · Windows 下载 · 更新记录\n\n当前已发布版本为 1.8.0，新增仅音频、仅无声视频、分别保存、仅封面和媒体附带封面五种下载选择；完整视频仍为默认。界面设计见1.8.0 指南，发行与验收结果见本版记录。旧绿色版更新问题的一次手动迁移见说明，后续功能见待办清单。\n\nPython 包要求 3.11 或更新版本。Windows GUI/CLI 独立程序和 Linux deb 无需 Python/Qt；Windows 包内置 FFmpeg，deb 安装系统 FFmpeg 依赖。原生 GUI 面向 Windows 10 x64 与 Ubuntu 22.04/24.04、Debian 12/13 amd64；macOS 当前提供 CLI Python 包。每版真实验证范围见 文档索引。",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "安装命令行 Python 版本： 也可使用 pip install djhx-bilix。blx 与 bilix 为同一程序的两个命令名；模块入口为 python -m djhxbilix。更新运行 uv tool upgrade djhx-bilix。 Windows 从 GitHub Releases 下载，并按发行页的 SHA256 校验文件。GUI 绿色版直接运行 EXE，同时保存配套许可证与源码 ZIP；安装版运行 Setup EXE。CLI 解压 ZIP 后，在 PowerShell 当前目录使用 ./bilix.exe。 Ubuntu/Debian GUI 安装下载的 deb： shell",
+      "code": "uv tool install djhx-bilix\nblx --help"
+    },
+    "stats": {
+      "stars": 160,
+      "forks": 7,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-04-29",
+      "pushedAt": "2026-10-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/39251087?v=4",
+      "latestRelease": {
+        "tag": "v1.8.0",
+        "publishedAt": "2026-10-14",
+        "url": "https://github.com/Koril33/bilix/releases/tag/v1.8.0"
+      }
+    }
   }
 }

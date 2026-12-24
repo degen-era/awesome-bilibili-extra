@@ -18,5 +18,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/nazroko/BiliMusic",
+    "images": [],
+    "summary": "主页 当历史歌曲超过2个时才会显示推荐(For you)",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "C#",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-11-22",
+      "pushedAt": "2025-11-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/151048943?v=4",
+      "latestRelease": {
+        "tag": "Release",
+        "publishedAt": "2025-11-22",
+        "url": "https://github.com/nazroko/BiliMusic/releases/tag/Release"
+      }
+    }
   }
 }

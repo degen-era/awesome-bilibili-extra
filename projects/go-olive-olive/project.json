@@ -17,5 +17,58 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/go-olive/olive",
+    "images": [
+      "https://raw.githubusercontent.com/go-olive/brand-kit/main/banner/banner-01.png",
+      "https://raw.githubusercontent.com/go-olive/brand-kit/main/icon/appicon.png"
+    ],
+    "summary": "[](https://pkg.go.dev/github.com/go-olive/olive?tab=doc) [](https://github.com/go-olive/olive/actions/workflows/release.yml) [](https://sourcegraph.com/github.com/go-olive/olive) [](https://github.com/go-olive/olive/releases) [](https://github.com/go-olive/olive/blob/main/LICENSE)\n\nOlived | A modern live stream recorder\n\ngo install github.com/go-olive/olive@latest\n\ndownload from releases\n\ndocker image docker pull luxcgo/olive",
+    "features": [],
+    "install": {
+      "title": "Installation",
+      "text": "- build from source go install github.com/go-olive/olive@latest - download from releases - docker image docker pull luxcgo/olive",
+      "code": ""
+    },
+    "stats": {
+      "stars": 930,
+      "forks": 90,
+      "openIssues": 29,
+      "language": "Go",
+      "license": "Apache-2.0",
+      "topics": [
+        "douyin",
+        "flv",
+        "go",
+        "golang",
+        "huya",
+        "kuaishou",
+        "live",
+        "niconico",
+        "pixiv",
+        "record",
+        "recorder",
+        "stream",
+        "streaming",
+        "streamlink",
+        "tiktok",
+        "twitcasting",
+        "twitch",
+        "youtube",
+        "zhanqi"
+      ],
+      "homepage": "https://go-olive.github.io",
+      "createdAt": "2022-04-13",
+      "pushedAt": "2024-01-11",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/103098453?v=4",
+      "latestRelease": {
+        "tag": "v0.6.3",
+        "publishedAt": "2024-01-04",
+        "url": "https://github.com/go-olive/olive/releases/tag/v0.6.3"
+      }
+    }
   }
 }

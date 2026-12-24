@@ -18,5 +18,43 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/qydysky/bili_danmu",
+    "images": [
+      "https://raw.githubusercontent.com/qydysky/bili_danmu/master/_Screenshot/Screenshot_20251113_024638.png",
+      "https://raw.githubusercontent.com/qydysky/bili_danmu/master/_Screenshot/vlcsnap-2025-02-25-01h02m57s481.png",
+      "https://raw.githubusercontent.com/qydysky/bili_danmu/master/_Screenshot/Snipaste_2023-06-28_08-52-30.png",
+      "https://raw.githubusercontent.com/qydysky/bili_danmu/master/_Screenshot/Snipaste_2023-02-15_22-13-40.png",
+      "https://raw.githubusercontent.com/qydysky/bili_danmu/master/_Screenshot/2020-12-12_16-43-09.gif",
+      "https://raw.githubusercontent.com/qydysky/bili_danmu/master/_Screenshot/Screenshot_20201212_164610.png"
+    ],
+    "summary": "[](https://codecov.io/gh/qydysky/bilidanmu) [](https://app.fossa.com/projects/git%2Bgithub.com%2Fqydysky%2Fbilidanmu?ref=badgesmall) [](https://r.qydysky.org/bili) [](http://bilirec.qydysky.org:10000/web/)",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 169,
+      "forks": 17,
+      "openIssues": 0,
+      "language": "Go",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-live",
+        "bilibili-live-tools",
+        "danmu"
+      ],
+      "homepage": null,
+      "createdAt": "2020-09-14",
+      "pushedAt": "2026-12-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/32743305?v=4",
+      "latestRelease": {
+        "tag": "v0.21.18",
+        "publishedAt": "2026-12-14",
+        "url": "https://github.com/qydysky/bili_danmu/releases/tag/v0.21.18"
+      }
+    }
   }
 }

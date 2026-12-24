@@ -17,5 +17,51 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/WhiteMinds/LiveAutoRecord",
+    "images": [
+      "https://raw.githubusercontent.com/WhiteMinds/LiveAutoRecord/master/readme-assets/3.png",
+      "https://raw.githubusercontent.com/WhiteMinds/LiveAutoRecord/master/apps/electron/build/icons/256x256.png",
+      "https://raw.githubusercontent.com/WhiteMinds/LiveAutoRecord/master/readme-assets/1.png",
+      "https://raw.githubusercontent.com/WhiteMinds/LiveAutoRecord/master/readme-assets/5.png",
+      "https://raw.githubusercontent.com/WhiteMinds/LiveAutoRecord/master/readme-assets/2.png",
+      "https://raw.githubusercontent.com/WhiteMinds/LiveAutoRecord/master/readme-assets/4.png"
+    ],
+    "summary": "[](https://www.gnu.org/licenses/lgpl-3.0) [](https://github.com/WhiteMinds/LiveAutoRecord/actions/workflows/release.yml)\n\nLive Auto Record 支持多个直播平台的自动录制工具 / NPM 包 Bug 反馈 · 功能建议 · 旧版本\n\n普通用户可以直接使用客户端版本来自动录制需要回顾的直播与弹幕 专业用户可以使用服务端部署来离线自动录制 开发者可以基于插件系统来扩展可用的直播平台，或基于 @autorecord/manager 包和已实现的直播平台插件来做一款新的软件",
+    "features": [],
+    "install": {
+      "title": "install dependencies",
+      "text": "pnpm install",
+      "code": ""
+    },
+    "stats": {
+      "stars": 1024,
+      "forks": 109,
+      "openIssues": 93,
+      "language": "TypeScript",
+      "license": "LGPL-3.0",
+      "topics": [
+        "bilibili",
+        "douyin",
+        "douyu",
+        "electron",
+        "ffmpeg",
+        "huya",
+        "typescript",
+        "vue"
+      ],
+      "homepage": null,
+      "createdAt": "2018-04-25",
+      "pushedAt": "2026-05-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/9160743?v=4",
+      "latestRelease": {
+        "tag": "v4.11.0",
+        "publishedAt": "2026-02-16",
+        "url": "https://github.com/WhiteMinds/LiveAutoRecord/releases/tag/v4.11.0"
+      }
+    }
   }
 }

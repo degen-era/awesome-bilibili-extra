@@ -18,5 +18,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/difyz9/ytb2bili",
+    "images": [
+      "https://raw.githubusercontent.com/difyz9/ytb2bili/main/web/public/logo.png",
+      "https://raw.githubusercontent.com/difyz9/ytb2bili/main/img/220421_706.png",
+      "https://raw.githubusercontent.com/difyz9/ytb2bili/main/img/751763091471.jpg"
+    ],
+    "summary": "Language: English | 简体中文 | 日本語 | 한국어\n\nytb2bili is a video workflow system for local video translation playback and YouTube-to-Bilibili publishing. It combines a Go backend, a Next.js web console, subtitle processing, AI copy generation, subtitle voice synthesis, synchronized audio/video playback, and Bilibili upload automation.\n\nLocal video translation and review with subtitles, voiceover, and synchronized playback. End-to-end YouTube to Bilibili workflow: download, transcription, translation, metadata generation, upload, and subtitle upload. Task-based pipeline with configurable steps for downloading, audio extraction, transcription, translation, and publishing. Web console for task tracking, account linking, settings, retries, manual uploads, and assistant-driven operations.",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 1625,
+      "forks": 248,
+      "openIssues": 2,
+      "language": "Go",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-11-14",
+      "pushedAt": "2026-08-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/202886922?v=4",
+      "latestRelease": {
+        "tag": "v0.4.1",
+        "publishedAt": "2026-06-17",
+        "url": "https://github.com/difyz9/ytb2bili/releases/tag/v0.4.1"
+      }
+    }
   }
 }

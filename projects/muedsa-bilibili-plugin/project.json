@@ -17,5 +17,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/muedsa/bilibili-plugin",
+    "images": [],
+    "summary": "一个TvBox插件, 提供Bilibili数据源",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 8,
+      "forks": 1,
+      "openIssues": 3,
+      "language": "Kotlin",
+      "license": "MIT",
+      "topics": [
+        "tvbox-plugin"
+      ],
+      "homepage": null,
+      "createdAt": "2024-11-26",
+      "pushedAt": "2026-12-07",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/7676275?v=4",
+      "latestRelease": {
+        "tag": "0.5.0",
+        "publishedAt": "2026-07-03",
+        "url": "https://github.com/muedsa/bilibili-plugin/releases/tag/0.5.0"
+      }
+    }
   }
 }

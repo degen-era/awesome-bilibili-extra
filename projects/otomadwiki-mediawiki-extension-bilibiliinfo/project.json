@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/OtomadWiki/mediawiki-extension-BilibiliInfo",
+    "images": [],
+    "summary": "用于获取 bilibili 视频信息的 MediaWiki 插件\n\n已知请求多次会被 412 以及 403，需要改进请求方法。请勿在同一页面内过多使用。\n\nMediaWiki 1.35 (或以上版本) php-curl",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "1. 进入 目录，使用如下命令： 2. 返回 MediaWiki 主目录，在 文件中添加一行：",
+      "code": ""
+    },
+    "stats": {
+      "stars": 3,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "PHP",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-08-02",
+      "pushedAt": "2024-06-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/72870419?v=4",
+      "latestRelease": null
+    }
   }
 }

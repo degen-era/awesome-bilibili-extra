@@ -17,5 +17,39 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Akegarasu/blivedm-go",
+    "images": [],
+    "summary": "Bilibili 直播弹幕 Go 库，支持传统 JSON 和新版 Protobuf 消息。Go 1.20 或更高版本。\n\nsh go get github.com/Akegarasu/blivedm-go",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "",
+      "code": "go get github.com/Akegarasu/blivedm-go"
+    },
+    "stats": {
+      "stars": 126,
+      "forks": 20,
+      "openIssues": 2,
+      "language": "Go",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "go",
+        "golang"
+      ],
+      "homepage": null,
+      "createdAt": "2022-01-19",
+      "pushedAt": "2026-09-26",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/36563862?v=4",
+      "latestRelease": {
+        "tag": "v2.0.0",
+        "publishedAt": "2026-09-26",
+        "url": "https://github.com/Akegarasu/blivedm-go/releases/tag/v2.0.0"
+      }
+    }
   }
 }

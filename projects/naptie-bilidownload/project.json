@@ -17,5 +17,39 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Naptie/BiliDownload",
+    "images": [
+      "https://raw.githubusercontent.com/Naptie/BiliDownload/main/bin/arithmetic_exception.png",
+      "https://raw.githubusercontent.com/Naptie/BiliDownload/main/bin/your_debugging.jpg",
+      "https://raw.githubusercontent.com/Naptie/BiliDownload/main/bin/example.png"
+    ],
+    "summary": "本项目通过调用B站 WEB 端与 TV 端的 API 实现了对B站视频的下载。\n\n1. 本项目遵循 MIT 协议，因滥用本项目提供的服务而造成的后果与本人无关；\n\n2. 由于本项目较为特殊，不排除随时删档的可能性。\n\n1. 请确保您已安装 JDK 8 或更高版本。\n\n2. 如需使用音视频合并功能，请确保您已安装 FFmpeg。",
+    "features": [],
+    "install": {
+      "title": "使用前",
+      "text": "1. 请确保您已安装 JDK 8 或更高版本。 2. 如需使用音视频合并功能，请确保您已安装 FFmpeg。 ---",
+      "code": ""
+    },
+    "stats": {
+      "stars": 69,
+      "forks": 10,
+      "openIssues": 0,
+      "language": "Java",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-04-17",
+      "pushedAt": "2022-04-05",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/57532127?v=4",
+      "latestRelease": {
+        "tag": "v1.3.6",
+        "publishedAt": "2022-04-05",
+        "url": "https://github.com/Naptie/BiliDownload/releases/tag/v1.3.6"
+      }
+    }
   }
 }

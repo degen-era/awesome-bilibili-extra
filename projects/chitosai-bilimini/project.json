@@ -19,5 +19,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/chitosai/bilimini",
+    "images": [
+      "https://raw.githubusercontent.com/chitosai/bilimini/master/images/demo.gif"
+    ],
+    "summary": "小窗口 总在最前 支持全局快捷键隐藏窗口 同时兹词 Windows/Mac\n\n完美解决只有一块屏幕又想在上班时候刷b站的刚需（x 大概是这个星球上最适合你的bilibili客户端（x2\n\nnpm install npm start\n\n使用electron-builder打包：\n\nnpm run win64 npm run win32 npm run mac",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 1070,
+      "forks": 115,
+      "openIssues": 9,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2017-03-14",
+      "pushedAt": "2023-05-28",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/1511411?v=4",
+      "latestRelease": {
+        "tag": "v1.5.7",
+        "publishedAt": "2022-01-27",
+        "url": "https://github.com/chitosai/bilimini/releases/tag/v1.5.7"
+      }
+    }
   }
 }

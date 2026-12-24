@@ -18,5 +18,40 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/RyrieNorth/bilibili_video_download_reburn",
+    "images": [],
+    "summary": "一个简单的用于下载 Bilibili 视频的 Python 工具，支持单P与多P视频下载 API库已于2026年1月28日停止维护并删除相关文档及源代码。\n\n自 v0.3 版本开始已将 windows 与 linux 版本区分 v0.4版本新增番剧下载功能 v0.5版本引入新的rich库优化了交互逻辑，且不再区分windows与linux。 v0.6版本新增仅下载视频或音频功能，音频默认格式为m4a。\n\n支持单P与多P视频下载 支持视频和音频分开下载 自动选择视频质量 合并视频和音频为 MP4 格式",
+    "features": [
+      "支持单P与多P视频下载",
+      "支持视频和音频分开下载",
+      "自动选择视频质量",
+      "合并视频和音频为 MP4 格式"
+    ],
+    "install": {
+      "title": "bilibilivideodownloadreburn",
+      "text": "一个简单的用于下载 Bilibili 视频的 Python 工具，支持单P与多P视频下载 API库已于2026年1月28日停止维护并删除相关文档及源代码。 自 v0.3 版本开始已将 windows 与 linux 版本区分 v0.4版本新增番剧下载功能 v0.5版本引入新的rich库优化了交互逻辑，且不再区分windows与linux。 v0.6版本新增仅下载视频或音频功能，音频默认格式为m4a。 功能 - 支持单P与多P视频下载 - 支持视频和音频分开下载 - 自动选择视频质量 - 合并视频和音频为 MP4 格式 环境要求 - Python 3.13 或更高版本 - requests, qrcode, windows 还会需要PyQt5, PyQt5-tools 库（已于0.3版移除） - Aria2c 工具（用于下载视频）（已集成在tools文件夹中） - FFmpeg 工具（用于合并视频和音频）（已集成在tools文件夹中且已经过裁剪） 安装方式 1. 克隆安装： bash wget https://github.com/RyrieNorth/bilibilivideodown",
+      "code": "git clone https://github.com/RyrieNorth/bilibili_video_download_reburn.git\n   cd bilibili_video_download_reburn/\n   uv pip install -e .\n\n2. 从release中下载安装："
+    },
+    "stats": {
+      "stars": 8,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-09-07",
+      "pushedAt": "2026-09-04",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/53655849?v=4",
+      "latestRelease": {
+        "tag": "v0.6",
+        "publishedAt": "2026-09-04",
+        "url": "https://github.com/RyrieNorth/bilibili_video_download_reburn/releases/tag/v0.6"
+      }
+    }
   }
 }

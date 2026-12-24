@@ -18,5 +18,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/VandeeFeng/bili-tui",
+    "images": [
+      "https://raw.githubusercontent.com/VandeeFeng/bili-tui/main/assets/bili-tui.png"
+    ],
+    "summary": "A TUI client for Bilibili written in Rust, created as a practice project. It provides a simple terminal interface for searching and playing videos directly from a URL.\n\nInspired by: Siriusmart/youtube-tui: An aesthetically pleasing YouTube TUI written in Rust\n\nVideo Search: Search for Bilibili videos directly within the application. Direct Playback: Play video links directly using mpv and yt-dlp. Video Information: View detailed information about a specific video. Following Management: View and manage your followed authors with custom following and blacklist support. Command-line Interface: Operate the client with simple commands. Persistent Configuration: Settings are automatically saved and restored between sessions.",
+    "features": [
+      "Video Search: Search for Bilibili videos directly within the application.",
+      "Direct Playback: Play video links directly using mpv and yt-dlp.",
+      "Video Information: View detailed information about a specific video.",
+      "Following Management: View and manage your followed authors with custom following and blacklist support.",
+      "Command-line Interface: Operate the client with simple commands.",
+      "Persistent Configuration: Settings are automatically saved and restored between sessions."
+    ],
+    "install": {
+      "title": "Getting Started",
+      "text": "From crates.io (Recommended) 1. Install the application using Cargo: Make sure /.cargo/bin is in your system's PATH. 2. Run the application: From Source For the latest: 1. Clone the repository: 2. Run with Cargo: BILISESSDATA To access authenticated API features and improve video availability, you can provide your Bilibili SESSDATA via the BILISESSDATA environment variable. How to get SESSDATA: 1. Log in to bilibili.com in your browser 2. Open Developer Tools (F12) → Application tab → Cookies → ",
+      "code": "cargo install bili-tui"
+    },
+    "stats": {
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "rust",
+        "tui"
+      ],
+      "homepage": null,
+      "createdAt": "2025-09-26",
+      "pushedAt": "2026-11-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/102362163?v=4",
+      "latestRelease": null
+    }
   }
 }

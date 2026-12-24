@@ -19,5 +19,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Karben233/bili-hardcore",
+    "images": [
+      "https://raw.githubusercontent.com/Karben233/bili-hardcore/main/screenshot.png"
+    ],
+    "summary": "B 站硬核会员自动答题工具，利用 LLM 实现智能答题功能。\n\n请确保您的 B 站账号已满 6 级，根据 B 站规则，6 级用户才可以进行硬核会员试炼 硬核会员试炼每天有 3 次答题机会，达到限制后需要 24 小时后才能重新答题，具体时间可以前往 B 站 APP 答题页面查看 没有 API Key 的可以免费去硅基流动注册一个账号，会送 14 元免费额度，这是我的邀请链接",
+    "features": [],
+    "install": {
+      "title": "使用前须知",
+      "text": "- 请确保您的 B 站账号已满 6 级，根据 B 站规则，6 级用户才可以进行硬核会员试炼 - 硬核会员试炼每天有 3 次答题机会，达到限制后需要 24 小时后才能重新答题，具体时间可以前往 B 站 APP 答题页面查看 - 没有 API Key 的可以免费去硅基流动注册一个账号，会送 14 元免费额度，这是我的邀请链接",
+      "code": ""
+    },
+    "stats": {
+      "stars": 2467,
+      "forks": 150,
+      "openIssues": 4,
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-api",
+        "bilibili-hardcore",
+        "bilibili-senior"
+      ],
+      "homepage": null,
+      "createdAt": "2025-04-04",
+      "pushedAt": "2026-11-10",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/42382055?v=4",
+      "latestRelease": {
+        "tag": "v1.1.1",
+        "publishedAt": "2026-11-10",
+        "url": "https://github.com/Karben233/bili-hardcore/releases/tag/v1.1.1"
+      }
+    }
   }
 }

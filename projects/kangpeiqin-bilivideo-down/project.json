@@ -18,5 +18,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/kangpeiqin/bilivideo_down",
+    "images": [
+      "https://raw.githubusercontent.com/kangpeiqin/bilivideo_down/main/docs/product.png",
+      "https://raw.githubusercontent.com/kangpeiqin/bilivideo_down/main/docs/product.gif",
+      "https://raw.githubusercontent.com/kangpeiqin/bilivideo_down/main/docs/app_icon.png"
+    ],
+    "summary": "BiliVideoDown is a desktop app primarily designed for download video of bilibili website (https://www.bilibili.com/).\n\nThere are two branches: the main branch uses GetX for state management, while the dev branch uses Riverpod for state management.",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 856,
+      "forks": 72,
+      "openIssues": 0,
+      "language": "Dart",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-06-13",
+      "pushedAt": "2025-05-09",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/25398893?v=4",
+      "latestRelease": null
+    }
   }
 }

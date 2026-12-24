@@ -17,5 +17,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/cyio/audio-only-bilibili",
+    "images": [
+      "https://pic3.zhimg.com/80/v2-a62fb0dd18360c753d1b03f9a7abee6a_720w.jpg"
+    ],
+    "summary": "基于 Ashish-Bansal/audio-only-youtube: Listen to only audio on youtube.\n\n安装: Audio Only bilibili - Chrome 网上应用店\n\n=======================================\n\n好处： 节省带宽（视频数据部分） 节省视频解码、渲染的系统资源开销\n\n1. 下载：Releases · cyio/audio-only-bilibili 2. 打开：chrome://extensions，将下载包拖入安装",
+    "features": [],
+    "install": {
+      "title": "手动安装",
+      "text": "1. 下载：Releases · cyio/audio-only-bilibili 2. 打开：chrome://extensions，将下载包拖入安装",
+      "code": ""
+    },
+    "stats": {
+      "stars": 47,
+      "forks": 5,
+      "openIssues": 15,
+      "language": "TypeScript",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-04-17",
+      "pushedAt": "2023-03-11",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/3146103?v=4",
+      "latestRelease": {
+        "tag": "1.0.0",
+        "publishedAt": "2022-04-17",
+        "url": "https://github.com/cyio/audio-only-bilibili/releases/tag/1.0.0"
+      }
+    }
   }
 }

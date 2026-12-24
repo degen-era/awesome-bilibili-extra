@@ -17,5 +17,32 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/azusemst/discord-bilibili-embed",
+    "images": [
+      "https://user-images.githubusercontent.com/50971762/220776382-1673af10-b637-4ad1-9197-8743048be411.png"
+    ],
+    "summary": "/follow 可突破隐私限制。每页显示50个结果，使用按钮翻页。按关注时间递减显示，最多显示250条。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 14,
+      "forks": 3,
+      "openIssues": 3,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "discord"
+      ],
+      "homepage": null,
+      "createdAt": "2023-02-19",
+      "pushedAt": "2023-10-28",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/50971762?v=4",
+      "latestRelease": null
+    }
   }
 }

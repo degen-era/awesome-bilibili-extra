@@ -17,5 +17,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/posthumz/wider-bilibili",
+    "images": [
+      "https://raw.githubusercontent.com/posthumz/wider-bilibili/master/images/功能预览.png",
+      "https://raw.githubusercontent.com/posthumz/wider-bilibili/master/images/小窗功能对比.png"
+    ],
+    "summary": "播放器占据页面全宽高且允许滚动 使用原生网页全屏样式 视频/首页/动态/阅读等页面统一页边距 Shift+Alt+W或者在脚本菜单中调出设置面板 修复B站前端的一些其他问题样式（懒得列了） 大部分效果基本只使用CSS达成，不会进行DOM操作",
+    "features": [
+      "播放器占据页面全宽高且允许滚动",
+      "使用原生网页全屏样式",
+      "视频/首页/动态/阅读等页面统一页边距",
+      "Shift+Alt+W或者在脚本菜单中调出设置面板",
+      "修复B站前端的一些其他问题样式（懒得列了）",
+      "大部分效果基本只使用CSS达成，不会进行DOM操作"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 32,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": "https://greasyfork.org/zh-CN/scripts/474507",
+      "createdAt": "2024-03-12",
+      "pushedAt": "2026-08-04",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/63167402?v=4",
+      "latestRelease": null
+    }
   }
 }

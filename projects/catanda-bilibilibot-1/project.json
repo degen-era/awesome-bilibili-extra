@@ -17,5 +17,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/catandA/BilibiliBOT-1",
+    "images": [
+      "https://raw.githubusercontent.com/catandA/BilibiliBOT-1/main/.README_images/9584a2c7.png"
+    ],
+    "summary": "这是基于Shiro 的QQ机器人, 开发用于指向性的视频创作推广引流。\n\n想要快速在自己的服务器上运行它，可以参见快速开始\n\n另外需要使用任意支持反向WebSocket的OneBot协议客户端,比如cq-http\n\n另外此项目也使用了来自 spring-mirai-server 仓库的Bot日志代码\n\n定时推荐配置文件指定的视频(详见content.json) 根据”视频推荐“指令作视频推荐 自动解析聊天里面的哔哩哔哩直链分享并显示出完整信息",
+    "features": [
+      "定时推荐配置文件指定的视频(详见content.json)",
+      "根据”视频推荐“指令作视频推荐",
+      "自动解析聊天里面的哔哩哔哩直链分享并显示出完整信息"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 2,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Java",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-05-29",
+      "pushedAt": "2023-12-15",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/75292299?v=4",
+      "latestRelease": {
+        "tag": "0.0.2",
+        "publishedAt": "2022-06-01",
+        "url": "https://github.com/catandA/BilibiliBOT-1/releases/tag/0.0.2"
+      }
+    }
   }
 }

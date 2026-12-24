@@ -19,5 +19,43 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/flamego-examples/bilibili-lottery",
+    "images": [
+      "https://user-images.githubusercontent.com/2946214/221393435-6fe7327e-0b92-4a93-9710-e540f24ef6ce.png",
+      "https://user-images.githubusercontent.com/2946214/221393460-beaae548-a846-4365-80a0-e44c787c103e.png"
+    ],
+    "summary": "一款支持对哔哩哔哩视频或动态评论进行抽奖的小程序，架构上使用 React 和 Flamego 实现前后端分离。",
+    "features": [],
+    "install": {
+      "title": "下载使用",
+      "text": "1. 前往 Releases 页面下载对应操作系统的二进制 1. 解压并启动程序 1. 浏览器访问 http://localhost:2830",
+      "code": ""
+    },
+    "stats": {
+      "stars": 3,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Go",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "flamego",
+        "lottery",
+        "react"
+      ],
+      "homepage": null,
+      "createdAt": "2023-02-19",
+      "pushedAt": "2023-03-15",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/89070307?v=4",
+      "latestRelease": {
+        "tag": "v1.2.0",
+        "publishedAt": "2023-03-15",
+        "url": "https://github.com/flamego-examples/bilibili-lottery/releases/tag/v1.2.0"
+      }
+    }
   }
 }

@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "直接在动态首页展示所有的正在直播名单，而不是默认10个",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 463,
+      "dailyInstalls": 0,
+      "rating": 30.1,
+      "goodRatings": 3,
+      "version": "0.2.4",
+      "createdAt": "2022-01-13",
+      "pushedAt": "2022-05-13",
+      "author": "吞吞",
+      "supportUrl": null
+    }
   }
 }

@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "自定义bilibili直播的皮肤和背景，仅自己可见！",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 467,
+      "dailyInstalls": 0,
+      "rating": 72.2,
+      "goodRatings": 10,
+      "version": "2.1.7",
+      "createdAt": "2019-07-03",
+      "pushedAt": "2026-12-18",
+      "author": "HCLonely",
+      "supportUrl": "https://blog.hclonely.com/posts/578f9be7/"
+    }
   }
 }

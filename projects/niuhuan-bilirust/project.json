@@ -17,5 +17,49 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/niuhuan/bilirust",
+    "images": [],
+    "summary": "BILIRUST =========== RUST哔哩哔哩客户端\n\n[x] 个人中心 - [x] 使用WEB方式扫码获取SessionData - [x] 获取个人信息 [x] 视频 - [x] 通过BVID/AVID获取视频信息 - [x] 获取视频的下载地址 [x] 用户 - [x] 获取用户信息 - [x] 获取用户的合集和系列 - [ ] 获取系列内的视频 - [x] 获取合集内的视频 - [x] 获取用户收藏的视频 [x] 客户端接口支持 - [x] 使用TV方式扫码获取SessionData/refreshtoken\n\nrust async fn main() { // 创建一个客户端 let mut client = Client::new();\n\n// 登录相关 // 扫码登录 let qrdata = client.loginqr().await.unwrap(); // 扫码后访问, (如未扫码或其他错误, 则errordata非0) let info = client.loginqrinfo(qrdata.oauthkey.clone()).await.unwrap(); // 解析扫码结果 let webtoken = client.loginqrinfoparsetoken(info.url.tostring()).unwrap(); // 注入token client.loginsetsessdata(webtoken.sessdata); // mut",
+    "features": [
+      "个人中心",
+      "使用WEB方式扫码获取SessionData",
+      "获取个人信息",
+      "视频",
+      "通过BVID/AVID获取视频信息",
+      "获取视频的下载地址",
+      "用户",
+      "获取用户信息",
+      "获取用户的合集和系列",
+      "获取系列内的视频"
+    ],
+    "install": {
+      "title": "使用方法",
+      "text": "",
+      "code": "async fn main() {\n    // 创建一个客户端\n    let mut client = Client::new();\n  \n    // 登录相关\n    // 扫码登录\n    let qr_data = client.login_qr().await.unwrap();\n    // 扫码后访问, (如未扫码或其他错误, 则error_data非0)\n    let info = client.login_qr_info(qr_data.oauth_key.clone()).await.unwrap();\n    // 解析扫码结果\n    let web_token = client.login_qr_info_parse_token(info.url.to_string()).unwrap();\n    // 注入token\n    client.login_set_sess_data(web_token.sess_data);  // mut\n  \n    // 接口相关\n    // 获取自己的个人信息 (需要登录)\n    client.my_info().await;\n    // 使用EP/SS获取信息 \n    client.videos_info(\"ep1234\".to_string()).await;\n    client.videos_"
+    },
+    "stats": {
+      "stars": 18,
+      "forks": 6,
+      "openIssues": 0,
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "anime",
+        "bilibi",
+        "bilibili-api",
+        "bilibili-download",
+        "comic",
+        "rust"
+      ],
+      "homepage": null,
+      "createdAt": "2021-12-16",
+      "pushedAt": "2023-06-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/20847533?v=4",
+      "latestRelease": null
+    }
   }
 }

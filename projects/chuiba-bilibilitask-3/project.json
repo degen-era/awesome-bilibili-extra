@@ -18,5 +18,49 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/chuiba/BilibiliTask_3",
+    "images": [
+      "https://raw.githubusercontent.com/chuiba/BilibiliTask_3/main/img/获取Cookie.png",
+      "https://raw.githubusercontent.com/chuiba/BilibiliTask_3/main/img/添加Secrets.png",
+      "https://raw.githubusercontent.com/chuiba/BilibiliTask_3/main/img/开启actions.gif",
+      "https://raw.githubusercontent.com/chuiba/BilibiliTask_3/main/img/运行结果.gif",
+      "https://raw.githubusercontent.com/chuiba/BilibiliTask_3/main/img/server酱推送的结果.jpg",
+      "https://raw.githubusercontent.com/chuiba/BilibiliTask_3/main/img/获取钉钉Webhook.gif"
+    ],
+    "summary": "哔哩哔哩（B 站）自动完成每日任务：观看、分享、投币、直播签到、银瓜子兑换硬币、 送出即将过期的礼物、漫画 App 签到、大会员领取 B 币券等。每天获得 65 点经验， 助你快速升级到 Lv6。\n\n本仓库是 srcrs/BilibiliTask 的延续版本。 原项目已多年未维护，B 站接口在这几年里改了不少，这里把它重新修好了。\n\n如果你的仓库已经很久没跑了，光更新代码是不够的——GitHub 规定「仓库连续 60 天没有活动， 定时任务会被自动停用」，需要手动打开一次：\n\n1. 进入仓库的 Actions 页面； 2. 左侧选中 Bilibili 工作流，如果顶部提示 This scheduled workflow is disabled because there hasn't been activity in this repository for at least 60 days，点 Enable workflow； 3. 点 Run workflow 手动跑一次，确认日志正常。\n\n仓库里新增了 keepalive 工作流，每月推一个空提交把这个 60 天的计时器重置掉， 以后就不会再被悄悄停用了。不想要自动提交的话，删掉 .github/workflows/keepalive.yml 即可。",
+    "features": [
+      "自动获取经验（观看、分享、投币、点赞）",
+      "直播辅助（直播签到，自动送出即将过期的礼物）",
+      "自动兑换银瓜子为硬币",
+      "自动领取大会员每月权益（B 币券、权益礼包，不再限定 1 号）",
+      "月底自动用 B 币券给自己充电（每月 28 号）",
+      "月底自动用 B 币券兑换金瓜子（每月 28 号）",
+      "漫画辅助脚本（漫画 APP 签到）",
+      "支持功能自定义（投币数量、银瓜子兑换开关等）",
+      "账户失效提醒",
+      "多种方式推送运行结果（微信、钉钉、Telegram）"
+    ],
+    "install": {
+      "title": "Github Actions 部署方法",
+      "text": "1. fork 本项目 2. 准备需要的参数 本项目成功运行需要三个参数：SESSDATA、bilijct、DedeUserID - 打开 B 站首页（任意页面都行）-- 按下 F12 -- Application -- Cookies -- https://www.bilibili.com - 找到所需参数对应的数据，找不到可能是账号没有登录。 3. 将获取到的参数填到 Secrets Settings -- Secrets and variables -- Actions -- New repository secret Name | Value -|- BILIJCT | xxxxx DEDEUSERID | xxxxx SESSDATA | xxxxx 4. 开启 actions 默认 actions 处于禁止状态，在 Actions 选项中开启，把那个绿色的长按钮点一下。 如果看到左侧工作流上有黄色 ! 号，还需继续开启。 5. 手动跑一次确认 在 Actions -- Bilibili -- Run workflow 手动触发一次，看日志是否正常。 往 main 分支推代码",
+      "code": ""
+    },
+    "stats": {
+      "stars": 16,
+      "forks": 26,
+      "openIssues": 2,
+      "language": "Java",
+      "license": "Apache-2.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-05-02",
+      "pushedAt": "2026-12-01",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/75761601?v=4",
+      "latestRelease": null
+    }
   }
 }

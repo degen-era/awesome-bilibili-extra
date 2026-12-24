@@ -17,5 +17,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/starknt/tiny-bilibili-ws",
+    "images": [],
+    "summary": "[](https://www.npmjs.com/package/tiny-bilibili-ws) [](https://bundlephobia.com/result?p=tiny-bilibili-ws) [](https://www.jsdocs.io/package/tiny-bilibili-ws) [](https://deepwiki.com/starknt/tiny-bilibili-ws)\n\n开箱即用 同时支持浏览器和 NodeJs 环境 开箱即用的 Typescript 类型提示 轻量级的包体积",
+    "features": [
+      "开箱即用",
+      "同时支持浏览器和 NodeJs 环境",
+      "开箱即用的 Typescript 类型提示",
+      "轻量级的包体积"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "",
+      "code": "pnpm install tiny-bilibili-ws"
+    },
+    "stats": {
+      "stars": 60,
+      "forks": 5,
+      "openIssues": 3,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili-api",
+        "bilibili-live",
+        "nodejs",
+        "typescript"
+      ],
+      "homepage": "https://starknt.github.io/tiny-bilibili-ws",
+      "createdAt": "2022-09-26",
+      "pushedAt": "2026-10-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/64941905?v=4",
+      "latestRelease": {
+        "tag": "v1.1.0",
+        "publishedAt": "2026-09-15",
+        "url": "https://github.com/starknt/tiny-bilibili-ws/releases/tag/v1.1.0"
+      }
+    }
   }
 }

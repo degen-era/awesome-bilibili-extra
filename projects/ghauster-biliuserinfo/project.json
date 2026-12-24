@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Ghauster/BiliUserInfo",
+    "images": [],
+    "summary": "个人科研用的，用来快速判断一个用户视频创作者还是消费者，即有没有投稿过视频。\n\n一个爬取b站用户信息的Python爬虫。\n\n不会是获赞数4579.7万，而是获赞数45796729。 可用于定期监测，分析up主数据的变化。",
+    "features": [],
+    "install": {
+      "title": "使用方法",
+      "text": "将用户ID保存到名为 userids.txt 的文件中，每行一个。 运行 Python 爬虫脚本：python bilibiliuserinfoscraper.py（或pycharm等软件打开运行）。 当提示登录时，请手动登录您的 Bilibili 账户。登录完成后，按回车键继续。 爬虫将开始抓取用户信息，并将结果保存到 output.xlsx 文件中。 完成后，关闭浏览器并检查 output.xlsx 文件以查看提取的数据。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 26,
+      "forks": 0,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-04-10",
+      "pushedAt": "2023-05-08",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/75056601?v=4",
+      "latestRelease": null
+    }
   }
 }

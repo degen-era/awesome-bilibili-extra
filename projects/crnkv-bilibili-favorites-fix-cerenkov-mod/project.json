@@ -17,5 +17,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/crnkv/bilibili-favorites-fix-cerenkov-mod",
+    "images": [
+      "https://cdn.jsdelivr.net/gh/crnkv/bilibili-favorites-fix-cerenkov-mod/screenshots/success.png",
+      "https://cdn.jsdelivr.net/gh/crnkv/bilibili-favorites-fix-cerenkov-mod/screenshots/newUI.png",
+      "https://cdn.jsdelivr.net/gh/crnkv/bilibili-favorites-fix-cerenkov-mod/screenshots/half-success.png",
+      "https://cdn.jsdelivr.net/gh/crnkv/bilibili-favorites-fix-cerenkov-mod/screenshots/fail.png",
+      "https://cdn.jsdelivr.net/gh/crnkv/bilibili-favorites-fix-cerenkov-mod/screenshots/parts.png",
+      "https://cdn.jsdelivr.net/gh/crnkv/bilibili-favorites-fix-cerenkov-mod/screenshots/menu.png"
+    ],
+    "summary": "篡改猴（Tampermonkey）脚本，用于修复B站失效收藏、以及被up主隐藏（“仅自己可见”）的视频。\n\nGreasyfork页面 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; GitHub仓库",
+    "features": [
+      "从 biliplus 、 jijidown 以及 B站官方非鉴权API、 B站官方鉴权API 共四个渠道获取失效视频的信息进行修复，如果还是查不到那就没办法了",
+      "标题：脚本会先查询第三方网站的信息缓存，如果没有，那么就查询 B站非鉴权API（只能查公开收藏夹）里的分P信息，如果只有1P，合理推测其标题（视频文件投稿上传时的标题）就是视频标题",
+      "如果私密收藏夹中的失效视频依然未能恢复（查不到标题），请尝试临时更改成公开收藏夹再试一次，等脚本将查到的信息进行本地缓存了再改回私密即可",
+      "封面：脚本会按顺序查询第三方网站的信息缓存，但即便有返回结果，如果返回的图片链接已失效（按照url是否包含“bfs/archive”字段判断），也会继续再查询下一家第三方网站",
+      "UP主：如果 B站API 返回的 UP主名称是“账号已注销”，那么脚本会用从第三方网站查到的账号名替换",
+      "简介：脚本会从 B站非鉴权API（只能查公开收藏夹）和 B站鉴权API（能够查私密收藏夹）获取，100% 恢复",
+      "分P标题：脚本通常从 B站非鉴权API（只能查公开收藏夹）获取，但有时返回的数据残缺，则会用 biliplus 的细化 API 再查询一次",
+      "恢复被隐藏的视频（被UP主设置为“仅自己可见”），使得收藏夹不再“缺一角”",
+      "由于该信息只能从 B站非鉴权API 获取，所以只能恢复公开收藏夹中的隐藏视频。如果想查私密收藏夹，请先临时更改成公开。",
+      "鼠标悬停时，会弹出浮块展示 AV、BV号、UP主、简介、分区、时长、发布、收藏时间、分P标题、收藏数、弹幕数、失效原因等信息"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 108,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-03-09",
+      "pushedAt": "2026-07-28",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/162771207?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -18,5 +18,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/bilive/bilive_client",
+    "images": [],
+    "summary": "[](https://www.paypal.me/lzppzr)\n\n本程序不包含任何挂机功能, 仅用来维持token及cookie活跃 使用方法见Wiki) 值得推荐的分支 Vector000/biliveclient 主站功能插件作者, 扩展功能较为完善 StringKe/biliveclient 标准化WebAPI, 使其可以提供更多功能",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 447,
+      "forks": 102,
+      "openIssues": 5,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-live"
+      ],
+      "homepage": null,
+      "createdAt": "2016-07-22",
+      "pushedAt": "2021-07-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/50991665?v=4",
+      "latestRelease": {
+        "tag": "2.1.0",
+        "publishedAt": "2020-03-29",
+        "url": "https://github.com/bilive/bilive_client/releases/tag/2.1.0"
+      }
+    }
   }
 }

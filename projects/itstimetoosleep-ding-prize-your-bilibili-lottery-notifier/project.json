@@ -17,5 +17,49 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/ItsTimeTooSleep/Ding-Prize---Your-Bilibili-Lottery-Notifier",
+    "images": [
+      "https://raw.githubusercontent.com/ItsTimeTooSleep/Ding-Prize---Your-Bilibili-Lottery-Notifier/main/docs/screenshots/popup/popup.png",
+      "https://github.com/ItsTimeTooSleep/Ding-Prize---Your-Bilibili-Lottery-Notifier/raw/main/assets/icons/icon128.png",
+      "https://raw.githubusercontent.com/ItsTimeTooSleep/Ding-Prize---Your-Bilibili-Lottery-Notifier/main/docs/sponsors/afdian-qrcode.jpg"
+    ],
+    "summary": "Ding-Prize 是一款轻量级的浏览器扩展，它能帮助您监控B站（Bilibili）私信箱。当UP主给您发送中奖通知时，它会通过提醒的方式告知您，助您及时兑奖。所有数据处理均在本地完成，无需服务器，保护您的隐私安全。\n\n⚠️ 注意：当前为早期测试版本 (v0.4.0) 该版本可能存在未知的Bug，我们非常期待您反馈使用中遇到的问题！请前往 Issues 页面创建新的反馈。",
+    "features": [
+      "⏰ 定时检测：在您浏览网页时，插件会按照设定的时间间隔自动检测私信，也支持手动点击检测。",
+      "🔔 桌面通知：一旦检测到包含“中奖”、“恭喜”等关键词的UP主私信，立即弹出桌面通知。",
+      "🔗 一键直达：点击通知即可快速跳转到B站私信页面，方便您快速回复或兑奖。",
+      "🛡️ 安全隐私：所有数据处理均在本地完成，无需担心隐私泄露。",
+      "🧩 轻量易用：安装简单，无需复杂配置。"
+    ],
+    "install": {
+      "title": "🚀 安装",
+      "text": "手动安装（开发者/测试版） 若还是看不懂可以查看图文安装教程 1. 下载项目代码： - 方式一：在仓库页面点击 Code → Download ZIP，获取最新代码。 - 方式二 （可下载旧版）：前往 GitHub Releases 提示：Releases 文件与直接下载的 ZIP 包内容一致，区别在于版本管理。 - 国内用户备用链接：若访问 GitHub 缓慢，可使用此123网盘链接下载最新版本压缩包： - 链接：https://www.123865.com/s/Zfw8Td-5dYVv?pwd=NI5Z 2. 解压文件： - 将下载的ZIP文件解压到您电脑上的任意文件夹。 3. 加载扩展： - 打开 Chrome 或 Edge 浏览器。 - 在地址栏输入：chrome://extensions/ 或 edge://extensions/，并回车。 - 打开页面右上角的 “开发者模式” 开关。 - 点击 “加载已解压的扩展程序” （Chrome）或 “加载解压缩的扩展” （Edge）按钮。 - 在弹出的文件选择器中，选中您刚才解压的文件夹里面的“Ding-Prize”文件夹，然后点击",
+      "code": ""
+    },
+    "stats": {
+      "stars": 4,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "api",
+        "bilibili",
+        "lottery"
+      ],
+      "homepage": "https://afdian.com/a/itstimetoosleep",
+      "createdAt": "2025-09-22",
+      "pushedAt": "2025-11-25",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/171561185?v=4",
+      "latestRelease": {
+        "tag": "v0.4.0",
+        "publishedAt": "2025-11-08",
+        "url": "https://github.com/ItsTimeTooSleep/Ding-Prize---Your-Bilibili-Lottery-Notifier/releases/tag/v0.4.0"
+      }
+    }
   }
 }

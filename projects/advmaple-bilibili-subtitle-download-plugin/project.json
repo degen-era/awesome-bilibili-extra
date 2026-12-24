@@ -17,5 +17,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/AdvMaple/bilibili-subtitle-download-plugin",
+    "images": [
+      "https://user-images.githubusercontent.com/46006210/138017615-b0b49480-2615-42ac-9831-9346306577f8.gif"
+    ],
+    "summary": "Create links to download (while watching movies) subtitle/video/audio from bilibili.tv\n\nAllows downloading the original subtitle file from Bilibili (SRT/ASS) if available Allows downloading the original video/audio files from Bilibili Allows custom subtitles to download, including: language, file format Allow to choose video quality (available) to download (need to login account with Premium subscribers to choose the highest quality)",
+    "features": [
+      "Allows downloading the original subtitle file from Bilibili (SRT/ASS) if available",
+      "Allows downloading the original video/audio files from Bilibili",
+      "Allows custom subtitles to download, including: language, file format",
+      "Allow to choose video quality (available) to download (need to login account with Premium subscribers to choose the highest quality)"
+    ],
+    "install": {
+      "title": "Bilibili international subtitle downloader",
+      "text": "Create links to download (while watching movies) subtitle/video/audio from bilibili.tv Main features: - Allows downloading the original subtitle file from Bilibili (SRT/ASS) if available - Allows downloading the original video/audio files from Bilibili - Allows custom subtitles to download, including: language, file format - Allow to choose video quality (available) to download (need to login account with Premium subscribers to choose the highest quality) --- INTRODUCTION Use Tamper Monkey & log",
+      "code": ""
+    },
+    "stats": {
+      "stars": 109,
+      "forks": 26,
+      "openIssues": 3,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "bilibili-download",
+        "plugin",
+        "tampermonkey",
+        "tampermonkey-script",
+        "tampermonkey-userscript"
+      ],
+      "homepage": null,
+      "createdAt": "2021-07-08",
+      "pushedAt": "2024-03-18",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/46006210?v=4",
+      "latestRelease": null
+    }
   }
 }

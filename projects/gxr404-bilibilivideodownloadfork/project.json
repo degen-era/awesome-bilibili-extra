@@ -18,5 +18,40 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/gxr404/BilibiliVideoDownloadFork",
+    "images": [
+      "https://raw.githubusercontent.com/gxr404/BilibiliVideoDownloadFork/main/screenshots/1.png",
+      "https://raw.githubusercontent.com/gxr404/BilibiliVideoDownloadFork/main/screenshots/2.png",
+      "https://raw.githubusercontent.com/gxr404/BilibiliVideoDownloadFork/main/screenshots/3.png",
+      "https://raw.githubusercontent.com/gxr404/BilibiliVideoDownloadFork/main/build/icons/256x256.png"
+    ],
+    "summary": "BilibiliVideoDownloadFork\n\n由于原项目已经好久没人维护，无人修复bug，因此fork该库修复bug，优化功能体验\n\n[x] 🛠️ 修复扫码登录旧接口失效，使用新接口 [x] 💪 新增新版接口合集视频获取 [x] 💪 增加下载失败时重新下载按钮 [x] 💪 优化体验，下载列表右击即选中 [x] 💪 下载时添加合集目录 [x] 💪 添加视频列表批量下载 - 操作: 点击某个up主- 投稿/合集和列表 - 播放全部按钮 - 进入list页 - https://www.bilibili.com/list/...这种列表链接的解析 - 用户自己的收藏列表进行批量下载 1. 进入自己的收藏页 2. 选择一个收藏列表 - 点击\"播放全部视频\"按钮 3. 跳转到了个人的收藏列表页, 复制该列表页链接进行下载即可 4. ⚠️需要注意的是 用户自己的收藏列表中可能存在已被删除的视频 需移除收藏后才能批量下载 [x] 🛠️ 修复多任务重复下载任务 [x] 🛠️ 修复下载失败，右击菜单重新下载时新增任务而不是在原任务的基础上重新下载 [x] 🛠️ 修复index out of range: 3 + 99 39, 本质是因为弹幕接口返回-352导致的 [ ] 🤔 直接下载mp4, 跳过视频音频合并 [ ] 🤔 下载番剧视频(待定还不知是否做得到) [ ] 🤔 暂停/恢复下载 [x] 🛠️ 2024-12-02修复 \"Parse BV Error\"(页面结构变动)",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "到releases页面,下载对应平台安装包即可.下载视频时候会提示登录，登录后只会获取你的SESSDATA来用做下载，账号是普通账号最大支持下载1080P视频，大会员可以下载8K视频，不登录最大支持下载480P视频",
+      "code": ""
+    },
+    "stats": {
+      "stars": 173,
+      "forks": 20,
+      "openIssues": 16,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-09-04",
+      "pushedAt": "2026-12-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/17134256?v=4",
+      "latestRelease": {
+        "tag": "v0.0.46",
+        "publishedAt": "2026-12-05",
+        "url": "https://github.com/gxr404/BilibiliVideoDownloadFork/releases/tag/v0.0.46"
+      }
+    }
   }
 }

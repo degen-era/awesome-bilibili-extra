@@ -18,5 +18,55 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/BanqiJane/Bilibili_Danmuji",
+    "images": [
+      "https://images.acproject.xyz/dm_tips.gif",
+      "https://images.acproject.xyz/dm_index.PNG",
+      "https://images.acproject.xyz/dm_connect.PNG",
+      "https://images.acproject.xyz/dm_login.PNG",
+      "https://images.acproject.xyz/dm_setn.PNG",
+      "https://images.acproject.xyz/dm_danmu.PNG"
+    ],
+    "summary": "[](https://github.com/BanqiJane/BilibiliDanmuji) [](https://github.com/BanqiJane/BilibiliDanmuji/releases) [](https://opensource.org/licenses/GPL-3.0)\n\n可在所有主要操作系统上运行，并且仅需要安装Java JDK或JRE版本8或更高版本。要检查，请运行java -version：\n\nbash $ java -version java version \"1.8.0121\"",
+    "features": [
+      "弹幕显示",
+      "舰爷房管勋章ul的设置显示",
+      "禁言欢迎信息显示",
+      "礼物显示",
+      "新关注显示",
+      "弹幕保存本地",
+      "网页弹幕显示",
+      "扫码登录",
+      "cookie登录",
+      "自动获取弹幕长度及颜色"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 958,
+      "forks": 116,
+      "openIssues": 32,
+      "language": "Java",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili",
+        "bilibili-danmuji",
+        "bilibili-live-tools",
+        "springboot",
+        "websocket"
+      ],
+      "homepage": null,
+      "createdAt": "2020-05-11",
+      "pushedAt": "2026-09-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/44255558?v=4",
+      "latestRelease": {
+        "tag": "2.7.0.7",
+        "publishedAt": "2026-09-03",
+        "url": "https://github.com/BanqiJane/Bilibili_Danmuji/releases/tag/2.7.0.7"
+      }
+    }
   }
 }

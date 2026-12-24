@@ -17,5 +17,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/LU-JIEJIE/bili-live-listener",
+    "images": [],
+    "summary": "[![npm version][npm-version-badge]][npm-version-href] [![minzip][minzip-badge]][minzip-href] [![jsdocs][jsdocs-badge]][jsdocs-href] [![license][license-badge]][license-href] [![bilibili live][bili-live-badge]][bili-live-href]\n\n更优雅的消息监听方式 更丰富的类型导出 持续更新的API 基于 TCP 协议，也许更节省内存\n\nbash npm i bili-live-listener",
+    "features": [],
+    "install": {
+      "title": "Install",
+      "text": "",
+      "code": "npm i bili-live-listener"
+    },
+    "stats": {
+      "stars": 73,
+      "forks": 7,
+      "openIssues": 1,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-live",
+        "nodejs",
+        "npm",
+        "npm-package"
+      ],
+      "homepage": "https://www.npmjs.com/package/bili-live-listener",
+      "createdAt": "2022-10-25",
+      "pushedAt": "2026-01-15",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/51394793?v=4",
+      "latestRelease": {
+        "tag": "v1.0.6",
+        "publishedAt": "2026-01-15",
+        "url": "https://github.com/Lu-Jiejie/bili-live-listener/releases/tag/v1.0.6"
+      }
+    }
   }
 }

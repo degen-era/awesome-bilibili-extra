@@ -17,5 +17,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/zsakvo/bili-screenshot-helper",
+    "images": [
+      "https://raw.githubusercontent.com/zsakvo/bili-screenshot-helper/main/images/Xnip2024-01-07_17-39-16.jpg",
+      "https://raw.githubusercontent.com/zsakvo/bili-screenshot-helper/main/images/Xnip2024-01-07_17-39-32.jpg",
+      "https://raw.githubusercontent.com/zsakvo/bili-screenshot-helper/main/images/Xnip2024-01-07_17-40-14.jpg",
+      "https://raw.githubusercontent.com/zsakvo/bili-screenshot-helper/main/images/result.png"
+    ],
+    "summary": "Enhance screenshot functionality for the Bilibili website.\n\nbili-screenshot-helper 是一个用于增强哔哩哔哩网站的截图功能的工具。",
+    "features": [
+      "快速生成当前视频内容的截图。",
+      "连续点按按钮记录对应时间的屏幕内容。",
+      "对记录的截图自行拖拽决定拼接顺序",
+      "拖拽边栏确定字幕所在区域，生成连续字幕的长截图。"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "需要浏览器装有 Tampermonkey 或 Violentmonkey 插件，或电脑端安装有 AdGuard 应用 点击安装： bili-screenshot-helper.user.js。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 10,
+      "forks": 0,
+      "openIssues": 1,
+      "language": "TypeScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-04-27",
+      "pushedAt": "2024-03-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/25399519?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -18,5 +18,47 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Kis2Show/BiliPala-Downloader",
+    "images": [
+      "https://raw.githubusercontent.com/Kis2Show/BiliPala-Downloader/main/screencapture.jpeg"
+    ],
+    "summary": "背靠 Bilibili 视频资源，只需要一个播放链接，即可自动化提取该播放列表下所有有声书资源至本地，自动截取封面，直接可用。\n\n支持单个视频和多P视频的音频提取 自动提取视频封面并优化 支持断点续传 自动添加音频元数据 美观的Web界面 实时下载进度显示 支持并发下载和处理 音频命名支持关键字屏蔽 支持 Docker 部署",
+    "features": [
+      "支持单个视频和多P视频的音频提取",
+      "自动提取视频封面并优化",
+      "支持断点续传",
+      "自动添加音频元数据",
+      "美观的Web界面",
+      "实时下载进度显示",
+      "支持并发下载和处理",
+      "音频命名支持关键字屏蔽",
+      "支持 Docker 部署"
+    ],
+    "install": {
+      "title": "BiliPala有声下载器",
+      "text": "背靠 Bilibili 视频资源，只需要一个播放链接，即可自动化提取该播放列表下所有有声书资源至本地，自动截取封面，直接可用。 功能特点 - 支持单个视频和多P视频的音频提取 - 自动提取视频封面并优化 - 支持断点续传 - 自动添加音频元数据 - 美观的Web界面 - 实时下载进度显示 - 支持并发下载和处理 - 音频命名支持关键字屏蔽 - 支持 Docker 部署 运行截图 环境要求 - Python 3.8+ - FFmpeg - 操作系统：Windows/Linux/MacOS - 或者 Docker 环境 安装步骤 1. 克隆仓库： 2. 创建并激活虚拟环境： 3. 安装依赖： 4. 配置环境变量： 5. 编辑 .env 文件，配置相关参数： 运行应用 然后在浏览器中访问：http://localhost:5000 Docker 部署 使用说明 1. 在输入框中粘贴B站视频链接（支持普通视频和多P视频） 2. 点击下载按钮开始处理 3. 等待下载和处理完成 4. 在下载目录中查看处理好的音频文件 5. 配置 config/keywordsfilter.json 可过滤不需要的",
+      "code": "git clone https://github.com/yourusername/bilibili_audio_downloader.git\ncd bilibili_audio_downloader"
+    },
+    "stats": {
+      "stars": 7,
+      "forks": 1,
+      "openIssues": 1,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-01-26",
+      "pushedAt": "2025-03-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/196005846?v=4",
+      "latestRelease": {
+        "tag": "v1.1.2",
+        "publishedAt": "2025-02-19",
+        "url": "https://github.com/Kis2Show/BiliPala-Downloader/releases/tag/v1.1.2"
+      }
+    }
   }
 }

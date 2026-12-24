@@ -19,5 +19,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/persist-1/bilibili_CommentHunter",
+    "images": [],
+    "summary": "这是一个基于FastAPI和Vue3的Bilibili视频评论爬取、展示和分析系统，支持用户管理、数据可视化等功能。\n\n本项目使用的数据接口来源于哔哩哔哩开放平台提供的API服务。相关技术文档请参考： Bilibili API 第三方文档 哔哩哔哩官方文档",
+    "features": [
+      "评论爬取：根据BV号爬取Bilibili视频评论，支持热门评论和最新评论两种模式",
+      "二级评论：支持爬取二级评论（回复）",
+      "数据存储：将爬取的评论数据存储到SQLite数据库中",
+      "数据展示：以列表形式展示爬取的评论数据，支持分页、搜索和筛选",
+      "爬取记录：保存每次爬取的记录，方便后续查看和管理",
+      "性别分布图：展示评论者性别分布的饼状图",
+      "时间分布图：显示24小时内评论时间分布的折线图",
+      "热门词云：基于高回复和高点赞评论生成的词云图",
+      "用户分析：VIP用户分布和用户等级分布图表",
+      "交互式图表：基于ECharts的响应式数据可视化"
+    ],
+    "install": {
+      "title": "📦 安装依赖",
+      "text": "后端依赖 1. 创建Python虚拟环境（可选） 2. 激活虚拟环境 - Windows: - macOS/Linux: 3. 安装Python依赖 前端依赖",
+      "code": "python -m venv .venv"
+    },
+    "stats": {
+      "stars": 4,
+      "forks": 0,
+      "openIssues": 1,
+      "language": "Vue",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-06-28",
+      "pushedAt": "2025-06-29",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/206997360?v=4",
+      "latestRelease": null
+    }
   }
 }

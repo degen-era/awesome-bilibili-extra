@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/shynome/bilive-oauth2",
+    "images": [],
+    "summary": "bilibili 直播间弹幕验证, 这是一个 oauth2 server\n\n第三方应用发起 OAuth2 登录请求 进入到 BiliveAuth 网站进行验证 - BiliveAuth 与用户网页创建一个 ws 连接 - 用户前往指定的 Bilibili 直播间发送指定弹幕 - BiliveAuth 收到指定弹幕后显示登录按钮 - 用户点击登录按钮返回第三方应用 第三方应用收到 OAuth Code 进行交换获取 JWT Token 第三方应用使用公钥验证 JWT Token 的有效性后提供服务",
+    "features": [],
+    "install": {
+      "title": "使用/用途",
+      "text": "- 第三方应用发起 OAuth2 登录请求 - 进入到 BiliveAuth 网站进行验证 - BiliveAuth 与用户网页创建一个 ws 连接 - 用户前往指定的 Bilibili 直播间发送指定弹幕 - BiliveAuth 收到指定弹幕后显示登录按钮 - 用户点击登录按钮返回第三方应用 - 第三方应用收到 OAuth Code 进行交换获取 JWT Token - 第三方应用使用公钥验证 JWT Token 的有效性后提供服务",
+      "code": ""
+    },
+    "stats": {
+      "stars": 6,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Go",
+      "license": null,
+      "topics": [],
+      "homepage": "https://bilive-auth.remoon.cn",
+      "createdAt": "2023-03-11",
+      "pushedAt": "2026-10-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/17316043?v=4",
+      "latestRelease": null
+    }
   }
 }

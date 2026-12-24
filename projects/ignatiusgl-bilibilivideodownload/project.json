@@ -18,5 +18,39 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/IgnatiusGL/BiliBiliVideoDownload",
+    "images": [],
+    "summary": "可以下载B站视频, 功能部分纯原生Java实现, 无第三方依赖",
+    "features": [],
+    "install": {
+      "title": "bilibiliVideoDownload",
+      "text": "介绍 可以下载B站视频, 功能部分纯原生Java实现, 无第三方依赖 结构 采用javafx作为用户界面 ffmpeg转码 使用教程 下载release中的压缩包并解压，运行其中的 \"运行.exe\" 即可 更新 2021.7.2 支持BV格式的url",
+      "code": ""
+    },
+    "stats": {
+      "stars": 13,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Java",
+      "license": "GPL-2.0",
+      "topics": [
+        "bilibili",
+        "bilibili-download",
+        "bilibili-video-spider"
+      ],
+      "homepage": null,
+      "createdAt": "2021-10-14",
+      "pushedAt": "2022-05-04",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/39723259?v=4",
+      "latestRelease": {
+        "tag": "2.0",
+        "publishedAt": "2022-05-04",
+        "url": "https://github.com/IgnatiusGL/BiliBiliVideoDownload/releases/tag/2.0"
+      }
+    }
   }
 }

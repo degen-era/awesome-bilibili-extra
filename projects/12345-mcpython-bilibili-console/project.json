@@ -18,5 +18,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/12345-mcpython/bilibili-console",
+    "images": [
+      "https://laosun-image.obs.cn-north-4.myhuaweicloud.com/2025-1.png",
+      "https://laosun-image.obs.cn-north-4.myhuaweicloud.com/2025-2.png"
+    ],
+    "summary": "Laosun Bilibili Console Client (LBCC) 是一个跨平台B站命令行客户端.\n\n项目暂缓新功能更新, 如有 feature request 请提交 issues.",
+    "features": [],
+    "install": {
+      "title": "使用",
+      "text": "教程",
+      "code": ""
+    },
+    "stats": {
+      "stars": 20,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili",
+        "console-application",
+        "mpv",
+        "player",
+        "python",
+        "video",
+        "video-player"
+      ],
+      "homepage": null,
+      "createdAt": "2022-08-10",
+      "pushedAt": "2026-11-06",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/63326494?v=4",
+      "latestRelease": null
+    }
   }
 }

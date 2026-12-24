@@ -17,5 +17,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Whuihuan/PowerToysRun-Bilibili",
+    "images": [
+      "https://raw.githubusercontent.com/Whuihuan/PowerToysRun-Bilibili/main/images/Search.png",
+      "https://raw.githubusercontent.com/Whuihuan/PowerToysRun-Bilibili/main/images/PluginManager.png"
+    ],
+    "summary": "参考 PowerToys Run 的插件管理器中搜索Bilibili.\n\nPowerToys 最低版本 0.81.0",
+    "features": [],
+    "install": {
+      "title": "Installation",
+      "text": "- 到 latest release 里选择适合你的平台的插件： x64 (绝大多数) 或 ARM64 - 关闭PowerToys - 解压文件到 %LOCALAPPDATA%\\Microsoft\\PowerToys\\PowerToys Run\\Plugins - 打开PowerToys",
+      "code": ""
+    },
+    "stats": {
+      "stars": 13,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "C#",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-11-14",
+      "pushedAt": "2025-03-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/6679148?v=4",
+      "latestRelease": {
+        "tag": "1.0.2",
+        "publishedAt": "2025-03-27",
+        "url": "https://github.com/Whuihuan/PowerToysRun-Bilibili/releases/tag/1.0.2"
+      }
+    }
   }
 }

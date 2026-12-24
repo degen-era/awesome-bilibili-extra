@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lsqkk/bili-card",
+    "images": [],
+    "summary": "用一个 B 站 UID 生成 SVG 名片，嵌入 GitHub README、博客或作品集。\n\n打开卡片生成器 · API 目录 · 反馈问题\n\n在 B 站个人空间 URL 中找到 UID，例如 https://space.bilibili.com/2105459088。在生成器中预览并复制 Markdown、HTML 或图片地址，也可以直接修改下面的链接。\n\nmd [](https://space.bilibili.com/2105459088)",
+    "features": [],
+    "install": {
+      "title": "快速开始",
+      "text": "在 B 站个人空间 URL 中找到 UID，例如 https://space.bilibili.com/2105459088。在生成器中预览并复制 Markdown、HTML 或图片地址，也可以直接修改下面的链接。",
+      "code": "[![我的 B 站卡片](https://bili-card.130923.xyz/api/card?uid=2105459088&theme=modern&color=cobalt&width=620)](https://space.bilibili.com/2105459088)"
+    },
+    "stats": {
+      "stars": 8,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": "https://bili-card.130923.xyz/",
+      "createdAt": "2026-01-24",
+      "pushedAt": "2026-11-13",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/169316741?v=4",
+      "latestRelease": null
+    }
   }
 }

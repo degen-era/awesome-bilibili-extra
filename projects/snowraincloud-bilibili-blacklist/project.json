@@ -17,5 +17,53 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/snowraincloud/Bilibili-blacklist",
+    "images": [
+      "https://raw.githubusercontent.com/snowraincloud/Bilibili-blacklist/main/assets/image-2.png",
+      "https://raw.githubusercontent.com/snowraincloud/Bilibili-blacklist/main/assets/image-3.png",
+      "https://raw.githubusercontent.com/snowraincloud/Bilibili-blacklist/main/assets/image-4.png",
+      "https://raw.githubusercontent.com/snowraincloud/Bilibili-blacklist/main/assets/image-7.png",
+      "https://raw.githubusercontent.com/snowraincloud/Bilibili-blacklist/main/assets/image-5.png",
+      "https://raw.githubusercontent.com/snowraincloud/Bilibili-blacklist/main/assets/image-6.png"
+    ],
+    "summary": "功能介绍 使用说明 - 启动 - 黑名单管理 - 首页推荐过滤器设置 - 自定义过滤器 界面预览 注意事项 隐私声明 贡献 第三方开源组件 代码参考 许可证 捐赠",
+    "features": [
+      "黑名单管理：",
+      "用户 ID 黑名单",
+      "用户名黑名单",
+      "用户名正则表达式黑名单",
+      "标题正则表达式黑名单",
+      "自定义过滤器：",
+      "创建和管理自定义过滤规则",
+      "使用 JavaScript 编写复杂的过滤逻辑",
+      "配置导入/导出：",
+      "导出黑名单和过滤器配置"
+    ],
+    "install": {
+      "title": "使用说明",
+      "text": "启动 1. 点击插件图片打开选项页面 1. 进入高级设置页面 2. 点击启用扩展（本插件默认不启用） 黑名单管理 1. 打开插件设置页面。 2. 在\"黑名单\"选项卡中，您可以添加、编辑或删除以下类型的黑名单项： - 用户 ID - 用户名 - 用户名正则表达式 - 标题正则表达式 3. 输入相应的值并按回车键添加新项。 4. 点击已添加项目旁的删除按钮可以移除该项。 首页推荐过滤器设置 1. 在\"过滤器配置\"选项卡中，找到\"首页推荐过滤器\"。 2. 您可以调整以下设置： - 启动关闭过滤器 - 屏蔽广告 - 屏蔽直播 - 显示已关注用户的视频 - 设置各种阈值（如最小播放量、最小点赞数等） 自定义过滤器 1. 在\"过滤器列表\"选项卡中，点击\"添加新过滤器\"按钮。 2. 为新过滤器设置名称和优先级。 3. 在\"作用范围\"和\"请求返回值过滤\"标签页中编写 JavaScript 代码来定义过滤器的行为。 4. 您可以添加配置项来使过滤器更加灵活。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 23,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Vue",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-09-27",
+      "pushedAt": "2024-09-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/16338792?v=4",
+      "latestRelease": {
+        "tag": "v1.0",
+        "publishedAt": "2024-09-27",
+        "url": "https://github.com/snowraincloud/Bilibili-blacklist/releases/tag/v1.0"
+      }
+    }
   }
 }

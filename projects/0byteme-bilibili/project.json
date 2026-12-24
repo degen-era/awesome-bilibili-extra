@@ -17,5 +17,43 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/0byteme/bilibili",
+    "images": [
+      "https://raw.githubusercontent.com/0byteme/bilibili/main/images/example_download.gif",
+      "https://raw.githubusercontent.com/0byteme/bilibili/main/images/example_download_season.gif"
+    ],
+    "summary": "本项目是使用golang编写的bilibili视频下载器\n\nshell go install github.com/misssonder/bilibili/cmd/bilibilidl",
+    "features": [],
+    "install": {
+      "title": "Bilibili Download",
+      "text": "本项目是使用golang编写的bilibili视频下载器 安装 Example 视频基本信息 下载视频 - [x] 下载用户上传视频（通过输入BV号或者网址） - [x] 下载剧集（通过输入剧集网址） note: - 当指定格式是mp4时，默认下载最清晰的格式。 - 当指定下载格式是dash的情况下，需要安装ffmpeg（推荐使用dash格式） Inspired - https://github.com/SocialSisterYi/bilibili-API-collect - https://github.com/kkdai/youtube",
+      "code": "go install github.com/misssonder/bilibili/cmd/bilibilidl"
+    },
+    "stats": {
+      "stars": 13,
+      "forks": 7,
+      "openIssues": 0,
+      "language": "Go",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "bilibili-download",
+        "go",
+        "golang"
+      ],
+      "homepage": null,
+      "createdAt": "2023-01-30",
+      "pushedAt": "2024-07-29",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/44472482?v=4",
+      "latestRelease": {
+        "tag": "v0.1.1",
+        "publishedAt": "2024-07-29",
+        "url": "https://github.com/0byteme/bilibili/releases/tag/v0.1.1"
+      }
+    }
   }
 }

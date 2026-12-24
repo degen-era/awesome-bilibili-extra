@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "B站动态自定义过滤，可过滤转发类型(关注分组已无法使用)",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 758,
+      "dailyInstalls": 0,
+      "rating": 72.2,
+      "goodRatings": 10,
+      "version": "0.1.3",
+      "createdAt": "2021-02-24",
+      "pushedAt": "2022-04-16",
+      "author": "eric2788",
+      "supportUrl": null
+    }
   }
 }

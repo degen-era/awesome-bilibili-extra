@@ -17,5 +17,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lililili-student/bilibili-newvideo-tracker",
+    "images": [],
+    "summary": "手比脑子快点了换一换但是想看换一换之前的视频？\n\n这个插件会帮助你记录你刷新出来了什么视频",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-02-02",
+      "pushedAt": "2025-02-02",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/197325422?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -18,5 +18,43 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/10miaomiao/bilimiao2",
+    "images": [
+      "https://10miaomiao.cn/icons/bilimiao_new.png"
+    ],
+    "summary": "[](https://github.com/10miaomiao/bilimiao2/releases)\n\nbilimiao原为哔哩哔哩时光机，原始功能主要为查看各个分区在每个时间段的热门视频列表，具体用法详见 bilimiao时光机使用方法，后经不断改进，功能不断完善，形成了一款安卓上的哔哩哔哩的第三方APP。\n\n本项目已完成 Kotlin 多平台（KMP）改造，界面使用 Compose Multiplatform（Jetpack Compose）编写。",
+    "features": [],
+    "install": {
+      "title": "下载及使用",
+      "text": "下载 1. 从10miaomiao.cn下载 2. 从GithubRelease下载 3. 从GiteeRelease下载 [](https://f-droid.org/packages/com.a10miaomiao.bilimiao) 使用说明 1. 手表使用说明 2. 时光机 3. 列表屏蔽关键字及up主屏蔽 4. 区域限制-代理服务器设置",
+      "code": ""
+    },
+    "stats": {
+      "stars": 3067,
+      "forks": 106,
+      "openIssues": 176,
+      "language": "Kotlin",
+      "license": "GPL-3.0",
+      "topics": [
+        "android",
+        "bilibili",
+        "compose",
+        "kotlin",
+        "kotlin-android"
+      ],
+      "homepage": "https://10miaomiao.cn/project/bilimiao",
+      "createdAt": "2018-07-24",
+      "pushedAt": "2026-12-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/17176337?v=4",
+      "latestRelease": {
+        "tag": "2.5.4",
+        "publishedAt": "2026-11-20",
+        "url": "https://github.com/10miaomiao/bilimiao2/releases/tag/2.5.4"
+      }
+    }
   }
 }

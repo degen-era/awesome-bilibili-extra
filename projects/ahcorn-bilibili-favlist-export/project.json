@@ -17,5 +17,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/AHCorn/Bilibili-Favlist-Export",
+    "images": [],
+    "summary": "导出哔哩哔哩收藏夹为 CSV 或 HTML 文件，以便导入 Raindrop 或 Firefox",
+    "features": [
+      "拥有独立的导出面板。",
+      "自动遍历所有收藏夹视频。",
+      "支持用户自选导出格式。",
+      "支持用户自选导出内容（CSV Raindrop 格式）。",
+      "支持用户自定义父级书签文件夹（HTML Firefox 书签格式）。",
+      "实时查看导出进度。",
+      "支持随时终止导出。",
+      "支持过滤已失效视频",
+      "自定义导出速度"
+    ],
+    "install": {
+      "title": "💻 使用",
+      "text": "该版本是 Bilibili-To-Raindrop 的衍生版本，操作更为便捷，支持格式和自定义程度更广。 如果您仅需要导出至Raindrop格式所需的CSV文件，追求兼容性和速度，可以不安装油猴脚本直接使用控制台脚本。 在哔哩哔哩收藏夹页面按下 F12，或右键网页选中检查，并将以下代码粘贴至浏览器控制台（console）中",
+      "code": "var delay = 2000; //等待时间\nvar gen = listGen();\nvar csvContent = \"\\uFEFF\";\ncsvContent += \"folder,title,url\\n\";\n\nfunction getCSVFileName() {\n    var userName = $(\"#h-name\").text();\n    return userName + \"的收藏夹.csv\";\n}\n\nfunction getFolderName() {\n    return $(\"#fav-createdList-container .fav-item.cur a.text\").text().trim();\n}\n\nfunction escapeCSV(field) {\n    return '\"' + String(field).replace(/\"/g, '\"\"') + '\"';\n}\n\nfunction getVideosFromPage() {\n    var results = [];\n    var folderName = getFolderName().replace(/\\//g, '\\\\'); // 替换 / 为 \\ 避免 Raindrop 识别出错\n    $(\".fav-video-list > li > a.title\").each(f"
+    },
+    "stats": {
+      "stars": 59,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "bilibili-favlist",
+        "raindrop",
+        "raindrop-io"
+      ],
+      "homepage": null,
+      "createdAt": "2024-02-16",
+      "pushedAt": "2025-08-15",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/42889600?v=4",
+      "latestRelease": null
+    }
   }
 }

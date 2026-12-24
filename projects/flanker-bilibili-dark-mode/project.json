@@ -17,5 +17,36 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/flanker/bilibili-dark-mode",
+    "images": [
+      "https://darkbili.com/framely-1743213812389.png"
+    ],
+    "summary": "[](https://chrome.google.com/webstore/detail/darkbili-dark-mode-for-bi/kpjklikhldpeiibfhadeogaaeenhffba)\n\n一个浏览器插件，可以让 bilibili.com 进入夜间模式。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 60,
+      "forks": 10,
+      "openIssues": 13,
+      "language": "CSS",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "chrome",
+        "chrome-extension",
+        "dark-mode",
+        "edge-extension",
+        "firefox-addon"
+      ],
+      "homepage": "https://darkbili.com/",
+      "createdAt": "2022-07-10",
+      "pushedAt": "2026-11-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/109811?v=4",
+      "latestRelease": null
+    }
   }
 }

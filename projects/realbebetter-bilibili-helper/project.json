@@ -17,5 +17,49 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/RealBeBetter/bilibili-helper",
+    "images": [
+      "https://fastly.jsdelivr.net/gh/RealBeBetter/image/img/202212262129269.png",
+      "https://fastly.jsdelivr.net/gh/RealBeBetter/image/img/202212262126233.png"
+    ],
+    "summary": "[](https://github.com/RealBeBetter/bilibili-helper/stargazers) [](https://github.com/RealBeBetter/bilibili-helper/network) [](https://github.com/RealBeBetter/bilibili-helper/issues) [](https://github.com/RealBeBetter/bilibili-helper/blob/main/LICENSE) [](https://github.com/RealBeBetter/bilibili-helper/releases) [](https://hub.docker.com/r/superng6/bilibili-helper) [](https://github.com/RealBeBetter/bilibili-helper/graphs/contributors)\n\n这是一个利用 Linux Crontab ,云函数， Docker 等方式实现哔哩哔哩（Bilibili）每日任务投币，点赞，分享视频，直播签到，银瓜子兑换硬币，漫画每日签到，简单配置即可每日轻松获取 65 经验值，快来和我一起成为 Lv6 吧\\\\\\\\",
+    "features": [
+      "每天上午 9 点 10 分自动开始任务。【运行时间可自定义】",
+      "哔哩哔哩漫画每日自动签到，自动阅读 1 章节 。",
+      "每日自动从热门视频中随机观看 1 个视频，分享一个视频。",
+      "每日从热门视频中选取 5 个进行智能投币 【如果投币不能获得经验了，则不会投币】",
+      "投币支持下次一定啦，可自定义每日投币数量。【如果检测到你已经投过币了，则不会投币】",
+      "大会员月底使用快到期的 B 币券，给自己充电，一点也不会浪费哦，默认开启。【已支持给指定 UP 充电】",
+      "大会员月初 1 号自动领取每月 5 张 B 币券和福利。",
+      "每日哔哩哔哩直播自动签到，领取签到奖励。【直播你可以不看，但是奖励咱们一定要领】",
+      "Linux 用户支持自定义配置了。",
+      "投币策略更新可配置投币喜好。【可配置优先给关注的 up 投币】"
+    ],
+    "install": {
+      "title": "使用说明",
+      "text": "获取运行所需的 Cookies 1. Fork 本项目 2. 获取 Bilibili Cookies 3. 浏览器打开并登录 bilibili 网站 4. 按 F12 打开 「开发者工具」 找到 应用程序/Application -\\ 存储 -\\ Cookies 5. 找到 bilijct SESSDATA DEDEUSERID 三项，并复制值，后面需要用到。 请各位使用 Actions 时务必遵守 Github 条款。不要滥用 Actions 服务。 Please be sure to abide by the Github terms when using Actions. Do not abuse the Actions service. 一、使用 腾讯云函数 请参考腾讯云函数部署 二、使用 Docker 请自行参阅 [Issues/75issuecomment-731705657][28] 和基于本项目的衍生项目。 [28]: https://github.com/RealBeBetter/bilibili-helper/issues/75issuecomment-731705",
+      "code": "wget https://raw.githubusercontent.com/RealBeBetter/bilibili-helper/main/setup.sh && chmod +x ./setup.sh && sudo ./setup.sh"
+    },
+    "stats": {
+      "stars": 2,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Java",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-12-26",
+      "pushedAt": "2023-01-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/45707683?v=4",
+      "latestRelease": {
+        "tag": "V1.4.4",
+        "publishedAt": "2022-12-27",
+        "url": "https://github.com/RealBeBetter/bilibili-helper/releases/tag/V1.4.4"
+      }
+    }
   }
 }

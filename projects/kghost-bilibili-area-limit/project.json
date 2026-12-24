@@ -17,5 +17,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/kghost/bilibili-area-limit",
+    "images": [],
+    "summary": "bash npm install && npm run build",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 425,
+      "forks": 34,
+      "openIssues": 17,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "topics": [],
+      "homepage": "https://greasyfork.org/en/scripts/375881-bilibili-%E6%B8%AF%E6%BE%B3%E5%8F%B0",
+      "createdAt": "2019-04-15",
+      "pushedAt": "2023-10-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/154702?v=4",
+      "latestRelease": null
+    }
   }
 }

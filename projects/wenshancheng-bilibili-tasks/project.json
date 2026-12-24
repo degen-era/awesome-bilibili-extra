@@ -17,5 +17,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/wenshancheng/BiliBili-tasks",
+    "images": [
+      "https://raw.githubusercontent.com/wenshancheng/BiliBili-tasks/main/pg/1.png"
+    ],
+    "summary": "Py脚本自动完成B站每日经验任务、视频投币等支持青龙推送",
+    "features": [],
+    "install": {
+      "title": "使用说明",
+      "text": "脚本需要用到以下库👉 requesthtml、time、random",
+      "code": ""
+    },
+    "stats": {
+      "stars": 13,
+      "forks": 2,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-02-02",
+      "pushedAt": "2025-07-25",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/137799492?v=4",
+      "latestRelease": null
+    }
   }
 }

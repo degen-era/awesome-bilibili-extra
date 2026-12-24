@@ -18,5 +18,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/qidian55/bilibilitv1.6.6-repair",
+    "images": [],
+    "summary": "！！！⚠警告：bilibili已于2025年1月9日修改大会员协议，同一账号同一时间最多可在2个终端设备使用会员服务，本软件大会员相关模块未经测试，请谨慎使用！！！\n\n还是bilibilitv1.6.6的界面舒服，缝缝补补继续用\n\n不得利用本项目进行任何非法活动。 不得干扰B站的正常运营。 不得传播恶意软件或病毒。 此外，为降低法律风险\n\n1. 🚫禁止在官方平台（b站）及官方账号区域（如b站微博评论区）宣传本项目 → 幽默案例 2. 🚫禁止在微信公众号平台宣传本项目 3. 🚫禁止利用本项目牟利，本项目无任何盈利行为，第三方盈利与本项目无关\n\n后续将对以上行为进行自动化取证、封禁、举报。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 2644,
+      "forks": 125,
+      "openIssues": 85,
+      "language": "Smali",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-05-14",
+      "pushedAt": "2026-10-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/64849836?v=4",
+      "latestRelease": {
+        "tag": "v10.0",
+        "publishedAt": "2025-04-18",
+        "url": "https://github.com/qidian55/bilibilitv1.6.6-repair/releases/tag/v10.0"
+      }
+    }
   }
 }

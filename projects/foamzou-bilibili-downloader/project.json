@@ -17,5 +17,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/foamzou/bilibili-downloader",
+    "images": [
+      "https://raw.githubusercontent.com/foamzou/bilibili-downloader/main/snapshot/download-main.png",
+      "https://raw.githubusercontent.com/foamzou/bilibili-downloader/main/snapshot/download-history.png",
+      "https://raw.githubusercontent.com/foamzou/bilibili-downloader/main/snapshot/billing.jpeg"
+    ],
+    "summary": "哔哩哔哩（B 站）音视频下载油猴脚本，通过本地部署的 Docker 服务，为您提供一个稳定、快速、无带宽限制且高度可定制的下载体验。\n\n(Hi there，我的云服务器小水管给大家提供了快4年的稳定服务。从 2025/7/4 开始，要大家自行部署后端服务啦。花了几小时重构了前后端，希望给大家带来更好的体验)\n\n你也可以用我的另一个开源项目来下载 b 站视频 https://github.com/foamzou/media-get",
+    "features": [
+      "智能状态感知:",
+      "文件存在检查: 在您点击下载前，脚本会自动检查文件是否已存在于本地目录，如果存在，则禁用下载按钮，避免重复下载。",
+      "实时进度更新: 下载开始后，历史记录区域会实时显示任务所处的阶段（下载中、合并中、已完成）以及下载进度百分比，让您对大文件的下载过程了如指掌。",
+      "下载音频/视频: 直接调用本地 Docker 服务进行下载和转码。视频下载会自动合并音轨和视频轨。",
+      "复制代码: 生成在您本地直接运行的 curl + ffmpeg 命令，适合高级用户。",
+      "时间裁剪: 在下载前指定开始和结束时间，只截取您需要的片段。",
+      "下载历史: 自动记录最近 20 条下载，并提供“复制路径”按钮，方便您快速定位文件。",
+      "高级设置:",
+      "存储子目录: 在您挂载的根目录 (./downloaded) 下创建并使用一个子目录来存放文件。",
+      "文件名格式: 自定义保存的文件名。可用占位符："
+    ],
+    "install": {
+      "title": "Bilibili Downloader",
+      "text": "哔哩哔哩（B 站）音视频下载油猴脚本，通过本地部署的 Docker 服务，为您提供一个稳定、快速、无带宽限制且高度可定制的下载体验。 (Hi there，我的云服务器小水管给大家提供了快4年的稳定服务。从 2025/7/4 开始，要大家自行部署后端服务啦。花了几小时重构了前后端，希望给大家带来更好的体验) 其他选择 你也可以用我的另一个开源项目来下载 b 站视频 https://github.com/foamzou/media-get 核心优势 - 本地部署: 所有下载和转码任务均在您自己的电脑上完成，无需求助于任何公共服务器。 - 一键部署: 使用 docker-compose，一条命令即可启动后端服务。 - 无限制: 不再有公共服务的小水管带宽限制，下载速度取决于您自己的网络。 - 高度可定制: 您可以自由指定文件名格式。 - 功能丰富: 支持视频下载、时间裁剪、实时进度、智能检查、下载历史、用户引导等多种功能。 - 隐私安全: 您的所有操作和文件均保留在本地。 工作原理 本工具由两部分组成： 1. 前端 (index.user.js): 一个油猴脚本，作为用户界面，负责解析页面信",
+      "code": "git clone https://github.com/foamzou/bilibili-downloader.git\ncd bilibili-downloader"
+    },
+    "stats": {
+      "stars": 158,
+      "forks": 10,
+      "openIssues": 1,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-10-10",
+      "pushedAt": "2026-11-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/9295077?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -17,5 +17,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/pk5ls20/hexo-bilibili-plus",
+    "images": [
+      "https://github-blog-1314730533.cos.ap-beijing.myqcloud.com/20230131132606.png"
+    ],
+    "summary": "A hexo plugin embed a bilibili video in your hexo article quickly and easily.\n\n一个hexo插件，可以快速而方便的在hexo页面中嵌入bilibili视频\n\nRun command npm install hexo-bilibili-plus in your hexo site path.\n\n在Hexo的博客目录下执行npm install hexo-bilibili-plus",
+    "features": [],
+    "install": {
+      "title": "Install 安装",
+      "text": "Run command npm install hexo-bilibili-plus in your hexo site path. 在Hexo的博客目录下执行npm install hexo-bilibili-plus",
+      "code": ""
+    },
+    "stats": {
+      "stars": 8,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "hexo",
+        "hexo-plugin"
+      ],
+      "homepage": null,
+      "createdAt": "2023-01-31",
+      "pushedAt": "2025-01-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/114645197?v=4",
+      "latestRelease": null
+    }
   }
 }

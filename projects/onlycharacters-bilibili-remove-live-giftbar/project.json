@@ -17,5 +17,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/OnlyCharacters/Bilibili-Remove-Live-Giftbar",
+    "images": [],
+    "summary": "移除b站直播间礼物条",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-06-14",
+      "pushedAt": "2023-06-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/96123138?v=4",
+      "latestRelease": null
+    }
   }
 }

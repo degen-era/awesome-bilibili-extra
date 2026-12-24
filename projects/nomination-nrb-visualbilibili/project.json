@@ -18,5 +18,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Nomination-NRB/VisualBilibili",
+    "images": [
+      "https://s1.ax1x.com/2022/11/17/zm9vG9.png",
+      "https://s1.ax1x.com/2022/11/17/zez13t.png"
+    ],
+    "summary": "由于本项目的爬虫是单线程，所以选择的up主数据量建议小于3000，如果你能优化到多线程加速，欢迎pull request",
+    "features": [
+      "视频数据分析",
+      "数据来源：up主个人主页统计",
+      "关注数，粉丝数，获赞数，播放数，阅读数，视频数",
+      "个人视频排行",
+      "综合评分前9个视频（降序）",
+      "评分算法：0.1\\view+barrage+reply+2\\favorite+2\\coin+1.5\\share+0.5like",
+      "稿件时长分区",
+      "粉丝",
+      "信息：名字，关注时间，性别",
+      "评论情绪"
+    ],
+    "install": {
+      "title": "使用方法",
+      "text": "在vscode或者其他编译器打开项目文件夹 激活本项目具体使用的环境，切换到requirements.txt目录下在终端执行该命令即可 1. 使用样例uid=237733293的数据 1. 在本地mysql中创建一个数据库：CREATE DATABASE visualization DEFAULT CHARSET utf8 COLLATE utf8generalci; 2. 将flask文件夹下的datavisualization.sql文件导入到数据库中： 1. mysql 默认以gbk编码连接数据库，导出备份文件是utf8编码，编码不一致导致出现错误 解决：mysql -u root -p --default-character-set=utf8 以utf8编码连接 2. use visualization; 3. source C:\\Users\\76608\\Desktop\\Study\\Subject\\Program\\DataVisualization\\flask\\datavisualization.sql 4. source后面的地址请根据自己的路径填写 3. 在flask文件夹",
+      "code": "git clone https://github.com/Nomination-NRB/VisualBilibili"
+    },
+    "stats": {
+      "stars": 105,
+      "forks": 13,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-11-17",
+      "pushedAt": "2024-05-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/83486284?v=4",
+      "latestRelease": null
+    }
   }
 }

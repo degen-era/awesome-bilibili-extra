@@ -18,5 +18,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Siroine/biliMessagePush",
+    "images": [],
+    "summary": "本软件用于从 Bilibili 获取私信并推送，旨在分享与交流软件开发经验。请在使用前仔细阅读以下使用须知。\n\n1. 许可协议 本项目基于 GPL 开源协议 发布，用户可自由使用、修改和分发，但需遵守该开源协议的相关条款。根据 GPL 许可证的要求： 用户可以自由复制和分发本软件的源代码，但必须包含原始许可证声明。 用户可以修改本软件并发布衍生作品，但必须以相同的 GPL 许可证发布，并提供修改后的源代码。 用户不得添加额外的限制来妨碍其他人享受 GPL 许可的自由。 任何基于本项目修改和发布的作品，均需开源，并不得以封闭源代码形式重新发布。\n\n2. 合法性与合规性 用户需自行确保其使用本软件的行为符合当地法律法规及 Bilibili 平台的用户协议。 本软件仅供个人使用，不得用于任何未经授权或违法的用途，包括但不限于： - 爬取、存储、或传播他人私信内容，侵犯他人隐私； - 以任何方式绕过 Bilibili 访问限制、反爬措施，或规避 Bilibili 相关 API 的使用规则； - 用于恶意攻击、数据窃取、批量操作等违反 Bilibili 用户协议的行为。 使用本软件的用户应对自己的行为负责，如因使用本软件导致法律责任，开发者不承担任何责任。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 6,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-02-05",
+      "pushedAt": "2025-10-17",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/197934896?v=4",
+      "latestRelease": {
+        "tag": "V1.3",
+        "publishedAt": "2025-10-17",
+        "url": "https://github.com/Siroine/biliMessagePush/releases/tag/V1.3"
+      }
+    }
   }
 }

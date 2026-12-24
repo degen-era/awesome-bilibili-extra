@@ -18,5 +18,61 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/sansan0/bilibili-comment-analyzer",
+    "images": [
+      "https://raw.githubusercontent.com/sansan0/bilibili-comment-analyzer/master/docs/images/main-interface.png",
+      "https://raw.githubusercontent.com/sansan0/bilibili-comment-analyzer/master/docs/images/geo-map.gif",
+      "https://raw.githubusercontent.com/sansan0/bilibili-comment-analyzer/master/docs/images/wordcloud.gif",
+      "https://raw.githubusercontent.com/sansan0/bilibili-comment-analyzer/master/assets/weixin.png",
+      "https://raw.githubusercontent.com/sansan0/bilibili-comment-analyzer/master/docs/images/support.jpg"
+    ],
+    "summary": "[](LICENSE) [](https://www.python.org/) [](https://github.com/sansan0/bilibili-comment-analyzer) [](https://github.com/sansan0/bilibili-comment-analyzer)\n\n一个专业的 B 站评论数据分析工具，帮你挖掘评论区背后的故事。无论你是内容创作者、数据研究者，还是单纯的好奇宝宝，都能从中发现有趣的洞察。本工具仅供个人学习和研究使用。",
+    "features": [],
+    "install": {
+      "title": "🚀 快速开始",
+      "text": "方式一：直接运行（推荐） 1. 前往 Releases 页面 下载最新版本 2. 解压后双击运行 哔哩哔哩评论观察者.exe 方式二：源码运行",
+      "code": "git clone https://github.com/sansan0/bilibili-comment-analyzer.git\ncd bilibili-comment-analyzer\npip install poetry\npoetry install\npoetry run python run.py"
+    },
+    "stats": {
+      "stars": 542,
+      "forks": 81,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [
+        "bangumi",
+        "bilibili",
+        "comments",
+        "dashboard",
+        "data-visualization",
+        "geo-mapping",
+        "gui-application",
+        "heatmap",
+        "interactive-visualization",
+        "macos",
+        "python",
+        "sentiment-analysis",
+        "social-media-analytics",
+        "spider",
+        "text-analysis",
+        "trend-analysis",
+        "web-scraping",
+        "windows",
+        "wordcloud"
+      ],
+      "homepage": "https://github.com/sansan0",
+      "createdAt": "2025-06-03",
+      "pushedAt": "2025-06-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/77180927?v=4",
+      "latestRelease": {
+        "tag": "v1.1.0",
+        "publishedAt": "2025-06-15",
+        "url": "https://github.com/sansan0/bilibili-comment-analyzer/releases/tag/v1.1.0"
+      }
+    }
   }
 }

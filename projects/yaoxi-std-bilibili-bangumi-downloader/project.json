@@ -18,5 +18,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/yaoxi-std/bilibili-bangumi-downloader",
+    "images": [
+      "https://raw.githubusercontent.com/yaoxi-std/bilibili-bangumi-downloader/main/img/result.png"
+    ],
+    "summary": "This is a python3 script which allows you to download a series of bangumi.\n\nThe video url can be either Bangumi URL or Video URL. For example: https://www.bilibili.com/bangumi/media/md191 https://www.bilibili.com/bangumi/play/ep95847?fromspmid=666.19.0.0",
+    "features": [],
+    "install": {
+      "title": "Bilibili Bangumi Downloader",
+      "text": "中文版本 This is a python3 script which allows you to download a series of bangumi. How to use? The video url can be either Bangumi URL or Video URL. For example: - https://www.bilibili.com/bangumi/media/md191 - https://www.bilibili.com/bangumi/play/ep95847?fromspmid=666.19.0.0 Example (from source) First, make sure that python3, axel and ffmpeg runs correctly. Take out your cookie from bilibili.com and paste it into cookie.txt. Then, run main.py (you may need to open it with python on Windows). Inp",
+      "code": "$ /usr/bin/python3 \"/Users/yaoxi-std/Documents/project/bilibili-bangumi-downloader/main.py\"\nVideo URL: https://www.bilibili.com/bangumi/media/md191\nDownload to: ~/Downloads/is_the_order_a_rabbit\nClean .flv/.ogg in download directory? [Y/n] (default n): Y\n..."
+    },
+    "stats": {
+      "stars": 7,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-04-27",
+      "pushedAt": "2022-05-05",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/57950207?v=4",
+      "latestRelease": {
+        "tag": "v1.0.0",
+        "publishedAt": "2022-04-28",
+        "url": "https://github.com/yaoxi-std/bilibili-bangumi-downloader/releases/tag/v1.0.0"
+      }
+    }
   }
 }

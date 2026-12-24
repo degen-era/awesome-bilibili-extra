@@ -17,5 +17,48 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/orangelckc/bili-bot",
+    "images": [
+      "https://user-images.githubusercontent.com/48375635/215230560-0f0e015a-daeb-4ba1-9ddb-78bbcb4ff75e.png",
+      "https://user-images.githubusercontent.com/48410934/215070351-91810c93-1042-4ad1-88be-fc85eb0c0af2.png"
+    ],
+    "summary": "基于Tauri+vue3+ts+Sqlite 的哔哩哔哩直播间管家机器人\n\n请跳转至Realease页面下载最新版本，进行体验",
+    "features": [
+      "直播间弹幕监控",
+      "直播间礼物监控",
+      "直播间进入监控",
+      "直播间关注监控",
+      "直播间点赞监控",
+      "主播开播/下播监控",
+      "直播间定时发送欢迎词",
+      "直播间签到打卡",
+      "可连接GPT3机器人，使用@进行弹幕提问",
+      "直播预览"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 60,
+      "forks": 6,
+      "openIssues": 5,
+      "language": "TypeScript",
+      "license": null,
+      "topics": [
+        "bilibili-live",
+        "bilibili-live-tools"
+      ],
+      "homepage": null,
+      "createdAt": "2023-01-18",
+      "pushedAt": "2023-12-18",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/48410934?v=4",
+      "latestRelease": {
+        "tag": "v1.2.10",
+        "publishedAt": "2023-12-18",
+        "url": "https://github.com/orangelckc/bili-bot/releases/tag/v1.2.10"
+      }
+    }
   }
 }

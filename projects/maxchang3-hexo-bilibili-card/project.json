@@ -17,5 +17,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/maxchang3/hexo-bilibili-card",
+    "images": [
+      "https://nodei.co/npm/hexo-bilibili-card.png"
+    ],
+    "summary": "A hexo plugin insert a bilibili card into your page or article, some of css code is copy from bilibili.\n\n一个Hexo插件，在你的文章中插入b站的视频卡片，样式模仿和借鉴自b站。\n\n[](https://nodei.co/npm/hexo-bilibili-card/)\n\n目前此插件处于非积极维护中，可能需要修改代码样式以适配自己的网站。\n\n此插件样式可能会受到站内样式污染，后期会改为 SVG 生成或 Web Component。短时间内获取大量图片信息可能会受到哔哩哔哩的访问限制。\n\nThis plugin's CSS styles may be contaminated by the site's CSS styles, which will be changed to SVG generation at a later date. Fetching a large number of images/info over a period of time may be subject to access restrictions.",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 49,
+      "forks": 3,
+      "openIssues": 1,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "blog",
+        "hexo"
+      ],
+      "homepage": null,
+      "createdAt": "2021-02-11",
+      "pushedAt": "2024-07-29",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/36927158?v=4",
+      "latestRelease": null
+    }
   }
 }

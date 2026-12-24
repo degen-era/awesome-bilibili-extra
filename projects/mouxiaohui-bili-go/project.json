@@ -18,5 +18,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/mouxiaohui/bili-go",
+    "images": [
+      "https://raw.githubusercontent.com/mouxiaohui/bili-go/main/image/show.png"
+    ],
+    "summary": "一个 bilibili 视频下载器 📺( 命令行工具 )\n\n不支持 多P,番剧,电视剧,电影 等视频的下载 视频与音频合并基于FFmpeg, 因此得先安装FFmpeg",
+    "features": [],
+    "install": {
+      "title": "🟢 安装",
+      "text": "下载 可执行文件 并添加到环境变量",
+      "code": ""
+    },
+    "stats": {
+      "stars": 5,
+      "forks": 0,
+      "openIssues": 1,
+      "language": "Go",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "command-line-tool",
+        "download-videos",
+        "downloader"
+      ],
+      "homepage": null,
+      "createdAt": "2022-03-29",
+      "pushedAt": "2022-04-05",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/80144167?v=4",
+      "latestRelease": {
+        "tag": "0.1.0",
+        "publishedAt": "2022-04-01",
+        "url": "https://github.com/mouxiaohui/bili-go/releases/tag/0.1.0"
+      }
+    }
   }
 }

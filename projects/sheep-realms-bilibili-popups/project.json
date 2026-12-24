@@ -17,5 +17,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/sheep-realms/Bilibili-Popups",
+    "images": [],
+    "summary": "[!IMPORTANT] 本脚本已暂停维护，部分功能可能已完全失效或不能正常工作，目前仅对依赖项、安全问题和安装失败问题提供维护。\n\n这是一个油猴脚本，可在B站中提供内链预览。\n\nThis is a tampermonkey userscript, which can provide internal chain preview in BiliBili.\n\n如果您需要下载使用此油猴脚本或了解此脚本的使用方法，请您参阅 GreasyFork。\n\nIf you need to download and use this userscript or know how to use this script, please refer to GreasyFork (Chinese).\n\n如果您对该脚本的源代码有兴趣，请见技术文档。\n\nIf you are interested in the source code of this userscript, please refer to the documents (Chinese).",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [
+        "tampermonkey",
+        "userscript"
+      ],
+      "homepage": null,
+      "createdAt": "2021-12-18",
+      "pushedAt": "2026-12-20",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/38580457?v=4",
+      "latestRelease": {
+        "tag": "v1.4.16",
+        "publishedAt": "2022-07-07",
+        "url": "https://github.com/sheep-realms/Bilibili-Popups/releases/tag/v1.4.16"
+      }
+    }
   }
 }

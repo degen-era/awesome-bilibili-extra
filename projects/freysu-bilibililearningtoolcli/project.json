@@ -19,5 +19,52 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/freysu/bilibiliLearningToolCLI",
+    "images": [
+      "https://s2.loli.net/2022/07/03/PvwOhNx653lCUmI.png",
+      "https://s2.loli.net/2022/07/03/t3OKEzdfFR7JLUu.jpg",
+      "https://s2.loli.net/2022/07/03/fsVXJKcURnQeld1.png",
+      "https://s2.loli.net/2022/07/03/iKBevgnN5TDSx9j.jpg",
+      "https://s2.loli.net/2022/07/03/rdKoXy63CxTfbOI.jpg",
+      "https://s2.loli.net/2022/07/03/SN5dEKiJLtkyApf.jpg"
+    ],
+    "summary": "B站分 P 视频信息助手(bilibiliLearningToolCLI)\n\n项目概况 这是一个基于 Node.js 的 B 站分 P 视频时长统计的命令行工具。 目前只在 Windows 系统测试，其他系统没设备可以测试。欢迎大家帮忙在 Mac OS 系统 或者 Linux 系统测试 在此给没有用过的或者不常用 B 站的小伙伴简单地说一下，P 数就类似于集数 关键词 分 P 狂魔、分 P、学习、网课、教程、电视剧 使用场景\n\n1. 查询视频信息，只用知道 BV 号就能知道以下信息 查看 up 主名、视频标题、总 P 数、总时长、简介、播放量、弹幕数、分享数、点赞数、投币数、收藏数、所属分区、视频地址、创建时间、发布时间 其实不仅可以用到分 P 视频，其他类型视频也是通用的，所以想查当前的弹幕、分享、点赞、投币、收藏数都是可以的，用代码提取出来就看你怎么用了 2. 学了多少？还剩下多少？多久就能学完？ 3. 花 X 倍数看完这么多 P 要多久？如果每天看 X 个分 P 的话又要多久能看完呢？那每天看 X 个小时的话又要多久能看完呢？ 4. 我现在学到的那个分 P 视频的标题是什么？ 5. P 数太多了，找想要的 P 要花很长时间，有没有工具能帮我快速筛选出要找的 P 呢",
+    "features": [
+      "初始界面",
+      "获取视频信息",
+      "观看进度百分比查询",
+      "模糊查询视频列表符合的分 P",
+      "查询一个或多个分 P 的标题时长",
+      "计算一个或多个视频时长",
+      "检查更新",
+      "设置功能",
+      "基本设置如下："
+    ],
+    "install": {
+      "title": "快速开始",
+      "text": "1. 如果没有安装过 node，请先去官网下载最新版的再安装！安装了的话，跳过这一步。 1. 克隆或者 fork 本项目，然后下载下来，打开终端进入文件夹，输入以下命令： npm 用户 yarn 用户 1. 等安装好模块后，继续输入以下命令： 1. 在终端中看提示进行操作。 如果不联网，请先访问https://api.bilibili.com/x/web-interface/view?bvid=你要查的BV号，将网页内容保存成.json 格式文件到当前目前下，然后本工具将会读取它。 例如：我要查的视频的 BV 号是 BV1hZ4y1b7SN，那么就访问这个链接 https://api.bilibili.com/x/web-interface/view?bvid=BV1hZ4y1b7SN",
+      "code": "npm install\n   #or\n   npm install --save axios@0.27.2 chalk@4.1.2 figlet@1.5.2 inquirer@7.3.3"
+    },
+    "stats": {
+      "stars": 11,
+      "forks": 0,
+      "openIssues": 2,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-06-25",
+      "pushedAt": "2022-07-04",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/64574248?v=4",
+      "latestRelease": {
+        "tag": "v0.2.5",
+        "publishedAt": "2022-07-04",
+        "url": "https://github.com/freysu/bilibiliLearningToolCLI/releases/tag/v0.2.5"
+      }
+    }
   }
 }

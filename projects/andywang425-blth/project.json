@@ -17,5 +17,43 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/andywang425/BLTH",
+    "images": [],
+    "summary": "Bilibili Live Tasks Helper\n\n浏览器：推荐使用 Chrome, Edge 或 Firefox。 用户脚本管理器：推荐使用 Tampermonkey 或 Violentmonkey。\n\n点击下方表格中的任一链接即可从你喜欢的源安装脚本：\n\n| Github min（推荐） | Github | GreasyFork | | --- | --- | --- | | 安装 | 安装 | 前往安装 |\n\nGithub min: Github 源，代码经过压缩，运行效率最高。以后脚本也会从 Github 更新。 Github: 同上，唯一的区别是代码没经过压缩。而且更新后代码会变成压缩的。\n\n如果你是在 GreasyFork 上看到的这份说明，请忽略以上链接，直接点击 GreasyFork 给出的安装按钮即可。",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "请先阅读最终用户许可协议。 点击下方表格中的任一链接即可从你喜欢的源安装脚本： | Github min（推荐） | Github | GreasyFork | | --- | --- | --- | | 安装 | 安装 | 前往安装 | - Github min: Github 源，代码经过压缩，运行效率最高。以后脚本也会从 Github 更新。 - Github: 同上，唯一的区别是代码没经过压缩。而且更新后代码会变成压缩的。 如果你是在 GreasyFork 上看到的这份说明，请忽略以上链接，直接点击 GreasyFork 给出的安装按钮即可。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 1235,
+      "forks": 103,
+      "openIssues": 7,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-live",
+        "bilibili-live-tools",
+        "greasyfork",
+        "tampermonkey",
+        "userscript",
+        "violentmonkey"
+      ],
+      "homepage": null,
+      "createdAt": "2020-06-08",
+      "pushedAt": "2026-12-15",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/56548456?v=4",
+      "latestRelease": {
+        "tag": "v7.4.1",
+        "publishedAt": "2026-12-15",
+        "url": "https://github.com/andywang425/BLTH/releases/tag/v7.4.1"
+      }
+    }
   }
 }

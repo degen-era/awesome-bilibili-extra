@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/NetherXiaoYu/bilibili-live-recorder",
+    "images": [],
+    "summary": "B站直播间录屏，录制完成后自动打包上传到阿里云 OSS 储存。\n\n1. 先下载 BililiveRecorder 中 Release 的命令行版本 2. 在项目目录中创建 BililiveRecorder 文件夹并将 BililiveRecorder 压缩包解压到里面 3. 将本项目下载并且导入 requirements.txt 4. 运行 python3 -u main.py 即可运行",
+    "features": [],
+    "install": {
+      "title": "使用方法",
+      "text": "1. 先下载 BililiveRecorder 中 Release 的命令行版本 2. 在项目目录中创建 BililiveRecorder 文件夹并将 BililiveRecorder 压缩包解压到里面 3. 将本项目下载并且导入 requirements.txt 4. 运行 python3 -u main.py 即可运行",
+      "code": ""
+    },
+    "stats": {
+      "stars": 4,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-11-09",
+      "pushedAt": "2023-11-09",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/58361779?v=4",
+      "latestRelease": null
+    }
   }
 }

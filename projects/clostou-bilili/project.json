@@ -18,5 +18,30 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/clostou/Bilili",
+    "images": [
+      "https://raw.githubusercontent.com/clostou/Bilili/main/dist/preview-1.png",
+      "https://raw.githubusercontent.com/clostou/Bilili/main/dist/preview-2.png"
+    ],
+    "summary": "Bilili（哔哩哩）是一个基于Python3和哔哩哔哩API的命令行工具。该项目实现了B站番剧和影视等PGC类视频的多线程本地下载，还支持视频搜索、账号管理和简单的收藏夹功能。\n\n程序大部分的API接口参考了这篇文档：SocialSisterYi/bilibili-API-collect 注意： 该项目仅供学习交流编程技术、以及个人测试之用，可能造成的一切后果由使用者本人承担",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 8,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-03-22",
+      "pushedAt": "2024-09-06",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/68869032?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -18,5 +18,29 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/copyliu/bililive_dm",
+    "images": [
+      "https://pic1.afdiancdn.com/static/img/welcome/button-sponsorme.png"
+    ],
+    "summary": "[](https://ci.appveyor.com/project/copyliu/bililive-dm) [](https://crowdin.com/project/bililivedm)\n\n[](https://ifdian.net/a/copyliu)\n\n这是一个奇妙B站直播間彈幕工具. WTFPL授權.\n\n根據B站官方統計, 本工具30天使用主播超過25萬. 是B站直播間彈幕工具中最老牌的.\n\n[](https://star-history.com/copyliu/bililivedm&Date)\n\n翻譯 ======= 日本語: 大場加奈子 @komoechan\n\nEnglish: TigerSHe1998 大場加奈子(@komoechan)\n\n插件開發 ======= 請見 弹幕姬插件开发",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 1411,
+      "forks": 150,
+      "openIssues": 33,
+      "language": "C#",
+      "license": "WTFPL",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2014-08-31",
+      "pushedAt": "2026-10-07",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/1076640?v=4",
+      "latestRelease": null
+    }
   }
 }

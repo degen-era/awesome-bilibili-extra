@@ -19,5 +19,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/nICEnnnnnnnLee/BilibiliDown",
+    "images": [],
+    "summary": "(GUI-多平台支持) B站 哔哩哔哩 视频下载器。支持稍后再看、收藏夹、UP主视频批量下载|Bilibili Video Downloader 😳",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 5418,
+      "forks": 457,
+      "openIssues": 14,
+      "language": "Java",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "cookie",
+        "download-videos",
+        "java",
+        "video-downloader"
+      ],
+      "homepage": "http://nICEnnnnnnnLee.github.io/BilibiliDown/",
+      "createdAt": "2019-01-23",
+      "pushedAt": "2026-07-10",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/19970934?v=4",
+      "latestRelease": {
+        "tag": "V6.41",
+        "publishedAt": "2026-04-24",
+        "url": "https://github.com/nICEnnnnnnnLee/BilibiliDown/releases/tag/V6.41"
+      }
+    }
   }
 }

@@ -17,5 +17,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Colter23/bilibili-dynamic-mirai-plugin",
+    "images": [
+      "https://raw.githubusercontent.com/Colter23/bilibili-dynamic-mirai-plugin/v3/docs/img/dynamic-bot.png",
+      "https://raw.githubusercontent.com/Colter23/bilibili-dynamic-mirai-plugin/v3/docs/img/demo1.png",
+      "https://raw.githubusercontent.com/Colter23/bilibili-dynamic-mirai-plugin/v3/docs/img/demo2.png",
+      "https://raw.githubusercontent.com/Colter23/bilibili-dynamic-mirai-plugin/v3/docs/img/demo3.png",
+      "https://raw.githubusercontent.com/Colter23/bilibili-dynamic-mirai-plugin/v3/docs/img/help.png",
+      "https://raw.githubusercontent.com/Colter23/bilibili-dynamic-mirai-plugin/v3/docs/img/cookie.png"
+    ],
+    "summary": "一个可低延迟检测 B 站动态/直播并转发到 Q 群的 Mirai 插件\n\n[](https://mirai.mamoe.net/topic/792) [](https://github.com/Colter23/bilibili-dynamic-mirai-plugin/releases)\n\n绘图更好看，管理更方便，独立运行,支持迁移，对接onebot，多平台支持",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "前置 前置插件: mirai-skia-plugin 插件命令依赖: chat-command 手动下载jar包 (与下面二选一) 插件本体: releases MCL 指令安装 (与上面二选一) 中央仓库会延迟几个小时 ./mcl --update-package top.colter:bilibili-dynamic-mirai-plugin --channel maven --type plugin 移除指令 ./mcl --remove-package top.colter:bilibili-dynamic-mirai-plugin",
+      "code": ""
+    },
+    "stats": {
+      "stars": 265,
+      "forks": 24,
+      "openIssues": 11,
+      "language": "Kotlin",
+      "license": "AGPL-3.0",
+      "topics": [
+        "bilibili",
+        "mirai",
+        "mirai-console"
+      ],
+      "homepage": null,
+      "createdAt": "2021-03-14",
+      "pushedAt": "2026-06-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/28502163?v=4",
+      "latestRelease": {
+        "tag": "v3.2.18",
+        "publishedAt": "2026-06-07",
+        "url": "https://github.com/Colter23/bilibili-dynamic-mirai-plugin/releases/tag/v3.2.18"
+      }
+    }
   }
 }

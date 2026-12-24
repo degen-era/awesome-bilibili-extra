@@ -18,5 +18,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Bbdolt/Bilibili_fetcher",
+    "images": [],
+    "summary": "B站资源免费获取、提供在线播放音乐、本地播放音乐 功能 支持下载B站资源 支持在线播放 视频、音频 支持列表下载、合集下载 本地播放 前置配置 1、配置 vlc 安装路径 安装vlc找到vlc.exe的路径 打开软件在配置文件中进行配置 2、配置 mitmproxy 证书 打开文件资源管理器输入地址 %Userprofile%\\.mitmproxy 双击 mitmproxy-ca.p12 当前用户 - 下一步 - 下一步 - 下一步 - 将所有证书都放入下列存储 - 浏览 - 受信任的 根证书颁发机构 - 下一步 - 完成 3、配置 Cookie（可选） 打开登录 bilibili F12 - 控制台 - 输入 console.log(document.cookie) - 复制 Cookie 打开软件进行配置\n\n主界面 列表下载 合集下载 本地播放库 配置",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 3,
+      "forks": 0,
+      "openIssues": 0,
+      "language": null,
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-11-15",
+      "pushedAt": "2025-05-13",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/141733186?v=4",
+      "latestRelease": {
+        "tag": "v2.3.2",
+        "publishedAt": "2025-05-13",
+        "url": "https://github.com/Bbdolt/Bilibili_fetcher/releases/tag/v2.3.2"
+      }
+    }
   }
 }

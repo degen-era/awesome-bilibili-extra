@@ -18,5 +18,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Zarosmm/obs-bilibili-stream",
+    "images": [],
+    "summary": "这是一个为 OBS Studio 开发的插件，用于简化在 Bilibili 平台上的直播流程。插件支持扫码登录 Bilibili，更新直播间信息，并获取 RTMP 推流地址和推流码。",
+    "features": [],
+    "install": {
+      "title": "安装方法",
+      "text": "OBS 官方插件安装路径说明 Windows 方式一：安装包（推荐） 1. 下载安装包：从 Releases 页面 下载最新的 bilibili-stream-for-obs--windows-x64.exe。 2. 关闭 OBS：安装前请先退出 OBS Studio。 3. 运行安装包：双击运行（需要管理员权限），选择安装方式： - 安装版 OBS：安装到 C:\\ProgramData\\obs-studio\\plugins\\bilibili-stream-for-obs - 便携版 / 绿色版 OBS（portable，包括 scoop 等免安装方式）：选择 OBS 根目录（需包含 bin\\64bit\\obs64.exe），安装到 \\plugins\\bilibili-stream-for-obs。便携版安装适用于 OBS Studio 33 或更高版本；更早的便携版请使用下方的 zip 手动安装 4. 启动 OBS：重新启动 OBS Studio，插件将自动加载。 5. 确认安装：可在 OBS 的 工具 → 插件管理器 中确认 BILIBILI Stream for OBS 已加载。",
+      "code": "bilibili-stream-for-obs-2.1.6-windows-x64.exe /VERYSILENT /SUPPRESSMSGBOXES\nbilibili-stream-for-obs-2.1.6-windows-x64.exe /PORTABLE=\"D:\\OBS\" /VERYSILENT /SUPPRESSMSGBOXES"
+    },
+    "stats": {
+      "stars": 630,
+      "forks": 26,
+      "openIssues": 1,
+      "language": "C++",
+      "license": "GPL-2.0",
+      "topics": [
+        "bilibili-live",
+        "obs-plugin"
+      ],
+      "homepage": null,
+      "createdAt": "2025-07-25",
+      "pushedAt": "2026-12-16",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/35397549?v=4",
+      "latestRelease": {
+        "tag": "2.2.0",
+        "publishedAt": "2026-12-16",
+        "url": "https://github.com/Zarosmm/obs-bilibili-stream/releases/tag/2.2.0"
+      }
+    }
   }
 }

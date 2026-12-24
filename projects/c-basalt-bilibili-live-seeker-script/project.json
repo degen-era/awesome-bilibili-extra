@@ -17,5 +17,29 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/c-basalt/bilibili-live-seeker-script",
+    "images": [
+      "https://raw.githubusercontent.com/c-basalt/bilibili-live-seeker-script/main/pic1.png"
+    ],
+    "summary": "从0.4.2版本更新时建议删除脚本后重新安装\n\n在启用“强制原画”且该选项有效（不为灰色）时，可能会在主播卡顿/重启推流后一直重复最后几秒。此时需取消该选项后切换一次画质或刷新\n\n对bilibili的直播进行追帧以实现低延迟的直播播放，从而提供近乎实时的弹幕互动、或是用于同传追帧等\n\n脚本加载后，会在直播界面右上方粉丝团处生成配置项，可以根据网络情况设定追帧的目标缓冲时长\n\n小样本测试下原画的HLS(fMp4)和二压的flv相比延迟仍较高，建议优先使用HTTP-FLV协议的推流。可以从这里安装脚本检查当前播放的直播流为原画还是二压(显示的码率为名义码率/上限码率，真实码率需根据网速估测)： https://greasyfork.org/zh-CN/scripts/443043",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 63,
+      "forks": 6,
+      "openIssues": 6,
+      "language": "JavaScript",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-11-09",
+      "pushedAt": "2026-11-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/117849907?v=4",
+      "latestRelease": null
+    }
   }
 }

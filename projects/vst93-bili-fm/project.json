@@ -19,5 +19,61 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/vst93/bili-fm",
+    "images": [
+      "https://raw.githubusercontent.com/vst93/bili-fm/main/screenshot02.jpg"
+    ],
+    "summary": "Bili FM 是一款通过音频收听 B 站视频内容的跨平台桌面应用，支持 Windows、macOS 和 Linux。它可以作为轻量音乐播放器，也适合用于课程、访谈、播客类视频和长视频内容的后台收听。\n\n当前稳定版：3.1.23（mygo 原生版）。从旧 Tauri 版升级会自动迁移，详见从 Tauri 版升级。",
+    "features": [
+      "通过音频收听 B 站视频：搜索、订阅、收藏、推荐一站式浏览",
+      "社区广告分段自动跳过（基于 SponsorBlock，可选开启）",
+      "0.5x 3.0x 倍速、音量均衡（EQ）、弹幕列表与弹幕热力时间轴",
+      "章节导航、字幕文稿（多语言/多版本切换）、时间点跳转与可配置桌面字幕（颜色/字号/宽度/透明度，可开鼠标穿透让点击穿过字幕窗）",
+      "「顺着听」相关推荐电台；UP 主合集与个人播放列表独立管理，自动保存恢复",
+      "当前观看人数：右栏以一行小字显示此刻正在看这一集的人数（每 30 秒刷新）",
+      "点赞、投币等常用互动，全局媒体键与 Windows 系统媒体中心随时控制播放",
+      "液态玻璃风格 UI，适配亮暗环境",
+      "Windows、macOS、Linux 多平台；原生版稳定版支持应用内自动更新，Microsoft Store 版由商店更新"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "一键安装（macOS / Linux） 脚本会自动检测平台和架构，下载并安装最新稳定版。macOS 直接安装与 Release 对应的 .dmg；Linux 上使用发行版原生包，由 pacman、apt、dnf/yum 或 zypper 负责依赖、升级和卸载。 安装预览版： 安装指定版本： Windows 微软应用商店（推荐） 现已上架 Microsoft Store，可直接在商店中搜索 Bili FM 安装，支持自动更新。 Microsoft Store → Bili FM 商店包更新需要微软审核；新版原生 MSIX 通过审核后会自动推送给商店用户。当前商店版本可能暂时滞后于 GitHub。 GitHub Release 如果更偏好手动安装包，可前往 GitHub Release 页面下载 .exe 安装文件： GitHub Releases 首次安装时 Windows SmartScreen 可能提示\"未知发布者\"，点击\"仍要运行\"即可。 macOS 手动安装（推荐）： 从 GitHub Releases 下载 .dmg 文件，打开后将 bili-FM 拖入 Application",
+      "code": "curl -fsSL https://raw.githubusercontent.com/vst93/bili-fm/main/scripts/install.sh | bash"
+    },
+    "stats": {
+      "stars": 87,
+      "forks": 12,
+      "openIssues": 0,
+      "language": "Go",
+      "license": "Apache-2.0",
+      "topics": [
+        "audio-player",
+        "bilibili",
+        "cross-platform",
+        "desktop-app",
+        "go",
+        "golang",
+        "linux",
+        "macos",
+        "music-player",
+        "mygo",
+        "native",
+        "sponsorblock",
+        "windows"
+      ],
+      "homepage": null,
+      "createdAt": "2024-12-12",
+      "pushedAt": "2026-12-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/9971164?v=4",
+      "latestRelease": {
+        "tag": "mygo-v3.1.23",
+        "publishedAt": "2026-11-26",
+        "url": "https://github.com/vst93/bili-fm/releases/tag/mygo-v3.1.23"
+      }
+    }
   }
 }

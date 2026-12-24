@@ -17,5 +17,47 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/SK-415/HarukaBot",
+    "images": [
+      "https://raw.githubusercontent.com/SK-415/HarukaBot/master/docs/.vuepress/public/demo.png"
+    ],
+    "summary": "[](https://haruka-bot.sk415.icu/)\n\n[](https://haruka-bot.sk415.icu/about/CHANGELOG.html) [](https://jq.qq.com/?wv=1027&k=sHPbCRAd) [](https://wakatime.com/badge/github/SK-415/HarukaBot)\n\n一款将哔哩哔哩 UP 主的直播与动态信息推送至 QQ 的机器人。基于 NoneBot2 开发，前身为 dd-bot 。",
+    "features": [
+      "自定义推送内容，每位 UP 主可限制仅动态、仅直播。",
+      "群内开启权限限制，仅管理员以上可以使用机器人。",
+      "指定推送内容@全体成员，次数用光自动忽略。",
+      "同时连接多个 QQ 号，避免@全体成员次数不够。"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 859,
+      "forks": 111,
+      "openIssues": 38,
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "topics": [
+        "bilibili",
+        "bot",
+        "nonebot",
+        "nonebot2",
+        "qq",
+        "qqbot",
+        "vtuber",
+        "vup"
+      ],
+      "homepage": "https://haruka-bot.sk415.icu",
+      "createdAt": "2020-10-14",
+      "pushedAt": "2026-10-13",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/36433929?v=4",
+      "latestRelease": {
+        "tag": "v1.6.0post5",
+        "publishedAt": "2023-07-11",
+        "url": "https://github.com/SK-415/HarukaBot/releases/tag/v1.6.0post5"
+      }
+    }
   }
 }

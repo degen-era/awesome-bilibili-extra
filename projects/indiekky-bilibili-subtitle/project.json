@@ -17,5 +17,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/IndieKKY/bilibili-subtitle",
+    "images": [],
+    "summary": "🙏感谢大家的支持，此开源版本将不再更新，仅进行bug修复！ 新的扩展进行升级后，改名为vCaptions，支持任意网站视频添加字幕列表，应用商店链接不变。\n\n哔哩哔哩字幕列表是一个浏览器扩展，旨在提供更高效和可控的视频信息获取方式。\n\n该扩展会显示视频的字幕列表，让用户能够快速浏览字幕内容，并通过点击跳转到相应的视频位置。同时，用户还可以方便地下载字幕文件。\n\n除此之外，该扩展还提供了视频字幕总结功能，帮助用户快速掌握视频的要点。\n\n该扩展主要面向知识学习类的视频，帮助用户更好地理解和总结视频内容。",
+    "features": [
+      "🎬 显示视频的字幕列表",
+      "🔗 点击字幕跳转视频对应位置",
+      "📥 多种格式复制与下载字幕",
+      "📝 多种方式总结字幕",
+      "🌍 翻译字幕",
+      "🌑 深色主题"
+    ],
+    "install": {
+      "title": "下载扩展",
+      "text": "- chrome商店 - edge商店",
+      "code": ""
+    },
+    "stats": {
+      "stars": 1200,
+      "forks": 119,
+      "openIssues": 86,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "chrome-extension",
+        "subtitle"
+      ],
+      "homepage": "https://www.bibijun.cc",
+      "createdAt": "2023-05-17",
+      "pushedAt": "2025-11-04",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/121992849?v=4",
+      "latestRelease": null
+    }
   }
 }

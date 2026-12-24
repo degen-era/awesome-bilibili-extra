@@ -18,5 +18,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/ywmoyue/biliuwp-lite",
+    "images": [
+      "https://raw.githubusercontent.com/ywmoyue/biliuwp-lite/dev/document/_img/readme-img-10.png",
+      "https://raw.githubusercontent.com/ywmoyue/biliuwp-lite/dev/document/_img/readme-img-11.png"
+    ],
+    "summary": "由于个人原因，该项目停止维护，有兴趣的可以自行Fork维护。\n\n@Richasy云之幻大佬开发的UWP，很好看也很好用\n\n哔哩哔哩官方客户端，现在体验也很好了，建议大家去试试",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "- 推荐使用Chocolatey安装 sh",
+      "code": ""
+    },
+    "stats": {
+      "stars": 1109,
+      "forks": 52,
+      "openIssues": 91,
+      "language": "C#",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "uwp"
+      ],
+      "homepage": null,
+      "createdAt": "2022-11-26",
+      "pushedAt": "2026-12-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/28388300?v=4",
+      "latestRelease": {
+        "tag": "v4.8.22.0",
+        "publishedAt": "2026-12-15",
+        "url": "https://github.com/ywmoyue/biliuwp-lite/releases/tag/v4.8.22.0"
+      }
+    }
   }
 }

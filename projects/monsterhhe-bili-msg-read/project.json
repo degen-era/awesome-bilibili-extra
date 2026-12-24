@@ -17,5 +17,29 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/monSteRhhe/bili-msg-read",
+    "images": [
+      "https://raw.githubusercontent.com/monSteRhhe/bili-msg-read/main/docs/p.png"
+    ],
+    "summary": "在B站的消息中心(message.bilibili.com) 页面左边栏添加了一个按钮\n\n点击 √ 一键已读 开始执行，完成后会有消息提示，之后手动刷新即可。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-07-24",
+      "pushedAt": "2023-02-20",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/31578556?v=4",
+      "latestRelease": null
+    }
   }
 }

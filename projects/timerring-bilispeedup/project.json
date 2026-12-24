@@ -17,5 +17,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/timerring/BiliSpeedUp",
+    "images": [
+      "https://cdn.jsdelivr.net/gh/timerring/scratchpad2023/2026/2025-11-24-16-18-01.png"
+    ],
+    "summary": "[](LICENSE) [](https://chromewebstore.google.com/detail/heldpochgjiepmgkcaieifgmdfhoblbk) [](https://github.com/timerring/BiliSpeedUp/raw/main/dist/BiliSpeedUp.user.js) [](https://www.bilibili.com/video/BV1fwUGBJEGD) [](https://www.youtube.com/watch?v=9clzrXTnSZc)\n\nB站视频倍速播放增强脚本，支持自定义倍速、智能记忆、多种调节方式。\n\n点击直接从 Chrome 应用商店安装：[](https://chromewebstore.google.com/detail/heldpochgjiepmgkcaieifgmdfhoblbk)",
+    "features": [
+      "Bilibili: [](https://www.bilibili.com/video/BV1fwUGBJEGD)",
+      "Youtube: [](https://www.youtube.com/watch?v=9clzrXTnSZc)",
+      "超宽倍速范围：支持 0.07x 到 10x 的任意倍速设置",
+      "高精度调节：0.01 的精度步进，满足精细化播放需求",
+      "输入框直接输入：支持键盘输入任意倍速值，按回车即可应用",
+      "实时生效：倍速调整立即应用到当前视频播放",
+      "在倍速按钮或菜单上滚动鼠标滚轮",
+      "向上滚动增加倍速（每次 +0.1）",
+      "向下滚动减少倍速（每次 -0.1）",
+      "适合快速调整到目标倍速"
+    ],
+    "install": {
+      "title": "快速安装",
+      "text": "方式一：Chrome 应用商店（推荐） 点击直接从 Chrome 应用商店安装：[](https://chromewebstore.google.com/detail/heldpochgjiepmgkcaieifgmdfhoblbk) 方式二：Tampermonkey 脚本安装 1. 安装 Tampermonkey 浏览器扩展 2. 点击安装脚本：[](https://github.com/timerring/BiliSpeedUp/raw/main/dist/BiliSpeedUp.user.js) 3. 打开 B站视频页面即可使用 方式三：从源码构建 bash git clone https://github.com/timerring/BiliSpeedUp.git cd BiliSpeedUp npm install",
+      "code": ""
+    },
+    "stats": {
+      "stars": 27,
+      "forks": 1,
+      "openIssues": 4,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-11-20",
+      "pushedAt": "2025-11-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/89397553?v=4",
+      "latestRelease": null
+    }
   }
 }

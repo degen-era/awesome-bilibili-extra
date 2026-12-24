@@ -17,5 +17,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/chen310/BilibiliPotPlayer",
+    "images": [
+      "https://cdn.jsdelivr.net/gh/chen310/BilibiliPotPlayer/public/urllist.png",
+      "https://cdn.jsdelivr.net/gh/chen310/BilibiliPotPlayer/public/settings.png",
+      "https://cdn.jsdelivr.net/gh/chen310/BilibiliPotPlayer/public/test.png",
+      "https://cdn.jsdelivr.net/gh/chen310/BilibiliPotPlayer/public/search.png",
+      "https://cdn.jsdelivr.net/gh/chen310/BilibiliPotPlayer/public/skip_1.png",
+      "https://cdn.jsdelivr.net/gh/chen310/BilibiliPotPlayer/public/skip_2.png"
+    ],
+    "summary": "适用于 PotPlayer 的 Bilibili 插件。如果配合油猴脚本，可以直接在网页打开 PotPlayer 进行播放\n\n将项目 Media/PlayParse 路径下的 MediaPlayParse - Bilibili.as、MediaPlayParse - Bilibili.ico 和 BilibiliConfig.json 三个文件复制到 {PotPlayer 安装路径}\\Extension\\Media\\PlayParse 文件夹下。\n\nMediaPlayParse - Bilibili.as 提供了解析 Bilibili 链接的功能。\n\n将项目 Media/UrlList 路径下的 MediaUrlList - Bilibili.as 和 MediaUrlList - Bilibili.ico 两个文件复制到 {PotPlayer 安装路径}\\Extension\\Media\\UrlList 文件夹下。\n\nMediaUrlList - Bilibili.as 提供了列出 Bilibili 常用链接的功能，使用方式为按下 ctrl + U 并选择要播放的项目，如下图所示",
+    "features": [],
+    "install": {
+      "title": "安装插件",
+      "text": "下载项目 将项目 Media/PlayParse 路径下的 MediaPlayParse - Bilibili.as、MediaPlayParse - Bilibili.ico 和 BilibiliConfig.json 三个文件复制到 {PotPlayer 安装路径}\\Extension\\Media\\PlayParse 文件夹下。 MediaPlayParse - Bilibili.as 提供了解析 Bilibili 链接的功能。 将项目 Media/UrlList 路径下的 MediaUrlList - Bilibili.as 和 MediaUrlList - Bilibili.ico 两个文件复制到 {PotPlayer 安装路径}\\Extension\\Media\\UrlList 文件夹下。 MediaUrlList - Bilibili.as 提供了列出 Bilibili 常用链接的功能，使用方式为按下 ctrl + U 并选择要播放的项目，如下图所示",
+      "code": ""
+    },
+    "stats": {
+      "stars": 2475,
+      "forks": 95,
+      "openIssues": 112,
+      "language": "AngelScript",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "potplayer",
+        "potplayer-extension"
+      ],
+      "homepage": null,
+      "createdAt": "2023-02-21",
+      "pushedAt": "2025-05-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/33364396?v=4",
+      "latestRelease": null
+    }
   }
 }

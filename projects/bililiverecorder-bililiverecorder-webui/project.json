@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/BililiveRecorder/BililiveRecorder-WebUI",
+    "images": [],
+    "summary": "给 BililiveRecorder.Cli 添加一个简单的网页界面。分为两个版本，嵌入版和群控版。\n\n嵌入版会在 BililiveRecorder.Cli 打包时嵌入到 BililiveRecorder.Cli 中，特征为只能控制本机，无法添加录播姬。\n\n群控版允许用户自助添加控制任意数量的录播姬，\n\n一般情况下会跟随 BililiveRecorder.Cli 的更新，但如果你看上某个测试版本了，你可以到Github Actions中选择相应的构建，然后再 Artifacts 中下载 dist-embedded，并解压到 BililiveRecorder.Cli 的 wwwroot/ui 目录下（没有就自己创建）。\n\n2、为什么我在 https://webui.rec.danmuji.org/ 连不到我的录播姬？\n\n(1) HTTPS 无法访问 HTTP 的内容，此题无解，您可以尝试自己部署一个\n\n(2) 请确认您是否能直接打开该网址，如果不行，请检查端口映射及开放端口。\n\n3、我想自己部署一个 webui 群控版可以吗？\n\n可以的，我们提供预配置好的 docker 镜像，您可以自己部署。\n\ndocker run -d -p 3000:80 --name=\"webui\" ghcr.io/bililiverecorder/bililiverecorder-webui:master",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 157,
+      "forks": 18,
+      "openIssues": 15,
+      "language": "Vue",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": "https://webui.rec.danmuji.org",
+      "createdAt": "2022-04-04",
+      "pushedAt": "2026-09-17",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/75512036?v=4",
+      "latestRelease": {
+        "tag": "v2.15.0",
+        "publishedAt": "2025-02-21",
+        "url": "https://github.com/BililiveRecorder/BililiveRecorder-WebUI/releases/tag/v2.15.0"
+      }
+    }
   }
 }

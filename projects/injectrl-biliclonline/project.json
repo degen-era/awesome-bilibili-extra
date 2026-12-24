@@ -18,5 +18,52 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/InJeCTrL/BiliCLOnline",
+    "images": [
+      "https://raw.githubusercontent.com/InJeCTrL/BiliCLOnline/master/docs/1.png",
+      "https://raw.githubusercontent.com/InJeCTrL/BiliCLOnline/master/docs/2.png",
+      "https://raw.githubusercontent.com/InJeCTrL/BiliCLOnline/master/docs/3.png"
+    ],
+    "summary": "Bilibili评论区第三方抽奖工具（WEB）\n\n感谢长期以来对BiliCLOnline项目的支持，欢迎使用更新的BiliCLMonkey项目（B站评论区抽奖油猴脚本）！本项目将逐渐降低维护频率，服务端暂时不会有频繁更新，本地版本仍可使用。\n\n本项目是上一年写的WPF应用BiliCommentLottery的升级版，尽管当时使用的SDK是DotNet Core 3.1，但由于WPF是Windows操作系统的专用UI框架，无法跨平台，给许多使用者带来些许不便，所以这次重构了老项目，将其由WPF应用改为WEB应用，后端基于DotNet Core开发WebAPI，前端界面使用LayUI搭建，这次在诸多平台上都可以使用了！（直接访问这个repo的github-pages就可以）\n\n由于后端服务部署在海外，请求网络质量无法保证。若频繁提示服务不可用，请运行Release中的本地版本。\n\nWindows用户直接运行BiliCLOnline.exe即可。\n\nMacOS用户在BiliCLOnline文件所在目录下启动终端，并执行命令： bash ./BiliCLOnline",
+    "features": [
+      "PC端、移动端均可使用（B/S）",
+      "支持视频稿件、专栏稿件、动态的AV号/BV号/CV号/动态号",
+      "支持视频稿件、专栏稿件、动态的URL",
+      "支持移动端复制的分享短链接",
+      "根据开始时间、截止时间筛选评论列表",
+      "根据评论内容筛选评论列表",
+      "可根据UID对评论去重",
+      "可复制评论网址方便访问",
+      "展示目标作品、作者的各项数据"
+    ],
+    "install": {
+      "title": "使用方法",
+      "text": "主要说明在开始页面输入的“ID/URL”的规则。 1. ID 目前支持视频稿件、专栏稿件、动态的ID - 视频稿件的ID分为AV号（旧版，如av10001）和BV号（新版，如BV1bx411c7us） - 专栏稿件的ID为CV号（如cv7030871） - 动态ID是跟随在动态链接之后的一串数字，如： 某个动态的URL为：https://t.bilibili.com/495388103523775735，那么动态ID就是495388103523775735 2. URL 目前支持视频稿件、专栏稿件、动态的网页URL和移动端分享URL - 视频稿件的URL类型是： 1. https://www.bilibili.com/video/av10001 2. https://www.bilibili.com/video/BV1bx411c7us - 专栏稿件的URL类型是： https://www.bilibili.com/read/cv7030871 - 动态的URL类型是： https://t.bilibili.com/495388103523775735 - 移动端分享URL的类型是： ",
+      "code": ""
+    },
+    "stats": {
+      "stars": 87,
+      "forks": 19,
+      "openIssues": 1,
+      "language": "C#",
+      "license": "MIT",
+      "topics": [
+        "bilibili-api",
+        "dotnet7"
+      ],
+      "homepage": "https://injectrl.github.io/BiliCLOnline/",
+      "createdAt": "2021-02-23",
+      "pushedAt": "2025-02-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/41737411?v=4",
+      "latestRelease": {
+        "tag": "LocalVersion",
+        "publishedAt": "2025-02-19",
+        "url": "https://github.com/InJeCTrL/BiliCLOnline/releases/tag/LocalVersion"
+      }
+    }
   }
 }

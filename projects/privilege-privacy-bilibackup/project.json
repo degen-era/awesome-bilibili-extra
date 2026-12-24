@@ -18,5 +18,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Privilege-privacy/BiliBackup",
+    "images": [],
+    "summary": "自动下载 BiliBili 指定收藏夹内的视频，并上传到 OneDrive,Google Drive,WebDev,阿里云盘(WebDev).... 等可被 Rclone 挂载的云存储。\n\n1. 从 Release 下载相应版本的二进制文件。\n\n2. 安装 Rclone 和 FFmpeg (如果不需要将视频转换为 mp4 格式 FFmpeg 可以不用下载） sudo apt-get update && sudo apt-get install -y rclone ffmpeg 3. Rclone 挂载你需要上传到的云存储，Google 上教程很多。 rclone config",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "1. 从 Release 下载相应版本的二进制文件。 2. 安装 Rclone 和 FFmpeg (如果不需要将视频转换为 mp4 格式 FFmpeg 可以不用下载） sudo apt-get update && sudo apt-get install -y rclone ffmpeg 3. Rclone 挂载你需要上传到的云存储，Google 上教程很多。 rclone config 运行 启动 Rclone Rcd 后端 nohup rclone rcd --rc-no-auth /dev/null 2&1 & 启动 BiliBackup 示例： ./BiliBackup -f 1235678 -pn 5 -remote onedrive:/bili 运行时将会创建 bili.db 以避免在下次运行时重复备份已有视频。 命令参数 -f 收藏夹 ID 例如： https://space.bilibili.com/486906719/favlist?fid=1201125119 这个收藏夹 -f 命令所需要的收藏夹 ID 就是 fid 后面的数字 你指定的收藏夹 ID 必须为公开收藏",
+      "code": ""
+    },
+    "stats": {
+      "stars": 65,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Go",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-05-18",
+      "pushedAt": "2023-05-18",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/74282200?v=4",
+      "latestRelease": {
+        "tag": "v0.1.4",
+        "publishedAt": "2023-05-16",
+        "url": "https://github.com/Privilege-privacy/BiliBackup/releases/tag/v0.1.4"
+      }
+    }
   }
 }

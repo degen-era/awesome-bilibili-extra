@@ -17,5 +17,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/JavaZeroo/bilibili_senior_llm",
+    "images": [
+      "https://raw.githubusercontent.com/JavaZeroo/bilibili_senior_llm/main/imgs/api_usage.png",
+      "https://raw.githubusercontent.com/JavaZeroo/bilibili_senior_llm/main/imgs/result.png"
+    ],
+    "summary": "一个用于在安卓设备上自动获取题目并答题的智能机器人。支持真机和所有模拟器（BlueStacks、夜神、MuMu等）。",
+    "features": [],
+    "install": {
+      "title": "快速开始",
+      "text": "1. 安装依赖 2. 配置文件 编辑 config.yaml，设置你的 API Key： yaml",
+      "code": "pip install \"paddlepaddle>=3.0.0\" \"paddleocr>=3.0.0\" openai pillow numpy pygetwindow pywin32"
+    },
+    "stats": {
+      "stars": 11,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "LGPL-2.1",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-11-16",
+      "pushedAt": "2025-11-18",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/71128095?v=4",
+      "latestRelease": null
+    }
   }
 }

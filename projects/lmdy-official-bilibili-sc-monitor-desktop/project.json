@@ -17,5 +17,39 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lmdy-Official/Bilibili-SC-Monitor-Desktop",
+    "images": [],
+    "summary": "[](https://github.com/lmdy-Official/Bilibili-SC-Monitor-Desktop/blob/main/LICENSE) [](https://github.com/lmdy-Official/Bilibili-SC-Monitor-Desktop/stargazers)\n\n一个基于 Electron 框架，结合 tiny-bilibili-ws 库深度定制的 B站直播醒目留言（Super Chat, SC）实时监控桌面应用。本项目彻底解决了 B站 WebSocket 风控、频繁断连以及数据解析层级错误等关键问题，确保稳定监听。\n\n稳定连接： 采用社区专业库 tiny-bilibili-ws，并通过传入 Cookie/UID 认证，有效绕过 B站严格的连接风控机制。 隐私安全： 使用 .gitignore 忽略本地 config.js 文件，确保您的 Cookie/UID 等敏感信息不会被上传到 GitHub。 实时监听： 快速、稳定地接收特定房间的 SUPERCHATMESSAGE 事件并实时渲染到独立窗口。 轻量化： Electron 独立窗口，不依赖浏览器环境，专注于 SC 消息的接收与展示。",
+    "features": [
+      "稳定连接： 采用社区专业库 tiny-bilibili-ws，并通过传入 Cookie/UID 认证，有效绕过 B站严格的连接风控机制。",
+      "隐私安全： 使用 .gitignore 忽略本地 config.js 文件，确保您的 Cookie/UID 等敏感信息不会被上传到 GitHub。",
+      "实时监听： 快速、稳定地接收特定房间的 SUPERCHATMESSAGE 事件并实时渲染到独立窗口。",
+      "轻量化： Electron 独立窗口，不依赖浏览器环境，专注于 SC 消息的接收与展示。"
+    ],
+    "install": {
+      "title": "2. 安装依赖",
+      "text": "// npm install",
+      "code": ""
+    },
+    "stats": {
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "bilibili-live"
+      ],
+      "homepage": null,
+      "createdAt": "2025-11-19",
+      "pushedAt": "2025-11-20",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/244179795?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -19,5 +19,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/hdtls/bilibili",
+    "images": [
+      "https://raw.githubusercontent.com/hdtls/bilibili/main/screenshots/Simulator%20Screen%20Recording%20-%20iPhone%2013%20Pro%20Max%20-%202022-01-11%20at%2020.36.51.gif",
+      "https://raw.githubusercontent.com/hdtls/bilibili/main/screenshots/Simulator%20Screen%20Recording%20-%20iPhone%2013%20Pro%20Max%20-%202022-01-11%20at%2020.37.28.gif",
+      "https://raw.githubusercontent.com/hdtls/bilibili/main/screenshots/Simulator%20Screen%20Recording%20-%20iPhone%2013%20Pro%20Max%20-%202022-01-11%20at%2020.37.47.gif",
+      "https://raw.githubusercontent.com/hdtls/bilibili/main/screenshots/Simulator%20Screen%20Recording%20-%20iPhone%2013%20Pro%20Max%20-%202022-01-11%20at%2020.38.37.gif",
+      "https://raw.githubusercontent.com/hdtls/bilibili/main/screenshots/Simulator%20Screen%20Recording%20-%20iPhone%2013%20Pro%20Max%20-%202022-01-11%20at%2020.39.15.gif",
+      "https://raw.githubusercontent.com/hdtls/bilibili/main/screenshots/Simulator%20Screen%20Recording%20-%20iPhone%2013%20Pro%20Max%20-%202022-01-11%20at%2020.39.39.gif"
+    ],
+    "summary": "Building a bilibili iOS client in Flutter.",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 14,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "Dart",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "dart",
+        "flutter"
+      ],
+      "homepage": null,
+      "createdAt": "2020-01-14",
+      "pushedAt": "2023-05-18",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/9527072?v=4",
+      "latestRelease": null
+    }
   }
 }

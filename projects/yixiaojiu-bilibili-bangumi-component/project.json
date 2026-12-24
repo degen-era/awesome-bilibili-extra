@@ -18,5 +18,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/yixiaojiu/bilibili-bangumi-component",
+    "images": [
+      "https://raw.githubusercontent.com/yixiaojiu/bilibili-bangumi-component/main/docs/images/screenshot-pc.png",
+      "https://raw.githubusercontent.com/yixiaojiu/bilibili-bangumi-component/main/docs/images/screenshot-mobile.png"
+    ],
+    "summary": "使用 WebComponent 实现的追番列表组件，支持 Bilibili 与 Bangumi （目前支持动画、游戏与书籍）\n\n参考 hexo-bilibili-bangumi，Bilibili-Bangumi-JS，Roozen的小破站\n\n💡 使用 WebComponent 实现，可用于任何前端应用 🖼️ 支持 Bilibili 与 Bangumi 🎨 支持主题设置 🔌 支持自定义数据 💪 适配移动端",
+    "features": [
+      "💡 使用 WebComponent 实现，可用于任何前端应用",
+      "🖼️ 支持 Bilibili 与 Bangumi",
+      "🎨 支持主题设置",
+      "🔌 支持自定义数据",
+      "💪 适配移动端"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 15,
+      "forks": 25,
+      "openIssues": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bangumi",
+        "bilibili",
+        "webcomponents"
+      ],
+      "homepage": "https://note.yixiaojiu.top/docs/record/show-window/bangumi",
+      "createdAt": "2024-01-30",
+      "pushedAt": "2026-07-09",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/63455218?v=4",
+      "latestRelease": {
+        "tag": "v0.4.0",
+        "publishedAt": "2025-12-26",
+        "url": "https://github.com/yixiaojiu/bilibili-bangumi-component/releases/tag/v0.4.0"
+      }
+    }
   }
 }

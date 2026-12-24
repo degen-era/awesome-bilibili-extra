@@ -17,5 +17,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/cndiandian/bilibili-focus",
+    "images": [
+      "https://qiniu.xshwy.cn/bilibili_focus/before.webp",
+      "https://qiniu.xshwy.cn/bilibili_focus/after.webp"
+    ],
+    "summary": "点击安装脚本 需要先在浏览器中安装油猴插件。\n\n消除B站视频播放页面可能会吸引注意的元素，如右上角的消息未读数、右侧的广告、相关推荐、直播推荐等元素，从而更加专注的学习。",
+    "features": [],
+    "install": {
+      "title": "使用方法",
+      "text": "安装完当前脚本后，打开任意B站视频页面，会在右上角看到一个专注模式的按钮，点击即可看到效果。 该脚本会记住当前的专注状态，刷新或者切换新的页面时，也会切换到当前的专注状态。 \\[!NOTE] 已知问题，在开启专注模式的情况下，刷新页面或打开新页面，右上角未读消息数、动态数等通知可能还会显示，因为这里的提醒是异步加载的，所以暂时不做处理啦。 小白使用方法 1. 安装油猴插件 到 油猴插件官网 选择适合您浏览器的插件安装，它适用于 Chrome、Microsoft Edge、Safari、Opera Next 和 Firefox。 2. 点击安装脚本",
+      "code": ""
+    },
+    "stats": {
+      "stars": 10,
+      "forks": 0,
+      "openIssues": 0,
+      "language": null,
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-03-22",
+      "pushedAt": "2024-03-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/68210661?v=4",
+      "latestRelease": null
+    }
   }
 }

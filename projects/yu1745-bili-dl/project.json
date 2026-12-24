@@ -18,5 +18,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/yu1745/bili-dl",
+    "images": [],
+    "summary": "shell go install github.com/yu1745/bili-dl@latest",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "",
+      "code": "go install github.com/yu1745/bili-dl@latest"
+    },
+    "stats": {
+      "stars": 24,
+      "forks": 4,
+      "openIssues": 1,
+      "language": "Go",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-11-03",
+      "pushedAt": "2026-04-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/43715680?v=4",
+      "latestRelease": null
+    }
   }
 }

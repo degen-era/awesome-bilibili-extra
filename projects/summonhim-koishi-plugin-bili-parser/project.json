@@ -17,5 +17,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/SummonHIM/koishi-plugin-bili-parser",
+    "images": [],
+    "summary": "[](https://www.npmjs.com/package/@summonhim/koishi-plugin-bili-parser) [](https://www.typescriptlang.org/)\n\nA koishi plugin use to parse bilibili links.\n\n一个能够解析 BiliBili 链接的 Koishi 插件。",
+    "features": [],
+    "install": {
+      "title": "使用方法",
+      "text": "Video/视频 当正则表达式符合 bilibili\\.com\\/video\\/([ab]v[0-9a-zA-Z]+)，回复 Live/直播 当正则表达式符合 live\\.bilibili\\.com(?:\\/h5)?\\/(\\d+)，回复 Bangumi/番剧 当正则表达式符合 bilibili\\.com\\/bangumi\\/play\\/((ep|ss)(\\d+))，bilibili\\.com\\/bangumi\\/media\\/(md(\\d+))，回复 具体集 Space/空间 当正则表达式符合 space\\.bilibili\\.com\\/(\\d+)，回复 Opus/动态 当正则表达式符合 bilibili\\.com\\/opus\\/(\\d+)，回复 Article/专栏 当正则表达式符合 bilibili\\.com\\/read\\/cv(\\d+)，bilibili\\.com\\/read\\/mobile(?:\\?id=|\\/)(\\d+)，回复 Audio/音乐 当正则表达式符合 bilibili\\.com\\/audio\\/au(\\d+)，回复 Audio Menu/歌单 当正则表达式符合 b",
+      "code": "{{title}}\n<img src=\\\"{{pic}}\\\" />\nUP主：{{owner.name}}\n{{truncate desc 35}}\n点赞：{{formatNumber stat.like}}\\t\\t投币：{{formatNumber stat.coin}}\n收藏：{{formatNumber stat.favorite}}\\t\\t转发：{{formatNumber stat.share}}\n观看：{{formatNumber stat.view}}\\t\\t弹幕：{{formatNumber stat.danmaku}}\nhttps://www.bilibili.com/video/{{bvid}}"
+    },
+    "stats": {
+      "stars": 2,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili-api",
+        "koishi",
+        "koishi-plugin",
+        "koishijs",
+        "koishijs-plugin"
+      ],
+      "homepage": null,
+      "createdAt": "2024-05-09",
+      "pushedAt": "2025-08-10",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/33192611?v=4",
+      "latestRelease": {
+        "tag": "2.0.1",
+        "publishedAt": "2025-05-26",
+        "url": "https://github.com/SummonHIM/koishi-plugin-bili-parser/releases/tag/2.0.1"
+      }
+    }
   }
 }

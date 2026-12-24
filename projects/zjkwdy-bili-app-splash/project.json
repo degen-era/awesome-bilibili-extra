@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/zjkwdy/bili_app_splash",
+    "images": [],
+    "summary": "B站壁纸娘和开屏图自动下载，每天使用Actions自动同步",
+    "features": [],
+    "install": {
+      "title": "每天使用github action自动更新的壁纸娘壁纸和B站开屏图！",
+      "text": "壁纸娘同步任务 状态： [](https://github.com/zjkwdy/biliappsplash/actions/workflows/BIZHINIANG.yml) 开屏图下载任务 状态： [](https://github.com/zjkwdy/biliappsplash/actions/workflows/bilibilisplashdownload.yml)",
+      "code": ""
+    },
+    "stats": {
+      "stars": 56,
+      "forks": 12,
+      "openIssues": 1,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-05-02",
+      "pushedAt": "2024-08-06",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/57033359?v=4",
+      "latestRelease": null
+    }
   }
 }

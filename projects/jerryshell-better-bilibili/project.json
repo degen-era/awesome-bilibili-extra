@@ -17,5 +17,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/jerryshell/better-bilibili",
+    "images": [],
+    "summary": "[x] 删除视频评论区 [x] 删除视频弹幕列表 [x] 删除视频弹幕 [x] 删除视频弹幕发送 [x] 删除首页分区导航 [x] 删除首页左导航栏 [x] 删除首页搜索栏的占位文字 [x] 首页只保留【科技】和【纪录片】分区 [x] 删除动态评论区 [x] 删除动态左导航栏 [x] 删除动态话题 [x] 删除动态搜索栏的占位文字 [x] 删除搜索栏的热搜面板",
+    "features": [],
+    "install": {
+      "title": "安装地址",
+      "text": "https://greasyfork.org/zh-CN/scripts/442799-better-bilibili",
+      "code": ""
+    },
+    "stats": {
+      "stars": 6,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "AGPL-3.0",
+      "topics": [
+        "bilibili",
+        "tampermonkey",
+        "userscript"
+      ],
+      "homepage": null,
+      "createdAt": "2022-04-05",
+      "pushedAt": "2022-07-20",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/17442603?v=4",
+      "latestRelease": null
+    }
   }
 }

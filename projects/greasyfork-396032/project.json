@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "这个脚本能帮你通过关注分组筛选b站时间线上的动态",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 4791,
+      "dailyInstalls": 0,
+      "rating": 81.5,
+      "goodRatings": 54,
+      "version": "2.0.3",
+      "createdAt": "2020-02-03",
+      "pushedAt": "2022-04-04",
+      "author": "hi94740",
+      "supportUrl": null
+    }
   }
 }

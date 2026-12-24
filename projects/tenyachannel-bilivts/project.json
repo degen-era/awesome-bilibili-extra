@@ -17,5 +17,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/TenyaChannel/biliVTS",
+    "images": [
+      "https://raw.githubusercontent.com/TenyaChannel/biliVTS/master/assets/demo1.gif",
+      "https://raw.githubusercontent.com/TenyaChannel/biliVTS/master/assets/demo4.gif",
+      "https://raw.githubusercontent.com/TenyaChannel/biliVTS/master/assets/demo3.gif"
+    ],
+    "summary": "在bilibili直播间使用弹幕控制l2d模型。\n\npip install -r requirements.txt",
+    "features": [],
+    "install": {
+      "title": "使用方法",
+      "text": "主播 初次使用先在VTS中启用API，然后运行getapptoken.py，在VTS授权后，得到authkey，然后将其填入配置文件的authenticationToken中。 参考configtemplate.json和configexamplecangyang.json，配置好配置文件。 运行danmakuvtscontroller.py，输入配置文件路径即可运行。可控制的参数会自动从VTS读取，输出到控制台。 弹幕 只需要发送如下格式的弹幕即可： 其中danmakuid是配置文件中设置的模型标识，paramname是控制参数名称，targetvalue是设置的参数的值。 以configexamplecangyang.json的设置为例，c FaceAngleX 30会将脸的X方向转动设置到向右的最大角度。",
+      "code": "danmaku_id param_name target_value"
+    },
+    "stats": {
+      "stars": 8,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-07-19",
+      "pushedAt": "2022-07-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/96121142?v=4",
+      "latestRelease": null
+    }
   }
 }

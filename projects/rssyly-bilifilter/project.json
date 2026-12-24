@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/RSSYLY/BiliFilter",
+    "images": [],
+    "summary": "一个可以过滤BiliBili上不顺眼的东西的油猴脚本，支持按用户/标题/甚至是视频时长过滤内容。\n\n通过规则集之类的进行屏蔽的脚本，其特性可总结为3点。\n\n屏蔽： 屏蔽首页、分区页的视频（暂时除了纪录片、电视剧、电影、综艺、国创、番剧分区） 屏蔽视频播放页的视频推荐和评论 屏蔽搜索页的搜索结果（暂时不支持根据用户屏蔽） 屏蔽专栏页的评论\n\n规则集： 按功能分为用户规则集和标题评论规则集： - 用户规则集：支持对用户发出的视频、评论进行屏蔽 - 标题评论规则集：支持使用正则 按类型分为本地规则集和远程规则集： - 本地规则集：仅保存在本地的规则集，支持编辑、导入、导出规则集中的条目的操作 - 远程规则集：从云端获取的规则集，支持更新、转为本地规则集的操作\n\n其他过滤： 时长过滤：屏蔽低于设定时长的视频",
+    "features": [],
+    "install": {
+      "title": "♿🚩 使用",
+      "text": "准备 1. 首先请检查以下要求，确保您是可以使用这个脚本的。 - 使用哔哩哔哩网页版（新版页面，即右下角那个三个点里面有退出内测和返回旧版两个按钮的页面），但并非手机版网页（即一般在手机上使用，域名是https://m.bilibili.com的网页） - 想屏蔽掉视频、评论、专栏，而不是页面中的广告（本脚本可过滤不了广告） - 能够使用搜索引擎，去了解自己不知道的名词 2. 检查您使用的浏览器，确保满足以下条件，如果没有，请安装一个满足条件的。以下是本人推荐的各个操作系统所适用的浏览器及最低的浏览器版本。 - Mac OS、Ipad OS: Safari(10.3+) - Windows、Linux: Chrome(55+)、Edge(15+)、Firefox(52+) - Android:X浏览器、KiwiBroser 3. 为您的浏览器安装可以运行油猴脚本的插件 - Safari：Stay2，安装指南 - Chrome&Edge:篡改猴 - Firefox:Tampermonkey - X浏览器：不需要，该软件已经内置相关工具。 - KiwiBrowser:篡改猴 安装脚本 确保",
+      "code": ""
+    },
+    "stats": {
+      "stars": 21,
+      "forks": 0,
+      "openIssues": 2,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-06-25",
+      "pushedAt": "2023-11-04",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/59304676?v=4",
+      "latestRelease": null
+    }
   }
 }

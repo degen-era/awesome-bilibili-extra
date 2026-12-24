@@ -19,5 +19,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lovegaoshi/bili-music-segmenter",
+    "images": [],
+    "summary": "参考配置：1 核 1GB 内存 ubuntu22 云机器\n\n1. 使用一键脚本安装 docker（https://docs.docker.com/engine/install/ubuntu/）\n\ncurl -fsSL https://get.docker.com -o get-docker.sh sudo sh get-docker.sh\n\n2. 配置虚拟内存 swap （例：配置 5G 虚拟内存）\n\nsudo fallocate -l 5G /swapfile sudo chmod 600 /swapfile sudo mkswap /swapfile sudo swapon /swapfile free -h\n\n注意：您可能需要也可能不需要 sudo 来执行 docker 命令。\n\n注意：下面的所有 docker 命令都包含用户名和组 ID。 这些映射到 1001:1001，因为它们是 Oracle 服务器的默认值。 如果您找不到此信息，只需删除它们并在 root 下运行 docker 容器即可。\n\n注意：对于 Windows 服务器，运行 ${pwd} 而不是 \"$(pwd)\"\n\ngit clone -b inaseg-cloud https://github.com/lovegaoshi/ipynb.git cd ipynb",
+    "features": [],
+    "install": {
+      "title": "在云服务器上用 docker 部署",
+      "text": "参考配置：1 核 1GB 内存 ubuntu22 云机器 1. 使用一键脚本安装 docker（https://docs.docker.com/engine/install/ubuntu/） 2. 配置虚拟内存 swap （例：配置 5G 虚拟内存） 注意：您可能需要也可能不需要 sudo 来执行 docker 命令。 注意：下面的所有 docker 命令都包含用户名和组 ID。 这些映射到 1001:1001，因为它们是 Oracle 服务器的默认值。 如果您找不到此信息，只需删除它们并在 root 下运行 docker 容器即可。 注意：对于 Windows 服务器，运行 ${pwd} 而不是 \"$(pwd)\" 3. git clone repo 3a. 安装 docker 镜像 OR: 3b. 拉一个预制的 docker 镜像 https://hub.docker.com/repository/docker/gaoshi/ipynb-inaseg/tags?page=1&ordering=lastupdated 4. 用 biliup-rs 登录 b 站账号 5.配置 confi",
+      "code": "curl -fsSL https://get.docker.com -o get-docker.sh\nsudo sh get-docker.sh"
+    },
+    "stats": {
+      "stars": 34,
+      "forks": 9,
+      "openIssues": 4,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-05-29",
+      "pushedAt": "2025-12-05",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/106490582?v=4",
+      "latestRelease": {
+        "tag": "arm-cloud-v1.0.0",
+        "publishedAt": "2024-12-02",
+        "url": "https://github.com/lovegaoshi/bili-music-segmenter/releases/tag/arm-cloud-v1.0.0"
+      }
+    }
   }
 }

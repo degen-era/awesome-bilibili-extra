@@ -18,5 +18,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/bilibini/biliData",
+    "images": [
+      "https://raw.githubusercontent.com/bilibini/biliData/main/biliData_dome.gif"
+    ],
+    "summary": "旨在构建一个基于数据挖掘的 B 站UP主数据预测平台。项目由四个主要模块组成：API 后端服务（PHP）、数据爬取模块（Python）、播放量预测模型（Python）和前端展示页面（Vue）。该项目可用于分析 B 站UP主及视频数据，并对未来播放量进行预测。\n\n├── LICENSE ├── README.md ├── api.txt ├── biliApiPHP/ API后端服务 (PHP) ├── biliPredict/ 播放量预测模型 (Python) ├── biliSpiders/ 数据爬虫模块 (Python) └── biliWeb/ 前端展示界面 (Vue)",
+    "features": [
+      "提供用户登录注册接口",
+      "支持获取用户信息、UP 主信息、视频数据等",
+      "包含数据库连接配置、任务管理、代理 IP 管理等功能",
+      "支持通过 Nginx/Apache 部署",
+      "实现对 B 站用户、UP 主、视频等数据的采集",
+      "支持分类 ID 映射表",
+      "使用代理 IP 池防止封禁",
+      "提供上传器模块将数据存入数据库",
+      "利用历史数据训练预测模型",
+      "可预测未来一段时间内的视频播放量"
+    ],
+    "install": {
+      "title": "🚀 快速部署指南",
+      "text": "1. 克隆项目 2. 安装依赖 前端（biliWeb） 后端 API（biliApiPHP） - 需要部署到支持 PHP 的服务器上（如 Apache/Nginx） - 修改 mydb/config.php 中的数据库连接信息 爬虫（biliSpiders） 预测模型（biliPredict） 3. 数据库准备 - 创建 MySQL 数据库并导入相关表结构 - 修改 mydb.py 或 config.php 中的数据库配置 4. 运行项目 启动前端 启动后端 API - 部署在 PHP 服务器中即可访问接口 启动爬虫 启动预测模型 ---",
+      "code": "git clone https://github.com/bilibini/biliData.git\ncd biliData"
+    },
+    "stats": {
+      "stars": 13,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Vue",
+      "license": "Apache-2.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-05-14",
+      "pushedAt": "2025-05-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/57828856?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -17,5 +17,48 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/mmyo456/BiliAnalysis",
+    "images": [
+      "https://raw.githubusercontent.com/mmyo456/BiliAnalysis/main/img/QQ_1774397459744.png"
+    ],
+    "summary": "[](https://github.com/mmyo456/BiliAnalysis/stargazers) [](https://github.com/mmyo456/BiliAnalysis/blob/main/LICENSE) [](https://github.com/mmyo456/BiliAnalysis/releases/latest)\n\n轻量 · 简洁 · 开源 · VRChat?\n\n获取哔哩哔哩视频和直播直链的油猴脚本与浏览器扩展。\n\n支持视频和直播间解析 提供本地解析和云端解析 极为方便的操作方式",
+    "features": [
+      "支持视频和直播间解析",
+      "提供本地解析和云端解析",
+      "极为方便的操作方式"
+    ],
+    "install": {
+      "title": "快速安装",
+      "text": "1. 安装用户脚本管理器： - 推荐：Tampermonkey 2. 基于 Chrome / Chromium 内核浏览器： 1. 务必开启 “扩展程序” 管理中的 “开发者模式”[^1] 2. 务必开启 “扩展程序” 管理中脚本管理器扩展的 “允许运行用户脚本” 3. 具体可参考 Tampermonkey 官方指引 3. 刷新页面后，插件即可生效 4. 必要时，重启浏览器 [^1]: Chrome 切换到 Manifest V3后，使用问题",
+      "code": ""
+    },
+    "stats": {
+      "stars": 178,
+      "forks": 12,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili",
+        "unity",
+        "vrc",
+        "vrchat",
+        "vrchat-tool",
+        "vrchat-world"
+      ],
+      "homepage": null,
+      "createdAt": "2023-05-10",
+      "pushedAt": "2026-09-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/86056701?v=4",
+      "latestRelease": {
+        "tag": "0.3.4",
+        "publishedAt": "2026-07-14",
+        "url": "https://github.com/mmyo456/BiliAnalysis/releases/tag/0.3.4"
+      }
+    }
   }
 }

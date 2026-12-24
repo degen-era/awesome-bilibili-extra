@@ -17,5 +17,43 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/0xlau/biliplus",
+    "images": [
+      "https://raw.githubusercontent.com/0xlau/biliplus/main/img/logo_128.png",
+      "https://raw.githubusercontent.com/0xlau/biliplus/main/img/screenshot.png"
+    ],
+    "summary": "Explore the chrome web store » Explore the edge web store » Explore the firefox web store » Chrome Extension · Report Bug · Request Feature\n\nTable of Contents About The Project Getting Started Install From Web Store Manual Installation Roadmap Patches Contributing License Contact Acknowledgments\n\nBilibili.com actually has a perfect user experience, but as a developer who pays attention to details, there may still be some areas that make us uncomfortable, so this extension was born.\n\nPrinciple: Does not affect the original appearance. Maintain consistent Bilibili style. If you feel uncomfortable in Bilibili.com, come and request feature.",
+    "features": [],
+    "install": {
+      "title": "Getting Started",
+      "text": "This is an example of how you may give instructions on setting up this project locally. To get a local copy up and working follow these simple example steps. Install From Web Store 1. Open the Chrome Web Store. 2. click Add to Chrome. 3. If you're adding an extension: Review the types of data that the extension will be able to access. Click Add extension. You'll see your extensions in Chrome as buttons on the toolbar. Manual Installation Below is an example of how you can manual installing from ",
+      "code": "git clone https://github.com/0xlau/biliplus.git"
+    },
+    "stats": {
+      "stars": 1125,
+      "forks": 61,
+      "openIssues": 127,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "chrome-extension",
+        "edge-extension",
+        "javascript"
+      ],
+      "homepage": "https://chromewebstore.google.com/detail/liddcdcjkpeaiblhebgihpmcaknpgbgk",
+      "createdAt": "2024-02-29",
+      "pushedAt": "2026-09-06",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/45397727?v=4",
+      "latestRelease": {
+        "tag": "v1.2.0",
+        "publishedAt": "2026-09-02",
+        "url": "https://github.com/0xlau/biliplus/releases/tag/v1.2.0"
+      }
+    }
   }
 }

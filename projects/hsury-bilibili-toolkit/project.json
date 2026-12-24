@@ -18,5 +18,43 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Hsury/Bilibili-Toolkit",
+    "images": [
+      "https://cdn.kagamiz.com/Bilibili-Toolkit/bilibili.png",
+      "https://cdn.kagamiz.com/Bilibili-Toolkit/demo.png",
+      "https://cdn.kagamiz.com/Bilibili-Toolkit/donate_alipay.png",
+      "https://cdn.kagamiz.com/Bilibili-Toolkit/donate_wechat.png"
+    ],
+    "summary": "- Bilibili Toolkit -\n\n🛠️ 哔哩哔哩（B站）辅助工具箱，支持Cookie/Token/Password融合持久化登录与多用户操作\n\n|组件 |版本 |描述 | |--------------------|---------------|------------------------------| |login |2020/7/4 |登录 | |getuserinfo |2019/9/15 |获取用户信息 | |setprivacy |2018/7/24 |修改隐私设置 | |silvertocoin |2018/8/8 |银瓜子兑换硬币 | |watch |2020/7/20 |观看 | |like |2020/7/20 |点赞 | |reward |2020/7/20 |投币 | |favour |2020/7/20 |收藏 | |combo |2020/7/20 |三连推荐 | |share |2020/7/20 |分享 | |follow |2018/7/8 |关注 | |followbatch |2020/7/2 |批量关注 | |ban |2021/2/19 |拉黑 | |banbatch |2021/2/19 |批量拉黑 | |danmakupost |2020/7/20 |弹幕发送 | |commentlike |2018/6/27 |评论点赞 | |commentpost |2019/8/3 |评论发表 | |dynamiclike |2018/6/29 |动态点赞 | |dynamicrepost |2019/3/11 |动态转发 | |dynamicpurge |2019/3/11 |动态清理 | |systemnotice |2019/8/3 |系统通知查询 | |mallrush |2019/9/15 |会员购抢购 | |m",
+    "features": [],
+    "install": {
+      "title": "使用指南",
+      "text": "二进制版本 从Release页面下载并解压与您的平台适配的压缩包，修改默认配置文件config.toml后运行可执行文件bilibili即可 若要加载非默认配置文件，将其路径作为命令行参数传入即可 源代码版本 1. 克隆或下载本代码仓库，并修改默认配置文件config.toml 2. 安装Python 3.6或更高版本，并使用pip安装依赖 3. 启动脚本 Docker版本 1. 安装Docker 2. 下载默认配置文件config.toml并根据需求修改 3. 启动容器，并挂载配置文件 若要加载代理池，补充参数-v [YOUR PATH TO PROXY.TXT]:/app/proxy.txt以挂载代理列表文件",
+      "code": "git clone https://github.com/Hsury/Bilibili-Toolkit.git\ncd Bilibili-Toolkit\nnano config.toml"
+    },
+    "stats": {
+      "stars": 1292,
+      "forks": 158,
+      "openIssues": 14,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "python"
+      ],
+      "homepage": "https://bili.dev/",
+      "createdAt": "2018-06-12",
+      "pushedAt": "2021-04-28",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/26821563?v=4",
+      "latestRelease": {
+        "tag": "v2.4",
+        "publishedAt": "2020-07-20",
+        "url": "https://github.com/Hsury/Bilibili-Toolkit/releases/tag/v2.4"
+      }
+    }
   }
 }

@@ -17,5 +17,39 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Fatpandac/Raycast-Bilibili",
+    "images": [
+      "https://raw.githubusercontent.com/Fatpandac/Raycast-Bilibili/main/metadata/bilibili-1.png"
+    ],
+    "summary": "Bilibili 在 Raycast 上快速访问 Bilibili 以及获取相关订阅信息提醒 简体中文 | English\n\n浏览订阅信息 (Show Dynamic Feed) 订阅更新推送 (Notifications) Cmd + Enter 查看对应视频 AI 总结 浏览个人推荐视频 (Recommend Videos)\n\nNotifications: - 只推送视频更新提醒，默认为 关闭 - 使用 terminal-notifier 进行推送, 通过 brew install terminal-notifier 下载 terminal-notifier 后通过 which terminal-notifier 获取地址填入",
+    "features": [
+      "浏览订阅信息 (Show Dynamic Feed)",
+      "订阅更新推送 (Notifications)",
+      "Cmd + Enter 查看对应视频 AI 总结",
+      "浏览个人推荐视频 (Recommend Videos)"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 20,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-api",
+        "raycast",
+        "raycast-extension"
+      ],
+      "homepage": "https://www.raycast.com/Fatpandac/bilibili",
+      "createdAt": "2023-06-04",
+      "pushedAt": "2025-09-20",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/30423976?v=4",
+      "latestRelease": null
+    }
   }
 }

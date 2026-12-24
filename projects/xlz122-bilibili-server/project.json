@@ -17,5 +17,30 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/xlz122/bilibili-server",
+    "images": [],
+    "summary": "需要 NodeJS 8.12.0+ 环境\n\n本项目是一个哔哩哔哩 Node.js API service",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 16,
+      "forks": 12,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "docsify",
+        "express"
+      ],
+      "homepage": null,
+      "createdAt": "2022-10-27",
+      "pushedAt": "2024-10-28",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/39209777?v=4",
+      "latestRelease": null
+    }
   }
 }

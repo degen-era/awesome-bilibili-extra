@@ -17,5 +17,39 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/filwsx/Bilibili-live",
+    "images": [],
+    "summary": "若对直播内容在公开场合发布，请先经过版权方同意！！！！！\n\n部分up直播内容并不希望录屏、传播，请尊重！！！！！！！！\n\n功能描述：用于挂机监听B站用户直播是否开播，开播则自动下载直播流(flv格式)和实时弹幕\n\n开发平台：windows10 + python3.9\n\n测试平台：windows10/Ubuntu20.04",
+    "features": [],
+    "install": {
+      "title": "使用注意",
+      "text": "请适度使用！ 爬取的内容版权归属up主/平台！ 若对直播内容在公开场合发布，请先经过版权方同意！！！！！ 部分up直播内容并不希望录屏、传播，请尊重！！！！！！！！ 本项目仅用于技术探讨。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 14,
+      "forks": 2,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "topics": [
+        "aria2",
+        "bilibili",
+        "live"
+      ],
+      "homepage": null,
+      "createdAt": "2021-09-22",
+      "pushedAt": "2022-03-15",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/17312919?v=4",
+      "latestRelease": {
+        "tag": "v1.1.0",
+        "publishedAt": "2022-03-15",
+        "url": "https://github.com/filwsx/Bilibili-live/releases/tag/v1.1.0"
+      }
+    }
   }
 }

@@ -17,5 +17,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/dangxingyu/bilibili_ad_jumper",
+    "images": [
+      "https://raw.githubusercontent.com/dangxingyu/bilibili_ad_jumper/master/src/images/icon128.png"
+    ],
+    "summary": "🎯 智能识别 40+种模式精准识别支持中文数字转换多语言时间格式 ⚡ 一键跳转 播放器嵌入按钮点击即可空降支持全屏模式 🚀 极速响应 智能预加载12小时缓存并行数据获取 📊 精准分析 时间聚类算法多数投票决策历史弹幕分析",
+    "features": [],
+    "install": {
+      "title": "🛠️ 快速开始",
+      "text": "安装扩展 1. 下载代码 2. 加载扩展 - 打开 Chrome 浏览器 - 访问 chrome://extensions/ - 开启\"开发者模式\" - 点击\"加载已解压的扩展程序\" - 选择项目的 src 文件夹 3. 开始使用 - 访问任意 B站视频 - 点击播放器中的 🚀 空降 按钮 - 享受智能跳转体验！ 高级配置 点击展开配置选项 获取 SESSDATA 1. 登录 B站网页版 2. 打开开发者工具（F12） 3. 切换到 Application → Cookies 4. 找到 SESSDATA 值并复制 5. 粘贴到扩展设置中 性能优化 - 预加载开关: 页面加载时自动获取弹幕 - 时间范围: 设置获取历史弹幕的天数（1-30天） - 缓存时效: 数据缓存12小时，减少重复请求",
+      "code": "git clone https://github.com/dangxingyu/bilibili_ad_jumper.git"
+    },
+    "stats": {
+      "stars": 10,
+      "forks": 1,
+      "openIssues": 1,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-05-19",
+      "pushedAt": "2025-07-17",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/29723111?v=4",
+      "latestRelease": null
+    }
   }
 }

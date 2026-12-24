@@ -18,5 +18,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/TaiMiao/Bili_Ticket_Monitor",
+    "images": [],
+    "summary": "开源免费，实时监测Bilibili会员购漫展演出余票状态(无抢票功能) 对于脚本有任何问题可以提交issue或联系作者 TG：https://t.me/TaiMiaoChannel\n\n推荐使用此脚本的漫展(有回流票的大型漫展)：BW (Bilibili World)、BML (Bilibili Macro Link)...... 以上漫展作者将在购票链接公布后第一时间更新exe文件，其余漫展作者会挑选热门的更新\n\n[!NOTE] 本程序依据MIT开源协议公开。 本脚本大部分由 AI 编写。 使用本程序进行违法操作产生的法律责任由操作者自行承担。\n\n轮询带抖动：默认 2 秒一次，实际间隔在 1.4～2.6 秒之间随机，避免固定频率被风控盯上 中文表格不错位：表格按显示宽度对齐（一个汉字算 2 列），不会因为票种名里混着中英文就歪掉 自适应窗口：票种多到窗口装不下时，表格只在内容变化时重印，底部状态行始终原地刷新，不会把历史表格一行行顶上去 日志按大小轮转：默认单个文件 5 MB，保留 3 份，不会无限长大 双击也能看到错误：崩溃时把堆栈写进 %TEMP%\\biliticketmonitorcrash.log 并停住窗口，不会一闪就没",
+    "features": [
+      "轮询带抖动：默认 2 秒一次，实际间隔在 1.4～2.6 秒之间随机，避免固定频率被风控盯上",
+      "中文表格不错位：表格按显示宽度对齐（一个汉字算 2 列），不会因为票种名里混着中英文就歪掉",
+      "自适应窗口：票种多到窗口装不下时，表格只在内容变化时重印，底部状态行始终原地刷新，不会把历史表格一行行顶上去",
+      "日志按大小轮转：默认单个文件 5 MB，保留 3 份，不会无限长大",
+      "双击也能看到错误：崩溃时把堆栈写进 %TEMP%\\biliticketmonitorcrash.log 并停住窗口，不会一闪就没"
+    ],
+    "install": {
+      "title": "使用教程",
+      "text": "本脚本可以使用exe文件直接运行也可以使用源码运行，请根据自身情况选择 一、直接运行 你可以直接下载release中发布的合适的exe文件运行 优点 - 无需安装python - 无需配置 缺点 - 无法覆盖所有漫展/演出 - 无法配置 - 如需监控部分冷门展演请参见二、源码运行自行配置 二、源码运行 0. 确保你有能力使用此脚本 - 会用电脑 - 会用电脑 - 看过并且能理解readme的内容 1. 前期准备 - 安装 Python 3.10 或更高版本 - 安装依赖：pip install -r requirements.txt 2. 找票务 ID 打开 会员购首页 → 点进你要监控的漫展/演出 → 看地址栏最后的 id= 后面那串数字，就是票务 ID。 比如 https://show.bilibili.com/platform/detail.html?id=1001701 里，ID 就是 1001701。 3. 配置 把票务 ID 填进 biliticketmonitor.py 的 Config.TICKETID，其余配置按需改： | 配置项 | 默认值 | 说明 | | :--",
+      "code": "python bili_ticket_monitor.py"
+    },
+    "stats": {
+      "stars": 222,
+      "forks": 14,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-api",
+        "tickets"
+      ],
+      "homepage": null,
+      "createdAt": "2024-09-30",
+      "pushedAt": "2026-12-18",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/173268238?v=4",
+      "latestRelease": {
+        "tag": "bw2026",
+        "publishedAt": "2026-06-20",
+        "url": "https://github.com/TaiMiao/Bili_Ticket_Monitor/releases/tag/bw2026"
+      }
+    }
   }
 }

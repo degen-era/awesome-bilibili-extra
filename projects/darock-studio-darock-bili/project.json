@@ -17,5 +17,69 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Darock-Studio/Darock-Bili",
+    "images": [
+      "https://raw.githubusercontent.com/Darock-Studio/Darock-Bili/main/Artwork/rm-ico.png",
+      "https://raw.githubusercontent.com/Darock-Studio/Darock-Bili/main/Artwork/rm-ico-vision.png",
+      "https://raw.githubusercontent.com/Darock-Studio/Darock-Bili/main/Artwork/eg-vd.png",
+      "https://raw.githubusercontent.com/Darock-Studio/Darock-Bili/main/Artwork/iOS-page.png",
+      "https://raw.githubusercontent.com/Darock-Studio/Darock-Bili/main/Artwork/sim-vision.png"
+    ],
+    "summary": "&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [](https://www.bestpractices.dev/projects/8415)\n\n个性化推荐 登录账号 下载视频 查看视频详情（播放量、简介等） 查看视频评论 发送评论 查看推荐视频 视频操作（点赞、投币、收藏等） 用户详情页（粉丝、关注数，个性签名等） 用户视频、专栏 用户操作（关注、私信） 搜索（视频、UP主） 关注列表 收藏列表（收藏夹） 稍后再看（查看、添加） 动态查看",
+    "features": [
+      "个性化推荐",
+      "登录账号",
+      "下载视频",
+      "查看视频详情（播放量、简介等）",
+      "查看视频评论",
+      "发送评论",
+      "查看推荐视频",
+      "视频操作（点赞、投币、收藏等）",
+      "用户详情页（粉丝、关注数，个性签名等）",
+      "用户视频、专栏"
+    ],
+    "install": {
+      "title": "⬇️安装",
+      "text": "TestFlight Darock 官方分发(推荐) 以下为替代分发通道，测试员满时可使用，来自相同的源代码编译： - ThreeManager785",
+      "code": ""
+    },
+    "stats": {
+      "stars": 270,
+      "forks": 23,
+      "openIssues": 54,
+      "language": "Swift",
+      "license": "GPL-3.0",
+      "topics": [
+        "apple",
+        "apple-watch",
+        "bilibili",
+        "bilibili-api",
+        "bilibili-client",
+        "bilibili-comment",
+        "bilibili-download",
+        "bilibili-helper",
+        "github-actions",
+        "objective-c",
+        "rest-api",
+        "swift",
+        "swiftui",
+        "watchkit",
+        "watchkit-apps",
+        "watchos"
+      ],
+      "homepage": "https://darock.top/meowbili",
+      "createdAt": "2023-07-01",
+      "pushedAt": "2026-11-11",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/123302630?v=4",
+      "latestRelease": {
+        "tag": "v3.0.11",
+        "publishedAt": "2026-10-22",
+        "url": "https://github.com/Darock-Studio/Darock-Bili/releases/tag/v3.0.11"
+      }
+    }
   }
 }

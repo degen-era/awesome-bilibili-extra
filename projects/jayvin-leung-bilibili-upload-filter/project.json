@@ -17,5 +17,43 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Jayvin-Leung/Bilibili-Upload-Filter",
+    "images": [],
+    "summary": "Greasyfork：https://greasyfork.org/zh-CN/scripts/544472 Greasyfork镜像：https://gfork.zh-tw.eu.org/zh-hans/scripts/544472 Github：https://github.com/Jayvin-Leung/Bilibili-Upload-Filter/releases Gitee：https://gitee.com/JayvinLeung/Bilibili-Upload-Filter/releases\n\n该项目是一款油猴脚本插件，需要依赖脚本管理器来运行，如Tampermonkey（篡改猴）或Violentmonkey（暴力猴）等 该插件基于B站的「新版」网页端（B站个人空间可切换新版/旧版）制作，在旧版网页端中无法使用",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "- Greasyfork：https://greasyfork.org/zh-CN/scripts/544472 - Greasyfork镜像：https://gfork.zh-tw.eu.org/zh-hans/scripts/544472 - Github：https://github.com/Jayvin-Leung/Bilibili-Upload-Filter/releases - Gitee：https://gitee.com/JayvinLeung/Bilibili-Upload-Filter/releases",
+      "code": ""
+    },
+    "stats": {
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Vue",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "channel",
+        "space",
+        "tampermonkey",
+        "upload",
+        "userscript",
+        "violentmonkey"
+      ],
+      "homepage": null,
+      "createdAt": "2025-08-03",
+      "pushedAt": "2025-08-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/118683529?v=4",
+      "latestRelease": {
+        "tag": "v1.1.0",
+        "publishedAt": "2025-08-19",
+        "url": "https://github.com/Jayvin-Leung/Bilibili-Upload-Filter/releases/tag/v1.1.0"
+      }
+    }
   }
 }

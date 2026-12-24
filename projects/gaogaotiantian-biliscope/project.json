@@ -17,5 +17,52 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/gaogaotiantian/biliscope",
+    "images": [
+      "https://raw.githubusercontent.com/gaogaotiantian/biliscope/master/img/screenshot.png"
+    ],
+    "summary": "[](https://chromewebstore.google.com/detail/biliscope-bilibili%E6%8F%92%E4%BB%B6%EF%BC%8C%E7%9F%A5%E9%81%93ta/ekmbchepcdggpcbdpjpijphjiiiimfga?hl=zh-CN) [](https://microsoftedge.microsoft.com/addons/detail/biliscope/ppfempmgnmhbeoanbndlackmlolejegm) [](https://addons.mozilla.org/en-US/firefox/addon/biliscope-bilibili%E6%8F%92%E4%BB%B6-%E4%BD%A0%E7%9A%84b%E7%AB%99%E5%B0%8F%E5%8A%A9%E6%89%8B)\n\nBiliScope是一个为B站打造的Chrome/Edge/Firefox插件。它可以让你在B站的任何网页轻松查询任何出现的UP的详细信息，以及查看视频的AI内容总结。\n\n[](https://github.com/gaogaotiantian/biliscope/blob/master/img/screenshot.png)",
+    "features": [
+      "up主的ID",
+      "up主的等级",
+      "与up主的关注关系",
+      "快速关注/拉黑up主的按键",
+      "up主是否在直播",
+      "给up主的备注",
+      "up主的关注数，粉丝数，投稿数",
+      "up主的标签（默认是最常投稿的分区）",
+      "up主的认证",
+      "up主的签名"
+    ],
+    "install": {
+      "title": "使用方式",
+      "text": "你可以在Chrome Web Store找到BiliScope 如果你使用的是Edge，也可以在Chrome Web Store下载，或者可以去微软的Addon Store搜索BiliScope 微软审核的速度比Google慢很多，所以版本可能有差别 Firefox的用户，可以去Mozilla Addon Store搜索BiliScope 你也可以直接clone这个project，make（powershell中请使用./make），就会打包出一个biliscopechrome.zip 和一个文件biliscopefirefox.zip文件，可以在chrome://extensions（需要打开开发者模式）和about:addons中安装。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 829,
+      "forks": 58,
+      "openIssues": 40,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "chrome-extension",
+        "javascipt"
+      ],
+      "homepage": null,
+      "createdAt": "2023-03-07",
+      "pushedAt": "2025-06-26",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/13121107?v=4",
+      "latestRelease": {
+        "tag": "0.6.5",
+        "publishedAt": "2025-06-20",
+        "url": "https://github.com/gaogaotiantian/biliscope/releases/tag/0.6.5"
+      }
+    }
   }
 }

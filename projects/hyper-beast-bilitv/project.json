@@ -17,5 +17,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Hyper-Beast/BiliTV",
+    "images": [],
+    "summary": "一款专为 Android TV 设计的第三方哔哩哔哩客户端，使用 Flutter 开发。从图标到开屏动画到全部代码100%由AI开发，本人只负责提出需求和测试，测试设备有限，仅测试了索尼电视（armv7,安卓9）和redmi G Pro 27U（armv8,澎湃OS2）显示器，理论支持的最低安卓版本为安卓5，其他设备请自行测试。\n\n更新功能是我自己内测使用，开源版本未实装",
+    "features": [
+      "多编解码器支持 - H.264 / H.265 / AV1 硬件解码，自动选择最优编码",
+      "DASH 视频流 - 高质量视频 + 独立音轨播放",
+      "多画质切换 - 支持 4K/1080P+/1080P/720P/480P 等多种画质",
+      "实时弹幕 - 完整弹幕体验，支持开关、透明度、字体大小、显示区域调节",
+      "弹幕倍速同步 - 弹幕飞行速度随播放倍速自动调整",
+      "播放进度记忆 - 自动保存播放进度，下次打开自动续播",
+      "自动连播 - 支持多P视频自动播放下一集，播完自动播放推荐",
+      "快进预览 - 拖动进度条时实时预览画面（雪碧图预览）",
+      "多P雪碧图支持 - 切换分P时自动加载对应预览图",
+      "二维码登录 - 使用手机扫码快速登录"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 877,
+      "forks": 47,
+      "openIssues": 35,
+      "language": "Dart",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2026-01-04",
+      "pushedAt": "2026-11-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/18001712?v=4",
+      "latestRelease": {
+        "tag": "v1.2.2",
+        "publishedAt": "2026-02-11",
+        "url": "https://github.com/Hyper-Beast/BiliTV/releases/tag/v1.2.2"
+      }
+    }
   }
 }

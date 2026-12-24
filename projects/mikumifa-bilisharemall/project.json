@@ -18,5 +18,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/mikumifa/BiliShareMall",
+    "images": [
+      "https://raw.githubusercontent.com/mikumifa/BiliShareMall/main/build/appicon.png"
+    ],
+    "summary": "图形化 B站 会员购 魔力赏 市集 爬虫 搜索 脚本\n\n下载最新的release文件 (根据系统的版本下载) 下载链接 installer.exe结尾的\n\n最近b战改了一个东西，实际的搜索只能用用他的范围去搜，用其他范围直接就空了，也就是像以前那样严格限定价格范围和折扣范围来扫货的方法已经不存在了，设置范围请按照b站的几种",
+    "features": [],
+    "install": {
+      "title": "快速安装",
+      "text": "下载最新的release文件 (根据系统的版本下载) 下载链接 installer.exe结尾的",
+      "code": ""
+    },
+    "stats": {
+      "stars": 153,
+      "forks": 9,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "figure",
+        "scrapy"
+      ],
+      "homepage": "https://github.com/mikumifa/BiliShareMall",
+      "createdAt": "2024-10-11",
+      "pushedAt": "2025-03-31",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/99951454?v=4",
+      "latestRelease": {
+        "tag": "v0.1.9",
+        "publishedAt": "2025-02-13",
+        "url": "https://github.com/mikumifa/BiliShareMall/releases/tag/v0.1.9"
+      }
+    }
   }
 }

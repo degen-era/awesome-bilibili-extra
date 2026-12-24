@@ -18,5 +18,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/DuckBurnIncense/decode_bilibili_uwp_download_video",
+    "images": [],
+    "summary": "起因是我在b站发了一条用b站UWP下载b站视频的视频(禁止套娃)\n\n视频链接: https://www.bilibili.com/video/BV1WU4y1A7q1\n\n然后发现b站UWP版似乎从2.14.72.0起下载的视频就被加密了\n\n于是我就又发了一条视频教大家如何降级b站UWP\n\n然后又有人说降级后因微软商店的缘故会自动升级...\n\n发现加密方法就是在(下载下来的视频)头部添加三个十六进制的\"FF\" (反正恶心你的操作是达成了)\n\n我就把用WinHex解密的方法发在了b站(审核还能过就离谱)\n\n视频链接: https://www.bilibili.com/video/BV1eS4y1U7LS\n\n然后又有人说不方便, 还有人说想要批量解密",
+    "features": [],
+    "install": {
+      "title": "解密b站UWP最新版下载的视频",
+      "text": "闲话 起因是我在b站发了一条用b站UWP下载b站视频的视频(禁止套娃) 视频链接: https://www.bilibili.com/video/BV1WU4y1A7q1 然后近日发现有反馈说下下来无法播放 然后发现b站UWP版似乎从2.14.72.0起下载的视频就被加密了 只有用它的播放器才能打开 于是我就又发了一条视频教大家如何降级b站UWP 然后又有人说降级后因微软商店的缘故会自动升级... 我也懒得管了 但这几天实在是无聊 就简单研究了一下它的加密算法 发现加密方法就是在(下载下来的视频)头部添加三个十六进制的\"FF\" (反正恶心你的操作是达成了) (用WinHex即可轻松发现) 于是为了满足b站小伙伴们的需求 我就把用WinHex解密的方法发在了b站(审核还能过就离谱) 视频链接: https://www.bilibili.com/video/BV1eS4y1U7LS 然后又有人说不方便, 还有人说想要批量解密 于是就有了这个工具 文件说明 使用说明 https://www.bilibili.com/video/BV1cP4y1T7ou ↑这是编译好那个exe的使用说明↑ 整",
+      "code": "bili.py                   #源码\n快捷解密b站视频.exe        #编译后\nWinHex_v20.4_x86_x64.exe  #调试工具WinHex(green版\nREADME.md                 #就是你现在正在看的这个说明文件"
+    },
+    "stats": {
+      "stars": 39,
+      "forks": 1,
+      "openIssues": 1,
+      "language": "Python",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "decode",
+        "uwp"
+      ],
+      "homepage": null,
+      "createdAt": "2022-04-04",
+      "pushedAt": "2022-04-06",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/87637270?v=4",
+      "latestRelease": null
+    }
   }
 }
