@@ -60,13 +60,13 @@ release_status_lock() {
   GC_DIR=
 }
 
-# Read both blobs before replacing either workspace output. Backups and the
+# Read the blob before replacing the workspace output. Backups and the
 # recovery manifest are written into the lock directory first, so an
 # interruption can be recovered even though two separate renames are needed.
 install_snapshot_files() (
   local rev="$1" stage='' file name i
   local restore_failed=false
-  local -a files=(PROJECT_STATUS.json STATUS_ARCHIVE.md) installed=()
+  local -a files=(PROJECT_STATUS.json) installed=()
   local -A had=()
   LOCK_HELD=false GC_DIR='' KEEP_LOCK=false
 
@@ -77,7 +77,7 @@ install_snapshot_files() (
       rc=1
     fi
     if [[ "$KEEP_LOCK" == true ]]; then
-      echo "Installation interrupted. Recover the two outputs from $LOCK/recovery.json before removing the lock." >&2
+      echo "Installation interrupted. Recover the output from $LOCK/recovery.json before removing the lock." >&2
     fi
     exit "$rc"
   }
@@ -98,8 +98,8 @@ install_snapshot_files() (
       had[$file]=false
     fi
   done
-  printf '{"PROJECT_STATUS.json":%s,"STATUS_ARCHIVE.md":%s}\n' \
-    "${had[PROJECT_STATUS.json]}" "${had[STATUS_ARCHIVE.md]}" > "$LOCK/recovery.json.tmp" || exit 1
+  printf '{"PROJECT_STATUS.json":%s}\n' \
+    "${had[PROJECT_STATUS.json]}" > "$LOCK/recovery.json.tmp" || exit 1
   mv -f -- "$LOCK/recovery.json.tmp" "$LOCK/recovery.json" || exit 1
   for file in "${files[@]}"; do
     if ! mv -f -- "$stage/$file" "$file"; then
