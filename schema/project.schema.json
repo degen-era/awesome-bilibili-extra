@@ -87,6 +87,10 @@
       ],
       "type": "string"
     },
+    "staleExempt": {
+      "description": "豁免 90 天未更新下架隐藏（维护者专用，默认不填/无名单）",
+      "type": "boolean"
+    },
     "tags": {
       "items": {
         "type": "string"

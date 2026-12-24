@@ -56,6 +56,8 @@ for (const entry of fs.readdirSync(path.join(root, 'projects'), { withFileTypes:
   if (!Array.isArray(p.tags)) err(`${slug}: tags 应为数组`);
   if (!['active', 'archived', 'deprecated'].includes(p.status))
     err(`${slug}: status 非法 (${p.status})`);
+  if (p.staleExempt != null && typeof p.staleExempt !== 'boolean')
+    err(`${slug}: staleExempt 应为布尔值`);
   for (const k of ['addedAt', 'updatedAt', 'migratedAt'])
     if (p[k] != null && !DATE.test(p[k])) err(`${slug}: ${k} 应为 YYYY-MM-DD 或 null`);
   if (p.detail != null) {
