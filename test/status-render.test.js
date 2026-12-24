@@ -56,7 +56,7 @@ test('README hides only confirmed archive records and preserves the source', t =
   } }));
   execFileSync(process.execPath, [cli], { cwd: dir });
   const output = fs.readFileSync(path.join(dir, 'README.md'), 'utf8');
-  assert.match(output, /STATUS_ARCHIVE\.md/);
+  assert.doesNotMatch(output, /STATUS_ARCHIVE\.md/);
   assert.doesNotMatch(output, /owner\/retired/);
   assert.match(output, /owner\/unavailable/);
   assert.match(output, /owner\/migrated/);

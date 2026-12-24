@@ -4,10 +4,10 @@ set -euo pipefail
 ref=refs/heads/automation/project-status
 source=$(git rev-parse HEAD)
 [[ "${PREVIOUS-}" =~ ^[0-9a-f]{40}$ ]] || { echo 'A verified prior snapshot is required.' >&2; exit 1; }
-# The index starts at the audited source revision. Add only the three rendered
+# The index starts at the audited source revision. Add only the two rendered
 # files, never a dependency, CLI lock, or unrelated pre-staged path.
 git diff --cached --quiet HEAD -- || { echo 'Unexpected staged changes.' >&2; exit 1; }
-outputs=(PROJECT_STATUS.json STATUS_ARCHIVE.md README.md)
+outputs=(PROJECT_STATUS.json README.md)
 for file in "${outputs[@]}"; do
   [[ -f "$file" && ! -L "$file" ]] || { echo "Invalid output: $file" >&2; exit 1; }
 done
