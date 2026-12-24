@@ -17,7 +17,7 @@ GitHub Actions 每周日北京时间 09:23 排程检查。也可在 Actions 中�
 `project-status-preview`，查看拟生成的推荐清单和状态 JSON。预览不推送分支。
 勾选 `publish` 才会从 `main` 读取源数据并发布到专用分支
 `automation/project-status`。该分支的
-[推荐清单](https://github.com/degenerate-era/awesome-bilibili-extra/blob/automation/project-status/README.md)
+[推荐清单](https://github.com/degen-era/awesome-bilibili-extra/blob/automation/project-status/README.md)
 是随每轮更新的版本，主分支只保留原始清单入口。
 提交基于当前 `main` 快照加两个生成文件：`PROJECT_STATUS.json`
 和 `README.md`。两个文件随同一 Git 提交发布。不写入 `main`，不强推；如果远端
