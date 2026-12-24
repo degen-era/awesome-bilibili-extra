@@ -10,6 +10,10 @@ on:
       - 'src/build-site.js'
       - 'assets/**'
       - '.github/workflows/pages.yml'
+  schedule:
+    # 每周二重建：即使无新提交，也按最新日期重新判定 90 天下架隐藏
+    # （enrich 每周一抓取更新数据，其 PR 合并后触发的构建同样会重新判定）
+    - cron: '47 3 * * 2'
   workflow_dispatch:
 
 permissions:

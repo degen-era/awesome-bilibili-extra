@@ -46,6 +46,7 @@ projects/<slug>/
 - `category`：`projects/categories.json` 里定义的分类 id 之一。
 - `icons`：语言/平台徽标键，可选 `py`、`node`、`ts`、`js`、`jar`、`springboot`、`c#`、`c`、`c++`、`php`、`rust`、`dart`、`shell`、`kotlin`、`vue`、`svelte`、`swift`、`flutter`、`go`、`exe`（Windows 可执行）、`cli`、`docker`、`web`、`android`、`linux`、`mac`、`ios`。
 - `assets.icon` / `assets.screenshots` 填 `assets/` 下的文件名；详情页 OG 图优先用图标/首张截图。
+- 上游超过 90 天未更新的项目会在在线清单中下架隐藏，恢复更新后自动重新显示；`staleExempt` 豁免字段为维护者专用，投稿时不要填写。
 - 提交前本地校验：`node src/validate-projects.js`；本地预览站点：`node src/build-site.js` 后打开 `_site/index.html`。
 
 感谢您的贡献！
