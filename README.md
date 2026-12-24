@@ -3,7 +3,7 @@
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/degenerate-era/awesome-bilibili-extra)
 [![项目状态巡检](https://github.com/degenerate-era/awesome-bilibili-extra/actions/workflows/project-status.yml/badge.svg)](https://github.com/degenerate-era/awesome-bilibili-extra/actions/workflows/project-status.yml)
 [![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](LICENSE)
-[![在线清单](https://img.shields.io/badge/在线清单-GitHub%20Pages-2ea44f.svg)](https://degenerate-era.github.io/awesome-bilibili-extra/)
+[![在线清单](https://img.shields.io/badge/在线清单-bilibili.devs.dev-2ea44f.svg)](https://bilibili.devs.dev/)
 
 > B 站的浏览器扩展、油猴脚本和第三方客户端，收在这里。去广告、下载视频、刷直播、换个客户端看，按用途翻就行。
 >
@@ -11,7 +11,7 @@
 
 ## 看清单
 
-**<https://degenerate-era.github.io/awesome-bilibili-extra/>**
+**<https://bilibili.devs.dev/>**
 
 项目只列在站点上，README 里不放。超过 90 天没更新的项目会先藏起来，恢复更新后自动回来；每个项目都有自己的详情页。
 
