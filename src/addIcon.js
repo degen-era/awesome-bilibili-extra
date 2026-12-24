@@ -3,7 +3,7 @@
 const addIcon = (types) => {
   const icons = [];
   // const types = text.split('|');
-  for (const type of types) {
+  for (const type of types ?? []) {
     if (['py', 'python'].includes(type.toLowerCase())) {
       icons.push('![Python](svg/python.svg?raw=true)');
     }
