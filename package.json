@@ -16,12 +16,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/degenerate-era/awesome-bilibili-extra.git"
+    "url": "git+https://github.com/degen-era/awesome-bilibili-extra.git"
   },
   "author": "HCLonely",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/degenerate-era/awesome-bilibili-extra/issues"
+    "url": "https://github.com/degen-era/awesome-bilibili-extra/issues"
   },
   "homepage": "https://bilibili.devs.dev/",
   "devDependencies": {
