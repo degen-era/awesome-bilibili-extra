@@ -4,7 +4,7 @@
   "name": "bililive_dm",
   "link": "copyliu/bililive_dm",
   "from": "github",
-  "description": "B站直播弹幕工具，接收并展示直播间弹幕",
+  "description": "主播常用的弹幕姬，实时接收并展示直播间弹幕",
   "category": "live-tools",
   "icons": [
     "c#",

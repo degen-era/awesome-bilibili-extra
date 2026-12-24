@@ -4,7 +4,7 @@
   "name": "BilibiliAPI",
   "link": "zimoyin/BilibiliAPI",
   "from": "github",
-  "description": "使用Java访问B站API的接口封装库",
+  "description": "用Java调B站接口的封装库，给机器人开发用",
   "category": "development",
   "icons": [
     "jar"

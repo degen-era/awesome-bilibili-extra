@@ -4,7 +4,7 @@
   "name": "bili_danmu",
   "link": "qydysky/bili_danmu",
   "from": "github",
-  "description": "B站直播弹幕机，实时接收并显示弹幕",
+  "description": "直播弹幕机，实时把弹幕收下来显示",
   "category": "live-tools",
   "icons": [
     "go",

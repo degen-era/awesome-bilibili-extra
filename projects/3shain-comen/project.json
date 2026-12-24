@@ -4,7 +4,7 @@
   "name": "Comen",
   "link": "3Shain/Comen",
   "from": "github",
-  "description": "直播弹幕栏，在画面中整齐展示观众弹幕",
+  "description": "直播时把观众弹幕整齐摆到画面上的弹幕栏",
   "category": "live-tools",
   "icons": [
     "ts"

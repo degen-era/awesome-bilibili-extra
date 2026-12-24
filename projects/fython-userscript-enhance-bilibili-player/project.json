@@ -4,7 +4,7 @@
   "name": "userscript-enhance-bilibili-player",
   "link": "fython/userscript-enhance-bilibili-player",
   "from": "github",
-  "description": "增强B站网页播放器使用体验的用户脚本",
+  "description": "油猴脚本，收拾播放器菜单，还能复制带时间点的链接",
   "category": "userscript-main",
   "icons": [
     "js"

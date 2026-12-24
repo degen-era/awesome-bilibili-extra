@@ -4,7 +4,7 @@
   "name": "bili_live_shield_words",
   "link": "FHChen0420/bili_live_shield_words",
   "from": "github",
-  "description": "处理B站直播间弹幕屏蔽词的工具",
+  "description": "帮同传弹幕绕开屏蔽词，少被系统吞掉",
   "category": "live-tools",
   "icons": [
     "py"

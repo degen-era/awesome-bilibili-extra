@@ -4,7 +4,7 @@
   "name": "哔哩哔哩查看原图",
   "link": "372289",
   "from": "greasyfork",
-  "description": "在B站内查看动态与专栏图片的原图大图",
+  "description": "动态和专栏里的图片，点开看原图大图",
   "category": "userscript-main",
   "icons": [
     "js"

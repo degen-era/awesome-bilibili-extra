@@ -4,7 +4,7 @@
   "name": "BiliVido-For-Typecho",
   "link": "HaruhiYunona/BiliVido-For-Typecho",
   "from": "github",
-  "description": "Typecho插件，解析并在博客中嵌入B站视频",
+  "description": "Typecho 插件，把 B站视频嵌进博客文章里播",
   "category": "related-plugins",
   "icons": [
     "js"

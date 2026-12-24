@@ -4,7 +4,7 @@
   "name": "bilive24h",
   "link": "x-dr/bilive24h",
   "from": "github",
-  "description": "在B站开设7×24小时不间断直播的工具",
+  "description": "搭一个7×24小时不停播的B站直播间",
   "category": "live-tools",
   "icons": [
     "shell"

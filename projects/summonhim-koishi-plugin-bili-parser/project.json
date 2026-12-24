@@ -4,7 +4,7 @@
   "name": "koishi-plugin-bili-parser",
   "link": "SummonHIM/koishi-plugin-bili-parser",
   "from": "github",
-  "description": "Koishi插件，解析聊天中的B站链接信息",
+  "description": "Koishi 插件，解析聊天里发的B站链接",
   "category": "related-plugins",
   "icons": [
     "ts"

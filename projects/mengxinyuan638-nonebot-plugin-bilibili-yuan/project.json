@@ -4,7 +4,7 @@
   "name": "nonebot-plugin-bilibili-yuan",
   "link": "mengxinyuan638/nonebot-plugin-bilibili-yuan",
   "from": "github",
-  "description": "NoneBot插件，支持在QQ群里登录B站账号",
+  "description": "NoneBot 插件，在 QQ 群里登录 B 站账号",
   "category": "monitoring-push",
   "icons": [
     "py"

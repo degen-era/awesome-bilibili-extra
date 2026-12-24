@@ -4,7 +4,7 @@
   "name": "bilibili-video2mp3",
   "link": "wxsms/bilibili-video2mp3",
   "from": "github",
-  "description": "下载B站视频并转换为MP3音频的工具",
+  "description": "把B站视频或合集下载下来，转成MP3听",
   "category": "download",
   "icons": [
     "node",

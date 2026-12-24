@@ -4,7 +4,7 @@
   "name": "BiliBackup",
   "link": "Privilege-privacy/BiliBackup",
   "from": "github",
-  "description": "自动将B站收藏夹视频备份到OneDrive等云存储",
+  "description": "把收藏夹视频自动下下来，备份到云盘里",
   "category": "other",
   "icons": [
     "go",

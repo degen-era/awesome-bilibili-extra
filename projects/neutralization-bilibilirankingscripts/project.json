@@ -4,7 +4,7 @@
   "name": "BiliBiliRankingScripts",
   "link": "Neutralization/BiliBiliRankingScripts",
   "from": "github",
-  "description": "用于制作周刊哔哩哔哩排行榜的系列脚本",
+  "description": "做周刊哔哩哔哩排行榜用的一套脚本",
   "category": "development",
   "icons": [
     "py",

@@ -4,7 +4,7 @@
   "name": "bianka",
   "link": "VTB-LINK/bianka",
   "from": "github",
-  "description": "B站开放平台Go语言SDK封装库",
+  "description": "用Go调B站开放平台接口的SDK，省得自己拼请求",
   "category": "development",
   "icons": [
     "go"

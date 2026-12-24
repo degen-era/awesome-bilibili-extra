@@ -4,7 +4,7 @@
   "name": "biliupforjava",
   "link": "mwxmmy/biliupforjava",
   "from": "github",
-  "description": "基于Webhook的录播自动上传投稿工具，网页配置",
+  "description": "录播文件一出来就自动上传投稿，网页里配置",
   "category": "live-tools",
   "icons": [
     "jar",

@@ -4,7 +4,7 @@
   "name": "bilibiliTask",
   "link": "JiaQiZJQ/bilibiliTask",
   "from": "github",
-  "description": "自动完成 B 站每日签到的脚本工具",
+  "description": "自动做每日任务投币签到，攒经验升级",
   "category": "daily-tasks",
   "icons": [
     "java",

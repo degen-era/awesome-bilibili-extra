@@ -4,7 +4,7 @@
   "name": "高亮个别用户的弹幕",
   "link": "418195",
   "from": "greasyfork",
-  "description": "高亮直播间中个别用户的弹幕，方便找人",
+  "description": "把某个人的弹幕高亮出来，直播间里找人方便",
   "category": "userscript-live",
   "icons": [
     "js"

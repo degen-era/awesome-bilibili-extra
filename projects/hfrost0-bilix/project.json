@@ -4,7 +4,7 @@
   "name": "bilix",
   "link": "HFrost0/bilix",
   "from": "github",
-  "description": "主打高速下载的B站视频下载工具",
+  "description": "下载B站视频主打一个快，异步并发拉取",
   "category": "download",
   "icons": [
     "py",

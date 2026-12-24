@@ -4,7 +4,7 @@
   "name": "BilibiliPotPlayer",
   "link": "chen310/BilibiliPotPlayer",
   "from": "github",
-  "description": "适用于PotPlayer的B站视频播放插件",
+  "description": "PotPlayer插件，直接用它播放B站视频",
   "category": "related-plugins",
   "icons": [
     "js"

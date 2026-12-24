@@ -4,7 +4,7 @@
   "name": "BiliRoamingX",
   "link": "BiliRoamingX/BiliRoamingX",
   "from": "github",
-  "description": "基于ReVanced的B站安卓客户端增强模块",
+  "description": "基于ReVanced给安卓客户端打增强补丁的模块",
   "category": "monitoring-push",
   "icons": [
     "jar",

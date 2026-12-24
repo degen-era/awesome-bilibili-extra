@@ -4,7 +4,7 @@
   "name": "nonebot-plugin-bilibili-notifier",
   "link": "Variante/nonebot-plugin-bilibili-notifier",
   "from": "github",
-  "description": "NoneBot2插件，推送UP主动态与开播通知",
+  "description": "NoneBot2插件，UP主更新或开播就推到QQ群",
   "category": "related-plugins",
   "icons": [
     "py"

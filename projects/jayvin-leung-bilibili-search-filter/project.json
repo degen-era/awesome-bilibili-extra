@@ -4,7 +4,7 @@
   "name": "Bilibili-Search-Filter",
   "link": "Jayvin-Leung/Bilibili-Search-Filter",
   "from": "github",
-  "description": "恢复B站搜索页的视频分区筛选功能",
+  "description": "把搜索页被砍掉的分区筛选找回来",
   "category": "userscript-main",
   "icons": [
     "vue"

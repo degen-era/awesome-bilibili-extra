@@ -4,7 +4,7 @@
   "name": "bilibili-favorites-fix-cerenkov-mod",
   "link": "crnkv/bilibili-favorites-fix-cerenkov-mod",
   "from": "github",
-  "description": "修复B站失效收藏，恢复查看标题、封面、简介与 AV 号",
+  "description": "油猴脚本，救回失效收藏的标题、封面、简介和AV号",
   "category": "userscript-main",
   "icons": [
     "js"

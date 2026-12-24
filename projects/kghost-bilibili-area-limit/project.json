@@ -4,7 +4,7 @@
   "name": "bilibili-area-limit",
   "link": "kghost/bilibili-area-limit",
   "from": "github",
-  "description": "解除B站港澳台番剧区域限制，观看受限内容",
+  "description": "脚本解开港澳台番剧的区域限制直接看",
   "category": "userscript-main",
   "icons": [
     "js"

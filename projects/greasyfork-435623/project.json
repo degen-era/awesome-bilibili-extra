@@ -4,7 +4,7 @@
   "name": "B站直播随看随录",
   "link": "435623",
   "from": "greasyfork",
-  "description": "在B站直播间即时录制 FLV，快速切片无需弹幕姬",
+  "description": "直播看到精彩处直接录 FLV 切片，不用开弹幕姬",
   "category": "userscript-live",
   "icons": [
     "js"

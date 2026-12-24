@@ -4,7 +4,7 @@
   "name": "HyperBilibili",
   "link": "Searchstars/HyperBilibili",
   "from": "github",
-  "description": "Vela嵌入式设备上的第三方B站客户端",
+  "description": "给小米手环等 Vela 设备用的B站客户端",
   "category": "third-party-clients",
   "icons": [
     "ts",

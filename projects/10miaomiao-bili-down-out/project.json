@@ -4,7 +4,7 @@
   "name": "bili-down-out",
   "link": "10miaomiao/bili-down-out",
   "from": "github",
-  "description": "将B站客户端缓存视频导出为文件的工具",
+  "description": "把手机APP里离线缓存的视频导出成普通文件",
   "category": "third-party-clients",
   "icons": [
     "kotlin",

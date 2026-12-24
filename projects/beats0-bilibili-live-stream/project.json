@@ -4,7 +4,7 @@
   "name": "bilibili-live-stream",
   "link": "Beats0/bilibili-live-stream",
   "from": "github",
-  "description": "B站直播代理转发工具，用flv.js拉流播放",
+  "description": "把直播流代理转发出来，用flv.js在网页播放",
   "category": "live-tools",
   "icons": [
     "js"

@@ -4,7 +4,7 @@
   "name": "bilifavdown",
   "link": "kevinlinvk/bilifavdown",
   "from": "github",
-  "description": "自动下载多个收藏夹内容并支持最高画质的工具",
+  "description": "自动把多个收藏夹按最高画质下下来",
   "category": "download",
   "icons": [
     "py",

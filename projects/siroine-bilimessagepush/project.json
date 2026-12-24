@@ -4,7 +4,7 @@
   "name": "biliMessagePush",
   "link": "Siroine/biliMessagePush",
   "from": "github",
-  "description": "监控B站私信并推送新消息提醒的软件",
+  "description": "盯着B站私信，有新消息就推送提醒",
   "category": "monitoring-push",
   "icons": [
     "py",

@@ -4,7 +4,7 @@
   "name": "bilibili-linux",
   "link": "msojocs/bilibili-linux",
   "from": "github",
-  "description": "基于官方客户端修改的B站Linux版本",
+  "description": "改自官方客户端的 B 站 Linux 版",
   "category": "third-party-clients",
   "icons": [
     "node",

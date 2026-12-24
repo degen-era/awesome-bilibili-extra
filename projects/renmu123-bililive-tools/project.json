@@ -4,7 +4,7 @@
   "name": "biliLive-tools",
   "link": "renmu123/biliLive-tools",
   "from": "github",
-  "description": "B站录播一站式工具，支持录播姬Webhook自动上传",
+  "description": "录播man的一站式工具：转弹幕、压制、自动上传",
   "category": "live-tools",
   "icons": [
     "vue",

@@ -4,7 +4,7 @@
   "name": "Bilibili-Auto-Quality",
   "link": "AHCorn/Bilibili-Auto-Quality",
   "from": "github",
-  "description": "自动解锁并切换B站最高画质与无损、杜比音质",
+  "description": "自动把视频和直播切到最高画质、无损杜比音质",
   "category": "userscript-main",
   "icons": [
     "js",

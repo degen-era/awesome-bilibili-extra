@@ -4,7 +4,7 @@
   "name": "BiliBili_Private_Msg",
   "link": "hd80606b/BiliBili_Private_Msg",
   "from": "github",
-  "description": "导出B站私信，包括已撤回或无法查看的消息",
+  "description": "导出私信，连已撤回、看不了的也能导出来",
   "category": "data-analysis",
   "icons": [
     "c#",

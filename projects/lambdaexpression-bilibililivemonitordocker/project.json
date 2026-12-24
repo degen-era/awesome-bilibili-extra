@@ -4,7 +4,7 @@
   "name": "BilibiliLiveMonitorDocker",
   "link": "LambdaExpression/BilibiliLiveMonitorDocker",
   "from": "github",
-  "description": "Docker部署的B站直播监控与数据统计工具",
+  "description": "Docker部署，监控直播间并统计数据",
   "category": "live-tools",
   "icons": [
     "java",

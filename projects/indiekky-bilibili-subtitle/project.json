@@ -4,7 +4,7 @@
   "name": "哔哩哔哩字幕列表",
   "link": "IndieKKY/bilibili-subtitle",
   "from": "github",
-  "description": "可跳转、下载、总结与翻译字幕的浏览器扩展",
+  "description": "扩展把字幕列成清单，点哪句跳哪句",
   "category": "browser-extension-main",
   "icons": [
     "ts"

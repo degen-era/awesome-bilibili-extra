@@ -4,7 +4,7 @@
   "name": "Bilibili-Video-Downloader",
   "link": "MrBZBZ/Bilibili-Video-Downloader",
   "from": "github",
-  "description": "支持扫码登录的极简B站视频下载器",
+  "description": "极简视频下载器，扫码登录就能下高清",
   "category": "download",
   "icons": [
     "py",

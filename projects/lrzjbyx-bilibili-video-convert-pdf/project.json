@@ -4,7 +4,7 @@
   "name": "Bilibili_video_convert_pdf",
   "link": "lrzjbyx/Bilibili_video_convert_pdf",
   "from": "github",
-  "description": "将B站视频关键帧提取并生成PDF文档",
+  "description": "把 B 站视频抽关键帧拼成 PDF，方便存档翻看",
   "category": "other",
   "icons": [
     "py"

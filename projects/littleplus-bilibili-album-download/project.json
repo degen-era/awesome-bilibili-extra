@@ -4,7 +4,7 @@
   "name": "Bilibili-Album-Download",
   "link": "littleplus/Bilibili-Album-Download",
   "from": "github",
-  "description": "下载B站用户相簿内容到本地保存的工具",
+  "description": "把用户相簿里的图批量下到本地",
   "category": "download",
   "icons": [
     "py"

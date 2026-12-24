@@ -4,7 +4,7 @@
   "name": "bilibili Ads Remover",
   "link": "14Kay/chrome-bili-ads-remove",
   "from": "github",
-  "description": "移除 B 站动态流中广告内容的 Chrome 插件",
+  "description": "Chrome扩展，专门挡掉B站动态流里的广告推广",
   "category": "browser-extension-main",
   "icons": [
     "ts"

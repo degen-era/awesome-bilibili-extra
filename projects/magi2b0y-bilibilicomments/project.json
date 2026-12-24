@@ -4,7 +4,7 @@
   "name": "BilibiliComments",
   "link": "Magi2B0y/BilibiliComments",
   "from": "github",
-  "description": "基于fastText分析B站评论内容的项目",
+  "description": "网站工具，把视频评论按情绪等分七类分析",
   "category": "data-analysis",
   "icons": [
     "py",

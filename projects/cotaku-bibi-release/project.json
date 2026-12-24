@@ -4,7 +4,7 @@
   "name": "Bibi-Release",
   "link": "cotaku/Bibi-Release",
   "from": "github",
-  "description": "UWP版第三方B站Windows客户端",
+  "description": "UWP第三方Windows客户端的安装包分发处",
   "category": "third-party-clients",
   "icons": [
     "exe"

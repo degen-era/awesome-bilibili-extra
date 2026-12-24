@@ -4,7 +4,7 @@
   "name": "bilibili-cheese-downloader",
   "link": "Misaka10571/bilibili-cheese-downloader",
   "from": "github",
-  "description": "下载已购买或免费B站课程的工具",
+  "description": "下载已买或免费的 B 站课程到本地",
   "category": "download",
   "icons": [
     "py",

@@ -4,7 +4,7 @@
   "name": "bilive",
   "link": "Nauxscript/bilive",
   "from": "github",
-  "description": "命令行版B站弹幕姬，在终端看弹幕",
+  "description": "命令行弹幕姬，在终端里看直播弹幕",
   "category": "live-tools",
   "icons": [
     "ts"

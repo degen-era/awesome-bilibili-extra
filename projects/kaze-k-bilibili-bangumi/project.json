@@ -4,7 +4,7 @@
   "name": "bilibili-bangumi",
   "link": "kaze-k/bilibili-bangumi",
   "from": "github",
-  "description": "展示追番更新时间表的浏览器插件",
+  "description": "浏览器插件看追番时间表和更新提醒",
   "category": "browser-extension-main",
   "icons": [
     "ts"

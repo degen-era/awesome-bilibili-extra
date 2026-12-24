@@ -4,7 +4,7 @@
   "name": "Bili_Realtime_Data",
   "link": "CzJam/Bili_Realtime_Data",
   "from": "github",
-  "description": "实时统计 B 站粉丝数与视频数据变化的工具",
+  "description": "实时盯粉丝数和视频数据变化的统计工具",
   "category": "data-analysis",
   "icons": [
     "php"

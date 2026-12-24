@@ -4,7 +4,7 @@
   "name": "bilibili-recording-go",
   "link": "DarrenIce/bilibili-recording-go",
   "from": "github",
-  "description": "Go语言实现的B站直播录播机",
+  "description": "Go写的录播机，定时录B站、抖音、虎牙等直播",
   "category": "live-tools",
   "icons": [
     "go"

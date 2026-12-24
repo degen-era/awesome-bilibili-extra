@@ -4,7 +4,7 @@
   "name": "biliroku",
   "link": "zyzsdy/biliroku",
   "from": "github",
-  "description": "B站直播录制工具，保存生放送回放",
+  "description": "输入房间号，把B站直播录下来存成本地回放",
   "category": "live-tools",
   "icons": [
     "c#",

@@ -4,7 +4,7 @@
   "name": "bilibili-manga-downloader",
   "link": "lanyeeee/bilibili-manga-downloader",
   "from": "github",
-  "description": "下载哔哩哔哩漫画内容到本地保存的工具",
+  "description": "带界面的B漫下载器，还能下特典",
   "category": "download",
   "icons": [
     "rust",

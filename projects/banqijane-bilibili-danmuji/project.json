@@ -4,7 +4,7 @@
   "name": "Bilibili_Danmuji",
   "link": "BanqiJane/Bilibili_Danmuji",
   "from": "github",
-  "description": "B站弹幕姬，自动礼物答谢、关注感谢与房管打卡",
+  "description": "弹幕姬，自动谢礼物、谢关注，顺带房管打卡",
   "category": "live-tools",
   "icons": [
     "jar",

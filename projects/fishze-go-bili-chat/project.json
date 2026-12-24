@@ -4,7 +4,7 @@
   "name": "go-bili-chat",
   "link": "FishZe/go-bili-chat",
   "from": "github",
-  "description": "用于接收与处理B站直播间弹幕的开发库",
+  "description": "Go 库，收直播间的弹幕、礼物和 SC 消息",
   "category": "development",
   "icons": [
     "go"

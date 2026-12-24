@@ -4,7 +4,7 @@
   "name": "bilibili_video_download_reburn",
   "link": "RyrieNorth/bilibili_video_download_reburn",
   "from": "github",
-  "description": "操作简单的交互式命令行B站视频下载工具",
+  "description": "命令行下B站视频，单P多P番剧都能下",
   "category": "download",
   "icons": [
     "py",

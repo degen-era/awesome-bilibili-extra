@@ -4,7 +4,7 @@
   "name": "BiliRecommBehaviorCorrection",
   "link": "cctyl/BiliRecommBehaviorCorrection",
   "from": "github",
-  "description": "通过调整互动行为纠正B站视频推荐倾向",
+  "description": "靠调整互动行为，把跑偏的视频推荐慢慢掰回来",
   "category": "other",
   "icons": [
     "jar"

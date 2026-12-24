@@ -4,7 +4,7 @@
   "name": "BiliRoaming-Rust-Server",
   "link": "pchpub/BiliRoaming-Rust-Server",
   "from": "github",
-  "description": "用Rust自建哔哩漫游解析服务器的实现",
+  "description": "Rust 写的哔哩漫游解析服务器，可自建部署",
   "category": "other",
   "icons": [
     "rust"

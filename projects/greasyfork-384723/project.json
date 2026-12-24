@@ -4,7 +4,7 @@
   "name": "bilibili首页增加[关注]列表",
   "link": "384723",
   "from": "greasyfork",
-  "description": "在B站网页顶栏添加关注列表，快速进入关注UP主页",
+  "description": "在网页顶栏加关注列表，一点就进 UP 主页",
   "category": "userscript-main",
   "icons": [
     "js"

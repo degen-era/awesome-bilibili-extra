@@ -4,7 +4,7 @@
   "name": "bilibili-barrage-analysis",
   "link": "moyuweiqing/bilibili-barrage-analysis",
   "from": "github",
-  "description": "对弹幕做词频与情感分析并可视化的分析工具",
+  "description": "对弹幕做词频和情感分析，再画成图表看",
   "category": "data-analysis",
   "icons": [
     "py"

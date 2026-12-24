@@ -4,7 +4,7 @@
   "name": "哔哩哔哩番剧出差助手",
   "link": "429205",
   "from": "greasyfork",
-  "description": "在动态页显示番剧出差（区域限制）相关动态",
+  "description": "动态页里也能看到番剧出差的动态，不用另找",
   "category": "userscript-main",
   "icons": [
     "js"

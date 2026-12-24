@@ -4,7 +4,7 @@
   "name": "bilibilitv1.6.6-repair",
   "link": "qidian55/bilibilitv1.6.6-repair",
   "from": "github",
-  "description": "修复经典B站TV 1.6.6版本的尝试项目",
+  "description": "缝缝补补老版B站TV，让1.6.6还能继续用",
   "category": "third-party-clients",
   "icons": [
     "kotlin",

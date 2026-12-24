@@ -4,7 +4,7 @@
   "name": "bilibili-sc-record",
   "link": "ltxlong/bilibili-sc-record",
   "from": "github",
-  "description": "记录B站直播间醒目留言（SC）的记录板",
+  "description": "油猴脚本，记下直播间每条 SC，还能导出搜索",
   "category": "userscript-live",
   "icons": [
     "js"

@@ -4,7 +4,7 @@
   "name": "biliplus",
   "link": "0xlau/biliplus",
   "from": "github",
-  "description": "改善 B 站网页使用体验的 Chrome/Edge 扩展",
+  "description": "给B站网页版做体验修补的浏览器扩展",
   "category": "browser-extension-main",
   "icons": [
     "js"

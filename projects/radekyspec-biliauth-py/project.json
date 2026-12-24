@@ -4,7 +4,7 @@
   "name": "BiliAuth.py",
   "link": "Radekyspec/BiliAuth.py",
   "from": "github",
-  "description": "模拟B站登录以获取令牌与Cookie的工具",
+  "description": "模拟安卓端登录，拿B站的令牌和Cookie",
   "category": "development",
   "icons": [
     "py"

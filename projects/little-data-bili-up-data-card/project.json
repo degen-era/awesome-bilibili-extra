@@ -4,7 +4,7 @@
   "name": "bili_UP_data_card",
   "link": "Little-Data/bili_UP_data_card",
   "from": "github",
-  "description": "生成B站UP主信息卡片，并可通过Actions自动更新",
+  "description": "生成UP主信息卡片，Actions自动更新",
   "category": "other",
   "icons": [
     "py"

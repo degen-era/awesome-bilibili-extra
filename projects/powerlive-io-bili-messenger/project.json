@@ -4,7 +4,7 @@
   "name": "BiliMessenger",
   "link": "powerlive-io/bili-messenger",
   "from": "github",
-  "description": "帮助主播向舰长批量发送私信的群发助手",
+  "description": "帮主播给舰长群发私信、发兑换码",
   "category": "other",
   "icons": [
     "vue",

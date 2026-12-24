@@ -4,7 +4,7 @@
   "name": "bilibili评论爬取",
   "link": "lemonmindyes/bilibili_comment_crawl",
   "from": "github",
-  "description": "爬取 B 站视频评论的学习用爬虫脚本",
+  "description": "爬视频评论做情感分析的学习脚本",
   "category": "data-analysis",
   "icons": [
     "py"

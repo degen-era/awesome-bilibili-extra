@@ -4,7 +4,7 @@
   "name": "哔哩哔哩直播姬（仮）",
   "link": "Rsplwe/bili-live-hime",
   "from": "github",
-  "description": "轻量替代官方直播姬，管理直播间并获取推流地址",
+  "description": "轻量版直播姬，管直播间、拿推流地址",
   "category": "live-tools",
   "icons": [
     "ts",

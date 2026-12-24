@@ -4,7 +4,7 @@
   "name": "Bilibili动态预览图片下载",
   "link": "524897",
   "from": "greasyfork",
-  "description": "在个人空间右键下载动态图片，并标记已下载动态",
+  "description": "个人空间里右键下动态图片，下过的会变色标记",
   "category": "userscript-main",
   "icons": [
     "js"

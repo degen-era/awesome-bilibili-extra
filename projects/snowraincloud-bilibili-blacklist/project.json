@@ -4,7 +4,7 @@
   "name": "Bilibili-blacklist",
   "link": "snowraincloud/Bilibili-blacklist",
   "from": "github",
-  "description": "按黑名单、播放量等规则过滤首页视频的扩展",
+  "description": "浏览器扩展，按黑名单过滤首页推荐视频",
   "category": "browser-extension-main",
   "icons": [
     "vue"

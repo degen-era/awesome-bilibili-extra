@@ -4,7 +4,7 @@
   "name": "nonebot_plugin_bilifan",
   "link": "Agnes4m/nonebot_plugin_bilifan",
   "from": "github",
-  "description": "NoneBot2插件，自动刷B站直播间粉丝牌亲密度",
+  "description": "NoneBot2插件，自动刷直播间粉丝牌亲密度",
   "category": "monitoring-push",
   "icons": [
     "py"

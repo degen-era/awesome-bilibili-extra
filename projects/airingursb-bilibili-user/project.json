@@ -4,7 +4,7 @@
   "name": "Bilibili-user",
   "link": "airingursb/bilibili-user",
   "from": "github",
-  "description": "爬取B站用户公开数据的爬虫工具",
+  "description": "爬用户公开资料和头像的爬虫脚本",
   "category": "development",
   "icons": [
     "py"

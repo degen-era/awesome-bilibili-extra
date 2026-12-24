@@ -4,7 +4,7 @@
   "name": "BiliHistoryFrontend",
   "link": "LifeArchiveProject/BiliHistoryFrontend",
   "from": "github",
-  "description": "同步观看历史到本地并生成年度总结的前端工具",
+  "description": "把观看历史同步到本地做年度总结",
   "category": "data-analysis",
   "icons": [
     "vue",

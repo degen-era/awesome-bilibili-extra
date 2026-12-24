@@ -4,7 +4,7 @@
   "name": "Bilive_client",
   "link": "bilive/bilive_client",
   "from": "github",
-  "description": "基于 Node.js 保持 B 站账号活跃的系统",
+  "description": "Node.js程序，只保活token和cookie，不挂机",
   "category": "daily-tasks",
   "icons": [
     "ts",

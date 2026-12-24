@@ -4,7 +4,7 @@
   "name": "BiliRaku",
   "link": "SkyBlue997/BiliRaku",
   "from": "github",
-  "description": "基于B站API与DeepSeek的硬核会员自动答题工具",
+  "description": "用 DeepSeek 自动答硬核会员的题",
   "category": "other",
   "icons": [
     "py"

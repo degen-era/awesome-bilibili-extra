@@ -4,7 +4,7 @@
   "name": "Bliveproxy",
   "link": "xfgryujk/bliveproxy",
   "from": "github",
-  "description": "B站直播 WebSocket Hook 框架，供开发者拦截直播消息",
+  "description": "开发者用的框架，拦截和处理B站直播的WebSocket消息",
   "category": "userscript-live",
   "icons": [
     "js"

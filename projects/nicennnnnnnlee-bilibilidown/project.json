@@ -4,7 +4,7 @@
   "name": "BilibiliDown",
   "link": "nICEnnnnnnnLee/BilibiliDown",
   "from": "github",
-  "description": "多平台B站下载器，支持稍后再看、收藏夹与UP主批量下载",
+  "description": "多平台下载器，收藏夹和 UP 视频能批量下",
   "category": "download",
   "icons": [
     "jar",

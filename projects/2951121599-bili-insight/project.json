@@ -4,7 +4,7 @@
   "name": "Bili-Insight",
   "link": "2951121599/Bili-Insight",
   "from": "github",
-  "description": "总结视频内容以便快速预览的浏览器插件",
+  "description": "悬停视频卡片就告诉你值不值得点开的Chrome插件",
   "category": "browser-extension-main",
   "icons": [
     "js"

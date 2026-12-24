@@ -4,7 +4,7 @@
   "name": "bilibili-danmu",
   "link": "jonssonyan/bilibili-danmu",
   "from": "github",
-  "description": "实时显示B站直播弹幕的工具",
+  "description": "实时显示直播间弹幕的小工具",
   "category": "live-tools",
   "icons": [
     "py",

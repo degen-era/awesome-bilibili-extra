@@ -4,7 +4,7 @@
   "name": "bilibiliNoteExport",
   "link": "fireworks99/bilibiliNoteExport",
   "from": "github",
-  "description": "将B站视频笔记一键导出为PDF文件",
+  "description": "把视频笔记一键导出成 PDF，方便存档复习",
   "category": "other",
   "icons": [
     "js"

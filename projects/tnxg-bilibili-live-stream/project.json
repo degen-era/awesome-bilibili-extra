@@ -4,7 +4,7 @@
   "name": "Bili Live Stream",
   "link": "TNXG/bilibili_live_stream",
   "from": "github",
-  "description": "Rust命令行工具，扫码登录获取B站推流码信息",
+  "description": "命令行工具，扫码登录拿B站推流码开播",
   "category": "live-tools",
   "icons": [
     "rust",

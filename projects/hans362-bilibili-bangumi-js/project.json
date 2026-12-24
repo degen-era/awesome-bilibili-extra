@@ -4,7 +4,7 @@
   "name": "Bilibili-Bangumi-JS",
   "link": "hans362/Bilibili-Bangumi-JS",
   "from": "github",
-  "description": "基于Serverless的B站追番进度展示页面",
+  "description": "把自己的追番进度做成静态网页，挂博客上展示",
   "category": "development",
   "icons": [
     "js"

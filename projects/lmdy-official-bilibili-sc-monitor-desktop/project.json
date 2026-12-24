@@ -4,7 +4,7 @@
   "name": "💻 Bilibili Super Chat Monitor Desktop",
   "link": "lmdy-Official/Bilibili-SC-Monitor-Desktop",
   "from": "github",
-  "description": "实时监控B站直播醒目留言的桌面应用",
+  "description": "桌面上实时盯着直播间的醒目留言，不怕漏看 SC",
   "category": "live-tools",
   "icons": [
     "js"

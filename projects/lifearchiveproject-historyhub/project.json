@@ -4,7 +4,7 @@
   "name": "HistoryHub",
   "link": "LifeArchiveProject/HistoryHub",
   "from": "github",
-  "description": "获取、分析并可视化 B 站观看历史数据的工具",
+  "description": "在本地存观看历史，还能搜索回看",
   "category": "data-analysis",
   "icons": [
     "py",

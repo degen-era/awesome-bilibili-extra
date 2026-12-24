@@ -4,7 +4,7 @@
   "name": "BiliCache2MP4",
   "link": "kaixinol/BiliCache2MP4",
   "from": "github",
-  "description": "批量将B站缓存转为MP4并支持弹幕转换的跨平台工具",
+  "description": "把手机缓存的m4s批量转成MP4文件",
   "category": "download",
   "icons": [
     "py",

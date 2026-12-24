@@ -4,7 +4,7 @@
   "name": "Bilibili_Song_Player",
   "link": "mk-ling/Bilibili_Song_Player",
   "from": "github",
-  "description": "用Selenium操控Chrome的直播点歌软件",
+  "description": "操控 Chrome 的直播点歌软件，弹幕点歌自动播",
   "category": "live-tools",
   "icons": [
     "py"

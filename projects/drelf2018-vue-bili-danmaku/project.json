@@ -4,7 +4,7 @@
   "name": "vue-bili-danmaku",
   "link": "Drelf2018/vue-bili-danmaku",
   "from": "github",
-  "description": "基于Vue3的B站直播弹幕姬网页版",
+  "description": "不用装软件，浏览器里看直播弹幕的弹幕姬",
   "category": "live-tools",
   "icons": [
     "vue"

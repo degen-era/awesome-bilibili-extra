@@ -4,7 +4,7 @@
   "name": "tampermonkey-removePrefix-bilibili",
   "link": "SoonIter/tampermonkey-removePrefix-bilibili",
   "from": "github",
-  "description": "去除B站选集标题冗长前缀，解决标题过长看不全的问题",
+  "description": "油猴脚本，去掉选集标题的冗长前缀",
   "category": "userscript-main",
   "icons": [
     "js"

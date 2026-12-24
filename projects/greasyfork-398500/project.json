@@ -4,7 +4,7 @@
   "name": "哔哩哔哩站内链接信息显示",
   "link": "398500",
   "from": "greasyfork",
-  "description": "油猴脚本，将站内链接替换为视频专栏标题",
+  "description": "把页面里的站内链接换成视频、专栏的真标题",
   "category": "userscript-main",
   "icons": [
     "js"

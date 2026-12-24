@@ -4,7 +4,7 @@
   "name": "discord-bilibili-embed",
   "link": "azusemst/discord-bilibili-embed",
   "from": "github",
-  "description": "Discord机器人，解析B站链接并生成嵌入预览",
+  "description": "Discord机器人，把B站链接展开成带预览的嵌入卡片",
   "category": "monitoring-push",
   "icons": [
     "js"

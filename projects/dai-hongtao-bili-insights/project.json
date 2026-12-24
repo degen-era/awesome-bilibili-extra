@@ -4,7 +4,7 @@
   "name": "Bili-Insights",
   "link": "dai-hongtao/Bili-Insights",
   "from": "github",
-  "description": "本地部署、每日快照并可视化 UP 主数据的看板工具",
+  "description": "本地部署的数据看板，每天快照UP主数据变化",
   "category": "data-analysis",
   "icons": [
     "py"

@@ -4,7 +4,7 @@
   "name": "BewlyCat",
   "link": "keleus/BewlyCat",
   "from": "github",
-  "description": "基于 BewlyBewly 二次开发的 B 站增强扩展",
+  "description": "在BewlyBewly基础上改的B站网页增强扩展",
   "category": "browser-extension-main",
   "icons": [
     "vue",

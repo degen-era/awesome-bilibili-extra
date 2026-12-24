@@ -4,7 +4,7 @@
   "name": "Bilive-danmaku",
   "link": "Beats0/bilive-danmaku",
   "from": "github",
-  "description": "非官方B站直播弹幕姬，支持Windows与macOS",
+  "description": "Windows和macOS都能用的非官方弹幕姬",
   "category": "live-tools",
   "icons": [
     "ts",

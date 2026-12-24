@@ -4,7 +4,7 @@
   "name": "Bilibili评论区图片批量下载",
   "link": "530702",
   "from": "greasyfork",
-  "description": "批量下载B站动态与视频评论区中的图片",
+  "description": "批量下动态和视频评论区里的图片",
   "category": "userscript-main",
   "icons": [
     "js"

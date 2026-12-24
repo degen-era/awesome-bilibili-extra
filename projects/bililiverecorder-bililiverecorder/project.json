@@ -4,7 +4,7 @@
   "name": "BililiveRecorder",
   "link": "BililiveRecorder/BililiveRecorder",
   "from": "github",
-  "description": "B站直播录制工具，自动保存直播回放",
+  "description": "自动录B站直播并保存回放的录播工具",
   "category": "live-tools",
   "icons": [
     "c#",

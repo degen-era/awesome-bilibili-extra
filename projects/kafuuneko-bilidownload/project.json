@@ -4,7 +4,7 @@
   "name": "BiliDownload",
   "link": "KafuuNeko/BiliDownload",
   "from": "github",
-  "description": "Android平台的B站视频下载器",
+  "description": "安卓上下载B站视频、番剧和电影",
   "category": "download",
   "icons": [
     "c",

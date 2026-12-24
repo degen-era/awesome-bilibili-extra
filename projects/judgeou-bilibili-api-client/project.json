@@ -4,7 +4,7 @@
   "name": "bilibili-api-client",
   "link": "judgeou/bilibili-api-client",
   "from": "github",
-  "description": "支持8K与HEVC的B站视频下载器",
+  "description": "扫码登录下视频，能下8K和HEVC",
   "category": "download",
   "icons": [
     "ts"

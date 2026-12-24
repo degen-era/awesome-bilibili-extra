@@ -4,7 +4,7 @@
   "name": "BiliHelper-personal",
   "link": "lkeme/BiliHelper-personal",
   "from": "github",
-  "description": "PHP 版哔哩哔哩助手，辅助账号日常操作",
+  "description": "PHP 写的 B 站助手，挂着帮账号处理日常操作",
   "category": "daily-tasks",
   "icons": [
     "php"

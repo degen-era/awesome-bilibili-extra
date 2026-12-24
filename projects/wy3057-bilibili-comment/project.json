@@ -4,7 +4,7 @@
   "name": "B站评论区监控器 (增强版？)",
   "link": "wy3057/bilibili-comment",
   "from": "github",
-  "description": "Python脚本，实时监控指定B站视频的新评论与回复",
+  "description": "盯着指定视频的评论区，有新评论回复就提醒你",
   "category": "monitoring-push",
   "icons": [
     "py",

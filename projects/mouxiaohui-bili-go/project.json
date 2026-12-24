@@ -4,7 +4,7 @@
   "name": "bili-go",
   "link": "mouxiaohui/bili-go",
   "from": "github",
-  "description": "在命令行中下载B站视频的轻量工具",
+  "description": "命令行下载 B 站视频的小工具，需装 FFmpeg 合并",
   "category": "download",
   "icons": [
     "go",

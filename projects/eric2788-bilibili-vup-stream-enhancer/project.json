@@ -4,7 +4,7 @@
   "name": "bilibili-vup-stream-enhancer",
   "link": "eric2788/bilibili-vup-stream-enhancer",
   "from": "github",
-  "description": "过滤 B 站直播间同传字幕弹幕的浏览器插件",
+  "description": "看日 V 时过滤同传字幕弹幕的浏览器插件",
   "category": "browser-extension-live",
   "icons": [
     "js"

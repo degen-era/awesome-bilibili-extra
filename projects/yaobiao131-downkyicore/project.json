@@ -4,7 +4,7 @@
   "name": "哔哩下载姬",
   "link": "yaobiao131/downkyicore",
   "from": "github",
-  "description": "跨平台批量下载工具，支持8K、HDR及音视频提取等功能",
+  "description": "批量下载B站视频，能下8K、HDR，还能抽音视频",
   "category": "download",
   "icons": [
     "c#",

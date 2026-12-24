@@ -4,7 +4,7 @@
   "name": "bilive",
   "link": "timerring/bilive",
   "from": "github",
-  "description": "7×24无人值守录制、渲染弹幕并自动上传的录播工具",
+  "description": "全天无人值守录播，渲染弹幕自动上传",
   "category": "live-tools",
   "icons": [
     "py",

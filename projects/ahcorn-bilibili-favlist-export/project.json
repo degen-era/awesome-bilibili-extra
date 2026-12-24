@@ -4,7 +4,7 @@
   "name": "Bilibili-Favlist-Export",
   "link": "AHCorn/Bilibili-Favlist-Export",
   "from": "github",
-  "description": "将B站收藏夹导出为 CSV 或 HTML 文件备份",
+  "description": "把收藏夹导出成CSV或HTML，方便备份迁移",
   "category": "userscript-main",
   "icons": [
     "js"

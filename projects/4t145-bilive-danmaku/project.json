@@ -4,7 +4,7 @@
   "name": "bilive-danmaku",
   "link": "4t145/bilive-danmaku",
   "from": "github",
-  "description": "将B站直播间WebSocket连接转换为事件的API库",
+  "description": "Rust库，把直播间WebSocket消息变成事件供程序用",
   "category": "development",
   "icons": [
     "rust"

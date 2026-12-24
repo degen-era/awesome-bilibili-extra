@@ -4,7 +4,7 @@
   "name": "YoutubeToBilibiliHelp",
   "link": "gaoxiaoduan/YoutubeToBilibiliHelp",
   "from": "github",
-  "description": "自动将YouTube视频下载并上传到B站的辅助工具",
+  "description": "盯着 YouTube 频道更新，自动加字幕搬到 B站",
   "category": "up-tools",
   "icons": [
     "ts"

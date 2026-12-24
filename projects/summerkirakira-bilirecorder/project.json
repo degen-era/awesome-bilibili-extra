@@ -4,7 +4,7 @@
   "name": "biliRecorder",
   "link": "summerkirakira/biliRecorder",
   "from": "github",
-  "description": "全自动监听录制并投稿B站直播，附带ASS弹幕文件",
+  "description": "自动监听录制B站直播，录完投稿带弹幕文件",
   "category": "live-tools",
   "icons": [
     "py",

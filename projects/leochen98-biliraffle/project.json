@@ -4,7 +4,7 @@
   "name": "BiliRaffle",
   "link": "LeoChen98/BiliRaffle",
   "from": "github",
-  "description": "用于开展B站动态抽奖活动的组件工具",
+  "description": "帮UP主搞动态抽奖的组件工具",
   "category": "other",
   "icons": [
     "c#",

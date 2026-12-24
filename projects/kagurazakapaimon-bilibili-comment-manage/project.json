@@ -4,7 +4,7 @@
   "name": "Bilibili-Comment-Manage",
   "link": "KagurazakaPaimon/bilibili-comment-manage",
   "from": "github",
-  "description": "基于Selenium的B站评论自动检测与处理工具",
+  "description": "自动检测处理B站评论的Selenium工具",
   "category": "other",
   "icons": [
     "py"

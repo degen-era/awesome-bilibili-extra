@@ -4,7 +4,7 @@
   "name": "QChatGPT_Plugin_Dynamic_Bilibili",
   "link": "zzseki/QChatGPT_Plugin_Dynamic_Bilibili",
   "from": "github",
-  "description": "QChatGPT插件，以图片通知UP主动态与开播",
+  "description": "QChatGPT插件，UP主动态和开播做成图片通知",
   "category": "monitoring-push",
   "icons": [
     "py"

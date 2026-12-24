@@ -4,7 +4,7 @@
   "name": "bilibili-xml",
   "link": "ltzu929/bilibili-xml",
   "from": "github",
-  "description": "可视化弹幕数量分布，帮助切片定位弹幕热点",
+  "description": "桌面工具，看弹幕密度找高能时刻，方便切片",
   "category": "data-analysis",
   "icons": [
     "py",

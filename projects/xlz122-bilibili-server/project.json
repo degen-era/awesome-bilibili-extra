@@ -4,7 +4,7 @@
   "name": "bilibili-api",
   "link": "xlz122/bilibili-server",
   "from": "github",
-  "description": "提供B站Web与移动端API接口的服务",
+  "description": "给开发者提供B站网页端和移动端接口的Node服务",
   "category": "development",
   "icons": [
     "js"

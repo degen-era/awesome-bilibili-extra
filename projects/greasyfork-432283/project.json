@@ -4,7 +4,7 @@
   "name": "Bilibili 自动切P",
   "link": "432283",
   "from": "greasyfork",
-  "description": "B站多P视频自动切换下一P，弥补自动连播的不足",
+  "description": "多 P 视频播完自动切下一 P，不靠抽风的连播",
   "category": "userscript-main",
   "icons": [
     "js"

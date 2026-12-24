@@ -4,7 +4,7 @@
   "name": "Bilibili🎶音乐姬",
   "link": "Ocyss/wasm-music",
   "from": "github",
-  "description": "从B站视频页下载音乐，并写入封面、标签与歌词",
+  "description": "油猴脚本，从视频页下音乐并写入封面歌词",
   "category": "userscript-main",
   "icons": [
     "vue",

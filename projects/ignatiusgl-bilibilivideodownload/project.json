@@ -4,7 +4,7 @@
   "name": "BiliBiliVideoDownload",
   "link": "IgnatiusGL/BiliBiliVideoDownload",
   "from": "github",
-  "description": "Windows平台的B站视频下载工具",
+  "description": "Windows上下载B站视频的小工具",
   "category": "download",
   "icons": [
     "jar",

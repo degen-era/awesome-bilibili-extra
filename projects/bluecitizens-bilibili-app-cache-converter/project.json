@@ -4,7 +4,7 @@
   "name": "bilibili-app-cache-converter",
   "link": "BlueCitizens/bilibili-app-cache-converter",
   "from": "github",
-  "description": "将手机客户端缓存批量合并为MP4与ASS字幕的工具",
+  "description": "把手机APP缓存批量拼成MP4，字幕转成ASS",
   "category": "download",
   "icons": [
     "py",

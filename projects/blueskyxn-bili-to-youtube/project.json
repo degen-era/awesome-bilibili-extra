@@ -4,7 +4,7 @@
   "name": "Bili-to-Youtube",
   "link": "BlueSkyXN/Bili-to-Youtube",
   "from": "github",
-  "description": "简化B站视频下载后上传到YouTube流程的工具",
+  "description": "把B站视频下载再传YouTube的流程简化成几步",
   "category": "up-tools",
   "icons": [
     "py"

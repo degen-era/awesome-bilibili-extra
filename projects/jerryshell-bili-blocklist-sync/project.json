@@ -4,7 +4,7 @@
   "name": "bili-blocklist-sync",
   "link": "jerryshell/bili-blocklist-sync",
   "from": "github",
-  "description": "在不同账号或设备间同步B站黑名单",
+  "description": "多个B站账号之间同步同一份黑名单",
   "category": "other",
   "icons": [
     "rust"

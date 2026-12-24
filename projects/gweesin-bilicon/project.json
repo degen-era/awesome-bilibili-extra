@@ -4,7 +4,7 @@
   "name": "bilicon",
   "link": "gweesin/bilicon",
   "from": "github",
-  "description": "在其他场景中便捷使用B站表情包的工具",
+  "description": "把 B站表情包拿到别的地方用，不用一张张存",
   "category": "development",
   "icons": [
     "ts"

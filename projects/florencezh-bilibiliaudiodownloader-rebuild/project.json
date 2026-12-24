@@ -4,7 +4,7 @@
   "name": "BilibiliAudioDownloader-rebuild",
   "link": "FlorenceZh/BilibiliAudioDownloader-rebuild",
   "from": "github",
-  "description": "下载B站视频音轨的工具，支持多P视频",
+  "description": "只下视频的声音，多 P 也能一并下好带封面",
   "category": "download",
   "icons": [
     "py",

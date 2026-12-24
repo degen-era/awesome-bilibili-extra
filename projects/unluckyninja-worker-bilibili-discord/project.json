@@ -4,7 +4,7 @@
   "name": "worker-bilibili-discord",
   "link": "UnluckyNinja/worker-bilibili-discord",
   "from": "github",
-  "description": "基于Cloudflare Worker监测B站动态并推送到Discord",
+  "description": "部署在Cloudflare Worker上，UP主发动态就推到Discord",
   "category": "monitoring-push",
   "icons": [
     "ts"

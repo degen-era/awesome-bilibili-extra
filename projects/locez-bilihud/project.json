@@ -4,7 +4,7 @@
   "name": "B站弹幕阅读器 (bilihud)",
   "link": "locez/bilihud",
   "from": "github",
-  "description": "全屏游戏时悬浮显示B站直播弹幕的Qt阅读器",
+  "description": "打全屏游戏时把直播弹幕悬浮在画面上看",
   "category": "live-tools",
   "icons": [
     "py",

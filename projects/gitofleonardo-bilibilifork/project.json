@@ -4,7 +4,7 @@
   "name": "BilibiliFork",
   "link": "gitofleonardo/BilibiliFork",
   "from": "github",
-  "description": "将他人的番剧列表导入自己账号的工具",
+  "description": "把别人的追番列表一键搬到自己账号，省得挨个点",
   "category": "other",
   "icons": [
     "kotlin"

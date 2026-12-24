@@ -4,7 +4,7 @@
   "name": "Bilibili直播自定义皮肤背景",
   "link": "387120",
   "from": "greasyfork",
-  "description": "自定义B站直播间皮肤与背景，仅自己可见",
+  "description": "给直播间换自己喜欢的皮肤背景，别人看不见",
   "category": "userscript-live",
   "icons": [
     "js"

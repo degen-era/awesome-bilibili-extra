@@ -4,7 +4,7 @@
   "name": "Bilibili-Live-Message",
   "link": "GoldrenEggs/Bilibili-Live-Message",
   "from": "github",
-  "description": "爬取B站直播间消息并支持自定义处理",
+  "description": "爬直播间消息，自己写代码想怎么处理都行",
   "category": "development",
   "icons": [
     "py"

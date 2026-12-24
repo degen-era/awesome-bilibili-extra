@@ -4,7 +4,7 @@
   "name": "bilibili-live-notification",
   "link": "NateScarlet/bilibili-live-notification",
   "from": "github",
-  "description": "B站直播事件Webhook与开播邮件提醒工具",
+  "description": "监控直播间，开播发邮件或 Webhook 提醒",
   "category": "monitoring-push",
   "icons": [
     "py",

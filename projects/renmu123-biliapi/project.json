@@ -4,7 +4,7 @@
   "name": "biliAPI",
   "link": "renmu123/biliAPI",
   "from": "github",
-  "description": "基于Netty连接B站直播间弹幕流的接口库",
+  "description": "Node.js 用的B站接口库，能登录、传视频",
   "category": "development",
   "icons": [
     "ts"

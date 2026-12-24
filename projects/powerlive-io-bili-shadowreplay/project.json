@@ -4,7 +4,7 @@
   "name": "bili-shadowreplay",
   "link": "powerlive-io/bili-shadowreplay",
   "from": "github",
-  "description": "B站直播实时切片工具，边播边截取精彩片段",
+  "description": "边录边剪直播切片，几分钟就能投稿",
   "category": "live-tools",
   "icons": [
     "rust"

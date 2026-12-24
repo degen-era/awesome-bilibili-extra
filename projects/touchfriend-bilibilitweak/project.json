@@ -4,7 +4,7 @@
   "name": "BiliBiliTweak",
   "link": "TouchFriend/BiliBiliTweak",
   "from": "github",
-  "description": "iOS越狱插件，去除B站客户端广告",
+  "description": "iOS 越狱插件，去掉B站客户端里的广告",
   "category": "related-plugins",
   "icons": [
     "C",

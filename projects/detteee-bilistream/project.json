@@ -4,7 +4,7 @@
   "name": "Bilistream",
   "link": "Detteee/bilistream",
   "from": "github",
-  "description": "将YouTube或Twitch直播自动转播到B站的Rust工具",
+  "description": "把 YouTube、Twitch 直播自动转到 B站播",
   "category": "live-tools",
   "icons": [
     "rust",

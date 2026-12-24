@@ -4,7 +4,7 @@
   "name": "bv",
   "link": "aaa1115910/bv",
   "from": "github",
-  "description": "第三方B站Android TV电视客户端",
+  "description": "在安卓电视上看B站的第三方客户端",
   "category": "third-party-clients",
   "icons": [
     "kotlin",

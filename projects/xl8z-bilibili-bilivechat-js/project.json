@@ -4,7 +4,7 @@
   "name": "BILiveChat.js",
   "link": "XL8Z/BiliBili_BiLiveChat.js",
   "from": "github",
-  "description": "纯前端弹幕展示板，在网页中显示直播弹幕",
+  "description": "纯前端弹幕板，塞进OBS就能在直播里显示弹幕",
   "category": "live-tools",
   "icons": [
     "js"
