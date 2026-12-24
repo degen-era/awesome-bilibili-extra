@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "florencezh-bilibiliaudiodownloader-rebuild",
+  "name": "BilibiliAudioDownloader-rebuild",
+  "link": "FlorenceZh/BilibiliAudioDownloader-rebuild",
+  "from": "github",
+  "description": "下载B站视频音轨的工具，支持多P视频",
+  "category": "download",
+  "icons": [
+    "py",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

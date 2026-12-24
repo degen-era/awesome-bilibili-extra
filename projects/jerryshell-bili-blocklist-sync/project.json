@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "jerryshell-bili-blocklist-sync",
+  "name": "bili-blocklist-sync",
+  "link": "jerryshell/bili-blocklist-sync",
+  "from": "github",
+  "description": "在不同账号或设备间同步B站黑名单",
+  "category": "other",
+  "icons": [
+    "rust"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

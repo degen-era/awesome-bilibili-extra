@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "wenshancheng-bilibili-tasks",
+  "name": "BiliBili-tasks",
+  "link": "wenshancheng/BiliBili-tasks",
+  "from": "github",
+  "description": "Python 脚本自动做每日经验任务与直播签到",
+  "category": "daily-tasks",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

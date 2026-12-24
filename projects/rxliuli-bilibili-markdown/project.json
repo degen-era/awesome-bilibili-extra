@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "rxliuli-bilibili-markdown",
+  "name": "bilibili-markdown",
+  "link": "rxliuli/bilibili-markdown",
+  "from": "github",
+  "description": "让专栏编辑器支持粘贴导入 Markdown 的扩展",
+  "category": "browser-extension-main",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

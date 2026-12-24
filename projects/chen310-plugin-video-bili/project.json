@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "chen310-plugin-video-bili",
+  "name": "plugin.video.bili",
+  "link": "chen310/plugin.video.bili",
+  "from": "github",
+  "description": "Kodi插件，在电视盒子上浏览播放B站视频",
+  "category": "related-plugins",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

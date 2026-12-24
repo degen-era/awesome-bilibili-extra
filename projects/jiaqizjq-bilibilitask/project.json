@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "jiaqizjq-bilibilitask",
+  "name": "bilibiliTask",
+  "link": "JiaQiZJQ/bilibiliTask",
+  "from": "github",
+  "description": "自动完成 B 站每日签到的脚本工具",
+  "category": "daily-tasks",
+  "icons": [
+    "java",
+    "jar"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

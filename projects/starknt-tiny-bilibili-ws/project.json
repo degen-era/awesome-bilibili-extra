@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "starknt-tiny-bilibili-ws",
+  "name": "tiny-bilibili-ws",
+  "link": "starknt/tiny-bilibili-ws",
+  "from": "github",
+  "description": "轻量级B站直播WebSocket API封装库",
+  "category": "development",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

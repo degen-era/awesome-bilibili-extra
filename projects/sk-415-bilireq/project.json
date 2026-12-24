@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "sk-415-bilireq",
+  "name": "bilireq",
+  "link": "SK-415/bilireq",
+  "from": "github",
+  "description": "原HarukaBot使用的B站请求封装库",
+  "category": "development",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

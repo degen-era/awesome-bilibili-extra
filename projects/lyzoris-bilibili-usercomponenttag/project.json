@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lyzoris-bilibili-usercomponenttag",
+  "name": "Bilibili【哔哩哔哩】 用户成分标签",
+  "link": "lyzoris/Bilibili-UserComponentTag",
+  "from": "github",
+  "description": "按近期动态与粉丝勋章为B站用户添加成分标签",
+  "category": "userscript-all",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-398655",
+  "name": "哔哩哔哩视频页面常驻显示AV/BV号",
+  "link": "398655",
+  "from": "greasyfork",
+  "description": "在视频页常驻显示 AV/BV 号并自定义标题下方信息栏",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "wherewhere-hexo-tag-bilibili-card",
+  "name": "hexo-tag-bilibili-card",
+  "link": "wherewhere/hexo-tag-bilibili-card",
+  "from": "github",
+  "description": "Hexo标签插件，在文章中插入B站内容卡片",
+  "category": "related-plugins",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

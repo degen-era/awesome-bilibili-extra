@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "vinouno-bilibilidanmucrawler",
+  "name": "BilibiliDanmuCrawler",
+  "link": "vinouno/BilibiliDanmuCrawler",
+  "from": "github",
+  "description": "爬取视频弹幕并生成词云图的工具",
+  "category": "data-analysis",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

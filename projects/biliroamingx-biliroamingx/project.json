@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "biliroamingx-biliroamingx",
+  "name": "BiliRoamingX",
+  "link": "BiliRoamingX/BiliRoamingX",
+  "from": "github",
+  "description": "基于ReVanced的B站安卓客户端增强模块",
+  "category": "monitoring-push",
+  "icons": [
+    "jar",
+    "kotlin"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "jiran214-chatbilibili",
+  "name": "chatBilibili",
+  "link": "jiran214/chatBilibili",
+  "from": "github",
+  "description": "基于 ChatGPT 生成视频概要并支持上下文问答的工具",
+  "category": "data-analysis",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

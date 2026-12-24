@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-372289",
+  "name": "哔哩哔哩查看原图",
+  "link": "372289",
+  "from": "greasyfork",
+  "description": "在B站内查看动态与专栏图片的原图大图",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "gaogaotiantian-biliscope",
+  "name": "biliscope",
+  "link": "gaogaotiantian/biliscope",
+  "from": "github",
+  "description": "在任意 B 站页面快速查询 UP 主详细信息的扩展",
+  "category": "browser-extension-all",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

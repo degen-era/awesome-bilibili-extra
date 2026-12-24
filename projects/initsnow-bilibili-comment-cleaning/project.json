@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "initsnow-bilibili-comment-cleaning",
+  "name": "bilibili-comment-cleaning",
+  "link": "Initsnow/bilibili-comment-cleaning",
+  "from": "github",
+  "description": "批量删除B站历史评论，清理个人评论记录",
+  "category": "other",
+  "icons": [
+    "rust",
+    "exe",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

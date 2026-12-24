@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ahcorn-bilibili-batch-unsubscribe",
+  "name": "Bilibili-Batch-Unsubscribe",
+  "link": "AHCorn/Bilibili-Batch-Unsubscribe",
+  "from": "github",
+  "description": "批量管理B站订阅，可一键取消全部订阅",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

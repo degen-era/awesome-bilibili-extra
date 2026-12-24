@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "yixiaojiu-bilibili-bangumi-component",
+  "name": "bilibili-bangumi-component",
+  "link": "yixiaojiu/bilibili-bangumi-component",
+  "from": "github",
+  "description": "WebComponent组件，展示B站与Bangumi追番列表",
+  "category": "related-plugins",
+  "icons": [
+    "ts",
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

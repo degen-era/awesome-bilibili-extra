@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "withsalt-bilibililivetools",
+  "name": "BilibiliLiveTools",
+  "link": "withsalt/BilibiliLiveTools",
+  "from": "github",
+  "description": "B站直播工具，自动登录并获取推流地址",
+  "category": "live-tools",
+  "icons": [
+    "c#",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

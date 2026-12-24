@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "reorx-minimal-bilibili",
+  "name": "Minimal Bilibili",
+  "link": "reorx/minimal-bilibili",
+  "from": "github",
+  "description": "纯净化 B 站首页视频发现体验的浏览器扩展",
+  "category": "browser-extension-main",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

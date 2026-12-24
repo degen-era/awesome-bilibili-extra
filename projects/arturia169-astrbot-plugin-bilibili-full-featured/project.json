@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "arturia169-astrbot-plugin-bilibili-full-featured",
+  "name": "📺 AstrBot Bilibili Full Featured Plugin",
+  "link": "Arturia169/astrbot_plugin_Bilibili-Full-Featured",
+  "from": "github",
+  "description": "AstrBot插件，查询B站视频用户直播并AI总结",
+  "category": "related-plugins",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

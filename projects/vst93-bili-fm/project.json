@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "vst93-bili-fm",
+  "name": "bili-fm",
+  "link": "vst93/bili-fm",
+  "from": "github",
+  "description": "以音频方式收听B站节目的播放器",
+  "category": "third-party-clients",
+  "icons": [
+    "ts",
+    "exe",
+    "go"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

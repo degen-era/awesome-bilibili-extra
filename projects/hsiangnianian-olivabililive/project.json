@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "hsiangnianian-olivabililive",
+  "name": "OlivaBiliLive",
+  "link": "HsiangNianian/OlivaBiliLive",
+  "from": "github",
+  "description": "基于OlivOS的可插件化B站直播间机器人",
+  "category": "live-tools",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

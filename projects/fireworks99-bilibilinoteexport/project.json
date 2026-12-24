@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "fireworks99-bilibilinoteexport",
+  "name": "bilibiliNoteExport",
+  "link": "fireworks99/bilibiliNoteExport",
+  "from": "github",
+  "description": "将B站视频笔记一键导出为PDF文件",
+  "category": "other",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

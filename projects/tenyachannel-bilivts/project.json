@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "tenyachannel-bilivts",
+  "name": "biliVTS",
+  "link": "TenyaChannel/biliVTS",
+  "from": "github",
+  "description": "用B站直播弹幕控制Live2D模型的工具",
+  "category": "live-tools",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

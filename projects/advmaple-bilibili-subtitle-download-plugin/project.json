@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "advmaple-bilibili-subtitle-download-plugin",
+  "name": "bilibili-subtitle-download-plugin",
+  "link": "AdvMaple/bilibili-subtitle-download-plugin",
+  "from": "github",
+  "description": "从B站下载字幕、视频与音频的浏览器插件",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

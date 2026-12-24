@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "tjxwork-bilibili-blocked-videos-by-tags",
+  "name": "Bilibili Blocked Videos By Tags",
+  "link": "tjxwork/bilibili_blocked_videos_by_tags",
+  "from": "github",
+  "description": "按标签、标题、时长、UP等规则屏蔽B站视频卡片",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

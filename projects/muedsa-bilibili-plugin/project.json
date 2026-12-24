@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "muedsa-bilibili-plugin",
+  "name": "bilibili-plugin",
+  "link": "muedsa/bilibili-plugin",
+  "from": "github",
+  "description": "TvBox插件，为影视应用提供B站数据源",
+  "category": "related-plugins",
+  "icons": [
+    "kotlin"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

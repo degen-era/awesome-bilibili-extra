@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "knva-nonebot-plugin-biliav",
+  "name": "nonebot_plugin_biliav",
+  "link": "knva/nonebot_plugin_biliav",
+  "from": "github",
+  "description": "在 QQ 中查看 B 站视频信息的 NoneBot 插件",
+  "category": "monitoring-push",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

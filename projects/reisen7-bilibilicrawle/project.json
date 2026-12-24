@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "reisen7-bilibilicrawle",
+  "name": "bilibiliCrawle",
+  "link": "reisen7/bilibiliCrawle",
+  "from": "github",
+  "description": "爬取 B 站弹幕与评论数据的爬虫应用",
+  "category": "data-analysis",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

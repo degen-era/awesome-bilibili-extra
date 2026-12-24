@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "cctyl-bilirecommbehaviorcorrection",
+  "name": "BiliRecommBehaviorCorrection",
+  "link": "cctyl/BiliRecommBehaviorCorrection",
+  "from": "github",
+  "description": "通过调整互动行为纠正B站视频推荐倾向",
+  "category": "other",
+  "icons": [
+    "jar"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

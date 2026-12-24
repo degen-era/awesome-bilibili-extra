@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "liangyuxuan-bilibili-live-helper",
+  "name": "Bilibili-live-helper",
+  "link": "LiangYuxuan/bilibili-live-helper",
+  "from": "github",
+  "description": "B站直播相关自动化脚本集合",
+  "category": "live-tools",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "etnatker-koishi-plugin-bili-link-previewer",
+  "name": "koishi-plugin-bili-link-previewer",
+  "link": "etnAtker/koishi-plugin-bili-link-previewer",
+  "from": "github",
+  "description": "Koishi插件，将B站链接渲染为视频预览图",
+  "category": "related-plugins",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

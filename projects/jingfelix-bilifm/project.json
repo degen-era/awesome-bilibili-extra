@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "jingfelix-bilifm",
+  "name": "BiliFM",
+  "link": "jingfelix/BiliFM",
+  "from": "github",
+  "description": "下载指定UP主全部或定量视频音频的工具",
+  "category": "download",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-454784",
+  "name": "B站笔记快捷键",
+  "link": "454784",
+  "from": "greasyfork",
+  "description": "为B站笔记添加快捷键，提高记笔记效率",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "amorter-biliticker-gt",
+  "name": "biliTicker_gt",
+  "link": "Amorter/biliTicker_gt",
+  "from": "github",
+  "description": "biliTicker抢票工具的自动验证模块",
+  "category": "development",
+  "icons": [
+    "rust",
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

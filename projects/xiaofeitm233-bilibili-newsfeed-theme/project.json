@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "xiaofeitm233-bilibili-newsfeed-theme",
+  "name": "bilibili-activity-theme",
+  "link": "xiaofeiTM233/bilibili-newsfeed-theme",
+  "from": "github",
+  "description": "为B站动态页提供自定义主题样式",
+  "category": "other",
+  "icons": [],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

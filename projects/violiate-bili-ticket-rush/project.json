@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "violiate-bili-ticket-rush",
+  "name": "BiliTicketRush",
+  "link": "Violiate/bili_ticket_rush",
+  "from": "github",
+  "description": "基于Rust的B站会员购自动抢票工具",
+  "category": "other",
+  "icons": [
+    "rust",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

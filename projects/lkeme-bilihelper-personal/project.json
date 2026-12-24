@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lkeme-bilihelper-personal",
+  "name": "BiliHelper-personal",
+  "link": "lkeme/BiliHelper-personal",
+  "from": "github",
+  "description": "PHP 版哔哩哔哩助手，辅助账号日常操作",
+  "category": "daily-tasks",
+  "icons": [
+    "php"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "tnxg-bilibili-live-stream",
+  "name": "Bili Live Stream",
+  "link": "TNXG/bilibili_live_stream",
+  "from": "github",
+  "description": "Rust命令行工具，扫码登录获取B站推流码信息",
+  "category": "live-tools",
+  "icons": [
+    "rust",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

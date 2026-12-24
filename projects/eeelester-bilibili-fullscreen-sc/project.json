@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "eeelester-bilibili-fullscreen-sc",
+  "name": "bilibili-fullscreen-sc",
+  "link": "eeelester/bilibili-fullscreen-sc",
+  "from": "github",
+  "description": "直播全屏时也能展示醒目留言 SC 的插件",
+  "category": "browser-extension-live",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

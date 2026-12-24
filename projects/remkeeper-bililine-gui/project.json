@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "remkeeper-bililine-gui",
+  "name": "BiliLine_GUI",
+  "link": "RemKeeper/BiliLine_GUI",
+  "from": "github",
+  "description": "B站排队姬GUI版，管理观众排队上车",
+  "category": "live-tools",
+  "icons": [
+    "go",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

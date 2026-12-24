@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "1dyer-bilibili-comment-crawler",
+  "name": "bilibili-comment-crawler",
+  "link": "1dyer/bilibili-comment-crawler",
+  "from": "github",
+  "description": "爬取一级评论及二级回复并导出 CSV 的爬虫",
+  "category": "data-analysis",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "rovniced-bilibili-skin",
+  "name": "bilibili-skin",
+  "link": "Rovniced/bilibili-skin",
+  "from": "github",
+  "description": "为B站提供个性装扮主题的资源合集",
+  "category": "other",
+  "icons": [],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

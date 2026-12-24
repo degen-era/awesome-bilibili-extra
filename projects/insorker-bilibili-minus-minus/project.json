@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "insorker-bilibili-minus-minus",
+  "name": "Bilibili-Minus-Minus",
+  "link": "insorker/Bilibili-Minus-Minus",
+  "from": "github",
+  "description": "简化B站网页版视频界面，减少冗余元素干扰",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "nanssye-bilisearchplugin",
+  "name": "BiliSearchPlugin",
+  "link": "NanSsye/BiliSearchPlugin",
+  "from": "github",
+  "description": "XYBotV2插件，在聊天中搜索B站番剧链接",
+  "category": "related-plugins",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

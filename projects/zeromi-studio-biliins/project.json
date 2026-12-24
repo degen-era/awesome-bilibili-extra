@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "zeromi-studio-biliins",
+  "name": "BiliIns",
+  "link": "ZeroMi-Studio/BiliIns",
+  "from": "github",
+  "description": "对比单稿与多稿视频数据并支持本地AI分析的工具",
+  "category": "up-tools",
+  "icons": [
+    "py",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

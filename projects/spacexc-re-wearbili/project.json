@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "spacexc-re-wearbili",
+  "name": "Re-WearBili",
+  "link": "SpaceXC/Re-WearBili",
+  "from": "github",
+  "description": "在智能手表上观看B站的第三方客户端",
+  "category": "third-party-clients",
+  "icons": [
+    "kotlin"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

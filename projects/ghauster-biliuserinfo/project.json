@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ghauster-biliuserinfo",
+  "name": "BiliUserInfo",
+  "link": "Ghauster/BiliUserInfo",
+  "from": "github",
+  "description": "精确爬取 B 站用户公开数据的爬虫工具",
+  "category": "data-analysis",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

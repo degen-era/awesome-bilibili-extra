@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "cangkongman-crawling-bilibili-personal-collect",
+  "name": "crawling-bilibili-personal-collect",
+  "link": "cangkongman/crawling-bilibili-personal-collect",
+  "from": "github",
+  "description": "爬取个人B站收藏夹信息并导出为Excel",
+  "category": "data-analysis",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

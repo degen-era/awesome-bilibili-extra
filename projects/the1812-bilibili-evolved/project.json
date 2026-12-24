@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "the1812-bilibili-evolved",
+  "name": "Bilibili-Evolved",
+  "link": "the1812/Bilibili-Evolved",
+  "from": "github",
+  "description": "功能全面的B站增强脚本，含下载、界面简化、夜间模式等",
+  "category": "userscript-all",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

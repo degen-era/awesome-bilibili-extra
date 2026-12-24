@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "mengdehong-giligili",
+  "name": "GiliGili",
+  "link": "mengdehong/GiliGili",
+  "from": "github",
+  "description": "用 Rust 和 GPUI 构建的跨平台第三方哔哩哔哩桌面客户端，支持弹幕、直播与离线下载",
+  "category": "third-party-clients",
+  "icons": [
+    "rust",
+    "exe",
+    "linux",
+    "mac"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

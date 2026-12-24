@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "cotaku-bibi-release",
+  "name": "Bibi-Release",
+  "link": "cotaku/Bibi-Release",
+  "from": "github",
+  "description": "UWP版第三方B站Windows客户端",
+  "category": "third-party-clients",
+  "icons": [
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

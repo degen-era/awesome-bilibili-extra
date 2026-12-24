@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "mark9804-bilibili-danmaku-regex",
+  "name": "bilibili-danmaku-regex",
+  "link": "Mark9804/bilibili-danmaku-regex",
+  "from": "github",
+  "description": "配合pakku.js使用的B站弹幕屏蔽正则规则",
+  "category": "other",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

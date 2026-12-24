@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "monsterhhe-bilibili-dynamic-del",
+  "name": "bilibili-dynamic-del",
+  "link": "monSteRhhe/bilibili-dynamic-del",
+  "from": "github",
+  "description": "自动删除B站转发抽奖动态，清理动态页",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

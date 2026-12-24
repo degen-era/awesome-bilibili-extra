@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lovegaoshi-azusa-player-mobile",
+  "name": "azusa-player-mobile",
+  "link": "lovegaoshi/azusa-player-mobile",
+  "from": "github",
+  "description": "移动端第三方B站音乐播放器应用",
+  "category": "third-party-clients",
+  "icons": [
+    "ts",
+    "android"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

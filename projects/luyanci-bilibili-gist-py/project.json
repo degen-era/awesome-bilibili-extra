@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "luyanci-bilibili-gist-py",
+  "name": "bilibili-gist-py",
+  "link": "luyanci/bilibili-gist-py",
+  "from": "github",
+  "description": "将 B 站个人信息与近期投稿同步到置顶 Gist",
+  "category": "data-analysis",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

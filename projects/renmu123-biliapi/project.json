@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "renmu123-biliapi",
+  "name": "biliAPI",
+  "link": "renmu123/biliAPI",
+  "from": "github",
+  "description": "基于Netty连接B站直播间弹幕流的接口库",
+  "category": "development",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

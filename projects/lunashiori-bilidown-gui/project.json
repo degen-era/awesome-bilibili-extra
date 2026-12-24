@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lunashiori-bilidown-gui",
+  "name": "BiliDown-GUI",
+  "link": "LunaShiori/BiliDown-GUI",
+  "from": "github",
+  "description": "带简洁操作界面的B站视频下载器",
+  "category": "download",
+  "icons": [
+    "py",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

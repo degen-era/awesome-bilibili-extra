@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "injahow-bilibili-parse",
+  "name": "bilibili-parse",
+  "link": "injahow/bilibili-parse",
+  "from": "github",
+  "description": "提供B站视频解析能力的API服务",
+  "category": "other",
+  "icons": [
+    "php"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

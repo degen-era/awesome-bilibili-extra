@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "xiaokanla-batch-download-bilibili-playlists",
+  "name": "Batch-download-Bilibili-playlists",
+  "link": "xiaokanla/Batch-download-Bilibili-playlists",
+  "from": "github",
+  "description": "用于批量下载B站收藏夹视频的程序",
+  "category": "download",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

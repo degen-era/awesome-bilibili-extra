@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "zjkwdy-bili-app-splash",
+  "name": "bili_app_splash",
+  "link": "zjkwdy/bili_app_splash",
+  "from": "github",
+  "description": "自动下载B站壁纸娘与开屏图，并通过Actions每日同步",
+  "category": "other",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

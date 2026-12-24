@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ahcorn-bilibili-favlist-export",
+  "name": "Bilibili-Favlist-Export",
+  "link": "AHCorn/Bilibili-Favlist-Export",
+  "from": "github",
+  "description": "将B站收藏夹导出为 CSV 或 HTML 文件备份",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

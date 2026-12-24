@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "nasawz-lucky-bilibili-web",
+  "name": "lucky_bilibili_web",
+  "link": "nasawz/lucky_bilibili_web",
+  "from": "github",
+  "description": "帮助UP主为恰饭视频开展抽奖活动的工具",
+  "category": "up-tools",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

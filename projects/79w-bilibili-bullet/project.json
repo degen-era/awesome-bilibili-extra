@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "79w-bilibili-bullet",
+  "name": "bilibili-bullet",
+  "link": "79W/bilibili-bullet",
+  "from": "github",
+  "description": "通过WebSocket实时爬取B站直播弹幕",
+  "category": "development",
+  "icons": [
+    "vue"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

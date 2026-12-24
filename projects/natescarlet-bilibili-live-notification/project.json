@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "natescarlet-bilibili-live-notification",
+  "name": "bilibili-live-notification",
+  "link": "NateScarlet/bilibili-live-notification",
+  "from": "github",
+  "description": "B站直播事件Webhook与开播邮件提醒工具",
+  "category": "monitoring-push",
+  "icons": [
+    "py",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

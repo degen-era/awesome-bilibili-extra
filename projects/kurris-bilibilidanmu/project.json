@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "kurris-bilibilidanmu",
+  "name": "BilibiliDanMu",
+  "link": "Kurris/BilibiliDanMu",
+  "from": "github",
+  "description": "B站弹幕工具，查看与处理直播弹幕",
+  "category": "live-tools",
+  "icons": [
+    "c#",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

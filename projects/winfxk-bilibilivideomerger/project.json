@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "winfxk-bilibilivideomerger",
+  "name": "BiliBili 缓存视频合并工具",
+  "link": "WinfXK/BiliBiliVideoMerger",
+  "from": "github",
+  "description": "将B站缓存视频合并为完整文件的工具",
+  "category": "download",
+  "icons": [
+    "c#",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

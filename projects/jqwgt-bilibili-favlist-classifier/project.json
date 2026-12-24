@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "jqwgt-bilibili-favlist-classifier",
+  "name": "Bilibili收藏夹自动分类",
+  "link": "jqwgt/bilibili-favlist-classifier",
+  "from": "github",
+  "description": "按视频分区自动分类B站收藏夹到不同收藏夹",
+  "category": "userscript-all",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

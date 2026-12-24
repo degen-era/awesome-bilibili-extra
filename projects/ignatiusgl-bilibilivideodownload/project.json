@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ignatiusgl-bilibilivideodownload",
+  "name": "BiliBiliVideoDownload",
+  "link": "IgnatiusGL/BiliBiliVideoDownload",
+  "from": "github",
+  "description": "Windows平台的B站视频下载工具",
+  "category": "download",
+  "icons": [
+    "jar",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

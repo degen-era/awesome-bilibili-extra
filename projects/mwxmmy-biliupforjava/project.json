@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "mwxmmy-biliupforjava",
+  "name": "biliupforjava",
+  "link": "mwxmmy/biliupforjava",
+  "from": "github",
+  "description": "基于Webhook的录播自动上传投稿工具，网页配置",
+  "category": "live-tools",
+  "icons": [
+    "jar",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

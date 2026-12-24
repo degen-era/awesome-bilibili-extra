@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lorniu-bilibili-el",
+  "name": "Rbilibili.el",
+  "link": "lorniu/bilibili.el",
+  "from": "github",
+  "description": "Emacs插件，在编辑器内浏览观看B站内容",
+  "category": "related-plugins",
+  "icons": [],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

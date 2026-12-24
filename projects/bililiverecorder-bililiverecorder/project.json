@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "bililiverecorder-bililiverecorder",
+  "name": "BililiveRecorder",
+  "link": "BililiveRecorder/BililiveRecorder",
+  "from": "github",
+  "description": "B站直播录制工具，自动保存直播回放",
+  "category": "live-tools",
+  "icons": [
+    "c#",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

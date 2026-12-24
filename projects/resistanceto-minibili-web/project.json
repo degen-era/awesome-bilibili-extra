@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "resistanceto-minibili-web",
+  "name": "MiniBili",
+  "link": "ResistanceTo/MiniBili-WEB",
+  "from": "github",
+  "description": "MiniBili第三方客户端的官方网站仓库",
+  "category": "third-party-clients",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

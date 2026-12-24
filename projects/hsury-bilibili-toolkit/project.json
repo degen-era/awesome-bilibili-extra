@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "hsury-bilibili-toolkit",
+  "name": "Bilibili-Toolkit",
+  "link": "Hsury/Bilibili-Toolkit",
+  "from": "github",
+  "description": "B站辅助工具箱，支持多种登录方式与多用户操作",
+  "category": "development",
+  "icons": [
+    "py",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

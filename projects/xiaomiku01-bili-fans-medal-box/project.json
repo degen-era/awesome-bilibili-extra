@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "xiaomiku01-bili-fans-medal-box",
+  "name": "bili-fans-medal-box",
+  "link": "XiaoMiku01/bili-fans-medal-box",
+  "from": "github",
+  "description": "在GitHub Gist中展示B站粉丝牌等级与升级进度",
+  "category": "other",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

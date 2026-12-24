@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "fanghean-bilibili-dynamic-wordcloud",
+  "name": "爬取B站动态关键词并绘制词云图",
+  "link": "FangHean/bilibili-dynamic-wordcloud",
+  "from": "github",
+  "description": "爬取用户动态文本分词后绘制词云图的工具",
+  "category": "data-analysis",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

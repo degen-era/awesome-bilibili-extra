@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "hydrotho-bilibili-livestream-reminder",
+  "name": "BiliBili_Livestream_Reminder",
+  "link": "hydrotho/BiliBili_Livestream_Reminder",
+  "from": "github",
+  "description": "监控B站直播间开播并通过Telegram机器人通知",
+  "category": "monitoring-push",
+  "icons": [
+    "py",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

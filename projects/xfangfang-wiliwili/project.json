@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "xfangfang-wiliwili",
+  "name": "wiliwili",
+  "link": "xfangfang/wiliwili",
+  "from": "github",
+  "description": "为手柄操作设计的跨平台第三方B站客户端",
+  "category": "third-party-clients",
+  "icons": [
+    "c++",
+    "exe",
+    "linux",
+    "mac"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

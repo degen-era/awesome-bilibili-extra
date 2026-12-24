@@ -1,0 +1,18 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "owner-repo",
+  "name": "项目名",
+  "link": "owner/repo",
+  "from": "github",
+  "description": "一句话说清这个项目是什么、解决什么问题",
+  "category": "other",
+  "icons": ["ts"],
+  "tags": [],
+  "status": "active",
+  "addedAt": "2026-01-01",
+  "updatedAt": null,
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "nomination-nrb-visualbilibili",
+  "name": "VisualBilibili",
+  "link": "Nomination-NRB/VisualBilibili",
+  "from": "github",
+  "description": "爬取 UP 主视频详情并可视化呈现的数据分析工具",
+  "category": "data-analysis",
+  "icons": [
+    "py",
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

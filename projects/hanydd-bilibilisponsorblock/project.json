@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "hanydd-bilibilisponsorblock",
+  "name": "BilibiliSponsorBlock",
+  "link": "hanydd/BilibiliSponsorBlock",
+  "from": "github",
+  "description": "自动跳过视频中恰饭广告片段的浏览器插件",
+  "category": "browser-extension-main",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

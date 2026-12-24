@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "clionertr-bilibili-video-high-quality-video-mark",
+  "name": "B站优质视频标记",
+  "link": "clionertr/bilibili-video-High-quality-video-mark",
+  "from": "github",
+  "description": "按点赞播放比在B站首页与视频页标记优质视频",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lilei2603-bilibili-follow",
+  "name": "bilibili-follow",
+  "link": "lilei2603/bilibili-follow",
+  "from": "github",
+  "description": "在B站首页展示关注UP专区，方便追更",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

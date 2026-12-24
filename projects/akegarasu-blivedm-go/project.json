@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "akegarasu-blivedm-go",
+  "name": "blivedm-go",
+  "link": "Akegarasu/blivedm-go",
+  "from": "github",
+  "description": "B站直播弹幕Go语言库，用于接收弹幕消息",
+  "category": "development",
+  "icons": [
+    "go"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

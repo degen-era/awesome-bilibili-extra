@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "hina-chat-astrbot-plugin-bilibili-adapter",
+  "name": "Bilibili Adapter For AstrBot",
+  "link": "Hina-Chat/astrbot_plugin_bilibili_adapter",
+  "from": "github",
+  "description": "AstrBot适配器，接入B站私信消息收发",
+  "category": "related-plugins",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

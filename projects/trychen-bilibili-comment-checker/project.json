@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "trychen-bilibili-comment-checker",
+  "name": "bilibili-comment-checker",
+  "link": "trychen/bilibili-comment-checker",
+  "from": "github",
+  "description": "在B站评论区自动标注用户成分的油猴脚本",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

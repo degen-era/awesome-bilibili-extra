@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "zxc7563598-php-bilibili-danmu",
+  "name": "php-bilibili-danmu",
+  "link": "zxc7563598/php-bilibili-danmu",
+  "from": "github",
+  "description": "PHP版弹幕姬，礼物答谢、定时广告与自动回复",
+  "category": "live-tools",
+  "icons": [
+    "php",
+    "cli",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

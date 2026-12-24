@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "mghanw-bilibili-downloader-py",
+  "name": "Bilibili Downloader",
+  "link": "mghanw/Bilibili-Downloader-py",
+  "from": "github",
+  "description": "轻量B站下载器，支持视频、番剧、电影与电视剧",
+  "category": "download",
+  "icons": [
+    "py",
+    "cli",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

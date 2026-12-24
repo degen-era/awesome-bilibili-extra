@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "mioayaya-fake-bilibili",
+  "name": "fake_bilibili",
+  "link": "Mioayaya/fake_bilibili",
+  "from": "github",
+  "description": "用Kotlin仿制B站安卓应用的练手项目",
+  "category": "third-party-clients",
+  "icons": [
+    "kotlin",
+    "android"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

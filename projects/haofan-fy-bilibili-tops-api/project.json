@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "haofan-fy-bilibili-tops-api",
+  "name": "B站TOP排行榜爬虫项目",
+  "link": "HaoFan-Fy/bilibili-tops-API",
+  "from": "github",
+  "description": "获取 B 站各分区 TOP 排行榜数据的 Python 爬虫",
+  "category": "data-analysis",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

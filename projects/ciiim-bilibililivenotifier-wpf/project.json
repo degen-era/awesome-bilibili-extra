@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ciiim-bilibililivenotifier-wpf",
+  "name": "BilibiliLiveNotifier_WPF",
+  "link": "ciiim/BilibiliLiveNotifier_WPF",
+  "from": "github",
+  "description": "WPF直播通知小工具，提醒B站主播开播",
+  "category": "live-tools",
+  "icons": [
+    "c#"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

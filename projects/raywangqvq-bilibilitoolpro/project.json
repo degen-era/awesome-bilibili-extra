@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "raywangqvq-bilibilitoolpro",
+  "name": "BiliBiliToolPro",
+  "link": "RayWangQvQ/BiliBiliToolPro",
+  "from": "github",
+  "description": "支持 Docker、青龙等多方式部署的 B 站自动任务工具",
+  "category": "daily-tasks",
+  "icons": [
+    "c#",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

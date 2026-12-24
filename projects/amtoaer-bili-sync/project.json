@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "amtoaer-bili-sync",
+  "name": "bili-sync",
+  "link": "amtoaer/bili-sync",
+  "from": "github",
+  "description": "基于Python asyncio同步下载B站收藏夹的工具",
+  "category": "download",
+  "icons": [
+    "py",
+    "docker",
+    "rust"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

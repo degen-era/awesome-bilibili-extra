@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "3shain-comen",
+  "name": "Comen",
+  "link": "3Shain/Comen",
+  "from": "github",
+  "description": "直播弹幕栏，在画面中整齐展示观众弹幕",
+  "category": "live-tools",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

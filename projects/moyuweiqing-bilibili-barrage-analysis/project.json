@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "moyuweiqing-bilibili-barrage-analysis",
+  "name": "bilibili-barrage-analysis",
+  "link": "moyuweiqing/bilibili-barrage-analysis",
+  "from": "github",
+  "description": "对弹幕做词频与情感分析并可视化的分析工具",
+  "category": "data-analysis",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

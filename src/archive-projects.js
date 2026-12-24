@@ -46,7 +46,25 @@ function readCatalog(root) {
       });
     }
   }
-  visit(path.join(root,'RAW_DATA'));
+  const projectsDir = path.join(root, 'projects');
+  if (fs.existsSync(projectsDir)) {
+    // 新结构：projects/<slug>/project.json（跳过 _template 等下划线目录）
+    for (const e of fs.readdirSync(projectsDir, { withFileTypes: true })
+        .sort((a,b) => cmp(a.name,b.name))) {
+      if (!e.isDirectory() || e.name.startsWith('_')) continue;
+      const file = path.join(projectsDir, e.name, 'project.json');
+      let row;
+      try { row = JSON.parse(fs.readFileSync(file, 'utf8')); }
+      catch (err) { throw new Error('无效项目：projects/' + e.name + '/project.json', { cause: err }); }
+      if (!row || typeof row.name !== 'string' || !row.name.trim() ||
+          typeof row.from !== 'string' || !['string','number'].includes(typeof row.link)) {
+        throw new Error('无效项目：projects/' + e.name + '/project.json');
+      }
+      rows.push({ category: row.category || '', from: row.from, link: row.link, name: row.name });
+    }
+  } else {
+    visit(path.join(root,'RAW_DATA'));
+  }
   if (!rows.length) throw new Error('清单为空；保留上一版结果。');
   return rows;
 }

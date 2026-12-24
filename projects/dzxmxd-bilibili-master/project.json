@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "dzxmxd-bilibili-master",
+  "name": "bilibili_master",
+  "link": "dzxmxd/bilibili_master",
+  "from": "github",
+  "description": "对B站排行榜数据进行分析与可视化展示",
+  "category": "data-analysis",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

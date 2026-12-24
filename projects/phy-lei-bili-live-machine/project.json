@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "phy-lei-bili-live-machine",
+  "name": "bili-live-machine",
+  "link": "phy-lei/bili-live-machine",
+  "from": "github",
+  "description": "B站直播姬与弹幕姬合一的直播辅助工具",
+  "category": "live-tools",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

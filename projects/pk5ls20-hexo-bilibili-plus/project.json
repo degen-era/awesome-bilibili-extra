@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "pk5ls20-hexo-bilibili-plus",
+  "name": "hexo-bilibili-plus",
+  "link": "pk5ls20/hexo-bilibili-plus",
+  "from": "github",
+  "description": "Hexo插件，在文章中快速嵌入B站视频",
+  "category": "related-plugins",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

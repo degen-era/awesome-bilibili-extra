@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "javazeroo-bilibili-senior-llm",
+  "name": "bilibili_senior_llm",
+  "link": "JavaZeroo/bilibili_senior_llm",
+  "from": "github",
+  "description": "使用大模型自动解答B站硬核会员考试题目",
+  "category": "other",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

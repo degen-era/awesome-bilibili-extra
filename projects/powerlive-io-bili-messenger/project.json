@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "powerlive-io-bili-messenger",
+  "name": "BiliMessenger",
+  "link": "powerlive-io/bili-messenger",
+  "from": "github",
+  "description": "帮助主播向舰长批量发送私信的群发助手",
+  "category": "other",
+  "icons": [
+    "vue",
+    "c"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

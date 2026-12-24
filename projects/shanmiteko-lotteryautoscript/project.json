@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "shanmiteko-lotteryautoscript",
+  "name": "LotteryAutoScript",
+  "link": "shanmiteko/LotteryAutoScript",
+  "from": "github",
+  "description": "辅助处理B站动态抽奖的自动化工具",
+  "category": "other",
+  "icons": [
+    "node",
+    "exe",
+    "docker",
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

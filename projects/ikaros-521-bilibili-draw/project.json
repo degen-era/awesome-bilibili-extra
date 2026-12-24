@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ikaros-521-bilibili-draw",
+  "name": "bilibili_draw",
+  "link": "Ikaros-521/bilibili_draw",
+  "from": "github",
+  "description": "用JavaScript为UP主编写的B站抽奖脚本",
+  "category": "other",
+  "icons": [
+    "js",
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

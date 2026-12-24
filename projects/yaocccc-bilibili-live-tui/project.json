@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "yaocccc-bilibili-live-tui",
+  "name": "bilibili_live_tui",
+  "link": "yaocccc/bilibili_live_tui",
+  "from": "github",
+  "description": "终端弹幕服务，收发B站直播弹幕",
+  "category": "live-tools",
+  "icons": [
+    "go",
+    "xli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

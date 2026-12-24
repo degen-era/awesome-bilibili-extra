@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "sarogar559-bilitv",
+  "name": "BiliTV",
+  "link": "sarogar559/BiliTV",
+  "from": "github",
+  "description": "用Flutter构建的Android TV版B站客户端",
+  "category": "third-party-clients",
+  "icons": [
+    "dart"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

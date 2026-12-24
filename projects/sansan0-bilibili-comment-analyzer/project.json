@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "sansan0-bilibili-comment-analyzer",
+  "name": "哔哩哔哩评论观察者",
+  "link": "sansan0/bilibili-comment-analyzer",
+  "from": "github",
+  "description": "下载 B 站评论并可视化分析的桌面软件",
+  "category": "data-analysis",
+  "icons": [
+    "py",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-384723",
+  "name": "bilibili首页增加[关注]列表",
+  "link": "384723",
+  "from": "greasyfork",
+  "description": "在B站网页顶栏添加关注列表，快速进入关注UP主页",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

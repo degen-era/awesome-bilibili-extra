@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "mcl0z-bili-video-downloader",
+  "name": "Bilibili 视频下载工具",
+  "link": "mcl0z/bili_video_downloader",
+  "from": "github",
+  "description": "下载B站视频并自动合并音视频流为MP4的工具",
+  "category": "download",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

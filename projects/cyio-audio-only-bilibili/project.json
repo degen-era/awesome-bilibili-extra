@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "cyio-audio-only-bilibili",
+  "name": "audio-only-bilibili",
+  "link": "cyio/audio-only-bilibili",
+  "from": "github",
+  "description": "B 站网页端音频模式扩展，只听声音不看画面",
+  "category": "browser-extension-main",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

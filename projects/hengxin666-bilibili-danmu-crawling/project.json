@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "hengxin666-bilibili-danmu-crawling",
+  "name": "BiLiBiLi_DanMu_Crawling",
+  "link": "HengXin666/BiLiBiLi_DanMu_Crawling",
+  "from": "github",
+  "description": "爬取B站历史与全部弹幕的工具，支持高级弹幕",
+  "category": "download",
+  "icons": [
+    "py",
+    "exe",
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

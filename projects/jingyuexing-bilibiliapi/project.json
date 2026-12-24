@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "jingyuexing-bilibiliapi",
+  "name": "bilibiliAPI",
+  "link": "jingyuexing/bilibiliAPI",
+  "from": "github",
+  "description": "B站API接口封装库，便于程序调用站内数据",
+  "category": "development",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

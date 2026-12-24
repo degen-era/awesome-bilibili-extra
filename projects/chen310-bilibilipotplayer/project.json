@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "chen310-bilibilipotplayer",
+  "name": "BilibiliPotPlayer",
+  "link": "chen310/BilibiliPotPlayer",
+  "from": "github",
+  "description": "适用于PotPlayer的B站视频播放插件",
+  "category": "related-plugins",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

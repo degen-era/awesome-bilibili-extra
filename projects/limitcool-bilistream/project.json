@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "limitcool-bilistream",
+  "name": "bilistream",
+  "link": "limitcool/bilistream",
+  "from": "github",
+  "description": "B站直播转播工具，一键转播YouTube、Twitch等直播",
+  "category": "live-tools",
+  "icons": [
+    "rust",
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

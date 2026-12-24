@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "sandboxdream-bilibili-lottery-dynamic-del",
+  "name": "bilibili_lottery_dynamic_del",
+  "link": "sandboxdream/bilibili_lottery_dynamic_del",
+  "from": "github",
+  "description": "批量删除已转发的已开奖抽奖动态，清理个人动态页",
+  "category": "other",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

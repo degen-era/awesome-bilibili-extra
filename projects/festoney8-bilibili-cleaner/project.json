@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "festoney8-bilibili-cleaner",
+  "name": "bilibili-cleaner",
+  "link": "festoney8/bilibili-cleaner",
+  "from": "github",
+  "description": "净化B站页面，去除广告与冗余元素的油猴脚本",
+  "category": "userscript-all",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

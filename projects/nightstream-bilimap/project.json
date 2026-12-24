@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "nightstream-bilimap",
+  "name": "bilimap",
+  "link": "nightstream/bilimap",
+  "from": "github",
+  "description": "在视频页生成弹幕图表，展示弹幕随时间分布",
+  "category": "browser-extension-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

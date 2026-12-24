@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lrzjbyx-bilibili-video-convert-pdf",
+  "name": "Bilibili_video_convert_pdf",
+  "link": "lrzjbyx/Bilibili_video_convert_pdf",
+  "from": "github",
+  "description": "将B站视频关键帧提取并生成PDF文档",
+  "category": "other",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

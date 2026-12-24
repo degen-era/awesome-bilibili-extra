@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "airingursb-bilibili-user",
+  "name": "Bilibili-user",
+  "link": "airingursb/bilibili-user",
+  "from": "github",
+  "description": "爬取B站用户公开数据的爬虫工具",
+  "category": "development",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "hakadao-bilibili-simple-home",
+  "name": "bilibili-simple-home",
+  "link": "hakadao/bilibili-simple-home",
+  "from": "github",
+  "description": "将B站首页改为搜索引擎式的极简样式，减少干扰",
+  "category": "userscript-main",
+  "icons": [
+    "css"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

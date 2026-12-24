@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "bbdolt-bilibili-fetcher",
+  "name": "Bilibili_fetcher",
+  "link": "Bbdolt/Bilibili_fetcher",
+  "from": "github",
+  "description": "获取B站资源并支持在线与本地播放音乐的GUI工具",
+  "category": "download",
+  "icons": [
+    "py",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

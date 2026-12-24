@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lushan123888-videocaptions",
+  "name": "VideoCaptions",
+  "link": "LuShan123888/VideoCaptions",
+  "from": "github",
+  "description": "支持API获取与Whisper生成的B站字幕下载工具",
+  "category": "download",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

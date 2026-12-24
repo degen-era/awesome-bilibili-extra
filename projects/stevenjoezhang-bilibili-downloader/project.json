@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "stevenjoezhang-bilibili-downloader",
+  "name": "Bilibili-downloader",
+  "link": "stevenjoezhang/bilibili-downloader",
+  "from": "github",
+  "description": "基于Node.js与Electron开发的B站视频与弹幕下载器",
+  "category": "download",
+  "icons": [
+    "node",
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

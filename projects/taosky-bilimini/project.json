@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "taosky-bilimini",
+  "name": "BiliMini",
+  "link": "Taosky/BiliMini",
+  "from": "github",
+  "description": "提示并快速查看关注 UP 更新的辅助扩展",
+  "category": "browser-extension-main",
+  "icons": [
+    "vue"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

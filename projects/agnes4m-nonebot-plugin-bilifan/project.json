@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "agnes4m-nonebot-plugin-bilifan",
+  "name": "nonebot_plugin_bilifan",
+  "link": "Agnes4m/nonebot_plugin_bilifan",
+  "from": "github",
+  "description": "NoneBot2插件，自动刷B站直播间粉丝牌亲密度",
+  "category": "monitoring-push",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

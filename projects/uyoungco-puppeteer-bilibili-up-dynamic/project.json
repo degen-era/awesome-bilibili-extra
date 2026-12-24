@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "uyoungco-puppeteer-bilibili-up-dynamic",
+  "name": "puppeteer-bilibili-up-dynamic",
+  "link": "uyoungco/puppeteer-bilibili-up-dynamic",
+  "from": "github",
+  "description": "基于Puppeteer截取B站UP主动态的截图工具",
+  "category": "other",
+  "icons": [
+    "js",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

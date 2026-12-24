@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "hzhilong-bilibili-backup",
+  "name": "bilibili-backup",
+  "link": "hzhilong/bilibili-backup",
+  "from": "github",
+  "description": "一键备份与还原B站账号数据，便于迁移账号",
+  "category": "other",
+  "icons": [
+    "jar",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

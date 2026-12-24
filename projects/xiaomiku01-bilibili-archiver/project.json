@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "xiaomiku01-bilibili-archiver",
+  "name": "bilibili-archiver",
+  "link": "XiaoMiku01/bilibili-archiver",
+  "from": "github",
+  "description": "自动同步收藏夹投稿、弹幕与元数据到本地归档",
+  "category": "data-analysis",
+  "icons": [
+    "go",
+    "cli",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "chenty2333-bilibili-speed-controller",
+  "name": "Bilibili 自定义倍速控制器",
+  "link": "chenty2333/bilibili-speed-controller",
+  "from": "github",
+  "description": "高度可定制的B站倍速控制脚本，带可拖动悬浮控件",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

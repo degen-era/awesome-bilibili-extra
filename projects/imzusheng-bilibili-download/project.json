@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "imzusheng-bilibili-download",
+  "name": "bilibili-download",
+  "link": "imzusheng/bilibili-download",
+  "from": "github",
+  "description": "免登录的B站视频下载Web平台，支持多档清晰度",
+  "category": "download",
+  "icons": [
+    "node",
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

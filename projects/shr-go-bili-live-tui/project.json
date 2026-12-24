@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "shr-go-bili-live-tui",
+  "name": "bili_live_tui",
+  "link": "shr-go/bili_live_tui",
+  "from": "github",
+  "description": "跨平台终端客户端，黑听B站直播",
+  "category": "live-tools",
+  "icons": [
+    "go"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

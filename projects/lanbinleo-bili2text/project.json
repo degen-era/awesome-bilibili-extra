@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lanbinleo-bili2text",
+  "name": "bili2text",
+  "link": "lanbinleo/bili2text",
+  "from": "github",
+  "description": "输入视频链接即可将 B 站视频转成文字的工具",
+  "category": "data-analysis",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

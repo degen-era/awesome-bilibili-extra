@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "mozhu811-oh-my-helper",
+  "name": "oh-my-helper",
+  "link": "mozhu811/oh-my-helper",
+  "from": "github",
+  "description": "托管 B 站每日任务的自动完成平台",
+  "category": "daily-tasks",
+  "icons": [
+    "jar"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "zsakvo-bili-screenshot-helper",
+  "name": "bili-screenshot-helper",
+  "link": "zsakvo/bili-screenshot-helper",
+  "from": "github",
+  "description": "图形化B站会员购抢票工具，纯接口抢票适合新手",
+  "category": "userscript-main",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

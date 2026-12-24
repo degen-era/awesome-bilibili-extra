@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "windowsair-bilibili-danmaku",
+  "name": "bilibili_danmaku",
+  "link": "windowsair/bilibili_danmaku",
+  "from": "github",
+  "description": "直播弹幕渲染工具，把弹幕绘制到画面上",
+  "category": "live-tools",
+  "icons": [
+    "c++",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

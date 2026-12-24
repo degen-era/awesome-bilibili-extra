@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "bilibilivideodownload-bilibilivideodownload",
+  "name": "BilibiliVideoDownload",
+  "link": "BilibiliVideoDownload/BilibiliVideoDownload",
+  "from": "github",
+  "description": "支持Windows、macOS与Linux的跨平台B站视频下载桌面软件",
+  "category": "download",
+  "icons": [
+    "vue",
+    "exe",
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

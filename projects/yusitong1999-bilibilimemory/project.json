@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "yusitong1999-bilibilimemory",
+  "name": "BilibiliMemory",
+  "link": "YuSitong1999/BilibiliMemory",
+  "from": "github",
+  "description": "将B站收藏夹中收藏的视频保存到本地磁盘的工具",
+  "category": "download",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

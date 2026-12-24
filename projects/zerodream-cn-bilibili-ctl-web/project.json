@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "zerodream-cn-bilibili-ctl-web",
+  "name": "bilibili-ctl-web",
+  "link": "ZeroDream-CN/bilibili-ctl-web",
+  "from": "github",
+  "description": "按关键词、黑名单或正则自动清理评论的管理工具",
+  "category": "data-analysis",
+  "icons": [
+    "php",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

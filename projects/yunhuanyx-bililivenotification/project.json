@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "yunhuanyx-bililivenotification",
+  "name": "biliLiveNotification",
+  "link": "yunhuanyx/biliLiveNotification",
+  "from": "github",
+  "description": "B站直播开播提醒工具，及时通知关注的主播开播",
+  "category": "live-tools",
+  "icons": [
+    "py",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

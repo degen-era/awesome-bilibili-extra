@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "goldreneggs-bilibili-live-message",
+  "name": "Bilibili-Live-Message",
+  "link": "GoldrenEggs/Bilibili-Live-Message",
+  "from": "github",
+  "description": "爬取B站直播间消息并支持自定义处理",
+  "category": "development",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

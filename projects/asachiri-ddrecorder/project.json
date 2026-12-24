@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "asachiri-ddrecorder",
+  "name": "DDRecorder",
+  "link": "AsaChiri/DDRecorder",
+  "from": "github",
+  "description": "无头全自动B站录播工具，录制切片上传一条龙",
+  "category": "live-tools",
+  "icons": [
+    "py",
+    "exe",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

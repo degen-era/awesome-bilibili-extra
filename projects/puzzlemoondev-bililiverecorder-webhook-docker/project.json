@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "puzzlemoondev-bililiverecorder-webhook-docker",
+  "name": "BililiveRecorder-webhook-docker",
+  "link": "puzzlemoondev/BililiveRecorder-webhook-docker",
+  "from": "github",
+  "description": "Docker部署录播姬，自动投稿并上传百度云与阿里云",
+  "category": "live-tools",
+  "icons": [
+    "py",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

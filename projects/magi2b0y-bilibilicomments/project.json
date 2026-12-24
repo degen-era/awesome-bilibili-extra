@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "magi2b0y-bilibilicomments",
+  "name": "BilibiliComments",
+  "link": "Magi2B0y/BilibiliComments",
+  "from": "github",
+  "description": "基于fastText分析B站评论内容的项目",
+  "category": "data-analysis",
+  "icons": [
+    "py",
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

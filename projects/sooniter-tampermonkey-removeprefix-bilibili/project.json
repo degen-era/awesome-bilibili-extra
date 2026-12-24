@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "sooniter-tampermonkey-removeprefix-bilibili",
+  "name": "tampermonkey-removePrefix-bilibili",
+  "link": "SoonIter/tampermonkey-removePrefix-bilibili",
+  "from": "github",
+  "description": "去除B站选集标题冗长前缀，解决标题过长看不全的问题",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

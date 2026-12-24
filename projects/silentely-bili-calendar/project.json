@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "silentely-bili-calendar",
+  "name": "B站追番日历",
+  "link": "Silentely/bili-calendar",
+  "from": "github",
+  "description": "将B站追番列表转换为日历订阅，同步更新提醒",
+  "category": "other",
+  "icons": [
+    "js",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

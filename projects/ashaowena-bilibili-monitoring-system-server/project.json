@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ashaowena-bilibili-monitoring-system-server",
+  "name": "Bilibili-monitoring-system-server",
+  "link": "ashaowena/Bilibili-monitoring-system-server",
+  "from": "github",
+  "description": "仿飞瓜数据的B站数据监控平台服务端",
+  "category": "data-analysis",
+  "icons": [
+    "jar"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

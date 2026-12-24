@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lifearchiveproject-bilihistoryfrontend",
+  "name": "BiliHistoryFrontend",
+  "link": "LifeArchiveProject/BiliHistoryFrontend",
+  "from": "github",
+  "description": "同步观看历史到本地并生成年度总结的前端工具",
+  "category": "data-analysis",
+  "icons": [
+    "vue",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

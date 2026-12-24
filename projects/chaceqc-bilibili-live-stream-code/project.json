@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "chaceqc-bilibili-live-stream-code",
+  "name": "哔哩哔哩推流码获取工具",
+  "link": "ChaceQC/bilibili_live_stream_code",
+  "from": "github",
+  "description": "获取第三方推流码，绕开直播姬用OBS开播",
+  "category": "live-tools",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

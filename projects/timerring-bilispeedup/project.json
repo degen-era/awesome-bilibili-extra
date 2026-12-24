@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "timerring-bilispeedup",
+  "name": "BiliSpeedUp",
+  "link": "timerring/BiliSpeedUp",
+  "from": "github",
+  "description": "用滚轮或触控板灵活调节并记忆播放倍速的扩展",
+  "category": "browser-extension-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

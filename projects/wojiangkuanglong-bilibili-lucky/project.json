@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "wojiangkuanglong-bilibili-lucky",
+  "name": "bilibili-lucky",
+  "link": "wojiangkuanglong/bilibili-lucky",
+  "from": "github",
+  "description": "自动参与B站各类抽奖活动的脚本工具",
+  "category": "other",
+  "icons": [
+    "js",
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

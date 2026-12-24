@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "roinflam-bilibili-spider",
+  "name": "🎯 B站评论爬虫",
+  "link": "Roinflam/bilibili_spider",
+  "from": "github",
+  "description": "批量采集、管理和分析 B 站评论的桌面应用",
+  "category": "data-analysis",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

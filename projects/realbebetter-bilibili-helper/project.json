@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "realbebetter-bilibili-helper",
+  "name": "bilibili-helper",
+  "link": "RealBeBetter/bilibili-helper",
+  "from": "github",
+  "description": "自动完成 B 站每日签到的助手工具",
+  "category": "daily-tasks",
+  "icons": [
+    "jar"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

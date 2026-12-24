@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "champkeh-blive-ws",
+  "name": "blive-ws",
+  "link": "champkeh/blive-ws",
+  "from": "github",
+  "description": "实时采集B站直播间弹幕的工具",
+  "category": "live-tools",
+  "icons": [
+    "node",
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

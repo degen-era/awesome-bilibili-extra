@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "youky1-bilibili-save-nodejs",
+  "name": "bilibili-save-nodejs",
+  "link": "Youky1/bilibili-save-nodejs",
+  "from": "github",
+  "description": "下载B站视频与音频的命令行工具及Node.js API",
+  "category": "download",
+  "icons": [
+    "node",
+    "cli",
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

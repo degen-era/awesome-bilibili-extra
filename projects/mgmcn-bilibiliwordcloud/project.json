@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "mgmcn-bilibiliwordcloud",
+  "name": "bilibiliWordCloud",
+  "link": "MGMCN/bilibiliWordCloud",
+  "from": "github",
+  "description": "爬取番剧短评分词后生成词云展示的工具",
+  "category": "data-analysis",
+  "icons": [
+    "py",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

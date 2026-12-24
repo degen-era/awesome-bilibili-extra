@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "yanyvpingsheng-bilisdk",
+  "name": "biliSDK",
+  "link": "yanyvpingsheng/biliSDK",
+  "from": "github",
+  "description": "B站直播弹幕Java SDK，用于接收处理弹幕",
+  "category": "development",
+  "icons": [
+    "jar"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "banqijane-bilibili-danmuji",
+  "name": "Bilibili_Danmuji",
+  "link": "BanqiJane/Bilibili_Danmuji",
+  "from": "github",
+  "description": "B站弹幕姬，自动礼物答谢、关注感谢与房管打卡",
+  "category": "live-tools",
+  "icons": [
+    "jar",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

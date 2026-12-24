@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "luckypuppy514-bilibili-markdown",
+  "name": "Bilibili-Markdown",
+  "link": "LuckyPuppy514/Bilibili-Markdown",
+  "from": "github",
+  "description": "B站专栏 Markdown 编辑器，用 Markdown 写作发布专栏",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

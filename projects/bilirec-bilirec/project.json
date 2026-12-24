@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "bilirec-bilirec",
+  "name": "Bilirec - Bilibili 直播录制工具",
+  "link": "bilirec/bilirec",
+  "from": "github",
+  "description": "为树莓派优化的轻量B站直播录制系统",
+  "category": "live-tools",
+  "icons": [
+    "cli",
+    "docker",
+    "go"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

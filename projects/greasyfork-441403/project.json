@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-441403",
+  "name": "Bilibili 解锁杜比全景声...",
+  "link": "441403",
+  "from": "greasyfork",
+  "description": "为 Windows 端B站解锁杜比全景声、8K、HDR 与直播画质 PRO",
+  "category": "userscript-all",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "xvhuan-qtmdbili",
+  "name": "qtmdBili",
+  "link": "xvhuan/qtmdBili",
+  "from": "github",
+  "description": "收集B站营销号名单并支持一键批量拉黑",
+  "category": "other",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

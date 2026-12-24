@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-428453",
+  "name": "B站共同关注快速查看",
+  "link": "428453",
+  "from": "greasyfork",
+  "description": "快速查看自己与某位B站用户的共同关注",
+  "category": "userscript-all",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lanyeeee-bilibili-video-downloader",
+  "name": "bilibili-video-downloader",
+  "link": "lanyeeee/bilibili-video-downloader",
+  "from": "github",
+  "description": "支持字幕弹幕、NFO刮削与批量下载的B站下载器",
+  "category": "download",
+  "icons": [
+    "rust",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

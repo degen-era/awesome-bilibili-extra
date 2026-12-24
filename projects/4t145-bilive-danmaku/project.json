@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "4t145-bilive-danmaku",
+  "name": "bilive-danmaku",
+  "link": "4t145/bilive-danmaku",
+  "from": "github",
+  "description": "将B站直播间WebSocket连接转换为事件的API库",
+  "category": "development",
+  "icons": [
+    "rust"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ccmuyuu-bilibili-emotes",
+  "name": "bilibili-emotes",
+  "link": "ccmuyuu/bilibili-emotes",
+  "from": "github",
+  "description": "汇总整理B站已发布的官方表情包资源",
+  "category": "other",
+  "icons": [],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

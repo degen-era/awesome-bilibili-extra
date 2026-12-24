@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "judgeou-bilibili-api-client",
+  "name": "bilibili-api-client",
+  "link": "judgeou/bilibili-api-client",
+  "from": "github",
+  "description": "支持8K与HEVC的B站视频下载器",
+  "category": "download",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

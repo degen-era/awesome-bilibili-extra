@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "valkjsaaa-auto-bilibili-recorder",
+  "name": "auto-bilibili-recorder",
+  "link": "valkjsaaa/auto-bilibili-recorder",
+  "from": "github",
+  "description": "全自动录制B站直播并上传投稿的脚本",
+  "category": "up-tools",
+  "icons": [
+    "py",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

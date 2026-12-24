@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "beiyanyunyi-bilibili-subscriber",
+  "name": "bilibili_subscriber",
+  "link": "BeiyanYunyi/bilibili_subscriber",
+  "from": "github",
+  "description": "B站第三方关注系统，用于管理关注关系",
+  "category": "other",
+  "icons": [
+    "dart"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

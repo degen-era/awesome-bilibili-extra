@@ -4,7 +4,9 @@ on:
   push:
     branches: [main]
     paths:
-      - 'RAW_DATA/**'
+      - 'projects/**'
+      - 'schema/**'
+      - 'svg/**'
       - 'src/build-site.js'
       - 'assets/**'
       - '.github/workflows/pages.yml'

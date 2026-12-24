@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "qwqishidden-bilibilijson2srt",
+  "name": "bilibilijson2srt",
+  "link": "QwQIsHidden/bilibilijson2srt",
+  "from": "github",
+  "description": "将B站CC字幕JSON文件转换为SRT格式",
+  "category": "other",
+  "icons": [
+    "c++",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

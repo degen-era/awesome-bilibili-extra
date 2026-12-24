@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "2951121599-bili-insight",
+  "name": "Bili-Insight",
+  "link": "2951121599/Bili-Insight",
+  "from": "github",
+  "description": "总结视频内容以便快速预览的浏览器插件",
+  "category": "browser-extension-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

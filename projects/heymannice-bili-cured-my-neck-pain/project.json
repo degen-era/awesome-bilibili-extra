@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "heymannice-bili-cured-my-neck-pain",
+  "name": "B站治好了我的颈椎病",
+  "link": "heyManNice/bili-cured-my-neck-pain",
+  "from": "github",
+  "description": "为B站网页播放器添加视频旋转与缩放功能",
+  "category": "userscript-main",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

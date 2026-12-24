@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "rongchenlin-bilibili-lucky-draw",
+  "name": "BiliBili-Lucky-Draw",
+  "link": "rongchenlin/BiliBili-Lucky-Draw",
+  "from": "github",
+  "description": "自动转发B站抽奖动态以参与抽奖的脚本",
+  "category": "other",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

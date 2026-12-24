@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "persist-1-bilibili-commenthunter",
+  "name": "Bilibili评论爬取与分析系统",
+  "link": "persist-1/bilibili_CommentHunter",
+  "from": "github",
+  "description": "爬取视频评论并多维度可视化分析的 Web 系统",
+  "category": "data-analysis",
+  "icons": [
+    "py",
+    "vue",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}
