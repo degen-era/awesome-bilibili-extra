@@ -1,71 +1,46 @@
 - name: react-bilibili
   link: dxx/react-bilibili
   from: github
-  description: 高仿B站web移动端
+  description: 用React高仿B站移动端网页的练手项目
   icon:
     - node
     - android
+    - ts
 - name: fake_bilibili
   link: Mioayaya/fake_bilibili
   from: github
-  description: kotlin仿哔哩哔哩动画app
+  description: 用Kotlin仿制B站安卓应用的练手项目
   icon:
     - kotlin
-    - android
-- name: Bili.Uwp
-  link: Richasy/Bili.Uwp
-  from: github
-  description: 适用于新系统UI的第三方哔哩哔哩UWP客户端
-  icon:
-    - c#
-    - exe
-- name: biliuwp-lite
-  link: xiaoyaocz/biliuwp-lite
-  from: github
-  description: 第三方哔哩哔哩UWP客户端
-  icon:
-    - c#
-    - exe
-- name: BilibiliHD2
-  link: duzhaokun123/BilibiliHD2
-  from: github
-  description: 非官方哔哩哔哩客户端
-  icon:
-    - kotlin
-    - android
-- name: BilibiliLiveTV
-  link: MUedsa/BilibiliLiveTV
-  from: github
-  description: 哔哩哔哩直播 Android TV APP
-  icon:
-    - jar
     - android
 - name: bilimiao2
   link: 10miaomiao/bilimiao2
   from: github
-  description: bilimiao，拓展b站客户端没有的功能
+  description: 第三方B站客户端，补齐官方客户端缺失的功能
   icon:
     - kotlin
     - android
 - name: BiliData
   link: TANGhz17/BiliData
   from: github
-  description: 一个获取哔哩哔哩 视频&up主&热门排行榜等信息的APP
+  description: 查询B站视频、UP主与热门排行榜的应用
   icon:
     - kotlin
     - android
+    - js
 - name: bilibili-linux
   link: msojocs/bilibili-linux
   from: github
-  description: 基于哔哩哔哩官方客户端修改的Linux版本
+  description: 基于官方客户端修改的B站Linux版本
   icon:
     - node
     - exe
     - linux
+    - ts
 - name: bilibili-ports
-  link: reekystive/bilibili-ports
+  link: lennondotw/bilibili-ports
   from: github
-  description: 哔哩哔哩官方客户端移植
+  description: 将B站官方客户端移植到其他平台的项目
   icon:
     - ts
     - exe
@@ -74,55 +49,49 @@
 - name: vue3-vant4-bilibili
   link: chunxiao01/vue3-vant4-bilibili
   from: github
-  description: 基于Vue3.x和Vant4.x模仿bilibili小程序
+  description: 用Vue3与Vant仿制B站小程序的项目
   icon:
     - vue
 - name: bilibili
   link: minured/bilibili
   from: github
-  description: b站移动端
+  description: 仿B站移动端网页的前端练手项目
   icon:
     - vue
     - web
 - name: bilibili
   link: hdtls/bilibili
   from: github
-  description: 基于Flutter的b站客户端
+  description: 基于Flutter开发的第三方B站客户端
   icon:
     - flutter
     - ios
+    - dart
 - name: bilibili
   link: YeZC/bilibili
   from: github
-  description: 高仿Bilibili
-  icon:
-    - kotlin
-    - android
-- name: BiliHub
-  link: LeonNOV/BiliHub
-  from: github
-  description: B站第三方客户端
+  description: 高仿B站移动端界面的前端练手项目
   icon:
     - kotlin
     - android
 - name: bilibili-console
   link: 12345-mcpython/bilibili-console
   from: github
-  description: Bilibili命令行客户端
+  description: 在命令行中浏览使用B站的客户端
   icon:
     - py
     - cli
 - name: ATV-Bilibili-demo
   link: yichengchen/ATV-Bilibili-demo
   from: github
-  description: BiliBili tvOS 客户端 Demo
+  description: tvOS平台的B站客户端演示项目
   icon:
     - swift
     - android
 - name: wiliwili
   link: xfangfang/wiliwili
   from: github
-  description: 专为手柄控制设计的第三方跨平台B站客户端，目前可以运行在PC全平台和Nintendo Switch上
+  description: 为手柄操作设计的跨平台第三方B站客户端
   icon:
     - c++
     - exe
@@ -131,227 +100,175 @@
 - name: bv
   link: aaa1115910/bv
   from: github
-  description: 哔哩哔哩 的第三方 Android TV 应用
+  description: 第三方B站Android TV电视客户端
   icon:
     - kotlin
     - android
 - name: BBLL
   link: xiaye13579/BBLL
   from: github
-  description: 一个第三方哔哩哔哩TV和Pad客户端
+  description: 面向电视与平板的第三方B站客户端
   icon:
-    - android
-- name: bili_you
-  link: lucinhu/bili_you
-  from: github
-  description: 一个用flutter制作的第三方B站客户端
-  icon:
-    - dart
-    - android
-    - linux
-- name: BiliStart
-  link: BlameTwo/BiliStart
-  from: github
-  description: B站第三方客户端
-  icon:
-    - c#
-- name: BilibiliTv
-  link: peacefulprogram/BilibiliTv
-  from: github
-  description: B站第三方客户端
-  icon:
-    - kotlin
     - android
 - name: bilibilitv1.6.6-repair
   link: qidian55/bilibilitv1.6.6-repair
   from: github
-  description: 尝试修复经典的 bilibili tv 1.6.6 版本
+  description: 修复经典B站TV 1.6.6版本的尝试项目
   icon:
     - kotlin
     - android
 - name: WristBilibili
   link: luern0313/WristBilibili
   from: github
-  description: 腕上哔哩，在智能手表上集成一个有简单功能的b站客户端
+  description: 在智能手表上使用的简易B站客户端
   icon:
     - jar
 - name: biliuwp-lite
   link: ywmoyue/biliuwp-lite
   from: github
-  description: 哔哩哔哩UWP Lite
+  description: 轻量版B站UWP Windows客户端
   icon:
     - c#
     - exe
 - name: BiliSpirit
   link: JamesBaiJun/BiliSpirit
   from: github
-  description: WPF B站(Bilibili)工具，查看热门视频，动态，及历史记录等功能
+  description: WPF桌面工具，查看B站热门动态与历史记录
   icon:
     - c#
     - web
 - name: TikBili
   link: todo-proj/TikBili
   from: github
-  description: 用刷抖音的方法刷B站视频
+  description: 以上下滑动方式刷B站视频的客户端
   icon:
     - kotlin
     - android
 - name: BiliMusic
   link: zsakvo/BiliMusic
   from: github
-  description: 一个基于 Flutter 实现，使用哔哩哔哩作为音频源的音乐播放器
+  description: 以B站为音频源的Flutter音乐播放器
   icon:
     - flutter
     - exe
     - mac
+    - dart
 - name: 哔哩助理
   link: Richasy/Bili.Copilot
   from: github
-  description: 哔哩哔哩用户的个人助理
+  description: 面向B站用户的个人助理桌面应用
   icon:
     - c#
     - exe
 - name: Bibi-Release
   link: cotaku/Bibi-Release
   from: github
-  description: UWP版哔哩哔哩
+  description: UWP版第三方B站Windows客户端
   icon:
     - exe
 - name: bili-down-out
   link: 10miaomiao/bili-down-out
   from: github
-  description: 哔哩哔哩缓存导出工具
+  description: 将B站客户端缓存视频导出为文件的工具
   icon:
     - kotlin
-    - android
-- name: pilipala
-  link: guozhigq/pilipala
-  from: github
-  description: PiliPala 是使用Flutter开发的BiliBili第三方客户端
-  icon:
-    - flutter
     - android
 - name: Re-WearBili
   link: SpaceXC/Re-WearBili
   from: github
-  description: 一个手表上的第三方Bilibili客户端
+  description: 在智能手表上观看B站的第三方客户端
   icon:
     - kotlin
 - name: Darock-Bili
   link: Darock-Studio/Darock-Bili
   from: github
-  description: Apple Watch 上的B站客户端
+  description: Apple Watch上的第三方B站客户端
   icon:
     - swift
-- name: BiliNeo
-  link: Predidit/BiliNeo
-  from: github
-  description: 又一个第三方 Bilibili 客户端，支持 Android 和 Windows
-  icon:
-    - flutter
-    - exe
-    - android
 - name: azusa-player-mobile
   link: lovegaoshi/azusa-player-mobile
   from: github
-  description: 移动端的第三方b站音乐播放器
+  description: 移动端第三方B站音乐播放器应用
   icon:
     - ts
     - android
 - name: BiliClient
   link: huanli233/BiliClient
   from: github
-  description: 一个简单的、具有基本功能的第三方B站客户端，可用于安卓手表或其它低配置的安卓设备，支持安卓4.2以上
+  description: 适配安卓手表与低配设备的简易B站客户端
   icon:
     - jar
     - android
-- name: BiliStart.WinUI3
-  link: BlameTwo/BiliStart.WinUI3-Preview
-  from: github
-  description: BiliStart的衍生版本，为 BiliBili 网站的第三方Windows本地客户端
-  icon:
-    - c#
-    - exe
 - name: HyperBilibili
   link: Searchstars/HyperBilibili
   from: github
-  description: 在Vela嵌入式设备上基于QuickApp实现的第三方B站客户端
+  description: Vela嵌入式设备上的第三方B站客户端
   icon:
     - ts
     - android
 - name: bili-fm
   link: vst93/bili-fm
   from: github
-  description: 通过音频来听B站节目，你可以把它作为一个音乐播放器，也可以用来作为知识学习的工具
+  description: 以音频方式收听B站节目的播放器
   icon:
     - ts
     - exe
+    - go
 - name: BiliZepam
   link: Re-BiliTerminal/BiliZepam-Compose
   from: github
-  description: 轻量的安卓第三方B站客户端
+  description: 主打轻量的安卓第三方B站客户端
   icon:
     - jar
+    - kotlin
 - name: Bilibili
   link: keluokeda/Bilibili
   from: github
-  description: Bilibili第三方客户端，支持手机和tv
+  description: 支持手机与电视的第三方B站客户端
   icon:
     - kotlin
     - android
 - name: MeowBili-For-Zepp-OS
   link: tiqwq/MeowBili-For-Zepp-OS
   from: github
-  description: A BiliBili jsapp for Amazfit Zepp OS
+  description: Amazfit Zepp OS手表上的B站应用
   icon:
     - js
 - name: bilibili
   link: xlz122/bilibili
   from: github
-  description: 基于React + Next.js服务端渲染开发的哔哩哔哩H5移动端
+  description: 用React与Next.js服务端渲染的B站H5移动端
   icon:
     - ts
 - name: BiliMusic - 哔哩音乐🎵
-  link: DrearyIce/BiliMusic
+  link: nazroko/BiliMusic
   from: github
-  description: 哔哩音乐🎵 - 简洁的第三方哔哩哔哩音乐客户端
+  description: 界面简洁的第三方B站音乐客户端
   icon:
     - c#
     - exe
 - name: 哔哩哔哩TV
-  link: kkkunny/bilitv
+  link: kkkunny/blt
   from: github
-  description: 由flutter实现的TV版哔哩哔哩，类似于bbll和bilibilitv。
+  description: 用Flutter实现的B站TV电视客户端
   icon:
     - dart
 - name: MiniBili
   link: ResistanceTo/MiniBili-WEB
   from: github
-  description: MiniBili官网仓库
+  description: MiniBili第三方客户端的官方网站仓库
   icon:
     - ts
-- name: B站直播间 × LX Music 点歌系统
-  link: fssdyql/bili-lx
-  from: github
-  description: B站直播间点歌机器人，支持弹幕控制LX Music
-  icon:
-    - js
-- name: Bili You
-  link: Mooeantoal/bili_own
-  from: github
-  description: 一个用flutter制作的第三方B站客户端
-  icon:
-    - dart
 - name: BiliCompose
-  link: suzhelan/BiliCompose
+  link: linzhelan/BiliCompose
   from: github
-  description: 由ComposeMultiplatform构建的跨平台的BiliBili客户端
+  description: 用Compose Multiplatform构建的跨平台B站客户端
   icon:
     - kotlin
 - name: 【WIP】Bilibili音乐播放器(Biu)
   link: wood3n/biu
   from: github
-  description: 基于 Bilibili API 的跨平台桌面音乐播放器 🎧🎶
+  description: 基于B站接口的跨平台桌面音乐播放器
   icon:
     - ts
     - exe
@@ -360,21 +277,21 @@
 - name: BiliBiliMApp
   link: TouchFriend/BiliBiliMApp
   from: github
-  description: 一个通过 iOS 逆向分析 实现的 无广告版哔哩哔哩 客户端，在保留原有功能的基础上，专注于 广告移除与体验优化。
+  description: 逆向实现的无广告版iOS B站客户端
   icon:
     - C
     - mac
 - name: BiliPai ( ゜- ゜)つロ 干杯~
   link: jay3-yy/BiliPai
   from: github
-  description: 第三方B站客户端，BiliBili KanPai "( ゜- ゜)つロ 干杯~"）!
+  description: 开源第三方B站客户端，提供视频浏览与观看功能
   icon:
     - kotlin
     - android
 - name: bilibili-tui
   link: MareDevi/bilibili-tui
   from: github
-  description: 一个基于终端用户界面（TUI）的 Bilibili 客户端，使用 Rust 构建，提供轻量级且高效的 Bilibili 浏览体验。
+  description: 用Rust构建的终端界面B站客户端
   icon:
     - rust
     - cli
@@ -384,26 +301,26 @@
 - name: BiliTV
   link: sarogar559/BiliTV
   from: github
-  description: 📺 Stream on Android TV with BiliTV, a third-party client built with Flutter, featuring advanced video playback and codec support for a seamless viewing experience.
+  description: 用Flutter构建的Android TV版B站客户端
   icon:
     - dart
 - name: BiliCard - Desktop Bilibili Widget
   link: WEP-56/BIliCard
   from: github
-  description: 使用electron制作的便签式哔哩哔Windwos客户端，以更现代化更简洁的形式呈现bilibili所有内容。
+  description: Electron便签式Windows桌面B站客户端
   icon:
     - ts
     - exe
 - name: BiliTV 📺
   link: Hyper-Beast/BiliTV
   from: github
-  description: 一款基于Bilipai开发的哔哩哔哩TV版APP
+  description: 基于BiliPai开发的B站TV电视客户端
   icon:
     - dart
 - name: bili-tui
   link: VandeeFeng/bili-tui
   from: github
-  description: A tiny bilibili TUI client without AD and algorithm
+  description: 无广告无算法推荐的极简终端B站客户端
   icon:
     - rust
     - cli

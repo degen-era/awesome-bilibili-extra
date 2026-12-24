@@ -1,222 +1,194 @@
 - name: Pakku
   link: xmcp/pakku.js
   from: github
-  description: 哔哩哔哩弹幕过滤器.
+  description: 按规则过滤 B 站弹幕的浏览器扩展
   icon:
     - ts
 - name: bilidown_lite
   link: MNTMDEV/bilidown_lite
   from: github
-  description: b站源视频下载chrome拓展版，已兼容全新BV号标准，支持番剧，配合桌面客户端可以一键下载.
+  description: 下载 B 站源视频与番剧的 Chrome 扩展
   icon:
     - js
 - name: audio-only-bilibili
   link: cyio/audio-only-bilibili
   from: github
-  description: Biliblili 网页端使用音频模式.
+  description: B 站网页端音频模式扩展，只听声音不看画面
   icon:
     - ts
 - name: bili-guessYouLike
   link: chitosai/bili-guessYouLike
   from: github
-  description: 为PC版bilibili首页增加「猜你喜欢」.
+  description: 为 PC 版 B 站首页增加「猜你喜欢」推荐的扩展
   icon:
     - js
 - name: BiliMini
   link: Taosky/BiliMini
   from: github
-  description: Bilibili辅助扩展，用于提示并快速查看更新.
+  description: 提示并快速查看关注 UP 更新的辅助扩展
   icon:
     - vue
 - name: Edge-Bilibili
   link: Missde/Edge-Bilibili
   from: github
-  description: 基于哔哩哔哩网站的api开发的Edge浏览器插件，界面简洁、下载视频、过滤视频、指定在副屏播放.
+  description: 集下载、过滤视频与副屏播放于一体的 Edge 插件
   icon:
     - js
 - name: bilimap
   link: nightstream/bilimap
   from: github
-  description: 利用B站良好的弹幕生态系统，在B站页面生成弹幕图表，展示特定类型的弹幕在某一时刻的数量.
+  description: 在视频页生成弹幕图表，展示弹幕随时间分布
   icon:
     - js
 - name: 哔哩哔哩字幕列表
   link: IndieKKY/bilibili-subtitle
   from: github
-  description: 哔哩哔哩字幕列表浏览器扩展，功能包括点击跳转，下载字幕，总结字幕，翻译字幕等.
+  description: 可跳转、下载、总结与翻译字幕的浏览器扩展
   icon:
     - ts
 - name: Bili-Insight
   link: 2951121599/Bili-Insight
   from: github
-  description: B站视频内容总结预览插件：通过使用这个插件来更快地了解视频的内容.
+  description: 总结视频内容以便快速预览的浏览器插件
   icon:
     - js
 - name: BiliBiliTimer
   link: Whimmey/BiliBiliTimer
   from: github
-  description: 在Bilibili视频播放页面计算分集视频区间内总时长.
-  icon:
-    - js
-- name: B站快进快退脚本
-  link: GongT/bilibili-ff-script
-  from: github
-  description: B站快进快退脚本.
+  description: 计算分集视频所选区间总时长的插件
   icon:
     - js
 - name: BiliFilter
   link: RSSYLY/BiliFilter
   from: github
-  description: 过滤BiliBili上不顺眼的东西，支持按用户/内容/甚至是视频时长过滤内容.
+  description: 按用户、内容或时长过滤不想看内容的扩展
   icon:
     - js
 - name: Bilibili弹幕查询发送者
   link: qianjiachun/bilibili-danmaku-tracker
   from: github
-  description: bilibili弹幕查询发送者插件.
+  description: 查询弹幕发送者信息的浏览器插件
   icon:
     - js
 - name: BiliVideoInfo
   link: iceriny/BiliVideoInfo
   from: github
-  description: B站显示视频详情卡片，视频详情的侧面可以格式化视频数据并分享.
+  description: 在视频页侧边展示并分享格式化视频详情的扩展
   icon:
     - js
 - name: Minimal Bilibili
   link: reorx/minimal-bilibili
   from: github
-  description: 给你纯净的视频发现体验.
+  description: 纯净化 B 站首页视频发现体验的浏览器扩展
   icon:
     - ts
 - name: bilibili-bangumi
   link: kaze-k/bilibili-bangumi
   from: github
-  description: Bilibili Bangumi是一个bilibili追番时间表的浏览器插件.
+  description: 展示追番更新时间表的浏览器插件
   icon:
     - ts
 - name: biliplus
   link: 0xlau/biliplus
   from: github
-  description: A Chrome/Edge extension to feel better in bilibili.com.
+  description: 改善 B 站网页使用体验的 Chrome/Edge 扩展
   icon:
     - js
-- name: BewlyBewly
-  link: BewlyBewly/BewlyBewly
-  from: github
-  description: 只需对您的 Bilibili 主页进行一些小更改即可.
-  icon:
-    - vue
 - name: BilibiliSponsorBlock
   link: hanydd/BilibiliSponsorBlock
   from: github
-  description: 跳过B站视频中恰饭片段的浏览器插件，移植自 SponsorBlock.
+  description: 自动跳过视频中恰饭广告片段的浏览器插件
   icon:
     - ts
 - name: Bilibili-blacklist
   link: snowraincloud/Bilibili-blacklist
   from: github
-  description: bilibili首页视频过滤，支持黑名单、用户名、uid、播放量、点赞数等过滤，支持自定义过滤器.
+  description: 按黑名单、播放量等规则过滤首页视频的扩展
   icon:
     - vue
 - name: bilibili-markdown
   link: rxliuli/bilibili-markdown
   from: github
-  description: 为 bilibili 专栏的新版编辑器增加粘贴 markdown 的功能，将 markdown 内容导入到专栏的编辑器中.
+  description: 让专栏编辑器支持粘贴导入 Markdown 的扩展
   icon:
     - ts
 - name: VideoAdGuard
-  link: Warma10032/VideoAdGuard
+  link: VideoAIGuard/plugin
   from: github
-  description: 使用大语言模型，对B站视频中的植入广告进行检测并跳过.
+  description: 用大模型检测并跳过视频植入广告的插件
   icon:
     - js
+    - ts
 - name: bilijump-ai
   link: qingmeng1/bilijump-ai
   from: github
-  description: 一个使用 AI 自动跳过 Bilibili 视频广告的 Chrome 扩展程序.
+  description: 用 AI 自动跳过 B 站视频广告的 Chrome 扩展
   icon:
     - js
 - name: BilibiliKeeper
   link: xxcdd/BilibiliKeeper
   from: github
-  description: 使用AI智能分析，打造你的个性化B站信息流.
+  description: 用 AI 分析偏好、定制个性化信息流的扩展
   icon:
     - js
 - name: 🚀 B站空降广告跳转助手
   link: dangxingyu/bilibili_ad_jumper
   from: github
-  description: 智能识别弹幕时间戳，一键跳过广告片段
-  icon:
-    - js
-- name: 🎵 媒体播放检测扩展
-  link: pldz1/browser-bilibili-monitor-plugin
-  from: github
-  description: 一个浏览器扩展，自动检测和恢复网页中的音视频播放，只支持 Chrome
-  icon:
-    - js
-- name: BilibiliBlock 哔哩哔哩一键拉黑扩展
-  link: yanstu/BilibiliBlock
-  from: github
-  description: BilibiliBlock 是一个浏览器扩展，为哔哩哔哩用户提供一键拉黑UP主的功能。
+  description: 识别弹幕时间戳、一键跳过广告片段的助手
   icon:
     - js
 - name: Bilibili 收藏夹管理助手
   link: RadiumAg/bilibili-favorites
   from: github
-  description: 快速对b站默认收藏夹进行分类
+  description: 快速对默认收藏夹视频分类整理的助手
   icon:
     - ts
 - name: bilibili-enhancer 🎬
   link: yang-shuohao/bilibili-enhancer
   from: github
-  description: 一个轻量级的 Bilibili 视频增强插件，提供播放速度调节、AB 区间循环播放、画中画、截图保存等实用功能，助你更高效地学习和娱乐！
+  description: 提供倍速、AB 循环、画中画与截图的视频增强插件
   icon:
     - js
 - name: Bilibili feed history
   link: qiweiii/bili-feed-history
   from: github
-  description: 查看不小心错过的bilibili首页“换一换”推荐视频
+  description: 回看错过的首页「换一换」推荐视频的扩展
   icon:
     - ts
 - name: Bilibili 广告跳过助手
   link: wzy403/BiliSmartSkip
   from: github
-  description: 一款智能的Chrome浏览器插件，通过分析弹幕内容自动识别B站视频中的嵌入式广告段，并提供自动或手动的跳过功能
+  description: 分析弹幕自动识别并跳过嵌入式广告的插件
   icon:
     - js
 - name: B站兴趣画像与推荐算法控制插件
-  link: fept-2024/Bilibili-Preference-Plugin
+  link: bos024/Bilibili-Preference-Plugin
   from: github
-  description: 这是一个强大的浏览器扩展插件，不仅可以收集和分析你的B站浏览行为，更重要的是能够直接更改B站的推荐算法，让你摆脱信息茧房，体验不同时期的推荐内容。
-  icon:
-    - js
-- name: YouTube 同步显示 Bilibili 弹幕
-  link: ahaduoduoduo/bilibili-youtube-danmaku
-  from: github
-  description: 自动将Bilibili的弹幕同步显示在YouTube视频上
+  description: 分析兴趣画像并可干预推荐算法的浏览器扩展
   icon:
     - js
 - name: BewlyCat
   link: keleus/BewlyCat
   from: github
-  description: BewlyCat——基于BewlyBewly开发的Bilibili拓展
+  description: 基于 BewlyBewly 二次开发的 B 站增强扩展
   icon:
     - vue
+    - ts
 - name: Bilibili 快速拉黑助手 - Chrome 浏览器扩展
   link: Nothing1024/bilibili-block-extension
   from: github
-  description: 🚫 Bilibili 批量拉黑助手 - 快速拉黑神人号、擦边号、广告号。Chrome 扩展,完全本地运行。
+  description: 批量快速拉黑广告与擦边账号的 Chrome 扩展
   icon:
     - js
 - name: BiliSpeedUp
   link: timerring/BiliSpeedUp
   from: github
-  description: 提供B站倍速播放功能，支持鼠标滚轮调节、触控板调节、自定义记忆播放速度。Provides customize playback speed options for Bilibili.
+  description: 用滚轮或触控板灵活调节并记忆播放倍速的扩展
   icon:
     - js
 - name: bilibili Ads Remover
   link: 14Kay/chrome-bili-ads-remove
   from: github
-  description: 基于接口返回的动态广告移除chrome插件
+  description: 移除 B 站动态流中广告内容的 Chrome 插件
   icon:
     - ts

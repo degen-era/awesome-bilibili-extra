@@ -1,18 +1,12 @@
 - name: bilibili-vup-stream-enhancer
   link: eric2788/bilibili-vup-stream-enhancer
   from: github
-  description: 哔哩哔哩直播同传字幕过滤插件.
-  icon:
-    - js
-- name: bilibili-live-recorder
-  link: zhw2590582/bilibili-live-recorder
-  from: github
-  description: Bilibili 录播姬.
+  description: 过滤 B 站直播间同传字幕弹幕的浏览器插件
   icon:
     - js
 - name: bilibili-fullscreen-sc
   link: eeelester/bilibili-fullscreen-sc
   from: github
-  description: 在B站看直播全屏时展示SC.
+  description: 直播全屏时也能展示醒目留言 SC 的插件
   icon:
     - ts

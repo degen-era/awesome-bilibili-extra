@@ -1,96 +1,79 @@
 - name: 斗虫数据直播间可视化
   link: "435942"
   from: greasyfork
-  description: 高能榜显示总人数.
+  description: 在直播间高能榜显示总人数，可视化斗虫数据
   icon:
     - js
 - name: Bilibili直播自定义皮肤背景
   link: "387120"
   from: greasyfork
-  description: 自定义哔哩哔哩直播的皮肤和背景，仅自己可见.
+  description: 自定义B站直播间皮肤与背景，仅自己可见
   icon:
     - js
 - name: B站直播间挂机助手
   link: "406048"
   from: greasyfork
-  description: 优化直播观看体验.
+  description: B站直播间挂机助手，优化直播观看体验
   icon:
     - js
 - name: Bilibili直播净化
   link: "21416"
   from: greasyfork
-  description: 屏蔽聊天室礼物以及关键字，净化聊天室环境.
-  icon:
-    - js
-- name: Bilibili勋章常亮
-  link: "429846"
-  from: greasyfork
-  description: 保持哔哩哔哩直播粉丝勋章常亮.
+  description: 屏蔽B站直播聊天室礼物与关键字，净化弹幕环境
   icon:
     - js
 - name: Bliveproxy
   link: xfgryujk/bliveproxy
   from: github
-  description: B站直播websocket hook框架.
+  description: B站直播 WebSocket Hook 框架，供开发者拦截直播消息
   icon:
     - js
 - name: 高亮个别用户的弹幕
   link: "418195"
   from: greasyfork
-  description: 高亮个别用户的弹幕，有时候找一些特殊人物(其他直播主出现在直播房间)用.
+  description: 高亮直播间中个别用户的弹幕，方便找人
   icon:
     - js
 - name: B站直播自动抢红包
   link: "439169"
   from: greasyfork
-  description: 会在进房间以后的下一次发红包时开始生效.
+  description: 在B站直播间自动抢红包，省去手动点击等待
   icon:
     - js
 - name: B站直播随看随录
   link: "435623"
   from: greasyfork
-  description: 无需打开弹幕姬，可即时录制flv的油猴脚本，快速切片.
-  icon:
-    - js
-- name: bilibili_live-assistant
-  link: isma123HH/bilibili_live-assistant
-  from: github
-  description: 获取直播流，获取直播封面，直播切片...
+  description: 在B站直播间即时录制 FLV，快速切片无需弹幕姬
   icon:
     - js
 - name: Bilibili直播自动追帧
   link: c-basalt/bilibili-live-seeker-script
   from: github
-  description: Bilibili直播自动追帧.
+  description: B站直播自动追帧，保持低延迟跟上实时画面
   icon:
     - js
 - name: Bilibili-Remove-Live-Giftbar
   link: OnlyCharacters/Bilibili-Remove-Live-Giftbar
   from: github
-  description: 移除b站直播间礼物条.
+  description: 移除B站直播间礼物条，腾出观看空间
   icon:
     - js
 - name: bilibili-sc-record
   link: ltxlong/bilibili-sc-record
   from: github
-  description: B站直播间SC记录板.
-  icon:
-    - js
-- name: B站直播间定时发随机弹幕
-  link: Gamyou/bilibili-live-random-send
-  from: github
-  description: 定时发送；凌晨打卡；设置随机弹幕；弹幕分组管理；各直播间弹幕互不干扰；无人值守参与、关闭天选时刻；直播间防休眠；隐藏模块简化直播间.
+  description: 记录B站直播间醒目留言（SC）的记录板
   icon:
     - js
 - name: BLSPAM
   link: ADJazzzz/BLSPAM
   from: github
-  description: Bilibili（B站，Bili）直播独轮车脚本.
+  description: B站直播独轮车脚本，自动循环发送弹幕
   icon:
     - js
+    - ts
 - name: bili_live_average_bitrate_display
   link: Raven-tu/bili_live_bitrate_ug
   from: github
-  description: 猴油脚本，用于在哔哩哔哩直播页面上显示直播流的平均码率
+  description: 在B站直播页面上显示当前直播流的平均码率
   icon:
     - js
