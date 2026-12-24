@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "snowraincloud-bilibili-blacklist",
+  "name": "Bilibili-blacklist",
+  "link": "snowraincloud/Bilibili-blacklist",
+  "from": "github",
+  "description": "按黑名单、播放量等规则过滤首页视频的扩展",
+  "category": "browser-extension-main",
+  "icons": [
+    "vue"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

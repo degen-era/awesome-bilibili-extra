@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lanyeeee-bilibili-manga-watermark-remover",
+  "name": "bilibili-manga-watermark-remover",
+  "link": "lanyeeee/bilibili-manga-watermark-remover",
+  "from": "github",
+  "description": "带图形界面与下载功能的B站漫画去水印工具",
+  "category": "download",
+  "icons": [
+    "rust",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

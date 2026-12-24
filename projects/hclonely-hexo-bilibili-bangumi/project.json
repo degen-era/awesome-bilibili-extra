@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "hclonely-hexo-bilibili-bangumi",
+  "name": "hexo-bilibili-bangumi",
+  "link": "HCLonely/hexo-bilibili-bangumi",
+  "from": "github",
+  "description": "Hexo插件，为博客生成B站追番列表页面",
+  "category": "related-plugins",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

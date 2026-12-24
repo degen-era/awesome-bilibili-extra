@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "gamernotitle-bililive-utility",
+  "name": "BiliLive-Utility",
+  "link": "GamerNoTitle/BiliLive-Utility",
+  "from": "github",
+  "description": "获取B站推流链接与密钥，一键改标题标签与分区",
+  "category": "live-tools",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

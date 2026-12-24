@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ahcorn-bilibili-auto-quality",
+  "name": "Bilibili-Auto-Quality",
+  "link": "AHCorn/Bilibili-Auto-Quality",
+  "from": "github",
+  "description": "自动解锁并切换B站最高画质与无损、杜比音质",
+  "category": "userscript-main",
+  "icons": [
+    "js",
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

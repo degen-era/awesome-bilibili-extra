@@ -21,6 +21,10 @@ on:
       - 'PROJECT_STATUS_OVERRIDES.json'
       - 'README_RAW.md'
       - 'RAW_DATA/**'
+      - 'projects/**'
+      - 'schema/**'
+      - 'src/validate-projects.js'
+      - 'src/build-site.js'
       - 'test/**'
       - 'package-lock.json'
 
@@ -74,12 +78,11 @@ jobs:
           if-no-files-found: error
           path: |
             PROJECT_STATUS.json
-            STATUS_ARCHIVE.md
             README.md
 
   publish:
     if: >-
-      github.repository == 'xinvxueyuan/awesome-bilibili-extra' &&
+      github.repository == 'degenerate-era/awesome-bilibili-extra' &&
       github.ref == 'refs/heads/main' &&
       (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.publish))
     needs: test

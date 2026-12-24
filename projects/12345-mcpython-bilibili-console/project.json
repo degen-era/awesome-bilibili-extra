@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "12345-mcpython-bilibili-console",
+  "name": "bilibili-console",
+  "link": "12345-mcpython/bilibili-console",
+  "from": "github",
+  "description": "在命令行中浏览使用B站的客户端",
+  "category": "third-party-clients",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

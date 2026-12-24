@@ -9,3 +9,5 @@ test/
 /.project-status-apply.lock.*.done
 /.ps-gc-??????
 /.status-load.*/
+
+_site/

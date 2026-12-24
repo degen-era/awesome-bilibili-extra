@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "mmyo456-bilianalysis",
+  "name": "BiliAnalysis",
+  "link": "mmyo456/BiliAnalysis",
+  "from": "github",
+  "description": "获取B站视频真实播放直链的油猴脚本",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "pandagao-bilibili-live",
+  "name": "bilibili-live",
+  "link": "pandaGao/bilibili-live",
+  "from": "github",
+  "description": "汇总B站直播相关功能的开发工具包",
+  "category": "development",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

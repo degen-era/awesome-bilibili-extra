@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "indiekky-bilibili-subtitle",
+  "name": "哔哩哔哩字幕列表",
+  "link": "IndieKKY/bilibili-subtitle",
+  "from": "github",
+  "description": "可跳转、下载、总结与翻译字幕的浏览器扩展",
+  "category": "browser-extension-main",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

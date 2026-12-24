@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "rat857-bilibili-music",
+  "name": "bilibili_music",
+  "link": "rat857/bilibili_music",
+  "from": "github",
+  "description": "在终端下载并播放B站视频音频的TUI工具",
+  "category": "download",
+  "icons": [
+    "go"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

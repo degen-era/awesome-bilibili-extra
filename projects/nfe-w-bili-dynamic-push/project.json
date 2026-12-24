@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "nfe-w-bili-dynamic-push",
+  "name": "bili_dynamic_push",
+  "link": "nfe-w/bili_dynamic_push",
+  "from": "github",
+  "description": "检测UP主动态与直播开播并及时推送提醒的工具",
+  "category": "monitoring-push",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "jayvin-leung-bilibili-upload-filter",
+  "name": "Bilibili-Upload-Filter",
+  "link": "Jayvin-Leung/Bilibili-Upload-Filter",
+  "from": "github",
+  "description": "恢复B站个人空间投稿页的分区筛选功能",
+  "category": "userscript-main",
+  "icons": [
+    "vue"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

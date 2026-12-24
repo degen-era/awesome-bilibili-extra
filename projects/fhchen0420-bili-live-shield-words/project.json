@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "fhchen0420-bili-live-shield-words",
+  "name": "bili_live_shield_words",
+  "link": "FHChen0420/bili_live_shield_words",
+  "from": "github",
+  "description": "处理B站直播间弹幕屏蔽词的工具",
+  "category": "live-tools",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

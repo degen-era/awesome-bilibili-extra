@@ -46,7 +46,25 @@ function readCatalog(root) {
       });
     }
   }
-  visit(path.join(root,'RAW_DATA'));
+  const projectsDir = path.join(root, 'projects');
+  if (fs.existsSync(projectsDir)) {
+    // 新结构：projects/<slug>/project.json（跳过 _template 等下划线目录）
+    for (const e of fs.readdirSync(projectsDir, { withFileTypes: true })
+        .sort((a,b) => cmp(a.name,b.name))) {
+      if (!e.isDirectory() || e.name.startsWith('_')) continue;
+      const file = path.join(projectsDir, e.name, 'project.json');
+      let row;
+      try { row = JSON.parse(fs.readFileSync(file, 'utf8')); }
+      catch (err) { throw new Error('无效项目：projects/' + e.name + '/project.json', { cause: err }); }
+      if (!row || typeof row.name !== 'string' || !row.name.trim() ||
+          typeof row.from !== 'string' || !['string','number'].includes(typeof row.link)) {
+        throw new Error('无效项目：projects/' + e.name + '/project.json');
+      }
+      rows.push({ category: row.category || '', from: row.from, link: row.link, name: row.name });
+    }
+  } else {
+    visit(path.join(root,'RAW_DATA'));
+  }
   if (!rows.length) throw new Error('清单为空；保留上一版结果。');
   return rows;
 }
@@ -345,12 +363,12 @@ function releaseStatusLock(guard, cause) {
 }
 
 function readBaseline(root, forApply) {
-  const file = path.join(root,'PROJECT_STATUS.json'), archiveFile = path.join(root,'STATUS_ARCHIVE.md');
-  if (forApply) for (const name of [file,archiveFile]) {
-    const stat = fs.lstatSync(name,{throwIfNoEntry:false});
-    if (stat && !stat.isFile()) throw new Error('拒绝替换非普通输出文件：'+name);
+  const file = path.join(root,'PROJECT_STATUS.json');
+  if (forApply) {
+    const stat = fs.lstatSync(file,{throwIfNoEntry:false});
+    if (stat && !stat.isFile()) throw new Error('拒绝替换非普通输出文件：'+file);
   }
-  return {file,archiveFile,oldJSON:readOptional(file),oldArchive:readOptional(archiveFile)};
+  return {file,oldJSON:readOptional(file)};
 }
 
 async function run(root, mode='preview', options={}) {
@@ -375,13 +393,13 @@ async function run(root, mode='preview', options={}) {
   return result;
 }
 
-async function scan(root,options,{file,archiveFile,oldJSON,oldArchive},lock) {
+async function scan(root,options,{file,oldJSON},lock) {
   const rows = readCatalog(root);
   const rawOverrides = readOptional(path.join(root,'PROJECT_STATUS_OVERRIDES.json'));
   const overrides = rawOverrides === null ? NEW() : JSON.parse(rawOverrides);
   const state = await auditCatalog(rows, oldJSON === null ? NEW() : JSON.parse(oldJSON), {...options,overrides});
-  const json = JSON.stringify(state,null,2)+'\n', md = renderArchive(rows,state);
-  const changes = [[file,json,oldJSON],[archiveFile,md,oldArchive]].filter(([,data,old]) => data !== old);
+  const json = JSON.stringify(state,null,2)+'\n';
+  const changes = [[file,json,oldJSON]].filter(([,data,old]) => data !== old);
   if (lock) applyChanges(lock,changes);
   return {total:rows.length,unique:Object.keys(state.projects).length,counts:summarize(rows,state),changed:changes.map(x=>path.basename(x[0]))};
 }

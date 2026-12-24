@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "taimiao-bili-ticket-monitor",
+  "name": "Bili_Ticket_Monitor",
+  "link": "TaiMiao/Bili_Ticket_Monitor",
+  "from": "github",
+  "description": "实时监测B站会员购漫展的开票与回流票状态",
+  "category": "other",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

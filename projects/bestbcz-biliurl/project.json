@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "bestbcz-biliurl",
+  "name": "BiliURL",
+  "link": "BestBcz/BiliURL",
+  "from": "github",
+  "description": "mirai QQ机器人插件，解析小程序分享并下载视频发送",
+  "category": "related-plugins",
+  "icons": [
+    "kotlin"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

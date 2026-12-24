@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "jayvin-leung-bilibili-search-filter",
+  "name": "Bilibili-Search-Filter",
+  "link": "Jayvin-Leung/Bilibili-Search-Filter",
+  "from": "github",
+  "description": "恢复B站搜索页的视频分区筛选功能",
+  "category": "userscript-main",
+  "icons": [
+    "vue"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

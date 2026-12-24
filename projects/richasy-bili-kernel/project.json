@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "richasy-bili-kernel",
+  "name": "哔哩内核",
+  "link": "Richasy/bili-kernel",
+  "from": "github",
+  "description": "帮助将B站API内容快速集成到应用中的内核库",
+  "category": "development",
+  "icons": [
+    "c#"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

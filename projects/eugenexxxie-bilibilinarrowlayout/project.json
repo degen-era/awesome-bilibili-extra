@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "eugenexxxie-bilibilinarrowlayout",
+  "name": "BilibiliNarrowLayout",
+  "link": "EugeneXXXie/BilibiliNarrowLayout",
+  "from": "github",
+  "description": "B站窄屏适配脚本，重组评论区布局适合分屏小窗观看",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "xlz122-bilibili-server",
+  "name": "bilibili-api",
+  "link": "xlz122/bilibili-server",
+  "from": "github",
+  "description": "提供B站Web与移动端API接口的服务",
+  "category": "development",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

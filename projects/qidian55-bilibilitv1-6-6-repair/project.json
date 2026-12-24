@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "qidian55-bilibilitv1-6-6-repair",
+  "name": "bilibilitv1.6.6-repair",
+  "link": "qidian55/bilibilitv1.6.6-repair",
+  "from": "github",
+  "description": "修复经典B站TV 1.6.6版本的尝试项目",
+  "category": "third-party-clients",
+  "icons": [
+    "kotlin",
+    "android"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

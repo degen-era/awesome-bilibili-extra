@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "dangks-bilibili-checkin",
+  "name": "bilibili_checkin",
+  "link": "Dangks/bilibili_checkin",
+  "from": "github",
+  "description": "用 GitHub Actions 每日自动完成 B 站签到任务",
+  "category": "daily-tasks",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

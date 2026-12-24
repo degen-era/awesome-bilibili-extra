@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "wzy403-bilismartskip",
+  "name": "Bilibili 广告跳过助手",
+  "link": "wzy403/BiliSmartSkip",
+  "from": "github",
+  "description": "分析弹幕自动识别并跳过嵌入式广告的插件",
+  "category": "browser-extension-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lanmeix-imit-bilibili",
+  "name": "Imit_Bilibili",
+  "link": "LanMeiX/Imit_Bilibili",
+  "from": "github",
+  "description": "基于SpringBoot仿B站后端的高性能项目",
+  "category": "development",
+  "icons": [
+    "jar"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

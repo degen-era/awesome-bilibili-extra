@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "simon300000-bili-api",
+  "name": "Bili-api",
+  "link": "simon300000/bili-api",
+  "from": "github",
+  "description": "面向Node.js的B站API封装库",
+  "category": "development",
+  "icons": [
+    "node"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

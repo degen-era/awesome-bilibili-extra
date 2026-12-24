@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "misaka-l-misakabiliapi",
+  "name": "MisakaBiliApi",
+  "link": "Misaka-L/MisakaBiliApi",
+  "from": "github",
+  "description": "提供B站视频流解析能力的API项目",
+  "category": "development",
+  "icons": [
+    "c#"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

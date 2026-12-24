@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "xiangye277-bilihealth-scan",
+  "name": "BiliHealth Scan (一键三连健康探针)",
+  "link": "xiangye277/BiliHealth-Scan",
+  "from": "github",
+  "description": "显示B站视频点赞、投币、收藏、转发率等健康指标",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "kis2show-bilipala-downloader",
+  "name": "BiliPala-Downloader",
+  "link": "Kis2Show/BiliPala-Downloader",
+  "from": "github",
+  "description": "从播放链接自动提取播放列表有声书到本地的工具",
+  "category": "download",
+  "icons": [
+    "py",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

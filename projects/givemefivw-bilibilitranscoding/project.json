@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "givemefivw-bilibilitranscoding",
+  "name": "BilibiliTranscoding",
+  "link": "givemefivw/BilibiliTranscoding",
+  "from": "github",
+  "description": "无需登录即可观看B站高清画质的视频转码工具",
+  "category": "other",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ikaros-521-nonebot-plugin-searchbiliinfo",
+  "name": "nonebot_plugin_searchBiliInfo",
+  "link": "Ikaros-521/nonebot_plugin_searchBiliInfo",
+  "from": "github",
+  "description": "NoneBot2插件，查询B站用户粉丝与舰团信息",
+  "category": "monitoring-push",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

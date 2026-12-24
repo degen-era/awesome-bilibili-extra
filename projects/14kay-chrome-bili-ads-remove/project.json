@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "14kay-chrome-bili-ads-remove",
+  "name": "bilibili Ads Remover",
+  "link": "14Kay/chrome-bili-ads-remove",
+  "from": "github",
+  "description": "移除 B 站动态流中广告内容的 Chrome 插件",
+  "category": "browser-extension-main",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

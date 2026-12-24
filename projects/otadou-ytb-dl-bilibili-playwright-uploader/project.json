@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "otadou-ytb-dl-bilibili-playwright-uploader",
+  "name": "u2bili",
+  "link": "OtaDou/ytb-dl-bilibili-playwright-uploader",
+  "from": "github",
+  "description": "将YouTube视频下载后上传到B站的搬运脚本",
+  "category": "up-tools",
+  "icons": [
+    "node",
+    "py",
+    "cli",
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

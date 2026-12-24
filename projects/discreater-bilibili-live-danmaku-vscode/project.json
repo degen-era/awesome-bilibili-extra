@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "discreater-bilibili-live-danmaku-vscode",
+  "name": "Bilibili-Live-Danmaku-vscode",
+  "link": "Discreater/Bilibili-Live-Danmaku-vscode",
+  "from": "github",
+  "description": "VSCode里的B站弹幕机，边写代码边看弹幕",
+  "category": "live-tools",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

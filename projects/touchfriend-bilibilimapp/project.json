@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "touchfriend-bilibilimapp",
+  "name": "BiliBiliMApp",
+  "link": "TouchFriend/BiliBiliMApp",
+  "from": "github",
+  "description": "逆向实现的无广告版iOS B站客户端",
+  "category": "third-party-clients",
+  "icons": [
+    "C",
+    "mac"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

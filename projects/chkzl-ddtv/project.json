@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "chkzl-ddtv",
+  "name": "DDTV",
+  "link": "CHKZL/DDTV",
+  "from": "github",
+  "description": "跨平台B站直播工具，集开播提醒、录制、转码与上传于一体",
+  "category": "live-tools",
+  "icons": [
+    "c#",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

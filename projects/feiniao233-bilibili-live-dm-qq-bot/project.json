@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "feiniao233-bilibili-live-dm-qq-bot",
+  "name": "bilibili-live-dm-qq-bot",
+  "link": "FEINIAO233/bilibili-live-dm-qq-bot",
+  "from": "github",
+  "description": "QQ频道机器人，获取并转发B站直播弹幕",
+  "category": "monitoring-push",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

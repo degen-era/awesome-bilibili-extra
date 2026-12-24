@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "mouxiaohui-bili-go",
+  "name": "bili-go",
+  "link": "mouxiaohui/bili-go",
+  "from": "github",
+  "description": "在命令行中下载B站视频的轻量工具",
+  "category": "download",
+  "icons": [
+    "go",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

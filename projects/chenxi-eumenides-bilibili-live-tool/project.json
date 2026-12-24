@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "chenxi-eumenides-bilibili-live-tool",
+  "name": "bilibili_live_tool",
+  "link": "chenxi-Eumenides/bilibili_live_tool",
+  "from": "github",
+  "description": "获取B站直播推流码并辅助开播的工具",
+  "category": "live-tools",
+  "icons": [
+    "py",
+    "cli",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

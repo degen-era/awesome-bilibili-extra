@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ddiu8081-bilicli",
+  "name": "bilicli",
+  "link": "ddiu8081/bilicli",
+  "from": "github",
+  "description": "终端里的B站弹幕仪表盘，实时看弹幕数据",
+  "category": "live-tools",
+  "icons": [
+    "vue",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "netherxiaoyu-bilibili-live-recorder",
+  "name": "bilibili-live-recorder",
+  "link": "NetherXiaoYu/bilibili-live-recorder",
+  "from": "github",
+  "description": "录制B站直播，完成后自动打包上传到OSS",
+  "category": "live-tools",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lanyangyin-obsscripts-bilibili-live",
+  "name": "OBSscripts-bilibili-live",
+  "link": "lanyangyin/OBSscripts-bilibili-live",
+  "from": "github",
+  "description": "OBS脚本插件，辅助在B站开播推流",
+  "category": "related-plugins",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

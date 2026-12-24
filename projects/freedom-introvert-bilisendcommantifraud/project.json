@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "freedom-introvert-bilisendcommantifraud",
+  "name": "biliSendCommAntifraud",
+  "link": "freedom-introvert/biliSendCommAntifraud",
+  "from": "github",
+  "description": "B站发评论反诈工具，帮助识别评论区诈骗风险",
+  "category": "other",
+  "icons": [
+    "jar"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

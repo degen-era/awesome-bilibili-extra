@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "krisxia0506-bilibili-watcher",
+  "name": "Bilibili Watcher",
+  "link": "krisxia0506/bilibili-watcher",
+  "from": "github",
+  "description": "追踪并分析 B 站视频观看时长的工具",
+  "category": "data-analysis",
+  "icons": [
+    "go",
+    "node",
+    "docker",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

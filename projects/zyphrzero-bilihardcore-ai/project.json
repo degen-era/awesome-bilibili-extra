@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "zyphrzero-bilihardcore-ai",
+  "name": "BiliHardcore_AI",
+  "link": "ZyphrZero/bilihardcore_ai",
+  "from": "github",
+  "description": "跨平台B站硬核会员试炼AI自动答题应用",
+  "category": "other",
+  "icons": [
+    "py",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "x-dr-bilive24h",
+  "name": "bilive24h",
+  "link": "x-dr/bilive24h",
+  "from": "github",
+  "description": "在B站开设7×24小时不间断直播的工具",
+  "category": "live-tools",
+  "icons": [
+    "shell"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

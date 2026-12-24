@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "huxiaoroar-ts3audiobot-bilibili",
+  "name": "TS3AudioBot-bilibili 插件",
+  "link": "HuxiaoRoar/TS3AudioBot-bilibili",
+  "from": "github",
+  "description": "TS3AudioBot插件，在语音频道播放B站视频音频",
+  "category": "related-plugins",
+  "icons": [
+    "c#"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

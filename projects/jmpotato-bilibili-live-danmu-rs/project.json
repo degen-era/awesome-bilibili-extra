@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "jmpotato-bilibili-live-danmu-rs",
+  "name": "bilibili-live-danmu-rs",
+  "link": "JmPotato/bilibili-live-danmu-rs",
+  "from": "github",
+  "description": "Rust命令行工具，查看B站直播间弹幕",
+  "category": "live-tools",
+  "icons": [
+    "rust",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "kghost-bilibili-area-limit",
+  "name": "bilibili-area-limit",
+  "link": "kghost/bilibili-area-limit",
+  "from": "github",
+  "description": "解除B站港澳台番剧区域限制，观看受限内容",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

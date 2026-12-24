@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "zweix123-bilibiliprogressbar",
+  "name": "BilibiliProgressBar",
+  "link": "zweix123/BilibiliProgressBar",
+  "from": "github",
+  "description": "显示B站合集与多P视频的总进度条，把握整体观看进度",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

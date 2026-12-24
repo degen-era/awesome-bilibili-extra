@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "joinchang-bililoader",
+  "name": "BiliLoader",
+  "link": "JoinChang/BiliLoader",
+  "from": "github",
+  "description": "为B站PC客户端提供插件加载能力的加载器",
+  "category": "related-plugins",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

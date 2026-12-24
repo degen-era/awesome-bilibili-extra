@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "fros1er-bilibili-subtitle-to-text",
+  "name": "bilibili-subtitle-to-text",
+  "link": "Fros1er/bilibili-subtitle-to-text",
+  "from": "github",
+  "description": "将B站视频字幕全文显示或下载为文本",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

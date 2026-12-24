@@ -1,0 +1,119 @@
+{
+  "$id": "https://degenerate-era.github.io/awesome-bilibili-extra/schema/project.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "addedAt": {
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "assets": {
+      "additionalProperties": false,
+      "properties": {
+        "icon": {
+          "description": "assets/ 下的图标文件名",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "screenshots": {
+          "description": "assets/ 下的截图文件名列表",
+          "items": {
+            "type": "string"
+          },
+          "type": "array"
+        }
+      },
+      "required": [
+        "icon",
+        "screenshots"
+      ],
+      "type": "object"
+    },
+    "category": {
+      "description": "projects/categories.json 中定义的分类 id",
+      "type": "string"
+    },
+    "description": {
+      "maxLength": 200,
+      "minLength": 1,
+      "type": "string"
+    },
+    "from": {
+      "enum": [
+        "github",
+        "greasyfork"
+      ],
+      "type": "string"
+    },
+    "icons": {
+      "description": "语言/平台徽标键，见 CONTRIBUTING 图标表",
+      "items": {
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "link": {
+      "description": "github 为 owner/repo；greasyfork 为脚本数字 ID",
+      "minLength": 1,
+      "type": "string"
+    },
+    "migratedAt": {
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "type": "string"
+    },
+    "name": {
+      "minLength": 1,
+      "type": "string"
+    },
+    "slug": {
+      "description": "全局唯一标识，与目录名一致；项目改名/迁移时不改 slug，保证详情页 URL 稳定",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "active",
+        "archived",
+        "deprecated"
+      ],
+      "type": "string"
+    },
+    "tags": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array",
+      "uniqueItems": true
+    },
+    "updatedAt": {
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "slug",
+    "name",
+    "link",
+    "from",
+    "description",
+    "category",
+    "icons",
+    "tags",
+    "status",
+    "assets"
+  ],
+  "title": "Awesome Bilibili Extra 项目元数据",
+  "type": "object"
+}

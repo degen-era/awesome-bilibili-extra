@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "sakurairinaqwq-bilibili-shield",
+  "name": "Bilibili全能护盾",
+  "link": "Sakurairinaqwq/Bilibili-Shield",
+  "from": "github",
+  "description": "净化B站页面与接口数据的油猴脚本",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

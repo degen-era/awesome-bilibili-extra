@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "itkelis-mpv-play-bilibili-comments",
+  "name": "MPV-Play-BiliBili-Comments",
+  "link": "itKelis/MPV-Play-BiliBili-Comments",
+  "from": "github",
+  "description": "mpv脚本，播放时自动下载并加载B站弹幕",
+  "category": "related-plugins",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

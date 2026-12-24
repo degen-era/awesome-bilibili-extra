@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "tuntun0609-tun-bili-tool",
+  "name": "tun-bili-tool",
+  "link": "tuntun0609/tun-bili-tool",
+  "from": "github",
+  "description": "优化 B 站网页界面与使用体验的插件",
+  "category": "browser-extension-all",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

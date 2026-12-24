@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "xl8z-bilibili-bilivechat-js",
+  "name": "BILiveChat.js",
+  "link": "XL8Z/BiliBili_BiLiveChat.js",
+  "from": "github",
+  "description": "纯前端弹幕展示板，在网页中显示直播弹幕",
+  "category": "live-tools",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

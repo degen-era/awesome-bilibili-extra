@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "jerryshell-better-bilibili",
+  "name": "更好的 Bilibili",
+  "link": "jerryshell/better-bilibili",
+  "from": "github",
+  "description": "B站网页增强脚本，优化日常浏览与播放体验",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

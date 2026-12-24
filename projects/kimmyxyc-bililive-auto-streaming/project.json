@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "kimmyxyc-bililive-auto-streaming",
+  "name": "BiliLive-Auto-Streaming",
+  "link": "KimmyXYC/BiliLive-Auto-Streaming",
+  "from": "github",
+  "description": "B站自动直播工具，无人值守持续推流",
+  "category": "live-tools",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

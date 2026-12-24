@@ -1,0 +1,19 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "chandou-code-bilibili-live-record",
+  "name": "Bilibili-Live-Record",
+  "link": "chandou-code/Bilibili-Live-Record",
+  "from": "github",
+  "description": "自动抓取UP主直播回放并批量管理的Web工具",
+  "category": "live-tools",
+  "icons": [],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

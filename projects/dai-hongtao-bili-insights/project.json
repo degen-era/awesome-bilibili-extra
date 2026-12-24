@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "dai-hongtao-bili-insights",
+  "name": "Bili-Insights",
+  "link": "dai-hongtao/Bili-Insights",
+  "from": "github",
+  "description": "本地部署、每日快照并可视化 UP 主数据的看板工具",
+  "category": "data-analysis",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ltzu929-bilibili-xml",
+  "name": "bilibili-xml",
+  "link": "ltzu929/bilibili-xml",
+  "from": "github",
+  "description": "可视化弹幕数量分布，帮助切片定位弹幕热点",
+  "category": "data-analysis",
+  "icons": [
+    "py",
+    "exe",
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

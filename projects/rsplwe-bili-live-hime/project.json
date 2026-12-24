@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "rsplwe-bili-live-hime",
+  "name": "哔哩哔哩直播姬（仮）",
+  "link": "Rsplwe/bili-live-hime",
+  "from": "github",
+  "description": "轻量替代官方直播姬，管理直播间并获取推流地址",
+  "category": "live-tools",
+  "icons": [
+    "ts",
+    "exe",
+    "mac",
+    "linux"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

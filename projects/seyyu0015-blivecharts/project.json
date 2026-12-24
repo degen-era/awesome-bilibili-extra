@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "seyyu0015-blivecharts",
+  "name": "BliveCharts",
+  "link": "Seyyu0015/BliveCharts",
+  "from": "github",
+  "description": "OBS直播插件，展示观众贡献排行榜",
+  "category": "live-tools",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

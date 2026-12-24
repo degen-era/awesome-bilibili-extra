@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "aaron9610-bilibili-downloader",
+  "name": "bilibili-downloader",
+  "link": "aaron9610/bilibili-downloader",
+  "from": "github",
+  "description": "支持下载大会员4K清晰度的B站视频下载工具",
+  "category": "download",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

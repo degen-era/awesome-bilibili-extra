@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "posartor-bilibili-live",
+  "name": "bilibili_live",
+  "link": "Posartor/bilibili_live",
+  "from": "github",
+  "description": "Home Assistant集成，监控B站直播间开播状态",
+  "category": "related-plugins",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

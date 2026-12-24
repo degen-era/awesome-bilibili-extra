@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "mundane799699-bilibili-history-wxt",
+  "name": "Bilibili 无限历史记录",
+  "link": "mundane799699/bilibili-history-wxt",
+  "from": "github",
+  "description": "永久保存并回看 B 站观看历史的浏览器扩展",
+  "category": "browser-extension-all",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

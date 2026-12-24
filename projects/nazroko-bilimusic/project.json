@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "nazroko-bilimusic",
+  "name": "BiliMusic - 哔哩音乐🎵",
+  "link": "nazroko/BiliMusic",
+  "from": "github",
+  "description": "界面简洁的第三方B站音乐客户端",
+  "category": "third-party-clients",
+  "icons": [
+    "c#",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

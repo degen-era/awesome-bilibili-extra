@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "sheep-realms-bilibili-popups",
+  "name": "Bilibili-Popups",
+  "link": "sheep-realms/Bilibili-Popups",
+  "from": "github",
+  "description": "为B站链接提供浮窗预览，无需跳转即可查看内容",
+  "category": "userscript-all",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

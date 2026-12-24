@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "pandagao-bilibili-live-helper",
+  "name": "bilibili-live-helper",
+  "link": "pandaGao/bilibili-live-helper",
+  "from": "github",
+  "description": "跨平台B站直播弹幕库，方便二次开发接入",
+  "category": "live-tools",
+  "icons": [
+    "vue",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

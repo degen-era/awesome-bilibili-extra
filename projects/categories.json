@@ -1,0 +1,68 @@
+{
+  "categories": [
+    {
+      "id": "browser-extension-all",
+      "label": "浏览器扩展 · 全站扩展"
+    },
+    {
+      "id": "browser-extension-main",
+      "label": "浏览器扩展 · 主站扩展"
+    },
+    {
+      "id": "browser-extension-live",
+      "label": "浏览器扩展 · 直播扩展"
+    },
+    {
+      "id": "userscript-all",
+      "label": "篡改猴脚本 · 全站脚本"
+    },
+    {
+      "id": "userscript-main",
+      "label": "篡改猴脚本 · 主站脚本"
+    },
+    {
+      "id": "userscript-live",
+      "label": "篡改猴脚本 · 直播脚本"
+    },
+    {
+      "id": "download",
+      "label": "下载工具"
+    },
+    {
+      "id": "live-tools",
+      "label": "直播相关工具"
+    },
+    {
+      "id": "up-tools",
+      "label": "UP 工具"
+    },
+    {
+      "id": "development",
+      "label": "开发"
+    },
+    {
+      "id": "third-party-clients",
+      "label": "第三方客户端"
+    },
+    {
+      "id": "daily-tasks",
+      "label": "每日任务"
+    },
+    {
+      "id": "monitoring-push",
+      "label": "监听与推送"
+    },
+    {
+      "id": "data-analysis",
+      "label": "数据分析"
+    },
+    {
+      "id": "related-plugins",
+      "label": "相关插件"
+    },
+    {
+      "id": "other",
+      "label": "其他"
+    }
+  ]
+}

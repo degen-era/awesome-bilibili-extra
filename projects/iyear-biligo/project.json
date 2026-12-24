@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "iyear-biligo",
+  "name": "biligo",
+  "link": "iyear/biligo",
+  "from": "github",
+  "description": "使用Go语言编写的B站API SDK封装",
+  "category": "development",
+  "icons": [
+    "go"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

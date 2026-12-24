@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "stubborn-one-bilibili-live-processor",
+  "name": "直播处理服务",
+  "link": "Stubborn-one/bilibili-live-processor",
+  "from": "github",
+  "description": "自动监控B站直播并用AI分析归档录播的服务",
+  "category": "live-tools",
+  "icons": [
+    "py",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}
