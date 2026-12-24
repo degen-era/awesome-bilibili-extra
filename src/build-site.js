@@ -398,7 +398,7 @@ ${head({ title: 'Awesome Bilibili Extra · 在线清单', description: listDesc,
     <button type="button" class="cat-toggle" id="catToggle" aria-haspopup="true" aria-expanded="false" aria-controls="catNav"><span>分类 <span class="cur" id="catCurrent"></span></span><span class="caret" aria-hidden="true">▾</span></button>
     <nav id="catNav" aria-label="项目分类">${nav}</nav>
   </div>
-  <a class="gh" href="https://github.com/degenerate-era/awesome-bilibili-extra" target="_blank" rel="noopener">GitHub ↗</a>
+  <a class="gh" href="https://github.com/degen-era/awesome-bilibili-extra" target="_blank" rel="noopener">GitHub ↗</a>
 </div>
 <header>
   <p class="eyebrow">哔哩哔哩第三方工具清单</p>
@@ -417,7 +417,7 @@ ${head({ title: 'Awesome Bilibili Extra · 在线清单', description: listDesc,
 ${sections}
 <p id="empty" class="hidden">没搜到。换个词试试，或者清掉搜索翻分类。</p>
 </main>
-<footer>数据在 <a href="https://github.com/degenerate-era/awesome-bilibili-extra">GitHub 仓库</a> 里，站点随仓库更新重新生成。删库、归档的项目会清掉；超过 ${STALE_DAYS} 天没更新的先藏起来，恢复更新再放出来。</footer>
+<footer>数据在 <a href="https://github.com/degen-era/awesome-bilibili-extra">GitHub 仓库</a> 里，站点随仓库更新重新生成。删库、归档的项目会清掉；超过 ${STALE_DAYS} 天没更新的先藏起来，恢复更新再放出来。</footer>
 <script>
 // 锚点偏移跟随粘性顶栏实际高度
 const toolbar=document.querySelector('.topbar');
