@@ -78,19 +78,21 @@ const CSS = `
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--fg);overflow-x:clip}
 a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
-a,input{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+a,input,button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+a:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 img{max-width:100%}
 header{padding:2rem 1rem .75rem;text-align:center}h1{margin:0 0 .5rem;font-size:1.8rem}
 header p{color:var(--muted);margin:.25rem 0;line-height:1.6}
 .toolbar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--border);padding:.55rem 1rem .35rem;padding-top:max(.55rem,env(safe-area-inset-top))}
 #search{display:block;width:min(560px,100%);min-height:48px;margin:0 auto;padding:.65rem 1rem;font-size:1rem;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--fg);appearance:none;-webkit-appearance:none}
-nav{display:flex;gap:.25rem;overflow-x:auto;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
-nav::-webkit-scrollbar{display:none}
-nav a{color:var(--fg);font-size:.92rem;display:inline-flex;align-items:center;min-height:44px;padding:.4rem .55rem;scroll-snap-align:start;border-radius:8px}
-nav a:hover{color:var(--accent)}
+/* 分类导航：桌面（>768px）换行完整展示不横滚；≤768px 横滑 + 箭头/渐隐指引 */
+.nav-wrap{position:relative;max-width:1100px;margin:0 auto}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.15rem .25rem}
+nav a{color:var(--fg);font-size:.92rem;display:inline-flex;align-items:center;min-height:38px;padding:.3rem .55rem;border-radius:8px}
+nav a:hover{color:var(--accent);background:var(--card)}
+.nav-btn{display:none}
 main{max-width:1100px;margin:0 auto;padding:0 1rem 3rem}
-section{scroll-margin-top:128px;content-visibility:auto;contain-intrinsic-size:auto 900px}
+section{scroll-margin-top:calc(var(--toolbar-h,150px) + 12px);content-visibility:auto;contain-intrinsic-size:auto 900px}
 h2{margin:2rem 0 1rem;font-size:1.3rem}h2 small{color:var(--muted);font-weight:normal}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:.75rem}
 .card{background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
@@ -142,6 +144,21 @@ table.meta th,table.meta td{border-bottom:1px solid var(--border);padding:.55rem
 table.meta th{width:6.5rem;color:var(--muted);font-weight:normal}
 .rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:.75rem}
 .mobile-cta{display:none}
+/* ≤768px（平板/移动）：单行横滑 + 渐隐遮罩 + 箭头按钮提示可滚（JS 按滚动位置显隐） */
+@media(max-width:768px){
+  .nav-wrap::before,.nav-wrap::after{content:"";position:absolute;top:0;bottom:0;width:2.6rem;z-index:1;pointer-events:none;opacity:0;transition:opacity .2s}
+  .nav-wrap::before{left:0;background:linear-gradient(90deg,var(--bg) 30%,transparent)}
+  .nav-wrap::after{right:0;background:linear-gradient(270deg,var(--bg) 30%,transparent)}
+  .nav-wrap.can-prev::before,.nav-wrap.can-next::after{opacity:1}
+  nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;cursor:grab}
+  nav::-webkit-scrollbar{display:none}
+  nav a{min-height:44px;scroll-snap-align:start;flex:none}
+  .nav-btn{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:44px;height:44px;
+    display:flex;align-items:center;justify-content:center;padding:0;border:0;border-radius:50%;
+    background:transparent;color:var(--fg);font-size:1.35rem;line-height:1;cursor:pointer}
+  .nav-btn[hidden]{display:none}
+  .nav-btn.prev{left:-.35rem}.nav-btn.next{right:-.35rem}
+}
 /* ---- 移动端 ---- */
 @media(max-width:820px){
   .mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:10;gap:.55rem;
@@ -155,7 +172,6 @@ table.meta th{width:6.5rem;color:var(--muted);font-weight:normal}
   header{padding:1.25rem .9rem .6rem}h1{font-size:1.45rem}
   .toolbar{padding-left:.75rem;padding-right:.75rem}
   main{padding:0 .75rem 2.5rem}
-  section{scroll-margin-top:122px}
   h2{margin:1.5rem 0 .8rem;font-size:1.15rem}
   .grid{gap:.65rem}
   .card .body{padding:.8rem .9rem}
@@ -229,9 +245,13 @@ ${head({ title: 'Awesome Bilibili Extra · 在线清单', description: listDesc,
   <h1>Awesome Bilibili Extra</h1>
   <p>${esc(listDesc)}</p>
 </header>
-<div class="toolbar">
+<div class="toolbar" id="toolbar">
   <input id="search" type="search" placeholder="搜索项目名称或描述…" aria-label="搜索项目" enterkeyhint="search" autocomplete="off" autocapitalize="none" spellcheck="false">
-  <nav>${nav}</nav>
+  <div class="nav-wrap" id="navWrap">
+    <button type="button" class="nav-btn prev" id="navPrev" aria-label="向左滚动分类导航" hidden>‹</button>
+    <nav id="catNav" aria-label="项目分类">${nav}</nav>
+    <button type="button" class="nav-btn next" id="navNext" aria-label="向右滚动分类导航" hidden>›</button>
+  </div>
 </div>
 <main>
 ${sections}
@@ -239,6 +259,50 @@ ${sections}
 </main>
 <footer>数据源与 <a href="https://github.com/degenerate-era/awesome-bilibili-extra">GitHub 仓库</a> 同步生成 · 已删库/归档项目会被定期移除</footer>
 <script>
+// 锚点偏移跟随粘性工具栏实际高度（桌面导航换行后高度随宽度变化）
+const toolbar=document.getElementById('toolbar');
+const syncToolbarH=()=>document.documentElement.style.setProperty('--toolbar-h',toolbar.offsetHeight+'px');
+syncToolbarH();addEventListener('resize',syncToolbarH);
+// 移动端横滑导航指引：箭头/渐隐按可滚方向显隐；滚轮与鼠标拖拽也可横滚
+const navWrap=document.getElementById('navWrap'),catNav=document.getElementById('catNav');
+const navPrev=document.getElementById('navPrev'),navNext=document.getElementById('navNext');
+const syncNavHints=()=>{
+  const max=catNav.scrollWidth-catNav.clientWidth;
+  const canPrev=max>1&&catNav.scrollLeft>1,canNext=max>1&&catNav.scrollLeft<max-1;
+  navPrev.hidden=!canPrev;navNext.hidden=!canNext;
+  navWrap.classList.toggle('can-prev',canPrev);
+  navWrap.classList.toggle('can-next',canNext);
+};
+catNav.addEventListener('scroll',syncNavHints,{passive:true});
+addEventListener('resize',syncNavHints);syncNavHints();
+navPrev.addEventListener('click',()=>catNav.scrollBy({left:-catNav.clientWidth*.8,behavior:'smooth'}));
+navNext.addEventListener('click',()=>catNav.scrollBy({left:catNav.clientWidth*.8,behavior:'smooth'}));
+catNav.addEventListener('wheel',(e)=>{
+  if(catNav.scrollWidth<=catNav.clientWidth)return;
+  const d=Math.abs(e.deltaX)>Math.abs(e.deltaY)?e.deltaX:e.deltaY;
+  if(!d)return;
+  const max=catNav.scrollWidth-catNav.clientWidth;
+  if((d<0&&catNav.scrollLeft<=0)||(d>0&&catNav.scrollLeft>=max))return;
+  e.preventDefault();catNav.scrollLeft+=d;
+},{passive:false});
+let drag=null,suppressClick=false;
+catNav.addEventListener('pointerdown',(e)=>{
+  if(e.pointerType!=='mouse'||catNav.scrollWidth<=catNav.clientWidth)return;
+  drag={x:e.clientX,left:catNav.scrollLeft,moved:false};
+});
+addEventListener('pointermove',(e)=>{
+  if(!drag)return;
+  const dx=e.clientX-drag.x;
+  if(Math.abs(dx)>5)drag.moved=true;
+  if(drag.moved){catNav.scrollLeft=drag.left-dx;catNav.style.cursor='grabbing';}
+});
+addEventListener('pointerup',()=>{
+  if(drag&&drag.moved)suppressClick=true;
+  drag=null;catNav.style.cursor='';
+});
+catNav.addEventListener('click',(e)=>{
+  if(suppressClick){e.preventDefault();suppressClick=false;}
+},true);
 const input=document.getElementById('search');
 input.addEventListener('input',()=>{
   const q=input.value.trim().toLowerCase();let any=false;
