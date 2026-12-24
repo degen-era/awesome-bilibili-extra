@@ -1,7 +1,7 @@
 # Awesome Bilibili Extra
 
-[![Awesome](https://awesome.re/badge.svg)](https://github.com/degenerate-era/awesome-bilibili-extra)
-[![项目状态巡检](https://github.com/degenerate-era/awesome-bilibili-extra/actions/workflows/project-status.yml/badge.svg)](https://github.com/degenerate-era/awesome-bilibili-extra/actions/workflows/project-status.yml)
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/degen-era/awesome-bilibili-extra)
+[![项目状态巡检](https://github.com/degen-era/awesome-bilibili-extra/actions/workflows/project-status.yml/badge.svg)](https://github.com/degen-era/awesome-bilibili-extra/actions/workflows/project-status.yml)
 [![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](LICENSE)
 [![在线清单](https://img.shields.io/badge/在线清单-bilibili.devs.dev-2ea44f.svg)](https://bilibili.devs.dev/)
 
