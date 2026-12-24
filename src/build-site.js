@@ -356,7 +356,7 @@ function cardHtml(p, prefix) {
 const sections = visibleCats.map((c, idx) => {
   const entries = byCat.get(c.id) || [];
   return `<section id="cat-${idx}" data-title="${esc(c.label)}">
-    <h2>${esc(c.label)} <small>${entries.length} 个条目</small></h2>
+    <h2>${esc(c.label)} <small>${entries.length} 个</small></h2>
     <div class="grid">${entries.map((p) => cardHtml(p, '')).join('\n')}</div>
   </section>`;
 }).join('\n');
@@ -385,7 +385,7 @@ const nav = NAV_GROUPS.map(([group, ids]) => {
     <div class="cat-menu" role="menu" aria-label="${esc(group)}">${items}</div>
   </div>`;
 }).join('');
-const listDesc = `收集让我们在使用哔哩哔哩时更加方便的浏览器扩展、油猴脚本与程序，共 ${total} 条在架${hiddenCount ? `，另有 ${hiddenCount} 条因超过 ${STALE_DAYS} 天未更新暂时下架隐藏，恢复更新后自动重新显示` : ''}，持续巡检维护。`;
+const listDesc = `哔哩哔哩的浏览器扩展、油猴脚本和第三方客户端清单。共收录 ${projects.length} 个项目，${total} 个在架${hiddenCount ? `；另有 ${hiddenCount} 个超过 ${STALE_DAYS} 天没更新，先藏起来了，恢复更新会自动回来` : ''}。`;
 const indexHtml = `<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -401,23 +401,23 @@ ${head({ title: 'Awesome Bilibili Extra · 在线清单', description: listDesc,
   <a class="gh" href="https://github.com/degenerate-era/awesome-bilibili-extra" target="_blank" rel="noopener">GitHub ↗</a>
 </div>
 <header>
-  <p class="eyebrow">Bilibili 扩展 · 脚本 · 程序图鉴</p>
-  <h1>用大白话，找准让哔哩哔哩<em>更好用</em>的工具</h1>
-  <p class="lede">${esc(listDesc)}</p>
+  <p class="eyebrow">哔哩哔哩第三方工具清单</p>
+  <h1>给 B 站找个<em>顺手</em>的工具</h1>
+  <p class="lede">去广告、下载视频、刷直播、换个客户端看——按用途分好类了，搜一下或者翻分类都行。超过 ${STALE_DAYS} 天没更新的项目先藏起来（现在藏了 ${hiddenCount} 个），恢复更新会自动回来。</p>
   <div class="hero-stats">
-    <div><b>${total}</b><span>在架条目</span></div>
+    <div><b>${total}</b><span>在架</span></div>
     <div><b>${visibleCats.length}</b><span>分类</span></div>
-    <div><b>${projects.length}</b><span>收录项目</span></div>
+    <div><b>${projects.length}</b><span>已收录</span></div>
   </div>
 </header>
 <div class="toolbar" id="toolbar">
-  <input id="search" type="search" placeholder="搜索项目名称或描述，比如「下载」「去广告」「直播」…" aria-label="搜索项目" enterkeyhint="search" autocomplete="off" autocapitalize="none" spellcheck="false">
+  <input id="search" type="search" placeholder="搜一下：下载、去广告、直播…" aria-label="搜索项目" enterkeyhint="search" autocomplete="off" autocapitalize="none" spellcheck="false">
 </div>
 <main>
 ${sections}
-<p id="empty" class="hidden">没有匹配的项目。</p>
+<p id="empty" class="hidden">没搜到。换个词试试，或者清掉搜索翻分类。</p>
 </main>
-<footer>数据源与 <a href="https://github.com/degenerate-era/awesome-bilibili-extra">GitHub 仓库</a> 同步生成 · 已删库/归档项目会被定期移除 · 超过 ${STALE_DAYS} 天未更新的项目暂时下架隐藏，恢复更新后自动重新显示</footer>
+<footer>数据在 <a href="https://github.com/degenerate-era/awesome-bilibili-extra">GitHub 仓库</a> 里，站点随仓库更新重新生成。删库、归档的项目会清掉；超过 ${STALE_DAYS} 天没更新的先藏起来，恢复更新再放出来。</footer>
 <script>
 // 锚点偏移跟随粘性顶栏实际高度
 const toolbar=document.querySelector('.topbar');
@@ -558,23 +558,23 @@ function detailHtml(p) {
   } else {
     if (st.latestRelease?.url)
       buttons.push(`<a class="btn primary" href="${esc(st.latestRelease.url)}" target="_blank" rel="noopener">下载最新版 ${esc(st.latestRelease.tag)}</a>`);
-    buttons.push(`<a class="btn${st.latestRelease?.url ? '' : ' primary'}" href="${esc(p.url)}" target="_blank" rel="noopener">前往 GitHub 仓库</a>`);
+    buttons.push(`<a class="btn${st.latestRelease?.url ? '' : ' primary'}" href="${esc(p.url)}" target="_blank" rel="noopener">GitHub 仓库</a>`);
     if (st.homepage)
-      buttons.push(`<a class="btn" href="${esc(st.homepage)}" target="_blank" rel="noopener">官方网站</a>`);
+      buttons.push(`<a class="btn" href="${esc(st.homepage)}" target="_blank" rel="noopener">官网</a>`);
   }
 
   const summaryParas = (d.summary || '')
     .split(/\n{2,}/).filter(Boolean)
     .map((t) => `<p>${esc(t)}</p>`).join('\n');
   const features = (d.features || []).length
-    ? `<div class="panel"><h2>功能特性</h2><ul class="feat">${d.features.map((f) => `<li>${esc(f)}</li>`).join('\n')}</ul></div>` : '';
+    ? `<div class="panel"><h2>能做什么</h2><ul class="feat">${d.features.map((f) => `<li>${esc(f)}</li>`).join('\n')}</ul></div>` : '';
   const install = d.install
-    ? `<div class="panel"><h2>${esc(d.install.title || '安装与使用')}</h2>
+    ? `<div class="panel"><h2>${esc(d.install.title || '怎么装')}</h2>
        ${d.install.text ? `<p>${esc(d.install.text)}</p>` : ''}
        ${d.install.code ? `<pre>${esc(d.install.code)}</pre>` : ''}
-       <p>完整说明见<a href="${esc(p.url)}" target="_blank" rel="noopener">原项目页面</a>。</p></div>` : '';
+       <p>细节看<a href="${esc(p.url)}" target="_blank" rel="noopener">原项目的说明</a>。</p></div>` : '';
   const gallery = media.length > 1
-    ? `<div class="panel gallery"><h2>预览图</h2>${media.map((m) =>
+    ? `<div class="panel gallery"><h2>截图</h2>${media.map((m) =>
         `<img src="${esc(m)}" alt="${esc(p.name)} 预览图" loading="lazy" decoding="async" onerror="this.remove()">`).join('\n')}</div>` : '';
 
   const rows = [
@@ -588,7 +588,7 @@ function detailHtml(p) {
     ...(st.latestRelease ? [['最新版本', `${esc(st.latestRelease.tag)}${st.latestRelease.publishedAt ? `（${esc(st.latestRelease.publishedAt)}）` : ''}`]] : []),
     ...(st.author ? [['作者', esc(st.author)]] : []),
     ['状态', esc(p.status)],
-    ['上架状态', p.stale ? `已下架隐藏（超过 ${STALE_DAYS} 天未更新）` : '在架'],
+    ['在清单里', p.stale ? `已隐藏（超过 ${STALE_DAYS} 天没更新）` : '显示中'],
     ...(p.addedAt ? [['收录日期', esc(p.addedAt)]] : []),
     ...(d.fetchedAt ? [['数据更新', esc(d.fetchedAt)]] : []),
   ].map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join('\n');
@@ -597,7 +597,7 @@ function detailHtml(p) {
     .sort((a, b) => (b.detail?.stats?.stars || 0) - (a.detail?.stats?.stars || 0)).slice(0, 6);
 
   const nextList = related.length
-    ? `<h2 class="chap">接下来看看</h2><div class="next-list">${related.map((r, i) =>
+    ? `<h2 class="chap">同分类的其他项目</h2><div class="next-list">${related.map((r, i) =>
         `<a href="../${esc(r.slug)}/"><span class="no">${i + 1}</span><span class="nm">${esc(r.name)}</span><span class="ds">${esc(r.description)}</span><span class="arr" aria-hidden="true">→</span></a>`).join('\n')}</div>` : '';
   return `<!DOCTYPE html>
 <html lang="zh-CN">
@@ -607,29 +607,29 @@ ${head({ title: `${p.name} · Awesome Bilibili Extra`, description: p.descriptio
 <body>
 <div class="topbar">
   <a class="brand" href="../../">Awesome <em>Bilibili</em> Extra</a>
-  <a class="gh" href="../../">← 在线清单</a>
+  <a class="gh" href="../../">← 全部项目</a>
 </div>
 <article class="article">
-<p class="crumb"><a href="../../">在线清单</a> / ${esc(p.categoryLabel)}</p>
+<p class="crumb"><a href="../../">全部项目</a> / ${esc(p.categoryLabel)}</p>
 <p class="eyebrow">${esc(p.categoryLabel)}</p>
 <h1>${esc(p.name)}</h1>
 <p class="slug">${esc(p.link)}</p>
-${p.stale ? `<div class="stale-banner" role="note"><strong>已下架隐藏</strong>：本项目已超过 ${STALE_DAYS} 天未更新（最后更新 ${esc(p.lastUpdate)}，${p.staleDays} 天前），已从在线清单中隐藏；上游恢复更新后将自动重新显示。以下为下架前抓取的数据。</div>` : ''}
-<div class="say-box"><p class="lbl">你可能需要</p><p>${esc(p.description)}</p></div>
+${p.stale ? `<div class="stale-banner" role="note"><strong>先藏起来了。</strong>这个项目已经 ${p.staleDays} 天没更新（最后一次是 ${esc(p.lastUpdate)}），所以不在清单里显示。作者恢复更新后会自动回来。下面是藏起来之前抓到的数据。</div>` : ''}
+<div class="say-box"><p class="lbl">干什么的</p><p>${esc(p.description)}</p></div>
 ${summaryParas ? `<div class="lede-def">${summaryParas}</div>` : ''}
-<div class="know"><p class="lbl">先知道</p><div>${iconChips(p, '../../')}${topics.slice(0, 8).map((t) => `<span class="chip">${esc(t)}</span>`).join('')}${hasStats ? statItems.filter(([, v]) => v !== '—').map(([k, v]) => `<span class="chip">${esc(k)} ${esc(v)}</span>`).join('') : ''}</div></div>
-<figure class="media-fig">${mediaHtml}<figcaption>${esc(p.name)} —— ${esc(p.description)}</figcaption></figure>
+<div class="know"><p class="lbl">基本情况</p><div>${iconChips(p, '../../')}${topics.slice(0, 8).map((t) => `<span class="chip">${esc(t)}</span>`).join('')}${hasStats ? statItems.filter(([, v]) => v !== '—').map(([k, v]) => `<span class="chip">${esc(k)} ${esc(v)}</span>`).join('') : ''}</div></div>
+<figure class="media-fig">${mediaHtml}<figcaption>${esc(p.name)} 的截图</figcaption></figure>
 ${features.replace('class="panel"', 'class="chap-block"').replace('<h2>', '<h2 class="chap">')}
 ${install.replace('class="panel"', 'class="chap-block"').replace('<h2>', '<h2 class="chap">')}
 ${gallery.replace('class="panel gallery"', 'class="chap-block gallery"').replace('<h2>', '<h2 class="chap">')}
-<h2 class="chap">关键信息</h2>
+<h2 class="chap">项目信息</h2>
 <table class="meta">${rows}</table>
 ${nextList}
-<h2 class="chap">延伸阅读 · 原项目</h2>
+<h2 class="chap">去原项目看看</h2>
 <div class="ext-links">${buttons.join('\n')}</div>
 </article>
 <div class="mobile-cta">${buttons[0] || ''}</div>
-<footer>Awesome Bilibili Extra · <a href="../../">在线清单</a> · 数据来自原项目公开信息，定期更新</footer>
+<footer><a href="../../">← 回清单</a> · 这里的数据抓自原项目，定期刷新</footer>
 </body>
 </html>
 `;
