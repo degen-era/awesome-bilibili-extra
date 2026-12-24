@@ -1,16 +1,16 @@
 # 贡献说明
 
-确保你提交的 pull request 符合以下几条:
+提 PR 前先对一下这几条：
 
-- 确保你提交的项目与现有条目不重复；
-- 确保你提交的项目有至少能用的说明文档；
-- 为每个项目单独提交 PR；
-- PR 标题格式为`添加项目：项目名`/`修复项目：项目名`；
-- 项目描述一句话说清用途，不要太长。
+- 项目没收过，不和现有条目重复；
+- 项目有能看的说明文档；
+- 一个 PR 只加一个项目；
+- PR 标题写 `添加项目：项目名` 或 `修复项目：项目名`；
+- 描述一句话说清干什么的，别写长。
 
-## 收录方法（新结构）
+## 怎么加
 
-每个项目一个目录。复制模板目录并改名、填写：
+每个项目一个目录。复制模板目录，改名，填内容：
 
 ```text
 projects/<slug>/
@@ -46,7 +46,7 @@ projects/<slug>/
 - `category`：`projects/categories.json` 里定义的分类 id 之一。
 - `icons`：语言/平台徽标键，可选 `py`、`node`、`ts`、`js`、`jar`、`springboot`、`c#`、`c`、`c++`、`php`、`rust`、`dart`、`shell`、`kotlin`、`vue`、`svelte`、`swift`、`flutter`、`go`、`exe`（Windows 可执行）、`cli`、`docker`、`web`、`android`、`linux`、`mac`、`ios`。
 - `assets.icon` / `assets.screenshots` 填 `assets/` 下的文件名；详情页 OG 图优先用图标/首张截图。
-- 上游超过 90 天未更新的项目会在在线清单中下架隐藏，恢复更新后自动重新显示；`staleExempt` 豁免字段为维护者专用，投稿时不要填写。
+- 超过 90 天没更新的项目会先在清单里藏起来，恢复更新后自动回来；`staleExempt` 是维护者用的豁免字段，投稿时别填。
 - 提交前本地校验：`node src/validate-projects.js`；本地预览站点：`node src/build-site.js` 后打开 `_site/index.html`。
 
-感谢您的贡献！
+就这些，谢谢。
