@@ -1,211 +1,188 @@
-- name: picgo-plugin-bilibili
-  link: xlzy520/picgo-plugin-bilibili
-  from: github
-  description: 为 PicGo 开发的一款插件，新增了B站图床
-  icon:
-    - js
-- name: typora-plugin-bilibili
-  link: xlzy520/typora-plugin-bilibili
-  from: github
-  description: Typora粘贴图片自动上传到Bilibili图床
-  icon:
-    - go
 - name: hexo-bilibili-bangumi
   link: HCLonely/hexo-bilibili-bangumi
   from: github
-  description: hexo 番剧页面插件
+  description: Hexo插件，为博客生成B站追番列表页面
   icon:
     - js
 - name: hexo-bilibili-plus
   link: pk5ls20/hexo-bilibili-plus
   from: github
-  description: 一个hexo插件，可以快速而方便的在hexo页面中嵌入bilibili视频
+  description: Hexo插件，在文章中快速嵌入B站视频
   icon:
     - js
 - name: BilibiliPotPlayer
   link: chen310/BilibiliPotPlayer
   from: github
-  description: 适用于 PotPlayer 的 Bilibili 插件
+  description: 适用于PotPlayer的B站视频播放插件
   icon:
     - js
 - name: BiliVido-For-Typecho
   link: HaruhiYunona/BiliVido-For-Typecho
   from: github
-  description: 为Typecho开发专门用于Bilibili视频解析的插件
+  description: Typecho插件，解析并在博客中嵌入B站视频
   icon:
     - js
 - name: MPV-Play-BiliBili-Comments
   link: itKelis/MPV-Play-BiliBili-Comments
   from: github
-  description: 使用mpv自动下载弹幕并加载
+  description: mpv脚本，播放时自动下载并加载B站弹幕
   icon:
     - py
 - name: bilibili_live
   link: Posartor/bilibili_live
   from: github
-  description: Bilibili Live 直播状态监控 Home Assistant 集成
+  description: Home Assistant集成，监控B站直播间开播状态
   icon:
     - py
 - name: plugin.video.bili
   link: chen310/plugin.video.bili
   from: github
-  description: 哔哩哔哩 Kodi 插件
+  description: Kodi插件，在电视盒子上浏览播放B站视频
   icon:
     - py
 - name: hexo-bilibili-card
   link: maxchang3/hexo-bilibili-card
   from: github
-  description: 一个Hexo插件，在你的文章中插入b站的视频卡片，样式模仿和借鉴自b站
-  icon:
-    - js
-- name: plugin.bilibili-manga
-  link: RuliaReader/plugin.bilibili-manga
-  from: github
-  description: 用于阅读哔哩哔哩漫画的 Rulia 插件
+  description: Hexo插件，在文章中插入仿B站样式的视频卡片
   icon:
     - js
 - name: bilibili-bangumi-component
   link: yixiaojiu/bilibili-bangumi-component
   from: github
-  description: 展示 bilibili 与 Bangumi 追番列表的 WebComponent 组件
+  description: WebComponent组件，展示B站与Bangumi追番列表
   icon:
     - ts
+    - js
 - name: gopeed-extension-bilibili
   link: monkeyWie/gopeed-extension-bilibili
   from: github
-  description: Bilibili video download extension of gopeed
+  description: Gopeed扩展，解析并下载B站视频
   icon:
     - js
 - name: hexo-tag-bilibili-card
   link: wherewhere/hexo-tag-bilibili-card
   from: github
-  description: 一个 Hexo 插件，在你的文章中插入哔哩哔哩卡片
+  description: Hexo标签插件，在文章中插入B站内容卡片
   icon:
     - js
 - name: bilibili-plugin
   link: muedsa/bilibili-plugin
   from: github
-  description: 一个TvBox插件，提供bilibili数据源
+  description: TvBox插件，为影视应用提供B站数据源
   icon:
     - kotlin
 - name: Raycast-Bilibili
   link: Fatpandac/Raycast-Bilibili
   from: github
-  description: 在 Raycast 快速浏览哔哩哔哩
+  description: Raycast扩展，在启动器中快速浏览搜索B站
   icon:
     - ts
 - name: Rbilibili.el
   link: lorniu/bilibili.el
   from: github
-  description: Emacs 中看 B 站.
-  icon: []
+  description: Emacs插件，在编辑器内浏览观看B站内容
+  icon:
 - name: HomeAssistant-BililiveRecorder
   link: mikephemera/HomeAssistant-BililiveRecorder
   from: github
-  description: 让mikufans录播姬跑在 Home Assistant 里
+  description: Home Assistant集成，在其中运行B站录播姬
   icon:
     - shell
 - name: BiliURL
   link: BestBcz/BiliURL
   from: github
-  description: 解析QQ中分享的哔哩哔哩小程序视频并下载发送的miraiQQ机器人插件
+  description: mirai QQ机器人插件，解析小程序分享并下载视频发送
   icon:
     - kotlin
 - name: BiliSearchPlugin
   link: NanSsye/BiliSearchPlugin
   from: github
-  description: 用于XYBotV2搜索小破站番剧链接的插件
+  description: XYBotV2插件，在聊天中搜索B站番剧链接
   icon:
     - py
 - name: BiliLoader
   link: JoinChang/BiliLoader
   from: github
-  description: BiliLoader 是一款为哔哩哔哩 PC 客户端实现的插件加载器
+  description: 为B站PC客户端提供插件加载能力的加载器
   icon:
     - js
 - name: BiliChromePlugin
   link: EZ118/BiliChromePlugin
   from: github
-  description: 官方发布的适用于 BiliScape (BiliChrome) 的JS插件
+  description: 适用于BiliScape浏览器的官方JS插件
   icon:
     - js
 - name: DDbot-advanced-bilibili-notify
   link: QuincyZhang03/DDbot-advanced-bilibili-notify
   from: github
-  description: DDbot的B站直播推送扩展功能后端，可配合模板实现主播更改直播标题通知，以及直播时长显示
+  description: DDbot后端扩展，推送直播标题变更与时长信息
   icon:
     - c#
 - name: OBSscripts-bilibili-live
   link: lanyangyin/OBSscripts-bilibili-live
   from: github
-  description: obs用于B站直播的插件
+  description: OBS脚本插件，辅助在B站开播推流
   icon:
     - py
 - name: PowerToysRun-Bilibili
   link: Whuihuan/PowerToysRun-Bilibili
   from: github
-  description: "PowerToys Run: 哔哩哔哩解析插件"
+  description: PowerToys Run插件，解析并打开B站链接
   icon:
     - c#
 - name: koishi-plugin-bili-parser
   link: SummonHIM/koishi-plugin-bili-parser
   from: github
-  description: 一个能够解析 BiliBili 链接的 Koishi 插件.
+  description: Koishi插件，解析聊天中的B站链接信息
   icon:
     - ts
 - name: nonebot-plugin-bilibili-notifier
   link: Variante/nonebot-plugin-bilibili-notifier
   from: github
-  description: Nonebot2插件，推送B站UP的动态更新和开播消息。
+  description: NoneBot2插件，推送UP主动态与开播通知
   icon:
     - py
 - name: Bilibili Adapter For AstrBot
   link: Hina-Chat/astrbot_plugin_bilibili_adapter
   from: github
-  description: Bilibili 私信适配器，使用 Cookie 认证。
+  description: AstrBot适配器，接入B站私信消息收发
   icon:
     - py
 - name: TS3AudioBot-bilibili 插件
   link: HuxiaoRoar/TS3AudioBot-bilibili
   from: github
-  description: TS3AudioBot的插件，畅听B站视频伴音，支持分P合集批量播放、HiRes播放、登录状态查看、队列管理
+  description: TS3AudioBot插件，在语音频道播放B站视频音频
   icon:
     - c#
-- name: AnalysisBilibiliPlugin 配置说明
-  link: FlanChanXwO/shiro-analysis-bilibili-plugin
-  from: github
-  description: AnalysisBilibiliPlugin 是一个基于 Spring Boot 3 和 Shiro 针对 B 站内容的插件，支持视频、动态、专栏和直播分析。
-  icon:
-    - jar
 - name: koishi-plugin-bili-link-previewer
   link: etnAtker/koishi-plugin-bili-link-previewer
   from: github
-  description: B 站视频信息预览插件：渲染预览图，不用点开也能知道视频内容。
+  description: Koishi插件，将B站链接渲染为视频预览图
   icon:
     - ts
 - name: 📺 AstrBot Bilibili Full Featured Plugin
   link: Arturia169/astrbot_plugin_Bilibili-Full-Featured
   from: github
-  description: 哔哩哔哩全能插件，提供视频、用户、直播、投稿、评论区查询及 AI 视频总结功能。
+  description: AstrBot插件，查询B站视频用户直播并AI总结
   icon:
     - py
 - name: BiliBiliTweak
   link: TouchFriend/BiliBiliTweak
   from: github
-  description: 哔哩哔哩无广告越狱插件。
+  description: iOS越狱插件，去除B站客户端广告
   icon:
     - C
     - ios
 - name: 🎬 BilibiliVideo
-  link: BingZi-233/BilibiliVideo
+  link: YsGqHY/BilibiliVideo
   from: github
-  description: 一个基于 TabooLib 框架开发的 Minecraft Bilibili 协议插件，用于连接 Bilibili 和 Minecraft 服务器。
+  description: 基于TabooLib连接Minecraft服务器与B站的协议插件
   icon:
     - kotlin
-- name: Bili QQ Bot
-  link: UnsplashZ/bili-qq-bot
+- name: SubX-bot
+  link: UnsplashZ/SubX-bot
   from: github
-  description: 基于 NapCat 框架开发的Bilibili链接解析机器人。它能智能识别并解析B站各种类型的链接，并为这些内容生成高清预览卡片。
+  description: NapCat机器人，解析B站链接并生成预览卡片
   icon:
     - js
     - docker

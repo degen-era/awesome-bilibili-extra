@@ -1,249 +1,194 @@
-- name: BiliRoaming
-  link: yujincheng08/BiliRoaming
-  from: github
-  description: 解除B站客户端番剧区域限制的 Xposed 模块，并且提供其他小功能
-  icon:
-    - kotlin
 - name: LotteryAutoScript
   link: shanmiteko/LotteryAutoScript
   from: github
-  description: Bilibili动态抽奖助手
+  description: 辅助处理B站动态抽奖的自动化工具
   icon:
     - node
     - exe
     - docker
-- name: BiliRoaming-PHP-Server
-  link: david082321/BiliRoaming-PHP-Server
-  from: github
-  description: 自建哔哩漫游解析服务器
-  icon:
-    - php
+    - js
 - name: BiliRoaming-Rust-Server
   link: pchpub/BiliRoaming-Rust-Server
   from: github
-  description: 自建哔哩漫游解析服务器
+  description: 用Rust自建哔哩漫游解析服务器的实现
   icon:
     - rust
 - name: BiliEmoji
   link: lrhtony/BiliEmoji
   from: github
-  description: B站全表情收集，含付费表情
-  icon: []
-- name: biliup_record
-  link: 96bearli/biliup_record
-  from: github
-  description: 对bilibili的up动态留档
+  description: 收集B站全部表情的资源，包含付费表情
   icon:
-    - py
 - name: bilibili-parse
   link: injahow/bilibili-parse
   from: github
-  description: bilibili 视频解析 API
+  description: 提供B站视频解析能力的API服务
   icon:
     - php
-- name: BiliMessengerElectron
-  link: Xinrea/BiliMessengerElectron
+- name: BiliMessenger
+  link: powerlive-io/bili-messenger
   from: github
-  description: Bilibili 舰长私信群发助手
+  description: 帮助主播向舰长批量发送私信的群发助手
   icon:
     - vue
+    - c
 - name: bilimini
   link: chitosai/bilimini
   from: github
-  description: 藏起来！哔哩哔哩
+  description: 用于隐藏B站页面内容、减少干扰的工具
   icon:
     - node
     - exe
+    - js
 - name: bilibili-skin
   link: Rovniced/bilibili-skin
   from: github
-  description: 哔哩哔哩个性装扮主题
-  icon: []
+  description: 为B站提供个性装扮主题的资源合集
+  icon:
 - name: BilibiliFork
   link: gitofleonardo/BilibiliFork
   from: github
-  description: 一款用于将他人的番剧列表导入自己的帐号的小工具
+  description: 将他人的番剧列表导入自己账号的工具
   icon:
     - kotlin
-- name: BiliBili-favorites-list-saver
-  link: Moemu/BiliBili-favorites-list-saver
-  from: github
-  description: B站收藏夹列表保存程序
-  icon:
-    - py
 - name: bilibili_unread
   link: powersee/bilibili_unread
   from: github
-  description: B站未读消息提示器
+  description: 提醒B站未读消息、避免遗漏的提示工具
   icon:
     - py
-- name: bili-short-url
-  link: xlzy520/bili-short-url
-  from: github
-  description: 哔哩哔哩短链生成器，将B站站内链接转化为Bilibili短链
-  icon:
-    - js
 - name: BilibiliTranscoding
   link: givemefivw/BilibiliTranscoding
   from: github
-  description: Bilibili视频转码，无需登录即可观看高清画质
+  description: 无需登录即可观看B站高清画质的视频转码工具
   icon:
     - py
 - name: bilibili_dynamic_lottery
   link: hexie2108/bilibili_dynamic_lottery
   from: github
-  description: B站动态转发抽奖小程序
+  description: 用于B站动态转发抽奖活动的小程序
   icon:
     - node
+    - php
 - name: bilibili_draw
   link: Ikaros-521/bilibili_draw
   from: github
-  description: 为up主们提供的b站抽奖脚本，脚本由JS编写
+  description: 用JavaScript为UP主编写的B站抽奖脚本
   icon:
     - js
-- name: biliroaming-go-server
-  link: JasonKhew96/biliroaming-go-server
-  from: github
-  description: 自建哔哩漫游解析服务器
-  icon:
-    - go
-    - docker
+    - py
 - name: puppeteer-bilibili-up-dynamic
   link: uyoungco/puppeteer-bilibili-up-dynamic
   from: github
-  description: bilibili UP主动态截图工具
+  description: 基于Puppeteer截取B站UP主动态的截图工具
   icon:
     - js
     - docker
 - name: BiliRaffle
   link: LeoChen98/BiliRaffle
   from: github
-  description: B站动态抽奖组件
+  description: 用于开展B站动态抽奖活动的组件工具
   icon:
     - c#
     - exe
 - name: bilibili-danmaku-regex
   link: Mark9804/bilibili-danmaku-regex
   from: github
-  description: 结合pakku.js使用的自用B站弹幕屏蔽正则
-  icon: []
+  description: 配合pakku.js使用的B站弹幕屏蔽正则规则
+  icon:
+    - py
 - name: BiliCLOnline
   link: InJeCTrL/BiliCLOnline
   from: github
-  description: Bilibili评论区第三方抽奖工具
+  description: B站评论区第三方抽奖工具，用于从评论中随机抽取中奖者
   icon:
     - c#
     - docker
-- name: Tool-Asoul-Music
-  link: sudoskys/Tool-Asoul-Music
-  from: github
-  description: 哔哩哔哩收藏夹提取音频推送到TG频道且支持自动搜索筛选推送
-  icon:
-    - py
 - name: bili-fans-medal-box
   link: XiaoMiku01/bili-fans-medal-box
   from: github
-  description: 在 github gist 显示B站粉丝牌等级和进度
+  description: 在GitHub Gist中展示B站粉丝牌等级与升级进度
   icon:
     - py
 - name: bilibili_lottery_dynamic_del
   link: sandboxdream/bilibili_lottery_dynamic_del
   from: github
-  description: 将所有b站上转发的已开奖抽奖动态删除
-  icon:
-    - py
-- name: Bilibili-XMLSubtitle-to-ASS
-  link: NaiboWang/Bilibili-XMLSubtitle-to-ASS
-  from: github
-  description: 可视化Bilibili本地视频XML弹幕转换ASS字幕转换器
+  description: 批量删除已转发的已开奖抽奖动态，清理个人动态页
   icon:
     - py
 - name: BIli.Mac.MenuBar
   link: Richasy/BIli.Mac.MenuBar
   from: github
-  description: 用于在 Mac OS 的菜单栏显示登录用户的信息及订阅的视频动态
+  description: macOS菜单栏工具，显示B站登录信息与订阅视频动态
   icon:
     - swift
 - name: bilibiliLottery
   link: silie666/bilibiliLottery
   from: github
-  description: bilibili活动页抽奖，自动转发动态抽奖
+  description: 自动参与B站活动页抽奖并转发抽奖动态的脚本
   icon:
     - go
 - name: bilibili-stats-badges
   link: lonelyion/bilibili-stats-badges
   from: github
-  description: Bilibili状态徽章
+  description: 生成展示B站账号状态数据的徽章图片
   icon:
     - js
 - name: bilibiliNoteExport
   link: fireworks99/bilibiliNoteExport
   from: github
-  description: B站视频笔记一键导出（pdf）
+  description: 将B站视频笔记一键导出为PDF文件
   icon:
     - js
 - name: bilibili-comment2png
   link: circle-hotaru/bilibili-comment2png
   from: github
-  description: Bilibili 评论转图片神器
+  description: 将B站评论生成为图片，便于分享与保存
   icon:
     - vue
 - name: bili_app_splash
   link: zjkwdy/bili_app_splash
   from: github
-  description: B站壁纸娘和开屏图自动下载，每天使用Actions自动同步
+  description: 自动下载B站壁纸娘与开屏图，并通过Actions每日同步
   icon:
     - py
 - name: bilibili-emotes
   link: ccmuyuu/bilibili-emotes
   from: github
-  description: bilibili已发布的表情包
-  icon: []
+  description: 汇总整理B站已发布的官方表情包资源
+  icon:
 - name: bilibili-activity-theme
   link: xiaofeiTM233/bilibili-newsfeed-theme
   from: github
-  description: B站动态页主题
-  icon: []
+  description: 为B站动态页提供自定义主题样式
+  icon:
 - name: biliroaming-ts-server-vercel
   link: bili-vd-bak/biliroaming-ts-server-vercel
   from: github
-  description: 为BiliRoaming、哔哩UWP 等提供支持。包括支持基本功能、搜索替换、黑白名单的哔哩漫游服务端
+  description: 为BiliRoaming等客户端提供哔哩漫游服务端支持
   icon:
     - ts
 - name: BilibiliFans
   link: Bernankez/BilibiliFans
   from: github
-  description: 制作你的粉丝装扮卡片
+  description: 生成B站粉丝装扮卡片，展示个人粉丝身份
   icon:
     - vue
-- name: BiliLottery
-  link: cicidoll/BiliLottery
-  from: github
-  description: B站动态评论抽奖脚本
-  icon:
-    - py
 - name: bilibili_subscriber
   link: BeiyanYunyi/bilibili_subscriber
   from: github
-  description: bilibili 第三方关注系统
+  description: B站第三方关注系统，用于管理关注关系
   icon:
     - dart
-- name: bilibiliplayer
-  link: MotooriKashin/bilibiliplayer
-  from: github
-  description: 旧版Bilibili播放器，使用typescript进行了重构
-  icon:
-    - ts
 - name: Bilibili_video_convert_pdf
   link: lrzjbyx/Bilibili_video_convert_pdf
   from: github
-  description: 视频转换成关键帧PDF
+  description: 将B站视频关键帧提取并生成PDF文档
   icon:
     - py
 - name: bilibili-lottery
   link: flamego-examples/bilibili-lottery
   from: github
-  description: 一款支持对哔哩哔哩视频或动态评论进行抽奖的小程序
+  description: 对B站视频或动态评论进行抽奖的小程序
   icon:
     - go
     - ts
@@ -251,81 +196,76 @@
 - name: BiliBili-Lucky-Draw
   link: rongchenlin/BiliBili-Lucky-Draw
   from: github
-  description: B站抽奖转发——薅羊毛脚本
+  description: 自动转发B站抽奖动态以参与抽奖的脚本
   icon:
     - py
 - name: bilibili-stats
   link: zmh-program/bilibili-stats
   from: github
-  description: 动态生成B站用户简介SVG图像
+  description: 动态生成展示B站用户简介的SVG图片
   icon:
     - ts
 - name: bilibili-lucky
   link: wojiangkuanglong/bilibili-lucky
   from: github
-  description: B站抽奖脚本
+  description: 自动参与B站各类抽奖活动的脚本工具
   icon:
     - js
+    - ts
 - name: BiliBackup
   link: Privilege-privacy/BiliBackup
   from: github
-  description: 自动将 BiliBili (B站) 收藏夹内的视频备份到 OneDrive 或其他云存储
+  description: 自动将B站收藏夹视频备份到OneDrive等云存储
   icon:
     - go
     - docker
-- name: BilibiliUnfollowingListener
-  link: cwuom/BilibiliUnfollowingListener
-  from: github
-  description: 一个由纯JAVA开发的全自动bilibil取关/关注检测程序
-  icon:
-    - jar
 - name: biliSendCommAntifraud
   link: freedom-introvert/biliSendCommAntifraud
   from: github
-  description: 哔哩发评反诈
+  description: B站发评论反诈工具，帮助识别评论区诈骗风险
   icon:
     - jar
 - name: BiliRecommBehaviorCorrection
   link: cctyl/BiliRecommBehaviorCorrection
   from: github
-  description: 纠正bilibili视频推荐倾向
+  description: 通过调整互动行为纠正B站视频推荐倾向
   icon:
     - jar
 - name: GPTForBiliBiliLive
   link: yxc0915/GPTForBiliBiliLive
   from: github
-  description: GPTForBiliBiliLive是一个由ChatGPT驱动的虚拟主播，可以在Bilibili直播中与观众实时互动
+  description: 由ChatGPT驱动的虚拟主播，可在B站直播中实时互动
   icon:
     - py
 - name: bili-blocklist-sync
   link: jerryshell/bili-blocklist-sync
   from: github
-  description: 哔哩哔哩黑名单同步工具
+  description: 在不同账号或设备间同步B站黑名单
   icon:
     - rust
 - name: bilibilijson2srt
   link: QwQIsHidden/bilibilijson2srt
   from: github
-  description: 将Bilibili的CC字幕（JSON格式）文件转换为srt
+  description: 将B站CC字幕JSON文件转换为SRT格式
   icon:
     - c++
     - exe
 - name: qtmdBili
   link: xvhuan/qtmdBili
   from: github
-  description: 收集哔哩哔哩中的各种营销号，然后一键拉黑
+  description: 收集B站营销号名单并支持一键批量拉黑
   icon:
     - js
 - name: BiliUniverse
-  link: BiliUniverse/Universe
+  link: Biliverse/Universe
   from: github
-  description: 哔哩哔哩流媒体平台功能增强系列模块
+  description: 哔哩哔哩流媒体平台功能增强系列模块集合
   icon:
     - js
 - name: biliTickerBuy
   link: mikumifa/biliTickerBuy
   from: github
-  description: 开源免费，简单易用，图形界面，速度极快的B站会员购辅助工具
+  description: 带图形界面的B站会员购购票辅助工具
   icon:
     - py
     - exe
@@ -333,7 +273,7 @@
 - name: bilibili-comment-cleaning
   link: Initsnow/bilibili-comment-cleaning
   from: github
-  description: BiliBili 删除历史评论
+  description: 批量删除B站历史评论，清理个人评论记录
   icon:
     - rust
     - exe
@@ -341,141 +281,108 @@
 - name: Bili_Ticket_Monitor
   link: TaiMiao/Bili_Ticket_Monitor
   from: github
-  description: 实时监测B站Bilibili会员购各种漫展开票、放票、回流票状态脚本(无抢票功能)
+  description: 实时监测B站会员购漫展的开票与回流票状态
   icon:
     - py
     - cli
 - name: bilibili-backup
   link: hzhilong/bilibili-backup
   from: github
-  description: 一键对B站账号进行数据备份和还原，方便账号数据迁移/快速转生(哗哩哗哩 bilibili)
+  description: 一键备份与还原B站账号数据，便于迁移账号
   icon:
     - jar
     - cli
 - name: bilibili-quiz-slover
   link: yuvenhol/bilibili-quiz-slover
   from: github
-  description: bilibili 自动解答工具
+  description: B站答题自动解答工具，辅助完成站内答题
   icon:
     - py
     - cli
 - name: bilibili_senior_llm
   link: JavaZeroo/bilibili_senior_llm
   from: github
-  description: b站硬核会员考试llm自动答题
+  description: 使用大模型自动解答B站硬核会员考试题目
   icon:
     - py
 - name: BiliShareMall
   link: mikumifa/BiliShareMall
   from: github
-  description: 图形化 B站 会员购 魔力赏 市集 爬虫 搜索 脚本
+  description: 图形化爬取与搜索B站会员购魔力赏市集商品
   icon:
     - ts
     - exe
 - name: bilibili-viewcount-booster
   link: liqwang/bilibili-viewcount-booster
   from: github
-  description: B站刷播放量脚本
+  description: 自动刷取B站视频播放量的脚本工具
   icon:
     - py
     - exe
 - name: bili-hardcore
   link: Karben233/bili-hardcore
   from: github
-  description: B 站硬核会员自动答题工具，利用 LLM 实现智能答题功能
+  description: 利用大模型自动解答B站硬核会员考试题目
   icon:
     - py
     - exe
+    - rust
 - name: BiliRaku
   link: SkyBlue997/BiliRaku
   from: github
-  description: 基于B站API和DeepSeek的硬核会员自动答题工具
+  description: 基于B站API与DeepSeek的硬核会员自动答题工具
   icon:
     - py
 - name: BiliTicketRush
-  link: biliticket/bili_ticket_rush
+  link: Violiate/bili_ticket_rush
   from: github
-  description: 超级简单易用的哔哩哔哩会员购自动抢票工具，基于Rust开发的异步多线程高性能抢票软件。
+  description: 基于Rust的B站会员购自动抢票工具
   icon:
     - rust
     - exe
 - name: bilibili 游戏中心 脚本
   link: findmio/bilibili-game-signin
   from: github
-  description: bilibili 游戏中心签到
+  description: 自动完成B站游戏中心每日签到的脚本
   icon:
     - node
     - cli
-- name: Bilink
-  link: Kaguya233qwq/Bilink
-  from: github
-  description: 原生的哔哩哔哩 消息自动回复工具/bot开发框架
-  icon:
-    - py
+    - ts
 - name: bilibili-danmu-block-list
-  link: Snoopy1866/bilibili-danmu-block-list
+  link: wtwang1998/bilibili-danmu-block-list
   from: github
-  description: 哔哩哔哩弹幕屏蔽规则列表
+  description: 汇总的B站弹幕屏蔽规则列表，用于过滤弹幕
   icon:
     - py
-- name: 🚀 BilibiliSuitRushBuy
-  link: SkyBlue997/BiliThemeRush
-  from: github
-  description: 高效跨平台的 B 站装扮自动抢购工具 · 双模式（特定序号 / 定时）· Go CLI | Fast Bilibili suit auto-buyer with target & timed modes (Go)
-  icon:
-    - go
-    - cli
 - name: BiliHardcore_AI
   link: ZyphrZero/bilihardcore_ai
   from: github
-  description: B 站硬核会员试炼 AI 自动答题跨平台应用，支持 MacOS/Windows/Linux
+  description: 跨平台B站硬核会员试炼AI自动答题应用
   icon:
     - py
     - exe
 - name: B站追番日历
   link: Silentely/bili-calendar
   from: github
-  description: 将B站追番列表一键转换为日历订阅，支持 Apple/Google/Outlook 等主流日历应用！
+  description: 将B站追番列表转换为日历订阅，同步更新提醒
   icon:
     - js
     - docker
-- name: Bilibili 多功能工具集
-  link: naaammme/bilibili-tools
-  from: github
-  description: Bilibili多功能工具集 - 评论清理、私信管理、批量取关
-  icon:
-    - py
-    - cli
-    - exe
-- name: bili-follow-cleaner
-  link: wuko233/bili-follow-cleaner
-  from: github
-  description: 哔哩哔哩自动清理关注的不活跃用户，批量取关，支持配置过滤白名单和自定义阈值
-  icon:
-    - py
-    - cli
 - name: Bilibili-Comment-Manage
   link: KagurazakaPaimon/bilibili-comment-manage
   from: github
-  description: 一个基于Python Selenium库的B站自动化评论检测和处理工具
+  description: 基于Selenium的B站评论自动检测与处理工具
   icon:
     - py
-- name: Bili-Calendar (B站追番日历)
-  link: Silentely/Bili-Calendar
-  from: github
-  description: 将B站追番列表一键转换为日历订阅，支持 Apple/Google/Outlook 等主流日历应用！
-  icon:
-    - js
-    - docker
 - name: bili_UP_data_card
   link: Little-Data/bili_UP_data_card
   from: github
-  description: bilibili UP主信息卡片生成，支持使用Actions自动更新
+  description: 生成B站UP主信息卡片，并可通过Actions自动更新
   icon:
     - py
 - name: Bili Card - 一行代码返回B站展示SVG卡片
   link: lsqkk/bili-card
   from: github
-  description: 一行代码返回B站展示SVG卡片 | 优雅、现代的B站用户卡片生成工具，通过简洁的API接口将B站用户信息转化为精美的SVG卡片。无需复杂的配置，只需一个UID，即可获得美观、可自定义的用户信息展示卡片，完美嵌入个人网站、GitHub Profile或任何需要展示B站身份的场景。
+  description: 通过UID生成可嵌入网页的B站用户SVG卡片
   icon:
     - js

@@ -1,113 +1,88 @@
-- name: Biliup-rs
-  link: biliup/biliup-rs
-  from: github
-  description: 哔哩哔哩命令行投稿工具，支持多p、线路选择
-  icon:
-    - rust
-    - cli
-- name: Bili_upload_tool
-  link: googidaddy/bili_upload_tool
-  from: github
-  description: 这是一个用 Python 写的搬运视频并上传到Bilibili(Web)的工具
-  icon:
-    - py
-    - docker
-- name: Bili-trash-bin
-  link: googidaddy/bili-trash-bin
-  from: github
-  description: 自动搬运工具
-  icon:
-    - py
 - name: Bilibili 自动打轴助手
   link: AS042971/bili-auto-note
   from: github
-  description: 通过本工具可以将统一的时间轴自动转换到不同的录播笔记
+  description: 将统一时间轴自动转换到不同录播笔记的打轴工具
   icon:
     - py
-- name: biliup-app
-  link: biliup/biliup-app
-  from: github
-  description: b站全平台投稿客户端，支持多p投稿
-  icon:
-    - svelte
-    - exe
 - name: Biliup
   link: biliup/biliup
   from: github
-  description: 支持自动录制各大直播平台实时流，上传到哔哩哔哩
+  description: 自动录制各大直播平台实时流并上传B站的录播工具
   icon:
     - py
     - cli
     - docker
+    - rust
 - name: YoutubeToBilibili
   link: HarukaKinen/YoutubeToBilibili
   from: github
-  description: 一个自动搬运视频到 bilibili 的 python 脚本
+  description: 自动下载YouTube视频并搬运上传到B站的Python脚本
   icon:
     - py
 - name: u2bili
-  link: ame-yu/u2bili
+  link: OtaDou/ytb-dl-bilibili-playwright-uploader
   from: github
-  description: youtube->bilibili 搬运脚本
+  description: 将YouTube视频下载后上传到B站的搬运脚本
   icon:
     - node
     - py
     - cli
+    - js
 - name: auto-bilibili-recorder
   link: valkjsaaa/auto-bilibili-recorder
   from: github
-  description: Bilibili 全自动录播上传脚本
+  description: 全自动录制B站直播并上传投稿的脚本
   icon:
     - py
     - docker
 - name: lucky_bilibili_web
   link: nasawz/lucky_bilibili_web
   from: github
-  description: 一款帮助B站UP主恰饭视频做抽奖活动的工具
+  description: 帮助UP主为恰饭视频开展抽奖活动的工具
   icon:
     - js
 - name: biliup-go
   link: XiaoMiku01/biliup-go
   from: github
-  description: B 站命令行投稿工具 Golang 实现
+  description: 用Go实现的B站命令行投稿工具
   icon:
     - go
     - cli
 - name: TubeToBili
   link: Gingmzmzx/TubeToBili
   from: github
-  description: YouTube视频自动一键转载到Bilibili，带GUI界面
+  description: 带图形界面、一键将YouTube视频转载到B站的工具
   icon:
     - py
     - exe
 - name: youlive2bili
   link: LucasLee99/youlive2bili
   from: github
-  description: 油管直播监控自动发哔哩哔哩
+  description: 监控YouTube直播并自动发布到B站的工具
   icon:
     - shell
 - name: Youtube2Bili
   link: INSIinc/Youtube2Bili
   from: github
-  description: 一个能够从任何你想要的YouTuber那里下载视频并上传到Bilibili的Python脚本
+  description: 下载指定YouTuber的视频并上传B站的Python脚本
   icon:
     - py
 - name: YoutubeToBilibiliHelp
   link: gaoxiaoduan/YoutubeToBilibiliHelp
   from: github
-  description: 将油管视频自动上传到b站
+  description: 自动将YouTube视频下载并上传到B站的辅助工具
   icon:
     - ts
 - name: Bili-to-Youtube
   link: BlueSkyXN/Bili-to-Youtube
   from: github
-  description: 简化从哔哩哔哩视频下载到上传到Youtube的快速操作
+  description: 简化B站视频下载后上传到YouTube流程的工具
   icon:
     - py
 - name: bili-music-segmenter
   link: lovegaoshi/bili-music-segmenter
   from: github
-  description: b站自动录播+歌切+上传脚本，支持docker部署
+  description: 自动录播、歌切并上传B站的脚本，支持Docker部署
   icon:
     - py
     - cli
@@ -115,26 +90,26 @@
 - name: youtube2bilibili
   link: assassinliujie/youtube2bilibili
   from: github
-  description: 油管视频/频道 一键搬运到b站脚本
+  description: 一键将YouTube视频或频道内容搬运到B站的脚本
   icon:
     - py
 - name: BiliIns
   link: ZeroMi-Studio/BiliIns
   from: github
-  description: 单稿/多稿视频数据对比，可接入本地AI分析
+  description: 对比单稿与多稿视频数据并支持本地AI分析的工具
   icon:
     - py
     - exe
 - name: bilibiliVideoProcessor
   link: RichardILMARE/bilibiliVideoProcessor
   from: github
-  description: 针对哔哩哔哩审核的电影资源一键处理工具（烧录字幕，分割视频，拼接尾巴）
+  description: 面向B站审核处理电影资源的工具，含烧字幕、分割与拼接
   icon:
     - py
 - name: YTB2BILI
   link: difyz9/ytb2bili
   from: github
-  description: 一个功能完整的视频自动化处理系统，支持从 YouTube 等平台下载视频，自动生成字幕、翻译内容、生成元数据，并定时上传到 Bilibili。
+  description: 自动下载视频、生成翻译字幕与元数据并定时上传B站的系统
   icon:
     - go
     - exe

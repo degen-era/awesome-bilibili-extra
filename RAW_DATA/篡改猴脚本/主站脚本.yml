@@ -1,498 +1,470 @@
-- name: 解除B站区域限制
-  link: "25718"
-  from: greasyfork
-  description: 通过替换获取视频地址接口的方式，实现解除B站区域限制; 只对HTML5播放器生效.
-  icon:
-    - js
 - name: Bilibili CC字幕工具
   link: "378513"
   from: greasyfork
-  description: 可以在B站加载外挂本地字幕、下载B站的CC字幕，旧版B站播放器可启用CC字幕.
+  description: 油猴脚本，为B站加载外挂字幕并下载CC字幕
   icon:
     - js
 - name: 解锁b站vip视频+弹幕字幕移植
   link: "428746"
   from: greasyfork
-  description: 解除B站大会员观影限制，理论支持番剧和放映厅.
+  description: 油猴脚本，尝试解除B站大会员观影限制
   icon:
     - js
 - name: Bilibili 一键已读
   link: "429152"
   from: greasyfork
-  description: 一键设置所有会话已读.
+  description: 油猴脚本，一键将B站所有会话设为已读
   icon:
     - js
 - name: Bilibili Vesiter
   link: "425696"
   from: greasyfork
-  description: 哔哩哔哩移除主站广告、移除播放页广告、自动宽屏、自动全屏、自动播放、逐帧播放.
+  description: 油猴脚本，去除B站广告并自动宽屏全屏播放
   icon:
     - js
 - name: 哔哩哔哩深色模式
   link: "428222"
   from: greasyfork
-  description: 熬夜必备|呵护眼睛|沉浸体验|优化布局|适用于网页端|深色/夜间/黑色/暗色模式.
+  description: 油猴脚本，为B站网页端添加深色夜间模式
   icon:
     - js
 - name: BILIBILI MoeUseHelper
   link: "408526"
   from: greasyfork
-  description: 一键开关弹幕|播放暂停|调整倍速|开关全屏|能让你用哔哩哔哩更加愉快的助手.
+  description: 油猴脚本，用快捷键控制B站弹幕倍速与全屏
   icon:
     - js
 - name: BilibiliTimer
   link: "30367"
   from: greasyfork
-  description: B站H5播放器全屏下实时显示当前系统时间和播放进度.
+  description: 油猴脚本，全屏播放时显示系统时间与进度
   icon:
     - js
 - name: 哔哩哔哩站内链接信息显示
   link: "398500"
   from: greasyfork
-  description: 替换哔哩哔哩页面的视频链接为视频名，专栏链接为专栏文章名,音频链接为音频名.
+  description: 油猴脚本，将站内链接替换为视频专栏标题
   icon:
     - js
 - name: Bilibili-Old
   link: MotooriKashin/Bilibili-Old
   from: github
-  description: 通过重写网页框架的方式切换到Bilibili旧版页面.
+  description: 重写网页框架以恢复B站旧版页面布局的工具
   icon:
     - ts
 - name: userscript-enhance-bilibili-player
   link: fython/userscript-enhance-bilibili-player
   from: github
-  description: 增强哔哩哔哩播放器的使用体验.
+  description: 增强B站网页播放器使用体验的用户脚本
   icon:
     - js
 - name: Bili_Video_Speed_Controller
   link: NicerWang/Bili_Video_Speed_Controller
   from: github
-  description: 适用于Bilibili新版网页播放器的速度控制插件.
+  description: B站网页播放器倍速控制插件，自由调节视频播放速度
   icon:
     - js
 - name: bilibili-simple-home
   link: hakadao/bilibili-simple-home
   from: github
-  description: 适b站仿搜索引擎样式首页风格.
+  description: 将B站首页改为搜索引擎式的极简样式，减少干扰
   icon:
     - css
 - name: 更好的 Bilibili
   link: jerryshell/better-bilibili
   from: github
-  description: 更好的 Bilibili.
+  description: B站网页增强脚本，优化日常浏览与播放体验
   icon:
     - js
 - name: bilibili视频下载
   link: "413228"
   from: greasyfork
-  description: 支持Web、RPC、Blob、Aria等下载方式；支持flv、dash、mp4视频格式.
+  description: B站视频下载脚本，支持多种下载方式与 FLV、DASH、MP4 格式
   icon:
     - js
 - name: B站动态首页展示所有正在直播列表
   link: "438461"
   from: greasyfork
-  description: 直接在动态首页展示所有的正在直播名单，而不是默认10个.
+  description: 在B站动态首页展示全部正在直播的关注UP，而非默认十个
   icon:
     - js
 - name: 哔哩哔哩自动增强
   link: "437941"
   from: greasyfork
-  description: 功能快捷键，视频智能解析，每日任务等.
+  description: B站自动增强脚本，含功能快捷键、视频解析与每日任务
   icon:
     - js
-- name: bilibili首页增加[关注]列表
+- name: "bilibili首页增加[关注]列表"
   link: "384723"
   from: greasyfork
-  description: 在bilibili网页端上方菜单添加[关注]的列表，快速进入你关注的up主空间.
+  description: 在B站网页顶栏添加关注列表，快速进入关注UP主页
   icon:
     - js
 - name: 哔哩哔哩查看原图
   link: "372289"
   from: greasyfork
-  description: 方便在B站内查看各种图片的原图，支持动态、专栏.
+  description: 在B站内查看动态与专栏图片的原图大图
   icon:
     - js
 - name: B站搜索页面、个人主页已看视频标记
   link: "374894"
   from: greasyfork
-  description: 在B站搜索结果页面、个人主页标记哪些视频是已经看过的.
-  icon:
-    - js
-- name: B站防剧透进度条
-  link: "411092"
-  from: greasyfork
-  description: 看比赛、看番总是被进度条剧透？装上这个脚本再也不用担心这些问题了.
+  description: 在B站搜索页与个人主页标记已看过的视频，避免重复点开
   icon:
     - js
 - name: bilibili时间线筛选
   link: "396032"
   from: greasyfork
-  description: 这个脚本能帮你通过关注分组筛选b站时间线上的动态.
+  description: 按关注分组筛选B站动态时间线，只看想看的UP动态
   icon:
     - js
 - name: 关注管理器
   link: "428895"
   from: greasyfork
-  description: 快速排序和筛选你的关注列表，一键取关不再关注的UP等.
+  description: B站关注列表管理脚本，可排序筛选并一键取关UP
   icon:
     - js
 - name: B站动态自定义过滤
   link: "422227"
   from: greasyfork
-  description: B站动态自定义过滤，可过滤转发类型.
+  description: 自定义过滤B站动态，可屏蔽转发等动态类型
   icon:
     - js
 - name: Bilibili 自动切P
   link: "432283"
   from: greasyfork
-  description: 为什么要单独写个脚本呢？因为自动连播就是个**.
+  description: B站多P视频自动切换下一P，弥补自动连播的不足
   icon:
     - js
 - name: 哔哩哔哩番剧出差助手
   link: "429205"
   from: greasyfork
-  description: 为动态页面增加显示哔哩哔哩番剧出差动态功能.
+  description: 在动态页显示番剧出差（区域限制）相关动态
   icon:
     - js
 - name: b站首页黑名单
   link: "437528"
   from: greasyfork
-  description: 屏蔽b站首页推荐中的指定up.
+  description: 屏蔽B站首页推荐中的指定UP，减少不想看的内容
   icon:
     - js
 - name: 哔哩哔哩视频页面常驻显示AV/BV号
   link: "398655"
   from: greasyfork
-  description: 完全自定义你的视频标题下方信息栏，排序，增加，删除.
+  description: 在视频页常驻显示 AV/BV 号并自定义标题下方信息栏
   icon:
     - js
 - name: B站稍后再看功能增强
   link: "395456"
   from: greasyfork
-  description: 完全自定义你的视频标题下方信息栏，排序，增加，删除！.
+  description: 增强B站稍后再看功能，方便管理待看视频列表
   icon:
     - js
 - name: bilibili-dynamic-del
   link: monSteRhhe/bilibili-dynamic-del
   from: github
-  description: 自动删除B站转发抽奖动态.
+  description: 自动删除B站转发抽奖动态，清理动态页
   icon:
     - js
 - name: bilibili-follow
   link: lilei2603/bilibili-follow
   from: github
-  description: B站首页展示UP专区.
+  description: 在B站首页展示关注UP专区，方便追更
   icon:
     - js
 - name: bilibili-block-plus
   link: Cansiny0320/bilibili-block-plus
   from: github
-  description: b 站黑名单，可屏蔽指定用户作品、评论等.
+  description: B站黑名单增强，可屏蔽指定用户的作品与评论
   icon:
     - ts
 - name: bilibili海外区域搜索
   link: gamekingv/bilibili-oversea-search
   from: github
-  description: bilibili海外区域搜索.
+  description: 搜索B站海外区域内容，查找港澳台等地区番剧
   icon:
     - js
-- name: bilibili-joybook
-  link: PC6live/bilibili-joybook-tampermonkey
-  from: github
-  description: Bilibili共享大会员.
-  icon:
-    - ts
 - name: bilibili-area-limit
   link: kghost/bilibili-area-limit
   from: github
-  description: Bilibili 港澳台，解除区域限制.
+  description: 解除B站港澳台番剧区域限制，观看受限内容
   icon:
     - js
 - name: bilitwin
   link: liqi0816/bilitwin
   from: github
-  description: 超清FLV下载，FLV合并，原生MP4下载，弹幕ASS下载，MKV打包，播放体验增强...
+  description: B站下载与播放增强，支持超清 FLV、MP4、弹幕 ASS 与 MKV 打包
   icon:
     - ts
 - name: Bilibili-Markdown
   link: LuckyPuppy514/Bilibili-Markdown
   from: github
-  description: B站专栏 Markdown 编辑器.
+  description: B站专栏 Markdown 编辑器，用 Markdown 写作发布专栏
   icon:
     - js
 - name: bilibili-comment-checker
   link: trychen/bilibili-comment-checker
   from: github
-  description: B站评论区自动标注成分油猴脚本.
+  description: 在B站评论区自动标注用户成分的油猴脚本
   icon:
     - js
 - name: bilibili-subtitle-tweaks
   link: Kr328/bilibili-subtitle-tweaks
   from: github
-  description: 增强 Bilibili 番剧的 CC 字幕，包含自动翻译及自动断行功能.
+  description: 增强B站番剧 CC 字幕，支持自动翻译与自动断行
   icon:
     - ts
 - name: BilibiliProgressBar
   link: zweix123/BilibiliProgressBar
   from: github
-  description: Total progress bar of Bilibili collective video.
+  description: 显示B站合集与多P视频的总进度条，把握整体观看进度
   icon:
     - js
 - name: tampermonkey-removePrefix-bilibili
   link: SoonIter/tampermonkey-removePrefix-bilibili
   from: github
-  description: 一个脚本解决bilibili视频选集中标题过长的问题.
+  description: 去除B站选集标题冗长前缀，解决标题过长看不全的问题
   icon:
     - js
 - name: Bilibili-Minus-Minus
   link: insorker/Bilibili-Minus-Minus
   from: github
-  description: 简化网页版B站视频界面.
+  description: 简化B站网页版视频界面，减少冗余元素干扰
   icon:
     - js
 - name: bili-msg-read
   link: monSteRhhe/bili-msg-read
   from: github
-  description: 用于简单设置B站消息已读的油猴脚本.
+  description: 一键将B站消息设为已读的油猴脚本
   icon:
     - js
 - name: Download-Pictures-from-Bilibili-Timeline
   link: owendswang/Download-Pictures-from-Bilibili-Timeline
   from: github
-  description: 从“Bilibili动态”页面下载图片.
+  description: 从B站动态页面批量下载图片到本地
   icon:
     - js
 - name: BiliBili-EasyCopy
-  link: SynRGB/BiliBili-EasyCopy
+  link: MehverSynRGB/BiliBili-EasyCopy
   from: github
-  description: 去掉B站专栏中复制文本时的水印.
+  description: 去除B站专栏复制文本时附带的水印
   icon:
     - js
 - name: BiliReveal
   link: maxchang3/BiliReveal
   from: github
-  description: 在哔哩哔哩网页版显示 IP 属地。
+  description: 在B站网页版显示评论用户的 IP 属地
   icon:
     - ts
 - name: bilibili-subtitle-to-text
   link: Fros1er/bilibili-subtitle-to-text
   from: github
-  description: 把b站字幕一次性全部显示或下载.
+  description: 将B站视频字幕全文显示或下载为文本
   icon:
     - js
 - name: bilibili-downloader
   link: foamzou/bilibili-downloader
   from: github
-  description: 哔哩哔哩（b站）音视频下载脚本.
+  description: B站音视频下载脚本，保存视频与音频到本地
   icon:
     - js
 - name: userscript-bilibili-comment-search
   link: pacexy/userscript-bilibili-comment-search
   from: github
-  description: 让 Bilibili 支持评论搜索.
+  description: 为B站评论区添加搜索功能，快速查找评论
   icon:
     - ts
 - name: B站笔记快捷键
   link: "454784"
   from: greasyfork
-  description: 极大提高笔记效率，哔哩哔哩大学必备.
+  description: 为B站笔记添加快捷键，提高记笔记效率
   icon:
     - js
 - name: Bilibili Blocked Videos By Tags
   link: tjxwork/bilibili_blocked_videos_by_tags
   from: github
-  description: 对Bilibili.com的视频卡片元素，以标签、标题、时长、UP主名称、UP主UID 来判断匹配，添加屏蔽叠加层.
+  description: 按标签、标题、时长、UP等规则屏蔽B站视频卡片
   icon:
     - js
 - name: bilibili-subtitle-download-plugin
   link: AdvMaple/bilibili-subtitle-download-plugin
   from: github
-  description: 从bilibili下载字幕、视频、音频.
+  description: 从B站下载字幕、视频与音频的浏览器插件
   icon:
     - js
 - name: bili-screenshot-helper
   link: zsakvo/bili-screenshot-helper
   from: github
-  description: 适合小白的，图形化的B站会员购抢票软件，自带图形界面，纯接口抢票.
+  description: 图形化B站会员购抢票工具，纯接口抢票适合新手
   icon:
     - ts
 - name: Bilibili-Auto-Quality
   link: AHCorn/Bilibili-Auto-Quality
   from: github
-  description: 自动解锁并更改哔哩哔哩视频的画质和音质，实现自动选择最高画质、无损音频及杜比全景声.
+  description: 自动解锁并切换B站最高画质与无损、杜比音质
   icon:
     - js
+    - ts
 - name: Bilibili-Favlist-Export
   link: AHCorn/Bilibili-Favlist-Export
   from: github
-  description: 导出哔哩哔哩收藏夹为 CSV 或 HTML 文件.
+  description: 将B站收藏夹导出为 CSV 或 HTML 文件备份
   icon:
     - js
 - name: Bilibili专注模式
   link: cndiandian/bilibili-focus
   from: github
-  description: 消除视频播放页面可能会吸引注意的元素，如右上角的消息未读数、右侧的广告、相关推荐、直播推荐等元素.
+  description: B站专注模式，隐藏播放页推荐、广告与未读消息等干扰
   icon:
     - js
 - name: bilibili-favorites-fix-cerenkov-mod
   link: crnkv/bilibili-favorites-fix-cerenkov-mod
   from: github
-  description: 修复哔哩哔哩失效的收藏。（可查看av号、简介、标题、封面）.
+  description: 修复B站失效收藏，恢复查看标题、封面、简介与 AV 号
   icon:
     - js
 - name: Bilibili-Batch-Unsubscribe
   link: AHCorn/Bilibili-Batch-Unsubscribe
   from: github
-  description: 批量管理哔哩哔哩订阅，可实现一键取消所有订阅.
+  description: 批量管理B站订阅，可一键取消全部订阅
   icon:
     - js
 - name: BiliTimer
   link: AntiO2/Bili-Timer
   from: github
-  description: 一个用于统计Bilibili多视频进度的TamperMonkey插件.
+  description: 统计B站多P与合集视频观看进度的油猴脚本
   icon:
     - js
 - name: Bilibili-Gate
   link: magicdawn/Bilibili-Gate
   from: github
-  description: Bilibili 自定义首页.
+  description: 自定义B站首页布局与内容，按喜好重排首页
   icon:
     - ts
 - name: BiliWallpaper
   link: HHsomeHand/BiliWallpaper
   from: github
-  description: 一个可以高度自定义的油猴脚本，作用是美化B站，支持用户自定义背景图片，和管理背景图片，以及设置背景图片的位置大小显示模式.
+  description: 高度自定义B站背景图片，美化网页界面
   icon:
     - js
 - name: Bilibili🎶音乐姬
-  link: Ocyss/bilibili-music
+  link: Ocyss/wasm-music
   from: github
-  description: 仅帮助用户从视频页下载音乐(封面,Tags,歌词,字幕 写入支持).
+  description: 从B站视频页下载音乐，并写入封面、标签与歌词
   icon:
     - vue
-- name: Bilibili 动态批量删除工具
-  link: hatanokokosa/bilibili-dynamic-cleaner
-  from: github
-  description: 一个用于清理 Bilibili 动态的用户脚本.
-  icon:
-    - js
+    - ts
 - name: Wider Bilibili
   link: posthumz/wider-bilibili
   from: github
-  description: 哔哩哔哩宽屏体验.
+  description: 拓宽B站网页布局，获得更宽的观看区域
   icon:
     - ts
 - name: B站优质视频标记
   link: clionertr/bilibili-video-High-quality-video-mark
   from: github
-  description: 在主页和视频界面计算 点赞数/视频播放量>=0.042 标记为优质，过滤播放量小于1000的新视频.
+  description: 按点赞播放比在B站首页与视频页标记优质视频
   icon:
     - js
 - name: Bilimit
   link: ABitGinger/Bilimit
   from: github
-  description: 这是一个油猴脚本，旨在通过自主限制，减少在B站无用内容上浪费的时间.
+  description: 通过自主限制减少在B站无用内容上浪费时间的油猴脚本
   icon:
     - js
 - name: bilibili-newvideo-tracker
   link: lililili-student/bilibili-newvideo-tracker
   from: github
-  description: 当你手比脑子快，点到了换一换但是想看换一换之前的视频.
+  description: 找回B站首页点换一换前刷掉的推荐视频
   icon:
     - js
 - name: ClickEase-for-Bilibili
   link: uncharity/ClickEase-for-Bilibili
   from: github
-  description: 为哔哩哔哩设计的键盘操作方案.
+  description: 为B站设计的键盘操作方案，用键盘完成常用操作
   icon:
     - js
 - name: Bilibili-Memo
   link: Jayvin-Leung/Bilibili-Memo
   from: github
-  description: 站收藏视频备注+视频笔记下载+列表随机播放功能三合一，自动备份数据，跨浏览器使用.
+  description: B站收藏备注、视频笔记下载与列表随机播放三合一脚本
   icon:
     - js
 - name: BiliHealth Scan (一键三连健康探针)
   link: xiangye277/BiliHealth-Scan
   from: github
-  description: 显示哔哩哔哩 点赞率、投币率、收藏率、转发率及Steam综合评级（包括各个B站网页分区）
+  description: 显示B站视频点赞、投币、收藏、转发率等健康指标
   icon:
     - js
 - name: Bilibili 自定义倍速控制器
   link: chenty2333/bilibili-speed-controller
   from: github
-  description: 一款为 Bilibili 设计, 高度可定制的视频倍速控制脚本, 提供了可拖动的悬浮控件, 增强原生倍速功能.
+  description: 高度可定制的B站倍速控制脚本，带可拖动悬浮控件
   icon:
     - js
 - name: Bilibili 账号已注销修正
   link: "528706"
   from: greasyfork
-  description: 修正Bilibili 账户已注销的主页链接（评论区和收藏夹内的），修改为 https://www.bilibili.com/list/$UID
+  description: 修正已注销账号的主页链接，跳转其投稿列表页
   icon:
     - js
 - name: Bilibili动态预览图片下载
   link: "524897"
   from: greasyfork
-  description: 在B站个人空间的投稿 - 图文界面，提供右键直接下载动态中的图片，并记录已下载的动态ID，改变背景颜色来区别。（新支持新旧动态页面以及旧版专栏内图片）
+  description: 在个人空间右键下载动态图片，并标记已下载动态
   icon:
     - js
 - name: Bilibili评论区图片批量下载
   link: "530702"
   from: greasyfork
-  description: 批量下载B站评论区中的图片（暂仅支持动态和视频评论区）
+  description: 批量下载B站动态与视频评论区中的图片
   icon:
     - js
 - name: BiliAnalysis
   link: mmyo456/BiliAnalysis
   from: github
-  description: 用于获取哔哩哔哩视频直链的tampermonkey脚本
+  description: 获取B站视频真实播放直链的油猴脚本
   icon:
     - js
 - name: Bilibili-Upload-Filter
   link: Jayvin-Leung/Bilibili-Upload-Filter
   from: github
-  description: 恢复B站个人空间投稿页分区筛选功能
+  description: 恢复B站个人空间投稿页的分区筛选功能
   icon:
     - vue
 - name: Bilibili-Search-Filter
   link: Jayvin-Leung/Bilibili-Search-Filter
   from: github
-  description: 恢复B站搜索页视频分区筛选功能
+  description: 恢复B站搜索页的视频分区筛选功能
   icon:
     - vue
-- name: 读弹幕 - B站弹幕语音阅读
-  link: zoubenjia/bilibili-danmu-reader
-  from: github
-  description: B站弹幕语音阅读脚本 - 自动朗读弹幕，支持无障碍访问
-  icon:
-    - js
 - name: Bilibili Purify / Bilibili 纯粹化
   link: RevenLiu/BilibiliPurify
   from: github
-  description: 一个用于Bilibili平台的篡改猴脚本。以一种直接的方式抵抗商业化平台对人类大脑的利用。包含重定向首页、隐藏广告、隐藏推荐视频、评论区反成瘾/情绪控制锁等功能，削弱平台/媒体对你心理的操控，恢复你对自己注意力和思考的主导权。
+  description: B站纯粹化脚本，隐藏广告推荐、重定向首页以减少成瘾干扰
   icon:
     - js
 - name: B站治好了我的颈椎病
   link: heyManNice/bili-cured-my-neck-pain
   from: github
-  description: 给B站PC网页版添加视频旋转和缩放功能，喜欢的话点点小星星哟😘
+  description: 为B站网页播放器添加视频旋转与缩放功能
   icon:
     - ts
 - name: Bilibili全能护盾
   link: Sakurairinaqwq/Bilibili-Shield
   from: github
-  description: Bilibili全能护盾 - 您贴身的B站API净化大师
+  description: 净化B站页面与接口数据的油猴脚本
   icon:
     - js
 - name: BilibiliNarrowLayout
   link: EugeneXXXie/BilibiliNarrowLayout
   from: github
-  description: B站窄屏适配辅助脚本：自动重组评论区布局，极简精简顶栏图标，专为分屏与小窗看视频优化。
+  description: B站窄屏适配脚本，重组评论区布局适合分屏小窗观看
   icon:
     - js
 - name: BiliTouch
   link: RevenLiu/BiliTouch
   from: github
-  description: 一个为移动端打造的Web端B站网页播放器交互重构的篡改猴脚本。支持两侧滑动调节亮度与音量、横向滑动调节时间进度、单击显隐工具栏、双击播放/暂停。让网页版拥有原生 App 般的使用体验。
+  description: 重构移动端B站网页播放器手势，滑动调亮度音量与进度
   icon:
     - js
