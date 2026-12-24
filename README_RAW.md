@@ -13,7 +13,6 @@
 
 **<https://degenerate-era.github.io/awesome-bilibili-extra/>**
 
-
 ## 数据结构
 
 每个项目一个目录，元数据与资产自包含：
