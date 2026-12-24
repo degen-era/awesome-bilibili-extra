@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "hyper-beast-bilitv",
+  "name": "BiliTV 📺",
+  "link": "Hyper-Beast/BiliTV",
+  "from": "github",
+  "description": "基于BiliPai开发的B站TV电视客户端",
+  "category": "third-party-clients",
+  "icons": [
+    "dart"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

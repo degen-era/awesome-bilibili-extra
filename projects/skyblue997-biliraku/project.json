@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "skyblue997-biliraku",
+  "name": "BiliRaku",
+  "link": "SkyBlue997/BiliRaku",
+  "from": "github",
+  "description": "基于B站API与DeepSeek的硬核会员自动答题工具",
+  "category": "other",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

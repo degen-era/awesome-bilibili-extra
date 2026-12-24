@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "circle-hotaru-bilibili-comment2png",
+  "name": "bilibili-comment2png",
+  "link": "circle-hotaru/bilibili-comment2png",
+  "from": "github",
+  "description": "将B站评论生成为图片，便于分享与保存",
+  "category": "other",
+  "icons": [
+    "vue"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-374894",
+  "name": "B站搜索页面、个人主页已看视频标记",
+  "link": "374894",
+  "from": "greasyfork",
+  "description": "在B站搜索页与个人主页标记已看过的视频，避免重复点开",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

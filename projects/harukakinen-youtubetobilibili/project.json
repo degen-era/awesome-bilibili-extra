@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "harukakinen-youtubetobilibili",
+  "name": "YoutubeToBilibili",
+  "link": "HarukaKinen/YoutubeToBilibili",
+  "from": "github",
+  "description": "自动下载YouTube视频并搬运上传到B站的Python脚本",
+  "category": "up-tools",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

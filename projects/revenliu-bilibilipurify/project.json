@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "revenliu-bilibilipurify",
+  "name": "Bilibili Purify / Bilibili 纯粹化",
+  "link": "RevenLiu/BilibiliPurify",
+  "from": "github",
+  "description": "B站纯粹化脚本，隐藏广告推荐、重定向首页以减少成瘾干扰",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "liqwang-bilibili-viewcount-booster",
+  "name": "bilibili-viewcount-booster",
+  "link": "liqwang/bilibili-viewcount-booster",
+  "from": "github",
+  "description": "自动刷取B站视频播放量的脚本工具",
+  "category": "other",
+  "icons": [
+    "py",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lifearchiveproject-historyhub",
+  "name": "HistoryHub",
+  "link": "LifeArchiveProject/HistoryHub",
+  "from": "github",
+  "description": "获取、分析并可视化 B 站观看历史数据的工具",
+  "category": "data-analysis",
+  "icons": [
+    "py",
+    "cli",
+    "exe",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

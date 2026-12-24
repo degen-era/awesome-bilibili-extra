@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "radekyspec-biliauth-py",
+  "name": "BiliAuth.py",
+  "link": "Radekyspec/BiliAuth.py",
+  "from": "github",
+  "description": "模拟B站登录以获取令牌与Cookie的工具",
+  "category": "development",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

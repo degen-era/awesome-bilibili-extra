@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "abitginger-bilimit",
+  "name": "Bilimit",
+  "link": "ABitGinger/Bilimit",
+  "from": "github",
+  "description": "通过自主限制减少在B站无用内容上浪费时间的油猴脚本",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

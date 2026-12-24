@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "soingsaika-bilibilisonghime",
+  "name": "BiliBiliSongHime",
+  "link": "SoingSaika/BiliBiliSongHime",
+  "from": "github",
+  "description": "B站直播点歌姬，观众发弹幕即可点歌播放",
+  "category": "live-tools",
+  "icons": [
+    "jar"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

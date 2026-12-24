@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lonelyion-bilibili-stats-badges",
+  "name": "bilibili-stats-badges",
+  "link": "lonelyion/bilibili-stats-badges",
+  "from": "github",
+  "description": "生成展示B站账号状态数据的徽章图片",
+  "category": "other",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "maxchang3-biliscrollreverser",
+  "name": "Bilibili-Trackpad-Scroll-Reverser",
+  "link": "maxchang3/BiliScrollReverser",
+  "from": "github",
+  "description": "优化触控板在B站视频上调节音量的体验",
+  "category": "userscript-all",
+  "icons": [
+    "ts",
+    "svelte"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

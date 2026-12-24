@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "yaobiao131-downkyicore",
+  "name": "哔哩下载姬",
+  "link": "yaobiao131/downkyicore",
+  "from": "github",
+  "description": "跨平台批量下载工具，支持8K、HDR及音视频提取等功能",
+  "category": "download",
+  "icons": [
+    "c#",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

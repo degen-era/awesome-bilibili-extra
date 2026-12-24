@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "fatpandac-raycast-bilibili",
+  "name": "Raycast-Bilibili",
+  "link": "Fatpandac/Raycast-Bilibili",
+  "from": "github",
+  "description": "Raycast扩展，在启动器中快速浏览搜索B站",
+  "category": "related-plugins",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

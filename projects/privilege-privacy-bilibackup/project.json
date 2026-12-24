@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "privilege-privacy-bilibackup",
+  "name": "BiliBackup",
+  "link": "Privilege-privacy/BiliBackup",
+  "from": "github",
+  "description": "自动将B站收藏夹视频备份到OneDrive等云存储",
+  "category": "other",
+  "icons": [
+    "go",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "andywang425-blth",
+  "name": "BLTH",
+  "link": "andywang425/BLTH",
+  "from": "github",
+  "description": "B站油猴辅助脚本，整合常用观看与操作增强",
+  "category": "userscript-all",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

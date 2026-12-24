@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "duckburnincense-decode-bilibili-uwp-download-video",
+  "name": "decode_bilibili_uwp_download_video",
+  "link": "DuckBurnIncense/decode_bilibili_uwp_download_video",
+  "from": "github",
+  "description": "解密B站UWP客户端下载视频文件的工具",
+  "category": "download",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

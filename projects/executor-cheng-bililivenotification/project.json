@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "executor-cheng-bililivenotification",
+  "name": "BililiveNotification",
+  "link": "Executor-Cheng/BililiveNotification",
+  "from": "github",
+  "description": "B站直播提醒工具，主播开播时发出通知",
+  "category": "live-tools",
+  "icons": [
+    "c#",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

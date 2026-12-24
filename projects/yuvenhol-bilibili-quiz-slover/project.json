@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "yuvenhol-bilibili-quiz-slover",
+  "name": "bilibili-quiz-slover",
+  "link": "yuvenhol/bilibili-quiz-slover",
+  "from": "github",
+  "description": "B站答题自动解答工具，辅助完成站内答题",
+  "category": "other",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

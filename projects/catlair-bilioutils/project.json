@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "catlair-bilioutils",
+  "name": "BiliOutils",
+  "link": "catlair/BiliOutils",
+  "from": "github",
+  "description": "自动直播心跳、漫画阅读积分与赛事竞猜的工具",
+  "category": "daily-tasks",
+  "icons": [
+    "ts",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "bililiverecorder-bililiverecorder-webui",
+  "name": "BililiveRecorder-WebUI",
+  "link": "BililiveRecorder/BililiveRecorder-WebUI",
+  "from": "github",
+  "description": "B站录播姬的Web管理界面",
+  "category": "live-tools",
+  "icons": [
+    "vue"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

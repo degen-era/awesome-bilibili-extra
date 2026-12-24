@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "xlz122-bilibili",
+  "name": "bilibili",
+  "link": "xlz122/bilibili",
+  "from": "github",
+  "description": "用React与Next.js服务端渲染的B站H5移动端",
+  "category": "third-party-clients",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "darrenice-bilibili-recording-go",
+  "name": "bilibili-recording-go",
+  "link": "DarrenIce/bilibili-recording-go",
+  "from": "github",
+  "description": "Go语言实现的B站直播录播机",
+  "category": "live-tools",
+  "icons": [
+    "go"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

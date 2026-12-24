@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "rubyrose-tat-bilibili-data-analysis-clout-prediction",
+  "name": "bilibili_Data_Analysis-Clout_Prediction",
+  "link": "RubyRose-TAT/bilibili_Data_Analysis-Clout_Prediction",
+  "from": "github",
+  "description": "分析并预测B站视频热度的数据项目",
+  "category": "data-analysis",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

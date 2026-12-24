@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "kagurazakapaimon-bilibili-comment-manage",
+  "name": "Bilibili-Comment-Manage",
+  "link": "KagurazakaPaimon/bilibili-comment-manage",
+  "from": "github",
+  "description": "基于Selenium的B站评论自动检测与处理工具",
+  "category": "other",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -5,7 +5,7 @@ const { parse } = require('yaml');
 const { addIcon } = require('./addIcon');
 const { sourceKey, isArchived, acquireStatusLock, releaseStatusLock, validateState } = require('./archive-projects');
 
-const snapshotBase = 'https://github.com/xinvxueyuan/awesome-bilibili-extra/blob/automation/project-status';
+const snapshotBase = 'https://github.com/degenerate-era/awesome-bilibili-extra/blob/automation/project-status';
 
 function addStar(from, link) {
   if (from === 'github') {

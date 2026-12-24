@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ryrienorth-bilibili-video-download-reburn",
+  "name": "bilibili_video_download_reburn",
+  "link": "RyrieNorth/bilibili_video_download_reburn",
+  "from": "github",
+  "description": "操作简单的交互式命令行B站视频下载工具",
+  "category": "download",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

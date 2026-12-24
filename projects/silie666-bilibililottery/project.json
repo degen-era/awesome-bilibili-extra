@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "silie666-bilibililottery",
+  "name": "bilibiliLottery",
+  "link": "silie666/bilibiliLottery",
+  "from": "github",
+  "description": "自动参与B站活动页抽奖并转发抽奖动态的脚本",
+  "category": "other",
+  "icons": [
+    "go"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

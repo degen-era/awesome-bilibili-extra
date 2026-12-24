@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "kr328-bilibili-subtitle-tweaks",
+  "name": "bilibili-subtitle-tweaks",
+  "link": "Kr328/bilibili-subtitle-tweaks",
+  "from": "github",
+  "description": "增强B站番剧 CC 字幕，支持自动翻译与自动断行",
+  "category": "userscript-main",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

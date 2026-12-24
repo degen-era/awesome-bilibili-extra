@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "onlycharacters-bilibili-remove-live-giftbar",
+  "name": "Bilibili-Remove-Live-Giftbar",
+  "link": "OnlyCharacters/Bilibili-Remove-Live-Giftbar",
+  "from": "github",
+  "description": "移除B站直播间礼物条，腾出观看空间",
+  "category": "userscript-live",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

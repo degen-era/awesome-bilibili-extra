@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "xuzhb24-biliplayer",
+  "name": "BiliPlayer",
+  "link": "xuzhb24/BiliPlayer",
+  "from": "github",
+  "description": "仿B站样式的视频播放器实现项目",
+  "category": "development",
+  "icons": [
+    "kotlin"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

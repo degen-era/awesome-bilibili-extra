@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "yielde-bilibili-mac",
+  "name": "bilibili-mac",
+  "link": "yielde/bilibili-mac",
+  "from": "github",
+  "description": "macOS直播小工具，扫码登录获取推流码开播下播",
+  "category": "live-tools",
+  "icons": [
+    "c++"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

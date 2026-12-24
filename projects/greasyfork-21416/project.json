@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-21416",
+  "name": "Bilibili直播净化",
+  "link": "21416",
+  "from": "greasyfork",
+  "description": "屏蔽B站直播聊天室礼物与关键字，净化弹幕环境",
+  "category": "userscript-live",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

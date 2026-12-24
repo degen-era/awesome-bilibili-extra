@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "quincyzhang03-ddbot-advanced-bilibili-notify",
+  "name": "DDbot-advanced-bilibili-notify",
+  "link": "QuincyZhang03/DDbot-advanced-bilibili-notify",
+  "from": "github",
+  "description": "DDbot后端扩展，推送直播标题变更与时长信息",
+  "category": "related-plugins",
+  "icons": [
+    "c#"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

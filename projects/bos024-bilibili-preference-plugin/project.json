@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "bos024-bilibili-preference-plugin",
+  "name": "B站兴趣画像与推荐算法控制插件",
+  "link": "bos024/Bilibili-Preference-Plugin",
+  "from": "github",
+  "description": "分析兴趣画像并可干预推荐算法的浏览器扩展",
+  "category": "browser-extension-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

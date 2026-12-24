@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "j4rviscmd-bilibili-downloader-gui",
+  "name": "BILIBILI-DOWNLOADER-GUI",
+  "link": "j4rviscmd/bilibili-downloader-gui",
+  "from": "github",
+  "description": "基于Tauri与React的轻量跨平台B站视频下载器",
+  "category": "download",
+  "icons": [
+    "ts",
+    "exe",
+    "mac"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

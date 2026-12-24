@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ninzore-bilibili-captain",
+  "name": "bilibili-captain",
+  "link": "Ninzore/bilibili-captain",
+  "from": "github",
+  "description": "简易封装的B站API调用开发库",
+  "category": "development",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

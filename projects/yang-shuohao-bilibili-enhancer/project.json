@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "yang-shuohao-bilibili-enhancer",
+  "name": "bilibili-enhancer 🎬",
+  "link": "yang-shuohao/bilibili-enhancer",
+  "from": "github",
+  "description": "提供倍速、AB 循环、画中画与截图的视频增强插件",
+  "category": "browser-extension-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

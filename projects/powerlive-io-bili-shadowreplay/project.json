@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "powerlive-io-bili-shadowreplay",
+  "name": "bili-shadowreplay",
+  "link": "powerlive-io/bili-shadowreplay",
+  "from": "github",
+  "description": "B站直播实时切片工具，边播边截取精彩片段",
+  "category": "live-tools",
+  "icons": [
+    "rust"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

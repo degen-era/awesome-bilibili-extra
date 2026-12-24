@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "summonhim-koishi-plugin-bili-parser",
+  "name": "koishi-plugin-bili-parser",
+  "link": "SummonHIM/koishi-plugin-bili-parser",
+  "from": "github",
+  "description": "Koishi插件，解析聊天中的B站链接信息",
+  "category": "related-plugins",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

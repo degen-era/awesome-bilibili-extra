@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "scottsloan-bili23-downloader",
+  "name": "Bili23-Downloader",
+  "link": "ScottSloan/Bili23-Downloader",
+  "from": "github",
+  "description": "下载B站视频、番剧、电影与纪录片等资源的工具",
+  "category": "download",
+  "icons": [
+    "py",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

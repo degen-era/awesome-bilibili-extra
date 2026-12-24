@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "zsakvo-bilimusic",
+  "name": "BiliMusic",
+  "link": "zsakvo/BiliMusic",
+  "from": "github",
+  "description": "以B站为音频源的Flutter音乐播放器",
+  "category": "third-party-clients",
+  "icons": [
+    "flutter",
+    "exe",
+    "mac",
+    "dart"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

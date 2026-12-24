@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "pchpub-biliroaming-rust-server",
+  "name": "BiliRoaming-Rust-Server",
+  "link": "pchpub/BiliRoaming-Rust-Server",
+  "from": "github",
+  "description": "用Rust自建哔哩漫游解析服务器的实现",
+  "category": "other",
+  "icons": [
+    "rust"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

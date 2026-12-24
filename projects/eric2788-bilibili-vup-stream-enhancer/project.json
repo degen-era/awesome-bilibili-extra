@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "eric2788-bilibili-vup-stream-enhancer",
+  "name": "bilibili-vup-stream-enhancer",
+  "link": "eric2788/bilibili-vup-stream-enhancer",
+  "from": "github",
+  "description": "过滤 B 站直播间同传字幕弹幕的浏览器插件",
+  "category": "browser-extension-live",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

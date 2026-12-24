@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "richardilmare-bilibilivideoprocessor",
+  "name": "bilibiliVideoProcessor",
+  "link": "RichardILMARE/bilibiliVideoProcessor",
+  "from": "github",
+  "description": "面向B站审核处理电影资源的工具，含烧字幕、分割与拼接",
+  "category": "up-tools",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

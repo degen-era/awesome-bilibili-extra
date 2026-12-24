@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "drelf2018-vue-bili-danmaku",
+  "name": "vue-bili-danmaku",
+  "link": "Drelf2018/vue-bili-danmaku",
+  "from": "github",
+  "description": "基于Vue3的B站直播弹幕姬网页版",
+  "category": "live-tools",
+  "icons": [
+    "vue"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

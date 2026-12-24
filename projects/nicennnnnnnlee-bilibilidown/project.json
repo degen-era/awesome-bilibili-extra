@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "nicennnnnnnlee-bilibilidown",
+  "name": "BilibiliDown",
+  "link": "nICEnnnnnnnLee/BilibiliDown",
+  "from": "github",
+  "description": "多平台B站下载器，支持稍后再看、收藏夹与UP主批量下载",
+  "category": "download",
+  "icons": [
+    "jar",
+    "exe",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lanyeeee-bilibili-manga-downloader",
+  "name": "bilibili-manga-downloader",
+  "link": "lanyeeee/bilibili-manga-downloader",
+  "from": "github",
+  "description": "下载哔哩哔哩漫画内容到本地保存的工具",
+  "category": "download",
+  "icons": [
+    "rust",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

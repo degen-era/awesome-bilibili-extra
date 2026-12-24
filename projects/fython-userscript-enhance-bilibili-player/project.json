@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "fython-userscript-enhance-bilibili-player",
+  "name": "userscript-enhance-bilibili-player",
+  "link": "fython/userscript-enhance-bilibili-player",
+  "from": "github",
+  "description": "增强B站网页播放器使用体验的用户脚本",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

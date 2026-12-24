@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "freysu-bilibililearningtoolcli",
+  "name": "bilibiliLearningToolCLI",
+  "link": "freysu/bilibiliLearningToolCLI",
+  "from": "github",
+  "description": "查询B站分P视频信息的命令行助手工具",
+  "category": "data-analysis",
+  "icons": [
+    "node",
+    "cli",
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

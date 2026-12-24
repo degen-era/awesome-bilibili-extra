@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "zarosmm-obs-bilibili-stream",
+  "name": "OBS Bilibili 直播插件",
+  "link": "Zarosmm/obs-bilibili-stream",
+  "from": "github",
+  "description": "OBS插件，扫码登录B站并自动获取推流地址与推流码",
+  "category": "live-tools",
+  "icons": [
+    "c++",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}
