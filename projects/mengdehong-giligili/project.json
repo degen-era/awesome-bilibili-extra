@@ -20,5 +20,52 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/mengdehong/GiliGili",
+    "images": [
+      "https://raw.githubusercontent.com/mengdehong/GiliGili/main/docs/screenshot/overview.webp"
+    ],
+    "summary": "GiliGili 是一个用 Rust 和 GPUI 构建的第三方哔哩哔哩桌面客户端，支持 macOS、Windows 和 Linux。\n\n[](docs/screenshot/overview.webp)\n\n多账号 主账号、推荐与搜索、观看记录、视频取流可分别指定账号。推荐与搜索支持游客模式。 推荐与过滤 支持 App、网页和桌面端推荐源，可按标题、分区、时长、播放量和点赞率过滤视频。 桌面操作 支持多窗口、画中画、自定义快捷键和触控板手势。返回列表时恢复筛选条件和滚动位置。 视频与直播 支持画质切换、弹幕和投屏。点播支持字幕导入导出、AI 摘要分段跳转和空降助手（SponsorBlock）。 离线播放 支持批量下载、仅下载音频、按合集浏览和本地搜索，可单独更新弹幕和字幕。 动态与消息 支持图文动态定时发布、查看评论上下文、收发私信和查看互动通知。\n\n更多功能见功能清单。部分功能取决于视频内容和账号权限。\n\n安装包随版本发布，可在 GitHub Releases 下载。\n\nmacOS - 打开 giligili-macos-arm64.dmg，将 GiliGili.app 拖到「应用程序」。 - 当前安装包未经 Apple 公证。如果首次打开时 macOS 拦截了应用，在终端运行以下命令。xattr 移除这个应用包及其内容的下载隔离属性。 sh xattr -dr com.apple.quarantine \"/Applications/GiliGili.app\" open \"/Applications/GiliGili.app\" Windows（x64） - 从 Microsoft Store 安装 GiliGili。 - 或下载并运行 giligili-windows-x64.exe。 - GitHub Releases 提供的 Windows 安装包未签名，Edge 等",
+    "features": [
+      "多账号 主账号、推荐与搜索、观看记录、视频取流可分别指定账号。推荐与搜索支持游客模式。",
+      "推荐与过滤 支持 App、网页和桌面端推荐源，可按标题、分区、时长、播放量和点赞率过滤视频。",
+      "桌面操作 支持多窗口、画中画、自定义快捷键和触控板手势。返回列表时恢复筛选条件和滚动位置。",
+      "视频与直播 支持画质切换、弹幕和投屏。点播支持字幕导入导出、AI 摘要分段跳转和空降助手（SponsorBlock）。",
+      "离线播放 支持批量下载、仅下载音频、按合集浏览和本地搜索，可单独更新弹幕和字幕。",
+      "动态与消息 支持图文动态定时发布、查看评论上下文、收发私信和查看互动通知。"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "安装包随版本发布，可在 GitHub Releases 下载。 - macOS - 打开 giligili-macos-arm64.dmg，将 GiliGili.app 拖到「应用程序」。 - 当前安装包未经 Apple 公证。如果首次打开时 macOS 拦截了应用，在终端运行以下命令。xattr 移除这个应用包及其内容的下载隔离属性。 - Windows（x64） - 从 Microsoft Store 安装 GiliGili。 - 或下载并运行 giligili-windows-x64.exe。 - GitHub Releases 提供的 Windows 安装包未签名，Edge 等浏览器可能拦截下载，如要使用请选择保留下载 - Linux（x86-64） - Flatpak - AppImage - Arch Linux - 从 AUR 安装预编译版 giligili-bin，例如运行 paru -S giligili-bin。 - 如需从源码构建，安装 giligili，例如运行 paru -S giligili。",
+      "code": "xattr -dr com.apple.quarantine \"/Applications/GiliGili.app\"\n  open \"/Applications/GiliGili.app\""
+    },
+    "stats": {
+      "stars": 390,
+      "forks": 16,
+      "openIssues": 8,
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "gpui",
+        "linux-desktop",
+        "macos",
+        "mpv",
+        "rust",
+        "windows-app"
+      ],
+      "homepage": "https://giligili.wenmou.top/",
+      "createdAt": "2026-12-02",
+      "pushedAt": "2026-12-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/99769916?v=4",
+      "latestRelease": {
+        "tag": "v0.1.24",
+        "publishedAt": "2026-12-22",
+        "url": "https://github.com/mengdehong/GiliGili/releases/tag/v0.1.24"
+      }
+    }
   }
 }

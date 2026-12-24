@@ -20,5 +20,54 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/biliup/biliup",
+    "images": [
+      "https://raw.githubusercontent.com/biliup/biliup/master/public/logo.png",
+      "https://raw.githubusercontent.com/biliup/biliup/master/.github/resource/webui-overview.webp",
+      "https://raw.githubusercontent.com/biliup/biliup/master/.github/resource/webui-editor.webp",
+      "https://raw.githubusercontent.com/biliup/biliup/master/.github/resource/webui-library-dark.webp",
+      "https://raw.githubusercontent.com/biliup/biliup/master/.github/resource/Image.webp"
+    ],
+    "summary": "[](https://www.python.org/downloads/) [](https://pypi.org/project/biliup) [](https://pypi.org/project/biliup) [](https://github.com/biliup/biliup/blob/master/LICENSE) [](https://t.me/+IkpIABHqy6U0ZTQ5)\n\n[](https://github.com/biliup/biliup/issues) [](https://github.com/biliup/biliup/stargazers) [](https://github.com/biliup/biliup/network)\n\n全天候录制与实时监控：多主播 24×7 无人值守录制，同步保存 XML 弹幕；复用录制流实时预览，展示封面、弹幕与写盘码率，支持多路同屏监视。 一体化剪辑台：按场次回看、选段或导入本地素材，在同一工程中完成多轨剪辑、字幕、打码、弹幕叠加、转场与特效，支持工程管理、撤销重做和中英文切换。 压制、导出与投稿：集中查看自动转封装（remux）、压制和工程导出的任务进度，成片可直接投稿；支持自定义投稿元信息及边录边传、0 落盘。 AI 与流程自动化：大模型推荐高光片段，人工确认后切片；支持剪辑助手、命令行和 Agent skill，让你的 Agent 成为 up 主：npx skills add biliup/biliup。 灵活部署与多机协作：提供多种安装方式和可视化 WebUI；Fleet 控制面统一分派录制房间，节点凭票据加入，并支持多用户、三种角色分级权限。",
+    "features": [
+      "全天候录制与实时监控：多主播 24×7 无人值守录制，同步保存 XML 弹幕；复用录制流实时预览，展示封面、弹幕与写盘码率，支持多路同屏监视。",
+      "一体化剪辑台：按场次回看、选段或导入本地素材，在同一工程中完成多轨剪辑、字幕、打码、弹幕叠加、转场与特效，支持工程管理、撤销重做和中英文切换。",
+      "压制、导出与投稿：集中查看自动转封装（remux）、压制和工程导出的任务进度，成片可直接投稿；支持自定义投稿元信息及边录边传、0 落盘。",
+      "AI 与流程自动化：大模型推荐高光片段，人工确认后切片；支持剪辑助手、命令行和 Agent skill，让你的 Agent 成为 up 主：npx skills add biliup/biliup。",
+      "灵活部署与多机协作：提供多种安装方式和可视化 WebUI；Fleet 控制面统一分派录制房间，节点凭票据加入，并支持多用户、三种角色分级权限。"
+    ],
+    "install": {
+      "title": "🚀 快速开始",
+      "text": "Windows - 桌面版：从 GitHub Releases 下载 biliupx64-setup.exe，双击安装即可。默认按当前用户安装，无需管理员权限，也不用另装 Python 或 FFmpeg。批量部署可用 .msi。 - 命令行版：下载 biliupR--x8664-windows.zip，或使用下方的 npm 方式。 安装提示与内置 FFmpeg 说明 若安装在系统盘，首次启动会询问数据和录像的存放位置。安装包暂未签名；如果浏览器或 SmartScreen 提示风险，请先核对下载来源是否为上面的官方 Release。确认来源后，可在 Edge 下载列表选择「保留」，或在 SmartScreen 的「更多信息」中选择「仍要运行」。 安装目录下的 ffmpeg/README.txt 列出了所用 FFmpeg 版本、对应源码和 BtbN 构建脚本的固定链接；许可文本见同目录的 LICENSE.txt。 Linux 或 macOS 1. 安装：下载 Release 中对应平台的 biliupR 二进制，解压后把 biliup 放进 PATH；或用下方 npm 方式 2. 启动：b",
+      "code": "biliup server --bind 0.0.0.0 --auth"
+    },
+    "stats": {
+      "stars": 5770,
+      "forks": 707,
+      "openIssues": 287,
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "douyin",
+        "douyu",
+        "huya",
+        "twitch",
+        "youtube"
+      ],
+      "homepage": "https://biliup.github.io/biliup/",
+      "createdAt": "2018-01-07",
+      "pushedAt": "2026-12-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/102303510?v=4",
+      "latestRelease": {
+        "tag": "v1.5.1",
+        "publishedAt": "2026-12-21",
+        "url": "https://github.com/biliup/biliup/releases/tag/v1.5.1"
+      }
+    }
   }
 }

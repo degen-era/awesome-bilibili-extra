@@ -1,5 +1,8 @@
 // 由 projects/<slug>/project.json 数据集生成 GitHub Pages 静态站点（无第三方依赖）。
 // 用法: node src/build-site.js  ->  _site/index.html + _site/projects/<slug>/index.html
+// 详情页为商店式布局（头图/媒体区 + 信息栏 + 关于/特性/安装 + 相关推荐），
+// 数据来自 project.json 的 detail 字段（src/enrich-projects.js 抓取填充）；
+// 无 detail 的项目自动降级为占位头图 + 基础信息，不留空壳。
 const fs = require('fs');
 const path = require('path');
 
@@ -22,6 +25,27 @@ const ICON_SVG = {
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g,
   (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+const fmtNum = (n) => (n == null ? '—'
+  : n >= 10000 ? `${(n / 10000).toFixed(1).replace(/\.0$/, '')}万`
+  : n >= 1000 ? `${(n / 1000).toFixed(1).replace(/\.0$/, '')}k` : String(n));
+
+function relDate(dateStr) {
+  if (!dateStr) return '—';
+  const days = Math.floor((Date.now() - Date.parse(dateStr)) / 86400e3);
+  const rel = days <= 0 ? '今天' : days === 1 ? '昨天' : days < 30 ? `${days} 天前`
+    : days < 365 ? `${Math.floor(days / 30)} 个月前` : `${Math.floor(days / 365)} 年前`;
+  return `${dateStr}（${rel}）`;
+}
+
+// 头图：资产图 > detail 抓取的 hero/截图 > 无（占位）
+function heroOf(p) {
+  if (p.assets?.screenshots?.[0]) return `projects/${p.slug}/assets/${p.assets.screenshots[0]}`;
+  if (p.detail?.images?.[0]) return p.detail.images[0];
+  if (p.detail?.hero) return p.detail.hero;
+  if (p.assets?.icon) return `projects/${p.slug}/assets/${p.assets.icon}`;
+  return null;
+}
 
 const categories = JSON.parse(
   fs.readFileSync(path.join(root, 'projects', 'categories.json'), 'utf8')).categories;
@@ -49,33 +73,65 @@ const iconChips = (p, prefix) => (p.icons || []).map((i) => {
 }).join('');
 
 const CSS = `
-:root{color-scheme:light dark;--bg:#fff;--fg:#1f2328;--muted:#656d76;--card:#f6f8fa;--border:#d0d7de;--accent:#fb7299}
+:root{color-scheme:light dark;--bg:#f4f5f7;--fg:#1f2328;--muted:#656d76;--card:#fff;--border:#d8dde3;--accent:#fb7299;--accent2:#00a1d6}
 @media(prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6edf3;--muted:#8b949e;--card:#161b22;--border:#30363d}}
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--fg)}
+a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
 header{padding:2rem 1rem 1rem;text-align:center}h1{margin:0 0 .5rem;font-size:1.8rem}
 header p{color:var(--muted);margin:.25rem 0}
 #search{width:min(560px,92vw);padding:.65rem 1rem;font-size:1rem;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--fg)}
-nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);padding:.5rem 1rem;display:flex;gap:.75rem;overflow-x:auto;white-space:nowrap;z-index:1}
-nav a{color:var(--fg);text-decoration:none;font-size:.9rem}nav a:hover{color:var(--accent)}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);padding:.5rem 1rem;display:flex;gap:.75rem;overflow-x:auto;white-space:nowrap;z-index:2}
+nav a{color:var(--fg);font-size:.9rem}nav a:hover{color:var(--accent)}
 main{max-width:1100px;margin:0 auto;padding:0 1rem 3rem}
 h2{margin:2rem 0 1rem;font-size:1.3rem}h2 small{color:var(--muted);font-weight:normal}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:.75rem}
-.card{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:.9rem 1rem}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.card .thumb{aspect-ratio:16/7;object-fit:cover;width:100%;display:block;background:linear-gradient(135deg,#fb7299,#00a1d6)}
+.card .thumb-ph{aspect-ratio:16/7;display:flex;align-items:center;justify-content:center;font-size:2.4rem;font-weight:700;color:#fff;background:linear-gradient(135deg,#fb7299,#00a1d6)}
+.card .body{padding:.85rem 1rem;flex:1;display:flex;flex-direction:column}
 .card h3{margin:0 0 .4rem;font-size:1rem;word-break:break-all}
-.card h3 a{color:var(--fg);text-decoration:none}.card h3 a:hover{color:var(--accent)}
-.card p{margin:0 0 .6rem;color:var(--muted);font-size:.9rem;line-height:1.5}
+.card h3 a{color:var(--fg)}.card h3 a:hover{color:var(--accent)}
+.card p{margin:0 0 .6rem;color:var(--muted);font-size:.9rem;line-height:1.5;flex:1}
 .chip{display:inline-flex;align-items:center;gap:.25rem;border:1px solid var(--border);border-radius:999px;padding:.05rem .5rem;font-size:.75rem;margin:0 .3rem .3rem 0;color:var(--muted)}
 .src{font-size:.75rem;color:var(--accent)}
 footer{text-align:center;color:var(--muted);padding:2rem 1rem;font-size:.85rem}
 .hidden{display:none}
-.detail{max-width:820px;margin:0 auto;padding:1rem}
-.detail h1{font-size:1.6rem;word-break:break-all}
-.detail .desc{font-size:1.05rem;line-height:1.7}
-table.meta{border-collapse:collapse;margin:1.5rem 0;width:100%}
-table.meta th,table.meta td{border:1px solid var(--border);padding:.5rem .75rem;text-align:left;font-size:.92rem}
-table.meta th{background:var(--card);width:9rem;color:var(--muted);font-weight:normal}
-.shots img{max-width:100%;border:1px solid var(--border);border-radius:10px;margin:.5rem 0}
-a{color:var(--accent)}
+/* ---- 详情页（商店式） ---- */
+.store{max-width:1100px;margin:0 auto;padding:1rem 1rem 3rem}
+.crumb{font-size:.9rem;color:var(--muted);margin:.5rem 0 1rem}
+.hero{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(280px,1fr);gap:1.25rem}
+@media(max-width:820px){.hero{grid-template-columns:1fr}}
+.media .main-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:1px solid var(--border);display:block;background:var(--card)}
+.media .ph{aspect-ratio:16/9;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;color:#fff;background:linear-gradient(135deg,#fb7299,#00a1d6);padding:1rem;text-align:center}
+.media .ph .big{font-size:3.2rem;font-weight:800;line-height:1}
+.media .ph .sub{font-size:.95rem;opacity:.92;max-width:90%}
+.thumbs{display:flex;gap:.5rem;margin-top:.5rem;overflow-x:auto;padding-bottom:.25rem}
+.thumbs img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:2px solid transparent;cursor:pointer;flex:none;background:var(--card)}
+.thumbs img.on{border-color:var(--accent)}
+.info{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.1rem 1.2rem;align-self:start}
+.info h1{font-size:1.55rem;margin:0 0 .4rem;word-break:break-all}
+.info .desc{color:var(--muted);line-height:1.65;margin:0 0 .9rem}
+.statgrid{display:grid;grid-template-columns:1fr 1fr;gap:.55rem .8rem;margin:0 0 1rem}
+.statgrid div{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.5rem .7rem}
+.statgrid b{display:block;font-size:1.05rem}
+.statgrid span{font-size:.75rem;color:var(--muted)}
+.btns{display:flex;flex-direction:column;gap:.55rem}
+.btn{display:block;text-align:center;padding:.7rem 1rem;border-radius:10px;font-weight:600;background:var(--bg);border:1px solid var(--border);color:var(--fg)}
+.btn:hover{text-decoration:none;border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{filter:brightness(1.07)}
+.cols{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(280px,1fr);gap:1.25rem;margin-top:1.5rem}
+@media(max-width:820px){.cols{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.1rem 1.3rem;margin-bottom:1.25rem}
+.panel h2{margin:.1rem 0 .9rem;font-size:1.15rem}
+.panel p{line-height:1.8;margin:.5rem 0;word-break:break-word}
+.panel ul.feat{margin:.4rem 0;padding-left:1.2rem;line-height:1.9}
+.panel pre{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.8rem 1rem;overflow-x:auto;font-size:.85rem;line-height:1.6}
+.gallery img{max-width:100%;border:1px solid var(--border);border-radius:10px;margin:.4rem 0;display:block}
+table.meta{border-collapse:collapse;width:100%}
+table.meta th,table.meta td{border-bottom:1px solid var(--border);padding:.5rem .4rem;text-align:left;font-size:.9rem;vertical-align:top}
+table.meta th{width:6.5rem;color:var(--muted);font-weight:normal}
+.rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:.75rem}
 `;
 
 function head({ title, description, url, image }) {
@@ -96,21 +152,28 @@ function head({ title, description, url, image }) {
 <style>${CSS}</style>`;
 }
 
+function cardHtml(p, prefix) {
+  const hero = heroOf(p);
+  const thumb = hero
+    ? `<img class="thumb" src="${esc(hero.startsWith('http') ? hero : prefix + hero)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=thumb-ph>${esc(p.name.slice(0, 1).toUpperCase())}</div>'">`
+    : `<div class="thumb-ph">${esc(p.name.slice(0, 1).toUpperCase())}</div>`;
+  const stars = p.detail?.stats?.stars;
+  return `<article class="card" data-search="${esc(`${p.name} ${p.description} ${p.link} ${(p.tags || []).join(' ')}`.toLowerCase())}">
+    <a href="${prefix}projects/${esc(p.slug)}/">${thumb}</a>
+    <div class="body">
+      <h3><a href="${prefix}projects/${esc(p.slug)}/">${esc(p.name)}</a></h3>
+      <p>${esc(p.description)}</p>
+      <div>${iconChips(p, prefix)}<span class="src">${esc(p.from)}</span>${stars != null ? ` <span class="src">★ ${fmtNum(stars)}</span>` : ''}</div>
+    </div>
+  </article>`;
+}
+
 // ---- 列表页 ----
 const sections = categories.map((c, idx) => {
   const entries = byCat.get(c.id) || [];
-  const cards = entries.map((p) => {
-    const search = esc(`${p.name} ${p.description} ${p.link} ${(p.tags || []).join(' ')}`.toLowerCase());
-    return `<article class="card" data-search="${search}">
-      <h3><a href="projects/${esc(p.slug)}/">${esc(p.name)}</a></h3>
-      <p>${esc(p.description)}</p>
-      <div class="meta">${iconChips(p, '')}<span class="src">${esc(p.from)}</span>
-      <a href="${esc(p.url)}" target="_blank" rel="noopener">原项目 ↗</a></div>
-    </article>`;
-  }).join('\n');
   return `<section id="cat-${idx}" data-title="${esc(c.label)}">
     <h2>${esc(c.label)} <small>${entries.length}</small></h2>
-    <div class="grid">${cards}</div>
+    <div class="grid">${entries.map((p) => cardHtml(p, '')).join('\n')}</div>
   </section>`;
 }).join('\n');
 const nav = categories.map((c, idx) => `<a href="#cat-${idx}">${esc(c.label)}</a>`).join('');
@@ -154,41 +217,112 @@ input.addEventListener('input',()=>{
 // ---- 详情页 ----
 function detailHtml(p) {
   const pageUrl = `${SITE}/projects/${p.slug}/`;
-  const assetImg = p.assets?.icon || p.assets?.screenshots?.[0];
-  const ogImage = assetImg ? `${pageUrl}assets/${assetImg}` : `${SITE}/og.png`;
-  const shots = (p.assets?.screenshots || [])
-    .map((s) => `<img src="assets/${esc(s)}" alt="${esc(p.name)} 截图" loading="lazy">`).join('\n');
-  const iconImg = p.assets?.icon
-    ? `<p><img src="assets/${esc(p.assets.icon)}" alt="${esc(p.name)} 图标" width="96" height="96"></p>` : '';
-  const related = (byCat.get(p.category) || []).filter((x) => x.slug !== p.slug).slice(0, 6);
+  const d = p.detail || {};
+  const st = d.stats || {};
+  const localShots = (p.assets?.screenshots || []).map((s) => `assets/${s}`);
+  const media = [...new Set([
+    ...(d.images || []),
+    ...localShots,
+    ...(d.hero ? [d.hero] : []),
+  ])];
+  const ogImage = media.find((m) => m.startsWith('http'))
+    || (media[0] ? pageUrl + media[0] : `${SITE}/og.png`);
+
+  const mediaHtml = media.length
+    ? `<img class="main-img" id="mainImg" src="${esc(media[0])}" alt="${esc(p.name)} 预览图" onerror="this.style.display='none'">
+       ${media.length > 1 ? `<div class="thumbs">${media.map((m, i) =>
+         `<img src="${esc(m)}" alt="" loading="lazy" class="${i === 0 ? 'on' : ''}" onclick="document.getElementById('mainImg').src=this.src;document.querySelectorAll('.thumbs img').forEach(x=>x.classList.remove('on'));this.classList.add('on')" onerror="this.remove()">`).join('')}</div>` : ''}`
+    : `<div class="ph"><div class="big">${esc(p.name.slice(0, 1).toUpperCase())}</div><div class="sub">${esc(p.description)}</div></div>`;
+
+  const statItems = p.from === 'greasyfork'
+    ? [['总安装量', fmtNum(st.totalInstalls)], ['评分', st.rating != null ? `${st.rating}% 好评` : '—'],
+       ['版本', st.version || '—'], ['最近更新', st.pushedAt || '—']]
+    : [['Star', fmtNum(st.stars)], ['Fork', fmtNum(st.forks)],
+       ['主要语言', st.language || '—'], ['许可证', st.license || '—'],
+       ['最近更新', st.pushedAt || '—'],
+       ['最新版本', st.latestRelease?.tag || '—']];
+  const hasStats = statItems.some(([, v]) => v !== '—');
+
+  const topics = [...(st.topics || []), ...(p.tags || [])];
+  const buttons = [];
+  if (p.from === 'greasyfork') {
+    buttons.push(`<a class="btn primary" href="${esc(p.url)}" target="_blank" rel="noopener">在 GreasyFork 安装</a>`);
+    if (st.supportUrl) buttons.push(`<a class="btn" href="${esc(st.supportUrl)}" target="_blank" rel="noopener">支持 / 反馈</a>`);
+  } else {
+    if (st.latestRelease?.url)
+      buttons.push(`<a class="btn primary" href="${esc(st.latestRelease.url)}" target="_blank" rel="noopener">下载最新版 ${esc(st.latestRelease.tag)}</a>`);
+    buttons.push(`<a class="btn${st.latestRelease?.url ? '' : ' primary'}" href="${esc(p.url)}" target="_blank" rel="noopener">前往 GitHub 仓库</a>`);
+    if (st.homepage)
+      buttons.push(`<a class="btn" href="${esc(st.homepage)}" target="_blank" rel="noopener">官方网站</a>`);
+  }
+
+  const summaryParas = (d.summary || '')
+    .split(/\n{2,}/).filter(Boolean)
+    .map((t) => `<p>${esc(t)}</p>`).join('\n');
+  const features = (d.features || []).length
+    ? `<div class="panel"><h2>功能特性</h2><ul class="feat">${d.features.map((f) => `<li>${esc(f)}</li>`).join('\n')}</ul></div>` : '';
+  const install = d.install
+    ? `<div class="panel"><h2>${esc(d.install.title || '安装与使用')}</h2>
+       ${d.install.text ? `<p>${esc(d.install.text)}</p>` : ''}
+       ${d.install.code ? `<pre>${esc(d.install.code)}</pre>` : ''}
+       <p>完整说明见<a href="${esc(p.url)}" target="_blank" rel="noopener">原项目页面</a>。</p></div>` : '';
+  const gallery = media.length > 1
+    ? `<div class="panel gallery"><h2>预览图</h2>${media.map((m) =>
+        `<img src="${esc(m)}" alt="${esc(p.name)} 预览图" loading="lazy" onerror="this.remove()">`).join('\n')}</div>` : '';
+
   const rows = [
     ['分类', esc(p.categoryLabel)],
-    ['来源', esc(p.from)],
+    ['来源', p.from === 'greasyfork' ? 'GreasyFork' : 'GitHub'],
     ['原项目', `<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.link)}</a>`],
     ['语言/平台', iconChips(p, '../../') || '—'],
-    ['标签', (p.tags || []).map(esc).join('、') || '—'],
+    ...(st.license ? [['许可证', esc(st.license)]] : []),
+    ...(st.createdAt ? [['项目创建', esc(st.createdAt)]] : []),
+    ...(st.pushedAt ? [['最近更新', esc(relDate(st.pushedAt))]] : []),
+    ...(st.latestRelease ? [['最新版本', `${esc(st.latestRelease.tag)}${st.latestRelease.publishedAt ? `（${esc(st.latestRelease.publishedAt)}）` : ''}`]] : []),
+    ...(st.author ? [['作者', esc(st.author)]] : []),
     ['状态', esc(p.status)],
-    ['收录日期', esc(p.addedAt || '—')],
-    ['更新日期', esc(p.updatedAt || '—')],
+    ...(p.addedAt ? [['收录日期', esc(p.addedAt)]] : []),
+    ...(d.fetchedAt ? [['数据更新', esc(d.fetchedAt)]] : []),
   ].map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join('\n');
+
+  const related = (byCat.get(p.category) || []).filter((x) => x.slug !== p.slug)
+    .sort((a, b) => (b.detail?.stats?.stars || 0) - (a.detail?.stats?.stars || 0)).slice(0, 6);
+
   return `<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 ${head({ title: `${p.name} · Awesome Bilibili Extra`, description: p.description, url: pageUrl, image: ogImage })}
 </head>
 <body>
-<main class="detail">
-<p><a href="../../">← 返回清单</a></p>
-<h1>${esc(p.name)}</h1>
-${iconImg}
-<p class="desc">${esc(p.description)}</p>
-<p><a href="${esc(p.url)}" target="_blank" rel="noopener">前往原项目 ↗</a></p>
-<table class="meta">${rows}</table>
-${shots ? `<div class="shots"><h2>截图</h2>${shots}</div>` : ''}
-${related.length ? `<h2>同分类项目</h2><ul>${related.map((r) =>
-    `<li><a href="../${esc(r.slug)}/">${esc(r.name)}</a> — ${esc(r.description)}</li>`).join('\n')}</ul>` : ''}
-</main>
-<footer>Awesome Bilibili Extra · <a href="../../">在线清单</a></footer>
+<div class="store">
+<p class="crumb"><a href="../../">← 在线清单</a> / ${esc(p.categoryLabel)} / ${esc(p.name)}</p>
+<div class="hero">
+  <div class="media">${mediaHtml}</div>
+  <aside class="info">
+    <h1>${esc(p.name)}</h1>
+    <p class="desc">${esc(p.description)}</p>
+    ${hasStats ? `<div class="statgrid">${statItems.map(([k, v]) =>
+      `<div><b>${esc(v)}</b><span>${esc(k)}</span></div>`).join('')}</div>` : ''}
+    <div>${iconChips(p, '../../')}${topics.slice(0, 8).map((t) => `<span class="chip">${esc(t)}</span>`).join('')}</div>
+    <div class="btns">${buttons.join('\n')}</div>
+  </aside>
+</div>
+<div class="cols">
+  <div>
+    <div class="panel"><h2>关于这个项目</h2>
+      ${summaryParas || `<p>${esc(p.description)}</p>`}
+    </div>
+    ${features}
+    ${install}
+    ${gallery}
+  </div>
+  <div>
+    <div class="panel"><h2>关键信息</h2><table class="meta">${rows}</table></div>
+  </div>
+</div>
+${related.length ? `<h2>同分类推荐</h2><div class="rel-grid">${related.map((r) => cardHtml(r, '../../')).join('\n')}</div>` : ''}
+</div>
+<footer>Awesome Bilibili Extra · <a href="../../">在线清单</a> · 数据来自原项目公开信息，定期更新</footer>
 </body>
 </html>
 `;

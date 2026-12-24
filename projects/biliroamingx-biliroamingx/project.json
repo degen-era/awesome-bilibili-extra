@@ -18,5 +18,53 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/BiliRoamingX/BiliRoamingX",
+    "images": [
+      "https://raw.githubusercontent.com/BiliRoamingX/BiliRoamingX/main/assets/images/Screenshot_1.png",
+      "https://raw.githubusercontent.com/BiliRoamingX/BiliRoamingX/main/assets/images/Screenshot_2.png",
+      "https://raw.githubusercontent.com/BiliRoamingX/BiliRoamingX/main/assets/images/Screenshot_3.png",
+      "https://raw.githubusercontent.com/BiliRoamingX/BiliRoamingX/main/assets/images/Screenshot_4.png",
+      "https://raw.githubusercontent.com/BiliRoamingX/BiliRoamingX/main/assets/images/Screenshot_5.png",
+      "https://raw.githubusercontent.com/BiliRoamingX/BiliRoamingX/main/assets/images/Screenshot_6.png"
+    ],
+    "summary": "[](https://github.com/BiliRoamingX/BiliRoamingX/actions) [](https://t.me/bbshow) [](https://github.com/BiliRoamingX/BiliRoamingX/releases/latest) [](https://github.com/BiliRoamingX/BiliRoamingX)\n\n基于 ReVanced 实现的B站 Android 客户端增强模块。模块设置完美融入 APP 设置，功能丰富，自定义程度高。 得益于实现方式，对 APP 性能几乎没有影响，流畅、迅速、启动快。支持粉版、Play 版及 HD 版。\n\n解除番剧区域限制 自由移除页面组件 自定义直播、视频默认清晰度 自定义播放速度 字幕样式调整，翻译、保存及导入 调整 APP 显示大小 自由复制评论及视频信息 双指缩放视频填充屏幕 调用外部下载器保存视频 加回频道功能 自动领取B币券 分享链接净化 推荐、热门、动态过滤 开屏页背景色跟随深色模式 更多功能见下图",
+    "features": [
+      "解除番剧区域限制",
+      "自由移除页面组件",
+      "自定义直播、视频默认清晰度",
+      "自定义播放速度",
+      "字幕样式调整，翻译、保存及导入",
+      "调整 APP 显示大小",
+      "自由复制评论及视频信息",
+      "双指缩放视频填充屏幕",
+      "调用外部下载器保存视频",
+      "加回频道功能"
+    ],
+    "install": {
+      "title": "⬇️ 下载使用",
+      "text": "- 前往 BiliRoamingX-PreBuilds Release 下载 - 参照 revanced-cli 文档打包 1. 下载定制版 revanced-cli.jar 2. 从 releases 下载 integrations.apk 和 patches.jar 3. 执行终端命令 java -jar revanced-cli.jar patch --merge integrations.apk --patch-bundle patches.jar --signing-levels 1,2,3 bilibili.apk",
+      "code": ""
+    },
+    "stats": {
+      "stars": 4003,
+      "forks": 310,
+      "openIssues": 53,
+      "language": "Kotlin",
+      "license": "GPL-3.0",
+      "topics": [
+        "android",
+        "bilibili",
+        "revanced"
+      ],
+      "homepage": "https://t.me/bb_show",
+      "createdAt": "2023-06-25",
+      "pushedAt": "2026-04-29",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/167398270?v=4",
+      "latestRelease": null
+    }
   }
 }

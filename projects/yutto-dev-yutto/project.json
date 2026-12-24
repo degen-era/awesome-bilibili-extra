@@ -19,5 +19,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/yutto-dev/yutto",
+    "images": [
+      "https://raw.githubusercontent.com/yutto-dev/yutto/main/docs/public/logo.png"
+    ],
+    "summary": "🧊 yutto，一个可爱且任性的 B 站视频下载器（CLI）\n\n[!TIP] 如果在使用过程中遇到问题，请通过 Issues 反馈功能正确性问题和功能请求，其他问题请通过 Discussions 反馈～\n\nyutto 是一个 B 站视频下载器，它可以帮助你下载 B 站上的投稿视频、番剧、课程等资源，支持单个视频下载、批量下载等功能，就像这样：\n\nbash ❯ yutto https://www.bilibili.com/video/BV1CTMHziEaB/ INFO 发现配置文件 yutto.toml，加载中…… 大会员 成功以大会员身份登录～ 投稿视频 《原神》动画短片——「尘间星旅」 INFO 开始处理视频 《原神》动画短片——「尘间星旅」 INFO 共包含以下 15 个视频流： INFO 0 [AVC ] [1920x1080] 3 INFO 1 [HEVC] [1920x1080] 3 INFO 2 [AV1 ] [1920x1080] 3 INFO 3 [AVC ] [1920x1080] 3 INFO 4 [HEVC] [1920x1080] 3 INFO 5 [AV1 ] [1920x1080] 3 INFO 6 [AVC ] [1280x720 ] 3 INFO 7 [HEVC] [1280x720 ] 3 INFO 8 [AV1 ] [1280x720 ] 3 INFO 9 [AVC ] [ 852x480 ] 3 INFO 10 [HEVC] [ 852x480 ] 3 INFO 11 [AV1 ] [ 852x480 ] 3 INFO 12 [AVC ] [ 640x360 ] 3 INFO 13 [HEVC] [ 640x360 ] 3 INFO 14 [AV1 ] [ 640x360 ] 3 INFO 共包含以下 3 个音频流： INFO 0 ",
+    "features": [],
+    "install": {
+      "title": "从安装开始～",
+      "text": "包管理器一键安装啦 目前 yutto 已经可以通过部分包管理器直接安装～ 使用 Homebrew 的用户可以尝试下下面的命令： Arch Linux 用户可以从 AUR（感谢 @ouuan）或 archlinuxcn 安装： bash",
+      "code": "brew tap siguremo/tap\nbrew install yutto"
+    },
+    "stats": {
+      "stars": 2225,
+      "forks": 193,
+      "openIssues": 16,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [
+        "asyncio",
+        "bangumi",
+        "bilibili",
+        "coroutines",
+        "cross-platform",
+        "danmaku",
+        "downloader",
+        "video"
+      ],
+      "homepage": "https://yutto.nyakku.moe",
+      "createdAt": "2021-05-02",
+      "pushedAt": "2026-12-20",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/100219127?v=4",
+      "latestRelease": {
+        "tag": "v2.3.1",
+        "publishedAt": "2026-08-28",
+        "url": "https://github.com/yutto-dev/yutto/releases/tag/v2.3.1"
+      }
+    }
   }
 }

@@ -11,7 +11,8 @@
     "sort-format": "node src/sort-format.js",
     "push": "git add . && git commit -F CHANGELOG.md && git push",
     "validate": "node src/validate-projects.js",
-    "build-site": "node src/build-site.js"
+    "build-site": "node src/build-site.js",
+    "enrich": "node src/enrich-projects.js"
   },
   "repository": {
     "type": "git",
