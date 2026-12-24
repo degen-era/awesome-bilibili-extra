@@ -22,7 +22,7 @@ const FROM_LINK = {
 // （enrich 失败或其 PR 长时间未合并时快照会变旧）一律保留显示，
 // 避免因数据问题把已恢复更新的项目继续藏着。
 // 豁免：project.json 设 "staleExempt": true 可豁免（维护者专用，默认无名单）。
-const STALE_DAYS = 30;
+const STALE_DAYS = 90;
 const DETAIL_MAX_AGE_DAYS = 21;
 // SITE_BUILD_DATE 可覆盖构建日（YYYY-MM-DD），便于复现/测试判定结果。
 const BUILD_TIME = process.env.SITE_BUILD_DATE
