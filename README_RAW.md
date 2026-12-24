@@ -11,11 +11,7 @@
 
 ## 在线清单
 
-项目清单不再放在 README 里，全部在站点上，支持分类导航、搜索，每个项目有独立详情页：
-
 **<https://degenerate-era.github.io/awesome-bilibili-extra/>**
-
-{{ PROJECT_STATUS_ARCHIVE }}
 
 ## 数据结构
 

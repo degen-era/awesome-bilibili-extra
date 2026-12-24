@@ -5,8 +5,6 @@ const { parse } = require('yaml');
 const { addIcon } = require('./addIcon');
 const { sourceKey, isArchived, acquireStatusLock, releaseStatusLock, validateState } = require('./archive-projects');
 
-const snapshotBase = 'https://github.com/degenerate-era/awesome-bilibili-extra/blob/automation/project-status';
-
 function addStar(from, link) {
   if (from === 'github') {
     return `![Star](https://img.shields.io/github/stars/${link}?&label=)`;
@@ -45,9 +43,7 @@ function processTemplate(template, status, hasStatus, root) {
     }
   });
 
-  return result.replace('{{ PROJECT_STATUS_ARCHIVE }}', hasStatus
-    ? '> 已确认归档、停用或迁移的项目与待复核条目见[项目状态与归档](STATUS_ARCHIVE.md)。'
-    : `> 定期复核结果见[最新推荐清单](${snapshotBase}/README.md)与[项目状态与归档](${snapshotBase}/STATUS_ARCHIVE.md)。`);
+  return result.replace('{{ PROJECT_STATUS_ARCHIVE }}', '');
 }
 
 function generateMarkdown(name, link, description, icons, stars, lastCommit) {

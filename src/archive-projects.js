@@ -363,12 +363,12 @@ function releaseStatusLock(guard, cause) {
 }
 
 function readBaseline(root, forApply) {
-  const file = path.join(root,'PROJECT_STATUS.json'), archiveFile = path.join(root,'STATUS_ARCHIVE.md');
-  if (forApply) for (const name of [file,archiveFile]) {
-    const stat = fs.lstatSync(name,{throwIfNoEntry:false});
-    if (stat && !stat.isFile()) throw new Error('拒绝替换非普通输出文件：'+name);
+  const file = path.join(root,'PROJECT_STATUS.json');
+  if (forApply) {
+    const stat = fs.lstatSync(file,{throwIfNoEntry:false});
+    if (stat && !stat.isFile()) throw new Error('拒绝替换非普通输出文件：'+file);
   }
-  return {file,archiveFile,oldJSON:readOptional(file),oldArchive:readOptional(archiveFile)};
+  return {file,oldJSON:readOptional(file)};
 }
 
 async function run(root, mode='preview', options={}) {
@@ -393,13 +393,13 @@ async function run(root, mode='preview', options={}) {
   return result;
 }
 
-async function scan(root,options,{file,archiveFile,oldJSON,oldArchive},lock) {
+async function scan(root,options,{file,oldJSON},lock) {
   const rows = readCatalog(root);
   const rawOverrides = readOptional(path.join(root,'PROJECT_STATUS_OVERRIDES.json'));
   const overrides = rawOverrides === null ? NEW() : JSON.parse(rawOverrides);
   const state = await auditCatalog(rows, oldJSON === null ? NEW() : JSON.parse(oldJSON), {...options,overrides});
-  const json = JSON.stringify(state,null,2)+'\n', md = renderArchive(rows,state);
-  const changes = [[file,json,oldJSON],[archiveFile,md,oldArchive]].filter(([,data,old]) => data !== old);
+  const json = JSON.stringify(state,null,2)+'\n';
+  const changes = [[file,json,oldJSON]].filter(([,data,old]) => data !== old);
   if (lock) applyChanges(lock,changes);
   return {total:rows.length,unique:Object.keys(state.projects).length,counts:summarize(rows,state),changed:changes.map(x=>path.basename(x[0]))};
 }

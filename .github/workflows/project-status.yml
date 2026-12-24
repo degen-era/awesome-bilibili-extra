@@ -78,7 +78,6 @@ jobs:
           if-no-files-found: error
           path: |
             PROJECT_STATUS.json
-            STATUS_ARCHIVE.md
             README.md
 
   publish:

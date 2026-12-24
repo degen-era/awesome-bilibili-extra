@@ -124,9 +124,9 @@ test('preview and check do not write; --apply is non-destructive and idempotent'
   fs.mkdirSync(path.dirname(raw));const original='- name: Example\n  from: github\n  link: Demo/Example\n';
   fs.writeFileSync(raw,original);
   const opts={check:fixed('archived'),now:'2026-12-10'};
-  for (const mode of ['preview','check']) {assert.equal((await run(dir,mode,opts)).changed.length,2);assert.deepEqual(fs.readdirSync(dir),['RAW_DATA']);}
+  for (const mode of ['preview','check']) {assert.equal((await run(dir,mode,opts)).changed.length,1);assert.deepEqual(fs.readdirSync(dir),['RAW_DATA']);}
   await run(dir,'apply',opts);assert.deepEqual((await run(dir,'apply',opts)).changed,[]);
-  assert.match(fs.readFileSync(path.join(dir,'STATUS_ARCHIVE.md'),'utf8'),/平台已归档/);
+  assert.ok(!fs.existsSync(path.join(dir,'STATUS_ARCHIVE.md')));
   assert.equal(fs.readFileSync(raw,'utf8'),original);
   const last=fs.readFileSync(path.join(dir,'PROJECT_STATUS.json'),'utf8');
   fs.writeFileSync(raw,'- malformed\n');
@@ -194,21 +194,21 @@ test('one apply owns the entire read/audit/write cycle and an interrupted checko
   assert.ok(!fs.existsSync(lock));
 });
 
-test('second replacement failure rolls back both a new and a previous snapshot then releases the lock', async t=>{
+test('replacement failure rolls back a new and a previous snapshot then releases the lock', async t=>{
   for (const previous of [true,false]) {
-    const dir=outputFixture(t), json=path.join(dir,'PROJECT_STATUS.json'), md=path.join(dir,'STATUS_ARCHIVE.md');
+    const dir=outputFixture(t), json=path.join(dir,'PROJECT_STATUS.json');
     if (previous) await run(dir,'apply',{check:fixed('active')});
     const read=p=>fs.existsSync(p) ? fs.readFileSync(p) : null;
-    const originals=[read(json),read(md)];
+    const originals=[read(json)];
     const rename=fs.renameSync;
     const fault=t.mock.method(fs,'renameSync',(a,b)=>{
-      if (a.endsWith('STATUS_ARCHIVE.md.new') && b===md) throw new Error('simulated second rename failure');
+      if (a.endsWith('PROJECT_STATUS.json.new') && b===json) throw new Error('simulated rename failure');
       return rename(a,b);
     });
     try {
-      await assert.rejects(()=>run(dir,'apply',{check:fixed('archived')}),/second rename failure/);
+      await assert.rejects(()=>run(dir,'apply',{check:fixed('archived')}),/simulated rename failure/);
     } finally {fault.mock.restore();}
-    assert.deepEqual([read(json),read(md)],originals);
+    assert.deepEqual([read(json)],originals);
     assert.ok(!fs.existsSync(path.join(dir,'.project-status-apply.lock')));
     await run(dir,'apply',{check:fixed('archived')});
   }
@@ -216,9 +216,9 @@ test('second replacement failure rolls back both a new and a previous snapshot t
 
 test('forced termination preserves old evidence and a recovery manifest, not a publishable preview',async t=>{
   const dir=outputFixture(t), lock=path.join(dir,'.project-status-apply.lock');
-  const json=path.join(dir,'PROJECT_STATUS.json'), md=path.join(dir,'STATUS_ARCHIVE.md');
+  const json=path.join(dir,'PROJECT_STATUS.json');
   await run(dir,'apply',{check:fixed('active')});
-  const original=[fs.readFileSync(json),fs.readFileSync(md)];
+  const original=[fs.readFileSync(json)];
   const script=`
     const fs=require('node:fs'), rename=fs.renameSync;
     fs.renameSync=(a,b)=>{ rename(a,b); if (a.endsWith('PROJECT_STATUS.json.new')) process.kill(process.pid,'SIGKILL'); };
@@ -229,27 +229,25 @@ test('forced termination preserves old evidence and a recovery manifest, not a p
   assert.ifError(child.error);
   if (process.platform === 'win32') assert.ok(child.signal==='SIGKILL' || (child.status !== null && child.status !== 0));
   else assert.equal(child.signal,'SIGKILL');
-  // Assert the exact partial-write point before restoring anything. A generic
-  // early process failure is not evidence that the two outputs ever diverged.
+  // Assert the exact partial-write point before restoring anything.
   assert.equal(JSON.parse(fs.readFileSync(json,'utf8')).projects['github:demo/example'].status,'archived');
-  assert.deepEqual(fs.readFileSync(md), original[1]);
-  const manifest=JSON.parse(fs.readFileSync(path.join(lock,'recovery.json')));
-  assert.deepEqual(manifest,{'PROJECT_STATUS.json':true,'STATUS_ARCHIVE.md':true});
+    const manifest=JSON.parse(fs.readFileSync(path.join(lock,'recovery.json')));
+  assert.deepEqual(manifest,{'PROJECT_STATUS.json':true});
   await assert.rejects(()=>run(dir,'preview',{check:fixed('active')}),/--apply/);
   for(const name of Object.keys(manifest)) fs.copyFileSync(path.join(lock,name+'.old'),path.join(dir,name));
-  assert.deepEqual([fs.readFileSync(json),fs.readFileSync(md)],original);
+  assert.deepEqual([fs.readFileSync(json)],original);
   fs.rmSync(lock,{recursive:true});
   assert.deepEqual((await run(dir,'apply',{check:fixed('active')})).changed,[]);
 });
 
-test('preview/check read both baseline files under one lock but do not block writers during the scan',async t=>{
+test('preview/check read the baseline file under one lock but do not block writers during the scan',async t=>{
   const {acquireStatusLock} = require('../src/archive-projects');
   const dir=outputFixture(t);
   await run(dir,'apply',{check:fixed('active')});
   for (const mode of ['preview','check']) {
     const reads = [], read=fs.readFileSync;
     const f=t.mock.method(fs,'readFileSync',(file,...args)=>{
-      if (file===path.join(dir,'PROJECT_STATUS.json') || file===path.join(dir,'STATUS_ARCHIVE.md')) {
+      if (file===path.join(dir,'PROJECT_STATUS.json')) {
         reads.push(path.basename(file));
         assert.throws(()=>acquireStatusLock(dir),/已有或中断/);
       }
@@ -257,7 +255,7 @@ test('preview/check read both baseline files under one lock but do not block wri
     });
     try {
       const result=await run(dir,mode,{check:async()=>{
-        assert.deepEqual(reads,['PROJECT_STATUS.json','STATUS_ARCHIVE.md']);
+        assert.deepEqual(reads,['PROJECT_STATUS.json']);
         acquireStatusLock(dir).release(); // metadata checks run outside the reader lock
         return active;
       }});
@@ -269,7 +267,7 @@ test('preview/check read both baseline files under one lock but do not block wri
 test('reserve a short cleanup path before any replacement; failure leaves outputs unchanged',async t=>{
   const dir=outputFixture(t);
   await run(dir,'apply',{check:fixed('active')});
-  const files = ['PROJECT_STATUS.json','STATUS_ARCHIVE.md'];
+  const files = ['PROJECT_STATUS.json'];
   const read = () => files.map(name=>fs.readFileSync(path.join(dir,name)));
   const before = read(), fail=t.mock.method(fs,'mkdtempSync',()=>{throw Object.assign(new Error('cleanup path too long'),{code:'ENAMETOOLONG'});});
   try {
