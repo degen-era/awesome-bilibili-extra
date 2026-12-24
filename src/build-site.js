@@ -3,6 +3,8 @@
 // 详情页为商店式布局（头图/媒体区 + 信息栏 + 关于/特性/安装 + 相关推荐），
 // 数据来自 project.json 的 detail 字段（src/enrich-projects.js 抓取填充）；
 // 无 detail 的项目自动降级为占位头图 + 基础信息，不留空壳。
+// 下架隐藏：上游超过 STALE_DAYS 天未更新的项目不在列表页展示（搜索/计数/推荐同步），
+// 详情页保留直链并标注下架 + noindex；恢复更新后下次构建自动重新显示。
 const fs = require('fs');
 const path = require('path');
 
@@ -12,6 +14,35 @@ const FROM_LINK = {
   github: 'https://github.com/',
   greasyfork: 'https://greasyfork.org/zh-CN/scripts/',
 };
+// ---- 下架隐藏机制（构建时判定，不改 project.json） ----
+// 判定口径：上游最后更新时间距构建日 > STALE_DAYS 天即下架隐藏。
+//   GitHub：detail.stats.pushedAt 与最新 Release 日期取新者；
+//   GreasyFork：detail.stats.pushedAt 即脚本代码更新日期（enrich 抓取时写入）。
+// 防误杀：无 detail/无更新日期、或抓取快照已超过 DETAIL_MAX_AGE_DAYS 天
+// （enrich 失败或其 PR 长时间未合并时快照会变旧）一律保留显示，
+// 避免因数据问题把已恢复更新的项目继续藏着。
+// 豁免：project.json 设 "staleExempt": true 可豁免（维护者专用，默认无名单）。
+const STALE_DAYS = 90;
+const DETAIL_MAX_AGE_DAYS = 21;
+// SITE_BUILD_DATE 可覆盖构建日（YYYY-MM-DD），便于复现/测试判定结果。
+const BUILD_TIME = process.env.SITE_BUILD_DATE
+  ? Date.parse(process.env.SITE_BUILD_DATE) : Date.now();
+
+function staleInfo(p) {
+  const st = p.detail?.stats || {};
+  const dates = [st.pushedAt, st.latestRelease?.publishedAt]
+    .filter((d) => d && !Number.isNaN(Date.parse(d))).sort();
+  const lastUpdate = dates.length ? dates[dates.length - 1] : null;
+  const days = lastUpdate
+    ? Math.floor((BUILD_TIME - Date.parse(lastUpdate)) / 86400e3) : null;
+  const fetchedAt = p.detail?.fetchedAt;
+  const dataAge = fetchedAt && !Number.isNaN(Date.parse(fetchedAt))
+    ? Math.floor((BUILD_TIME - Date.parse(fetchedAt)) / 86400e3) : null;
+  const stale = p.staleExempt !== true && days != null && days > STALE_DAYS
+    && dataAge != null && dataAge <= DETAIL_MAX_AGE_DAYS;
+  return { stale, lastUpdate, staleDays: days };
+}
+
 const ICON_SVG = {
   py: 'python', python: 'python', node: 'nodejs', nodejs: 'nodejs', ts: 'tsnode',
   typescript: 'tsnode', js: 'javascript', javascript: 'javascript', jar: 'openjdk',
@@ -32,7 +63,7 @@ const fmtNum = (n) => (n == null ? '—'
 
 function relDate(dateStr) {
   if (!dateStr) return '—';
-  const days = Math.floor((Date.now() - Date.parse(dateStr)) / 86400e3);
+  const days = Math.floor((BUILD_TIME - Date.parse(dateStr)) / 86400e3);
   const rel = days <= 0 ? '今天' : days === 1 ? '昨天' : days < 30 ? `${days} 天前`
     : days < 365 ? `${Math.floor(days / 30)} 个月前` : `${Math.floor(days / 365)} 年前`;
   return `${dateStr}（${rel}）`;
@@ -58,12 +89,18 @@ for (const entry of fs.readdirSync(path.join(root, 'projects'), { withFileTypes:
     path.join(root, 'projects', entry.name, 'project.json'), 'utf8'));
   p.url = `${FROM_LINK[p.from] || ''}${p.link}`;
   p.categoryLabel = catLabel[p.category] || p.category;
+  Object.assign(p, staleInfo(p));
   projects.push(p);
 }
 projects.sort((a, b) => a.name.localeCompare(b.name));
-const total = projects.length;
+// 列表页/搜索/分类计数/同分类推荐只含在架项目；下架项目仅保留详情页直链。
+const visible = projects.filter((p) => !p.stale);
+const total = visible.length;
+const hiddenCount = projects.length - total;
 const byCat = new Map(categories.map((c) => [c.id, []]));
-for (const p of projects) (byCat.get(p.category) || byCat.set(p.category, []).get(p.category)).push(p);
+for (const p of visible) (byCat.get(p.category) || byCat.set(p.category, []).get(p.category)).push(p);
+// 全部下架的分类不出现在导航与列表中，避免空锚点。
+const visibleCats = categories.filter((c) => (byCat.get(c.id) || []).length);
 
 const iconChips = (p, prefix) => (p.icons || []).map((i) => {
   const svg = ICON_SVG[String(i).toLowerCase()];
@@ -126,6 +163,7 @@ h2{margin:2rem 0 1rem;font-size:1.3rem}h2 small{color:var(--muted);font-weight:n
 .src{font-size:.75rem;color:var(--accent)}
 footer{text-align:center;color:var(--muted);padding:2rem 1rem;font-size:.85rem}
 .hidden{display:none}
+.stale-banner{background:var(--card);border:1px solid var(--accent);border-left:6px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.25rem;line-height:1.7}
 /* ---- 详情页（商店式） ---- */
 .store{max-width:1100px;margin:0 auto;padding:1rem 1rem 3rem}
 .crumb{font-size:.9rem;color:var(--muted);margin:.5rem 0 1rem}
@@ -218,13 +256,14 @@ table.meta th{width:6.5rem;color:var(--muted);font-weight:normal}
 }
 `;
 
-function head({ title, description, url, image }) {
+function head({ title, description, url, image, robots }) {
   return `<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f5f7">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d1117">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
+${robots ? `<meta name="robots" content="${esc(robots)}">` : ''}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Awesome Bilibili Extra">
 <meta property="og:title" content="${esc(title)}">
@@ -255,7 +294,7 @@ function cardHtml(p, prefix) {
 }
 
 // ---- 列表页 ----
-const sections = categories.map((c, idx) => {
+const sections = visibleCats.map((c, idx) => {
   const entries = byCat.get(c.id) || [];
   return `<section id="cat-${idx}" data-title="${esc(c.label)}">
     <h2>${esc(c.label)} <small>${entries.length}</small></h2>
@@ -264,6 +303,7 @@ const sections = categories.map((c, idx) => {
 }).join('\n');
 // 下拉级联：一级分组 -> 二级分类。前缀分类按「·」前分组，其余单类按用途归组；
 // 未归组的新分类自动落入「客户端与其他」，保证新增分类不丢入口。
+// 只展示有在架项目的分类（visibleCats，与 sections 索引一致），全下架分类不进导航。
 const NAV_GROUPS = [
   ['浏览器扩展', ['browser-extension-all', 'browser-extension-main', 'browser-extension-live']],
   ['篡改猴脚本', ['userscript-all', 'userscript-main', 'userscript-live']],
@@ -272,20 +312,21 @@ const NAV_GROUPS = [
   ['客户端与其他', ['third-party-clients', 'other']],
 ];
 const groupedIds = new Set(NAV_GROUPS.flatMap(([, ids]) => ids));
-for (const c of categories) if (!groupedIds.has(c.id)) NAV_GROUPS.at(-1)[1].push(c.id);
-const catIndex = Object.fromEntries(categories.map((c, idx) => [c.id, idx]));
+for (const c of visibleCats) if (!groupedIds.has(c.id)) NAV_GROUPS.at(-1)[1].push(c.id);
+const catIndex = Object.fromEntries(visibleCats.map((c, idx) => [c.id, idx]));
 const nav = NAV_GROUPS.map(([group, ids]) => {
   const items = ids.filter((id) => catIndex[id] != null).map((id) => {
-    const c = categories[catIndex[id]];
+    const c = visibleCats[catIndex[id]];
     const sub = c.label.includes(' · ') ? c.label.split(' · ')[1] : c.label;
     return `<a role="menuitem" href="#cat-${catIndex[id]}" data-cat="${catIndex[id]}" data-label="${esc(c.label)}">${esc(sub)}<small>${(byCat.get(id) || []).length}</small></a>`;
   }).join('');
+  if (!items) return '';
   return `<div class="cat-group">
     <button type="button" class="cat-btn" aria-haspopup="true" aria-expanded="false">${esc(group)}<span class="caret" aria-hidden="true">▾</span></button>
     <div class="cat-menu" role="menu" aria-label="${esc(group)}">${items}</div>
   </div>`;
 }).join('');
-const listDesc = `收集让我们在使用哔哩哔哩时更加方便的浏览器扩展、油猴脚本与程序，共 ${total} 条，持续巡检维护。`;
+const listDesc = `收集让我们在使用哔哩哔哩时更加方便的浏览器扩展、油猴脚本与程序，共 ${total} 条在架${hiddenCount ? `，另有 ${hiddenCount} 条因超过 ${STALE_DAYS} 天未更新暂时下架隐藏，恢复更新后自动重新显示` : ''}，持续巡检维护。`;
 const indexHtml = `<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -307,7 +348,7 @@ ${head({ title: 'Awesome Bilibili Extra · 在线清单', description: listDesc,
 ${sections}
 <p id="empty" class="hidden">没有匹配的项目。</p>
 </main>
-<footer>数据源与 <a href="https://github.com/degenerate-era/awesome-bilibili-extra">GitHub 仓库</a> 同步生成 · 已删库/归档项目会被定期移除</footer>
+<footer>数据源与 <a href="https://github.com/degenerate-era/awesome-bilibili-extra">GitHub 仓库</a> 同步生成 · 已删库/归档项目会被定期移除 · 超过 ${STALE_DAYS} 天未更新的项目暂时下架隐藏，恢复更新后自动重新显示</footer>
 <script>
 // 锚点偏移跟随粘性工具栏实际高度
 const toolbar=document.getElementById('toolbar');
@@ -478,6 +519,7 @@ function detailHtml(p) {
     ...(st.latestRelease ? [['最新版本', `${esc(st.latestRelease.tag)}${st.latestRelease.publishedAt ? `（${esc(st.latestRelease.publishedAt)}）` : ''}`]] : []),
     ...(st.author ? [['作者', esc(st.author)]] : []),
     ['状态', esc(p.status)],
+    ['上架状态', p.stale ? `已下架隐藏（超过 ${STALE_DAYS} 天未更新）` : '在架'],
     ...(p.addedAt ? [['收录日期', esc(p.addedAt)]] : []),
     ...(d.fetchedAt ? [['数据更新', esc(d.fetchedAt)]] : []),
   ].map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join('\n');
@@ -488,11 +530,12 @@ function detailHtml(p) {
   return `<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-${head({ title: `${p.name} · Awesome Bilibili Extra`, description: p.description, url: pageUrl, image: ogImage })}
+${head({ title: `${p.name} · Awesome Bilibili Extra`, description: p.description, url: pageUrl, image: ogImage, robots: p.stale ? 'noindex' : undefined })}
 </head>
 <body>
 <div class="store">
 <p class="crumb"><a href="../../">← 在线清单</a> / ${esc(p.categoryLabel)} / ${esc(p.name)}</p>
+${p.stale ? `<div class="stale-banner" role="note"><strong>已下架隐藏</strong>：本项目已超过 ${STALE_DAYS} 天未更新（最后更新 ${esc(p.lastUpdate)}，${p.staleDays} 天前），已从在线清单中隐藏；上游恢复更新后将自动重新显示。以下为下架前抓取的数据。</div>` : ''}
 <div class="hero">
   <div class="media">${mediaHtml}</div>
   <aside class="info">
@@ -546,4 +589,4 @@ for (const p of projects) {
     for (const f of assets) fs.copyFileSync(path.join(assetsSrc, f), path.join(dir, 'assets', f));
   }
 }
-console.log(`built _site: index + ${total} detail pages`);
+console.log(`built _site: index (${total} visible, ${hiddenCount} stale-hidden) + ${projects.length} detail pages`);
