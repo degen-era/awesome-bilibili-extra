@@ -4,7 +4,7 @@
   "name": "bilibili-comment2png",
   "link": "circle-hotaru/bilibili-comment2png",
   "from": "github",
-  "description": "将B站评论生成为图片，便于分享与保存",
+  "description": "把评论区评论做成PNG图片，方便UP主互动展示",
   "category": "other",
   "icons": [
     "vue"

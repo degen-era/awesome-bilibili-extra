@@ -4,7 +4,7 @@
   "name": "Bilibili-Popups",
   "link": "sheep-realms/Bilibili-Popups",
   "from": "github",
-  "description": "为B站链接提供浮窗预览，无需跳转即可查看内容",
+  "description": "油猴脚本，悬停B站链接就能预览内容",
   "category": "userscript-all",
   "icons": [
     "js"

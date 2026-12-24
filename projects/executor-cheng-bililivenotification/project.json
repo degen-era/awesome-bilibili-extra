@@ -4,7 +4,7 @@
   "name": "BililiveNotification",
   "link": "Executor-Cheng/BililiveNotification",
   "from": "github",
-  "description": "B站直播提醒工具，主播开播时发出通知",
+  "description": "关注的主播一开播，Windows 就弹窗提醒你",
   "category": "live-tools",
   "icons": [
     "c#",

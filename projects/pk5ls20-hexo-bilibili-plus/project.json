@@ -4,7 +4,7 @@
   "name": "hexo-bilibili-plus",
   "link": "pk5ls20/hexo-bilibili-plus",
   "from": "github",
-  "description": "Hexo插件，在文章中快速嵌入B站视频",
+  "description": "Hexo 插件，在博客文章里快速嵌入 B 站视频",
   "category": "related-plugins",
   "icons": [
     "js"

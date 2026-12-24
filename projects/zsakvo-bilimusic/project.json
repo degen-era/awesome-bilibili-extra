@@ -4,7 +4,7 @@
   "name": "BiliMusic",
   "link": "zsakvo/BiliMusic",
   "from": "github",
-  "description": "以B站为音频源的Flutter音乐播放器",
+  "description": "拿B站当曲库的音乐播放器，只听声音不看画面",
   "category": "third-party-clients",
   "icons": [
     "flutter",

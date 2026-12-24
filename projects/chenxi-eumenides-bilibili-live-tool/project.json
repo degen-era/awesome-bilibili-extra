@@ -4,7 +4,7 @@
   "name": "bilibili_live_tool",
   "link": "chenxi-Eumenides/bilibili_live_tool",
   "from": "github",
-  "description": "获取B站直播推流码并辅助开播的工具",
+  "description": "终端工具，拿推流码绕开直播姬开播",
   "category": "live-tools",
   "icons": [
     "py",

@@ -4,7 +4,7 @@
   "name": "bilibili-emotes",
   "link": "ccmuyuu/bilibili-emotes",
   "from": "github",
-  "description": "汇总整理B站已发布的官方表情包资源",
+  "description": "整理汇总B站官方表情包，图片和JSON都有",
   "category": "other",
   "icons": [],
   "tags": [],

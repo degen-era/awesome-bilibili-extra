@@ -4,7 +4,7 @@
   "name": "BilibiliDanmuCrawler",
   "link": "vinouno/BilibiliDanmuCrawler",
   "from": "github",
-  "description": "爬取视频弹幕并生成词云图的工具",
+  "description": "把视频弹幕爬下来，做成一张词云图",
   "category": "data-analysis",
   "icons": [
     "py"

@@ -4,7 +4,7 @@
   "name": "bilibili-stats-badges",
   "link": "lonelyion/bilibili-stats-badges",
   "from": "github",
-  "description": "生成展示B站账号状态数据的徽章图片",
+  "description": "把 B 站账号数据做成徽章图，贴到 README 里显摆",
   "category": "other",
   "icons": [
     "js"

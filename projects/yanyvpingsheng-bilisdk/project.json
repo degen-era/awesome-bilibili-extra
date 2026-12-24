@@ -4,7 +4,7 @@
   "name": "biliSDK",
   "link": "yanyvpingsheng/biliSDK",
   "from": "github",
-  "description": "B站直播弹幕Java SDK，用于接收处理弹幕",
+  "description": "用Java接收和处理B站直播弹幕的SDK",
   "category": "development",
   "icons": [
     "jar"

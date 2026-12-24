@@ -4,7 +4,7 @@
   "name": "BilibiliVideoDownload",
   "link": "BilibiliVideoDownload/BilibiliVideoDownload",
   "from": "github",
-  "description": "支持Windows、macOS与Linux的跨平台B站视频下载桌面软件",
+  "description": "Windows、macOS、Linux桌面软件，下载B站视频到本地",
   "category": "download",
   "icons": [
     "vue",

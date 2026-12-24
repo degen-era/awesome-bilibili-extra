@@ -4,7 +4,7 @@
   "name": "material-douden-tool",
   "link": "OToNaShiAKi/material-douden-tool",
   "from": "github",
-  "description": "Material设计同传工具，向直播间发翻译与歌词弹幕",
+  "description": "同传工具，往直播间发翻译和歌词弹幕",
   "category": "live-tools",
   "icons": [
     "vue",

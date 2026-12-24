@@ -4,7 +4,7 @@
   "name": "BiliRec",
   "link": "REV-Unit/BiliRec",
   "from": "github",
-  "description": "录制B站直播的工具，保存直播回放",
+  "description": "录B站直播，连弹幕和礼物记录一起存",
   "category": "live-tools",
   "icons": [
     "kotlin"

@@ -4,7 +4,7 @@
   "name": "bilibili_danmaku",
   "link": "windowsair/bilibili_danmaku",
   "from": "github",
-  "description": "直播弹幕渲染工具，把弹幕绘制到画面上",
+  "description": "把直播弹幕直接渲染到视频画面上显示",
   "category": "live-tools",
   "icons": [
     "c++",

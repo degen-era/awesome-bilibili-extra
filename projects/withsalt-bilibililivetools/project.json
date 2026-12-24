@@ -4,7 +4,7 @@
   "name": "BilibiliLiveTools",
   "link": "withsalt/BilibiliLiveTools",
   "from": "github",
-  "description": "B站直播工具，自动登录并获取推流地址",
+  "description": "无人值守开播：自动登录、拿推流地址并推流",
   "category": "live-tools",
   "icons": [
     "c#",

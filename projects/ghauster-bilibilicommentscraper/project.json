@@ -4,7 +4,7 @@
   "name": "BilibiliCommentScraper",
   "link": "Ghauster/BilibiliCommentScraper",
   "from": "github",
-  "description": "完整爬取 B 站视频评论数据的爬虫工具",
+  "description": "批量爬视频评论，能断点续爬，挂一晚上也行",
   "category": "data-analysis",
   "icons": [
     "py"

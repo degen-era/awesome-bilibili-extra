@@ -4,7 +4,7 @@
   "name": "WristBilibili",
   "link": "luern0313/WristBilibili",
   "from": "github",
-  "description": "在智能手表上使用的简易B站客户端",
+  "description": "智能手表上的简易 B 站客户端，抬腕刷视频",
   "category": "third-party-clients",
   "icons": [
     "jar"

@@ -4,7 +4,7 @@
   "name": "bilibili-live-ws",
   "link": "simon300000/bilibili-live-ws",
   "from": "github",
-  "description": "B站直播WebSocket与TCP协议API封装库",
+  "description": "直播开放平台的长连接库，Node和浏览器都能用",
   "category": "development",
   "icons": [
     "ts"

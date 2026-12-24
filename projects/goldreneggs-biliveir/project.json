@@ -4,7 +4,7 @@
   "name": "BiLiveir",
   "link": "GoldrenEggs/BiLiveir",
   "from": "github",
-  "description": "异步处理B站直播弹幕、礼物等信息流的框架",
+  "description": "写直播弹幕、礼物处理程序用的异步框架",
   "category": "development",
   "icons": [
     "py"

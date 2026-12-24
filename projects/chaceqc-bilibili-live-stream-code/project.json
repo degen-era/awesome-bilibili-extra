@@ -4,7 +4,7 @@
   "name": "哔哩哔哩推流码获取工具",
   "link": "ChaceQC/bilibili_live_stream_code",
   "from": "github",
-  "description": "获取第三方推流码，绕开直播姬用OBS开播",
+  "description": "拿第三方推流码，绕开直播姬用OBS开播",
   "category": "live-tools",
   "icons": [
     "py"

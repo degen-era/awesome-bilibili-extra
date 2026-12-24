@@ -4,7 +4,7 @@
   "name": "Biliup",
   "link": "biliup/biliup",
   "from": "github",
-  "description": "自动录制各大直播平台实时流并上传B站的录播工具",
+  "description": "自动录各平台直播，再上传到B站的录播工具",
   "category": "up-tools",
   "icons": [
     "py",

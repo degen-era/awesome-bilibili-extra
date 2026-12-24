@@ -4,7 +4,7 @@
   "name": "🚀 B站空降广告跳转助手",
   "link": "dangxingyu/bilibili_ad_jumper",
   "from": "github",
-  "description": "识别弹幕时间戳、一键跳过广告片段的助手",
+  "description": "浏览器扩展，认弹幕里的时间戳一键跳过广告",
   "category": "browser-extension-main",
   "icons": [
     "js"

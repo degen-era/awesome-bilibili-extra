@@ -4,7 +4,7 @@
   "name": "BiliDownloader",
   "link": "Majjcom/BiliDownloader",
   "from": "github",
-  "description": "带图形界面、操作直观的B站视频下载器",
+  "description": "点几下就能下 B 站视频的图形界面下载器",
   "category": "download",
   "icons": [
     "py",

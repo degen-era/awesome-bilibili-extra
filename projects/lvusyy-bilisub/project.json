@@ -4,7 +4,7 @@
   "name": "哔哩哔哩字幕下载工具 (BiliSub)",
   "link": "lvusyy/biliSub",
   "from": "github",
-  "description": "下载B站字幕并解析画面、总结视频内容的工具",
+  "description": "下载 B 站字幕，还能解析画面、总结视频内容",
   "category": "download",
   "icons": [
     "py"

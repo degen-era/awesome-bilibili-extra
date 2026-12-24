@@ -4,7 +4,7 @@
   "name": "bilibiliCrawle",
   "link": "reisen7/bilibiliCrawle",
   "from": "github",
-  "description": "爬取 B 站弹幕与评论数据的爬虫应用",
+  "description": "爬B站弹幕和评论数据的小爬虫",
   "category": "data-analysis",
   "icons": [
     "py",

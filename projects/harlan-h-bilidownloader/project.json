@@ -4,7 +4,7 @@
   "name": "BiliDownloader",
   "link": "Harlan-H/BiliDownloader",
   "from": "github",
-  "description": "界面精简、操作简单的B站视频下载工具",
+  "description": "输链接或 BV 号就下视频，自动挑最高码率",
   "category": "download",
   "icons": [
     "c#",

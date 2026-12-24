@@ -4,7 +4,7 @@
   "name": "bilivideo_down",
   "link": "kangpeiqin/bilivideo_down",
   "from": "github",
-  "description": "基于Flutter开发的桌面端B站视频下载器",
+  "description": "桌面端下载B站视频的Flutter应用",
   "category": "download",
   "icons": [
     "dart",

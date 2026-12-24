@@ -4,7 +4,7 @@
   "name": "bilibili-bangumi-component",
   "link": "yixiaojiu/bilibili-bangumi-component",
   "from": "github",
-  "description": "WebComponent组件，展示B站与Bangumi追番列表",
+  "description": "WebComponent组件，在网页里展示你的追番列表",
   "category": "related-plugins",
   "icons": [
     "ts",

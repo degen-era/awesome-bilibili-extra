@@ -4,7 +4,7 @@
   "name": "BiliBiliVideoMerge",
   "link": "df7x/BiliBiliVideoMerge",
   "from": "github",
-  "description": "合并B站缓存视频文件为完整视频的工具",
+  "description": "把手机缓存里分开的音视频拼成一个完整视频",
   "category": "download",
   "icons": [
     "java",

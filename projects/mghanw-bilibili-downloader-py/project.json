@@ -4,7 +4,7 @@
   "name": "Bilibili Downloader",
   "link": "mghanw/Bilibili-Downloader-py",
   "from": "github",
-  "description": "轻量B站下载器，支持视频、番剧、电影与电视剧",
+  "description": "轻量下载器，视频、番剧、电影电视剧都能下",
   "category": "download",
   "icons": [
     "py",

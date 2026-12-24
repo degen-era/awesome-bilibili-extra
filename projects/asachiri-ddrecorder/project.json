@@ -4,7 +4,7 @@
   "name": "DDRecorder",
   "link": "AsaChiri/DDRecorder",
   "from": "github",
-  "description": "无头全自动B站录播工具，录制切片上传一条龙",
+  "description": "无人值守录直播，自动切片再上传的一条龙工具",
   "category": "live-tools",
   "icons": [
     "py",

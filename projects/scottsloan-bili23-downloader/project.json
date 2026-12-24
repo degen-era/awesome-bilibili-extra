@@ -4,7 +4,7 @@
   "name": "Bili23-Downloader",
   "link": "ScottSloan/Bili23-Downloader",
   "from": "github",
-  "description": "下载B站视频、番剧、电影与纪录片等资源的工具",
+  "description": "Windows、Mac、Linux 都能用的B站下载工具",
   "category": "download",
   "icons": [
     "py",

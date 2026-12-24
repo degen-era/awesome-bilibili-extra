@@ -4,7 +4,7 @@
   "name": "Bilibili全能护盾",
   "link": "Sakurairinaqwq/Bilibili-Shield",
   "from": "github",
-  "description": "净化B站页面与接口数据的油猴脚本",
+  "description": "油猴脚本，给B站去广告、美化界面",
   "category": "userscript-main",
   "icons": [
     "js"

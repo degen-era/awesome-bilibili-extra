@@ -4,7 +4,7 @@
   "name": "Bilibili 一键已读",
   "link": "429152",
   "from": "greasyfork",
-  "description": "油猴脚本，一键将B站所有会话设为已读",
+  "description": "油猴脚本，一键把所有私信会话标成已读",
   "category": "userscript-main",
   "icons": [
     "js"

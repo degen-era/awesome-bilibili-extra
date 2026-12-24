@@ -4,7 +4,7 @@
   "name": "bili-live-listener",
   "link": "LU-JIEJIE/bili-live-listener",
   "from": "github",
-  "description": "监听B站直播间弹幕、礼物等信息的开发库",
+  "description": "开发库，监听直播间弹幕、礼物等消息",
   "category": "development",
   "icons": [
     "ts"

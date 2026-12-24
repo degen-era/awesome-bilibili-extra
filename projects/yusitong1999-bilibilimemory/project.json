@@ -4,7 +4,7 @@
   "name": "BilibiliMemory",
   "link": "YuSitong1999/BilibiliMemory",
   "from": "github",
-  "description": "将B站收藏夹中收藏的视频保存到本地磁盘的工具",
+  "description": "把收藏夹里的视频备份到硬盘，免得被删了没得看",
   "category": "download",
   "icons": [
     "py"

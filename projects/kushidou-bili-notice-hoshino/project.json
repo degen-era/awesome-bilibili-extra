@@ -4,7 +4,7 @@
   "name": "bili-notice-hoshino",
   "link": "kushidou/bili-notice-hoshino",
   "from": "github",
-  "description": "将 UP 主最新动态推送到 QQ 群的 HoshinoBot 插件",
+  "description": "UP主一更新就把动态推到QQ群里",
   "category": "monitoring-push",
   "icons": [
     "py"

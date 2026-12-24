@@ -4,7 +4,7 @@
   "name": "📚 Bilibili 提纯器 - B站大学模式",
   "link": "qihaiqianqiu/bilibili-purifier",
   "from": "github",
-  "description": "过滤B站网页广告与不想看的分类，只保留学习内容",
+  "description": "油猴脚本，把B站刷成只剩学习区的样子",
   "category": "userscript-all",
   "icons": [
     "js"

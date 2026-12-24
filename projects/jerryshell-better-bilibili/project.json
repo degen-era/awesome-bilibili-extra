@@ -4,7 +4,7 @@
   "name": "更好的 Bilibili",
   "link": "jerryshell/better-bilibili",
   "from": "github",
-  "description": "B站网页增强脚本，优化日常浏览与播放体验",
+  "description": "油猴脚本删掉评论弹幕等网页干扰项",
   "category": "userscript-main",
   "icons": [
     "js"

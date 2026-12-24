@@ -4,7 +4,7 @@
   "name": "TikBili",
   "link": "todo-proj/TikBili",
   "from": "github",
-  "description": "以上下滑动方式刷B站视频的客户端",
+  "description": "像刷抖音一样上下滑着看B站视频的客户端",
   "category": "third-party-clients",
   "icons": [
     "kotlin",

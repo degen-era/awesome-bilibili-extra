@@ -4,7 +4,7 @@
   "name": "BililiveRecorder-webhook-docker",
   "link": "puzzlemoondev/BililiveRecorder-webhook-docker",
   "from": "github",
-  "description": "Docker部署录播姬，自动投稿并上传百度云与阿里云",
+  "description": "Docker 跑录播姬，录完自动投稿、传云盘",
   "category": "live-tools",
   "icons": [
     "py",

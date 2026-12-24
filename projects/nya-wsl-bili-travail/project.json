@@ -4,7 +4,7 @@
   "name": "Bili_travail | B站加班姬",
   "link": "Nya-WSL/bili_travail",
   "from": "github",
-  "description": "B站直播加班姬，基于弹幕互动管理加班时长",
+  "description": "直播加班姬，按弹幕互动自动增减加班时长",
   "category": "live-tools",
   "icons": [
     "py",

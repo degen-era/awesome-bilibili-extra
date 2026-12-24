@@ -4,7 +4,7 @@
   "name": "DDbot-advanced-bilibili-notify",
   "link": "QuincyZhang03/DDbot-advanced-bilibili-notify",
   "from": "github",
-  "description": "DDbot后端扩展，推送直播标题变更与时长信息",
+  "description": "给QQ机器人DDbot补上改标题和下播时长推送",
   "category": "related-plugins",
   "icons": [
     "c#"

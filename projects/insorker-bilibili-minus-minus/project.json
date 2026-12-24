@@ -4,7 +4,7 @@
   "name": "Bilibili-Minus-Minus",
   "link": "insorker/Bilibili-Minus-Minus",
   "from": "github",
-  "description": "简化B站网页版视频界面，减少冗余元素干扰",
+  "description": "把网页版视频页多余的东西都删掉",
   "category": "userscript-main",
   "icons": [
     "js"

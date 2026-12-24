@@ -4,7 +4,7 @@
   "name": "斗虫数据直播间可视化",
   "link": "435942",
   "from": "greasyfork",
-  "description": "在直播间高能榜显示总人数，可视化斗虫数据",
+  "description": "在高能榜上显示总人数，拿来估直播间同接",
   "category": "userscript-live",
   "icons": [
     "js"

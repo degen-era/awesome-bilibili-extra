@@ -4,7 +4,7 @@
   "name": "bilibili",
   "link": "xlz122/bilibili",
   "from": "github",
-  "description": "用React与Next.js服务端渲染的B站H5移动端",
+  "description": "用React和Next.js仿的B站移动端H5页面",
   "category": "third-party-clients",
   "icons": [
     "ts"

@@ -4,7 +4,7 @@
   "name": "biliup-go",
   "link": "XiaoMiku01/biliup-go",
   "from": "github",
-  "description": "用Go实现的B站命令行投稿工具",
+  "description": "在命令行里扫码登录、把视频投稿到B站",
   "category": "up-tools",
   "icons": [
     "go",

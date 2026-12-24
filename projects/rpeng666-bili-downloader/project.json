@@ -4,7 +4,7 @@
   "name": "BiliDownloader",
   "link": "Rpeng666/bili_downloader",
   "from": "github",
-  "description": "Rust编写的跨平台命令行下载器，支持视频与番剧影视资源",
+  "description": "Rust 写的命令行下载器，下B站视频用",
   "category": "download",
   "icons": [
     "rust",

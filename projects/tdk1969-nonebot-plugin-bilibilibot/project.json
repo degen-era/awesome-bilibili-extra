@@ -4,7 +4,7 @@
   "name": "nonebot_plugin_bilibilibot",
   "link": "TDK1969/nonebot_plugin_bilibilibot",
   "from": "github",
-  "description": "将 UP 主与番剧更新推送到 QQ 的 NoneBot 插件",
+  "description": "NoneBot 插件，把UP主和番剧更新推到QQ",
   "category": "monitoring-push",
   "icons": [
     "py"

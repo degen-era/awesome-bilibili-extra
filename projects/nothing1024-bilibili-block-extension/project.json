@@ -4,7 +4,7 @@
   "name": "Bilibili 快速拉黑助手 - Chrome 浏览器扩展",
   "link": "Nothing1024/bilibili-block-extension",
   "from": "github",
-  "description": "批量快速拉黑广告与擦边账号的 Chrome 扩展",
+  "description": "Chrome 扩展，批量拉黑广告和擦边账号",
   "category": "browser-extension-main",
   "icons": [
     "js"

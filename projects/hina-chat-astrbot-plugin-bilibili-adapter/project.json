@@ -4,7 +4,7 @@
   "name": "Bilibili Adapter For AstrBot",
   "link": "Hina-Chat/astrbot_plugin_bilibili_adapter",
   "from": "github",
-  "description": "AstrBot适配器，接入B站私信消息收发",
+  "description": "让AstrBot能收发B站私信的适配器",
   "category": "related-plugins",
   "icons": [
     "py"

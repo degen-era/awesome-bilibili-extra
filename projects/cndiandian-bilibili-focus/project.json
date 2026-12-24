@@ -4,7 +4,7 @@
   "name": "Bilibili专注模式",
   "link": "cndiandian/bilibili-focus",
   "from": "github",
-  "description": "B站专注模式，隐藏播放页推荐、广告与未读消息等干扰",
+  "description": "油猴脚本，藏起播放页的推荐、广告和未读消息",
   "category": "userscript-main",
   "icons": [
     "js"

@@ -4,7 +4,7 @@
   "name": "BiliCard - Desktop Bilibili Widget",
   "link": "WEP-56/BIliCard",
   "from": "github",
-  "description": "Electron便签式Windows桌面B站客户端",
+  "description": "Windows桌面上贴一张便签式的B站小窗，随手刷视频看直播",
   "category": "third-party-clients",
   "icons": [
     "ts",

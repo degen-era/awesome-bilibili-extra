@@ -4,7 +4,7 @@
   "name": "B站信息获取 MCP 服务器",
   "link": "VenusLuna/bilibili_MCP_Stdio",
   "from": "github",
-  "description": "供 AI 查询热门视频、用户信息与评论的 MCP 服务",
+  "description": "让AI能查B站热门视频、用户和评论的MCP服务",
   "category": "data-analysis",
   "icons": [
     "py"

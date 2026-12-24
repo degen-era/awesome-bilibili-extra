@@ -4,7 +4,7 @@
   "name": "bili-fm",
   "link": "vst93/bili-fm",
   "from": "github",
-  "description": "以音频方式收听B站节目的播放器",
+  "description": "不看画面只听声音，把B站视频当电台听",
   "category": "third-party-clients",
   "icons": [
     "ts",

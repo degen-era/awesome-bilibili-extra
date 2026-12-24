@@ -4,7 +4,7 @@
   "name": "Bilibili 解锁杜比全景声...",
   "link": "441403",
   "from": "greasyfork",
-  "description": "为 Windows 端B站解锁杜比全景声、8K、HDR 与直播画质 PRO",
+  "description": "给 Windows 端解锁杜比全景声、8K 和 HDR 画质",
   "category": "userscript-all",
   "icons": [
     "js"

@@ -4,7 +4,7 @@
   "name": "bilimap",
   "link": "nightstream/bilimap",
   "from": "github",
-  "description": "在视频页生成弹幕图表，展示弹幕随时间分布",
+  "description": "浏览器插件，在视频页画弹幕随时间的分布图",
   "category": "browser-extension-main",
   "icons": [
     "js"

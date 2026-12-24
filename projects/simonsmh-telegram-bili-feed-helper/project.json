@@ -4,7 +4,7 @@
   "name": "telegram-bili-feed-helper",
   "link": "simonsmh/telegram-bili-feed-helper",
   "from": "github",
-  "description": "Telegram机器人，订阅并推送B站动态更新",
+  "description": "Telegram 机器人，订阅推送B站动态更新",
   "category": "monitoring-push",
   "icons": [
     "py"

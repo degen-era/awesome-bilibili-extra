@@ -4,7 +4,7 @@
   "name": "Bilibili 无限历史记录",
   "link": "mundane799699/bilibili-history-wxt",
   "from": "github",
-  "description": "永久保存并回看 B 站观看历史的浏览器扩展",
+  "description": "浏览器扩展，永久保存观看历史，官方只留三个月",
   "category": "browser-extension-all",
   "icons": [
     "ts"

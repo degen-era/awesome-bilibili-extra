@@ -4,7 +4,7 @@
   "name": "bilibili-ports",
   "link": "lennondotw/bilibili-ports",
   "from": "github",
-  "description": "将B站官方客户端移植到其他平台的项目",
+  "description": "把官方客户端移植到Mac、Linux和Windows",
   "category": "third-party-clients",
   "icons": [
     "ts",

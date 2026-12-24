@@ -4,7 +4,7 @@
   "name": "blivedm-go",
   "link": "Akegarasu/blivedm-go",
   "from": "github",
-  "description": "B站直播弹幕Go语言库，用于接收弹幕消息",
+  "description": "Go库，接收直播弹幕，JSON和Protobuf都认",
   "category": "development",
   "icons": [
     "go"

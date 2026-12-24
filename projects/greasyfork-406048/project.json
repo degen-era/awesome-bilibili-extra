@@ -4,7 +4,7 @@
   "name": "B站直播间挂机助手",
   "link": "406048",
   "from": "greasyfork",
-  "description": "B站直播间挂机助手，优化直播观看体验",
+  "description": "直播间挂机用的油猴脚本，看直播省点事",
   "category": "userscript-live",
   "icons": [
     "js"

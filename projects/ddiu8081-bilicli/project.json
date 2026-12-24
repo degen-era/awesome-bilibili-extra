@@ -4,7 +4,7 @@
   "name": "bilicli",
   "link": "ddiu8081/bilicli",
   "from": "github",
-  "description": "终端里的B站弹幕仪表盘，实时看弹幕数据",
+  "description": "在终端里盯直播弹幕和人气，不用开网页",
   "category": "live-tools",
   "icons": [
     "vue",

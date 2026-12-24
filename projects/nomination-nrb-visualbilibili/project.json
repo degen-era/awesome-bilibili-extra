@@ -4,7 +4,7 @@
   "name": "VisualBilibili",
   "link": "Nomination-NRB/VisualBilibili",
   "from": "github",
-  "description": "爬取 UP 主视频详情并可视化呈现的数据分析工具",
+  "description": "爬 UP 主视频数据并画成图表分析",
   "category": "data-analysis",
   "icons": [
     "py",

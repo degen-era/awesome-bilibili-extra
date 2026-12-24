@@ -4,7 +4,7 @@
   "name": "bilibili-danmu-block-list",
   "link": "wtwang1998/bilibili-danmu-block-list",
   "from": "github",
-  "description": "汇总的B站弹幕屏蔽规则列表，用于过滤弹幕",
+  "description": "一份汇总好的弹幕屏蔽规则，导入就能过滤弹幕",
   "category": "other",
   "icons": [
     "py"

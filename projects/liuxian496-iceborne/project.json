@@ -4,7 +4,7 @@
   "name": "iceborne",
   "link": "liuxian496/iceborne",
   "from": "github",
-  "description": "macOS弹幕播报应用，语音播报直播弹幕",
+  "description": "macOS 上把直播弹幕读出来的悬浮窗，主播不用盯屏幕",
   "category": "live-tools",
   "icons": [
     "ts"

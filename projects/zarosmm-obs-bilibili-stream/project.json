@@ -4,7 +4,7 @@
   "name": "OBS Bilibili 直播插件",
   "link": "Zarosmm/obs-bilibili-stream",
   "from": "github",
-  "description": "OBS插件，扫码登录B站并自动获取推流地址与推流码",
+  "description": "OBS里扫码登录B站，自动拿到推流地址和推流码",
   "category": "live-tools",
   "icons": [
     "c++",

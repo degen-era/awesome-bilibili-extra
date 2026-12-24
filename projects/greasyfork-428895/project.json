@@ -4,7 +4,7 @@
   "name": "关注管理器",
   "link": "428895",
   "from": "greasyfork",
-  "description": "B站关注列表管理脚本，可排序筛选并一键取关UP",
+  "description": "关注列表能排序筛选，不想看的 UP 一键取关",
   "category": "userscript-main",
   "icons": [
     "js"

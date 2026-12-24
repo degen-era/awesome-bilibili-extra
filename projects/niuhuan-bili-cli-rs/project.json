@@ -4,7 +4,7 @@
   "name": "Bili-cli-rs",
   "link": "niuhuan/bili-cli-rs",
   "from": "github",
-  "description": "用Rust编写的B站命令行视频下载器",
+  "description": "Rust 写的命令行下载器，能下高清和收藏夹",
   "category": "download",
   "icons": [
     "rust",

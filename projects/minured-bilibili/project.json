@@ -4,7 +4,7 @@
   "name": "bilibili",
   "link": "minured/bilibili",
   "from": "github",
-  "description": "仿B站移动端网页的前端练手项目",
+  "description": "仿 B 站移动端网页的前端练手项目",
   "category": "third-party-clients",
   "icons": [
     "vue",

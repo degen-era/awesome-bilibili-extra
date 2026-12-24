@@ -4,7 +4,7 @@
   "name": "bilibili-follow",
   "link": "lilei2603/bilibili-follow",
   "from": "github",
-  "description": "在B站首页展示关注UP专区，方便追更",
+  "description": "首页加个关注UP专区，追更不用翻",
   "category": "userscript-main",
   "icons": [
     "js"

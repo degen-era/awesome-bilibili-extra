@@ -4,7 +4,7 @@
   "name": "Bilibili-Batch-Unsubscribe",
   "link": "AHCorn/Bilibili-Batch-Unsubscribe",
   "from": "github",
-  "description": "批量管理B站订阅，可一键取消全部订阅",
+  "description": "一键清掉全部B站订阅的油猴脚本",
   "category": "userscript-main",
   "icons": [
     "js"

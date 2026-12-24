@@ -4,7 +4,7 @@
   "name": "bilibili-simple-home",
   "link": "hakadao/bilibili-simple-home",
   "from": "github",
-  "description": "将B站首页改为搜索引擎式的极简样式，减少干扰",
+  "description": "Stylus 样式，把首页改成极简搜索页，少点干扰",
   "category": "userscript-main",
   "icons": [
     "css"

@@ -4,7 +4,7 @@
   "name": "biliLiveNotification",
   "link": "yunhuanyx/biliLiveNotification",
   "from": "github",
-  "description": "B站直播开播提醒工具，及时通知关注的主播开播",
+  "description": "关注的主播一开播，马上提醒你去看",
   "category": "live-tools",
   "icons": [
     "py",

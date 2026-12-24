@@ -4,7 +4,7 @@
   "name": "Rbilibili.el",
   "link": "lorniu/bilibili.el",
   "from": "github",
-  "description": "Emacs插件，在编辑器内浏览观看B站内容",
+  "description": "Emacs 插件，不出编辑器就能刷 B 站视频",
   "category": "related-plugins",
   "icons": [],
   "tags": [],

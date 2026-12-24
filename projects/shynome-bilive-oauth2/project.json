@@ -4,7 +4,7 @@
   "name": "bilive-oauth2",
   "link": "shynome/bilive-oauth2",
   "from": "github",
-  "description": "用B站直播间弹幕做身份验证的工具",
+  "description": "让用户发条指定弹幕，就能完成登录验证",
   "category": "live-tools",
   "icons": [
     "go"

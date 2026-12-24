@@ -4,7 +4,7 @@
   "name": "Bilibili 广告跳过助手",
   "link": "wzy403/BiliSmartSkip",
   "from": "github",
-  "description": "分析弹幕自动识别并跳过嵌入式广告的插件",
+  "description": "看弹幕和字幕猜广告段落，自动帮你跳过去",
   "category": "browser-extension-main",
   "icons": [
     "js"

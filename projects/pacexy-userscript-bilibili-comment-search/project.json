@@ -4,7 +4,7 @@
   "name": "userscript-bilibili-comment-search",
   "link": "pacexy/userscript-bilibili-comment-search",
   "from": "github",
-  "description": "为B站评论区添加搜索功能，快速查找评论",
+  "description": "油猴脚本，给评论区加上关键词搜索",
   "category": "userscript-main",
   "icons": [
     "ts"

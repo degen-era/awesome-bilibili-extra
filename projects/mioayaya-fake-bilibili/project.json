@@ -4,7 +4,7 @@
   "name": "fake_bilibili",
   "link": "Mioayaya/fake_bilibili",
   "from": "github",
-  "description": "用Kotlin仿制B站安卓应用的练手项目",
+  "description": "Kotlin 仿的 B 站安卓应用，练手项目",
   "category": "third-party-clients",
   "icons": [
     "kotlin",

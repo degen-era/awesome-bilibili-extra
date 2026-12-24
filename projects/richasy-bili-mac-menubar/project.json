@@ -4,7 +4,7 @@
   "name": "BIli.Mac.MenuBar",
   "link": "Richasy/BIli.Mac.MenuBar",
   "from": "github",
-  "description": "macOS菜单栏工具，显示B站登录信息与订阅视频动态",
+  "description": "Mac 菜单栏小工具，看B站消息和关注动态",
   "category": "other",
   "icons": [
     "swift"

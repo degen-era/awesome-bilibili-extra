@@ -4,7 +4,7 @@
   "name": "bilibili_checkin",
   "link": "Dangks/bilibili_checkin",
   "from": "github",
-  "description": "用 GitHub Actions 每日自动完成 B 站签到任务",
+  "description": "挂在GitHub Actions上，每天自动做B站签到任务",
   "category": "daily-tasks",
   "icons": [
     "py"

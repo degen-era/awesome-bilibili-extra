@@ -4,7 +4,7 @@
   "name": "bilibili-lottery",
   "link": "flamego-examples/bilibili-lottery",
   "from": "github",
-  "description": "对B站视频或动态评论进行抽奖的小程序",
+  "description": "从视频或动态评论里抽人抽奖的小程序",
   "category": "other",
   "icons": [
     "go",

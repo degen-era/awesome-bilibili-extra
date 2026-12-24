@@ -4,7 +4,7 @@
   "name": "Nonebot_plugin_analysis_bilibili",
   "link": "mengshouer/nonebot_plugin_analysis_bilibili",
   "from": "github",
-  "description": "在 QQ 中解析 B 站视频与番剧链接的 NoneBot 插件",
+  "description": "NoneBot 插件，QQ 里发 B 站链接就自动解析",
   "category": "monitoring-push",
   "icons": [
     "py"

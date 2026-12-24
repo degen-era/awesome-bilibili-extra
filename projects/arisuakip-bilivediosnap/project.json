@@ -4,7 +4,7 @@
   "name": "bilivedioSnap",
   "link": "Arisuakip/bilivedioSnap",
   "from": "github",
-  "description": "HoshinoBot插件，把群里的B站小程序分享转成预览图",
+  "description": "HoshinoBot插件，把群里B站分享做成预览图不用点开",
   "category": "monitoring-push",
   "icons": [
     "py"

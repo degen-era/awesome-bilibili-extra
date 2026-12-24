@@ -4,7 +4,7 @@
   "name": "BilibiliTranscoding",
   "link": "givemefivw/BilibiliTranscoding",
   "from": "github",
-  "description": "无需登录即可观看B站高清画质的视频转码工具",
+  "description": "不登录也能看高清，还能把视频下成 MP4",
   "category": "other",
   "icons": [
     "py"

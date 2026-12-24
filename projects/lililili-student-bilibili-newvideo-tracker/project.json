@@ -4,7 +4,7 @@
   "name": "bilibili-newvideo-tracker",
   "link": "lililili-student/bilibili-newvideo-tracker",
   "from": "github",
-  "description": "找回B站首页点换一换前刷掉的推荐视频",
+  "description": "换一换刷掉的推荐视频还能找回来看",
   "category": "userscript-main",
   "icons": [
     "js"

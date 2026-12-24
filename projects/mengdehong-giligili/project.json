@@ -4,7 +4,7 @@
   "name": "GiliGili",
   "link": "mengdehong/GiliGili",
   "from": "github",
-  "description": "用 Rust 和 GPUI 构建的跨平台第三方哔哩哔哩桌面客户端，支持弹幕、直播与离线下载",
+  "description": "三系统都能用的第三方 B 站桌面客户端，能下视频看直播",
   "category": "third-party-clients",
   "icons": [
     "rust",

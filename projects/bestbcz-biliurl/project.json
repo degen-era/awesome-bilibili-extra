@@ -4,7 +4,7 @@
   "name": "BiliURL",
   "link": "BestBcz/BiliURL",
   "from": "github",
-  "description": "mirai QQ机器人插件，解析小程序分享并下载视频发送",
+  "description": "mirai QQ机器人插件，解析小程序分享并把视频发回群里",
   "category": "related-plugins",
   "icons": [
     "kotlin"

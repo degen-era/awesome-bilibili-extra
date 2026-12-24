@@ -4,7 +4,7 @@
   "name": "BilibiliKeeper",
   "link": "xxcdd/BilibiliKeeper",
   "from": "github",
-  "description": "用 AI 分析偏好、定制个性化信息流的扩展",
+  "description": "按你的兴趣用AI筛视频，少刷不想看的信息流",
   "category": "browser-extension-main",
   "icons": [
     "js"

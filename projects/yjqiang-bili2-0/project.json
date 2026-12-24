@@ -4,7 +4,7 @@
   "name": "Bili2.0",
   "link": "yjqiang/bili2.0",
   "from": "github",
-  "description": "Python实现的B站直播助手工具",
+  "description": "给主播用的Python直播助手工具",
   "category": "live-tools",
   "icons": [
     "py",

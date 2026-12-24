@@ -4,7 +4,7 @@
   "name": "youtube2bilibili",
   "link": "assassinliujie/youtube2bilibili",
   "from": "github",
-  "description": "一键将YouTube视频或频道内容搬运到B站的脚本",
+  "description": "脚本把YouTube视频搬到B站，省去手动下载上传",
   "category": "up-tools",
   "icons": [
     "py"

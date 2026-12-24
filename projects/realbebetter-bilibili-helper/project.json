@@ -4,7 +4,7 @@
   "name": "bilibili-helper",
   "link": "RealBeBetter/bilibili-helper",
   "from": "github",
-  "description": "自动完成 B 站每日签到的助手工具",
+  "description": "自动帮你完成B站每日签到",
   "category": "daily-tasks",
   "icons": [
     "jar"

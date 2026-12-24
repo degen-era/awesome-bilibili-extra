@@ -4,7 +4,7 @@
   "name": "puppeteer-bilibili-up-dynamic",
   "link": "uyoungco/puppeteer-bilibili-up-dynamic",
   "from": "github",
-  "description": "基于Puppeteer截取B站UP主动态的截图工具",
+  "description": "把UP主的动态截图下来，方便存档或转发",
   "category": "other",
   "icons": [
     "js",

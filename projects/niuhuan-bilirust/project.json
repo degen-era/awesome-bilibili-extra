@@ -4,7 +4,7 @@
   "name": "bilirust",
   "link": "niuhuan/bilirust",
   "from": "github",
-  "description": "使用Rust开发的B站第三方客户端",
+  "description": "Rust 第三方客户端，能查视频和用户信息",
   "category": "development",
   "icons": [
     "rust"

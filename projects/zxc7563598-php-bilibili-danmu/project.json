@@ -4,7 +4,7 @@
   "name": "php-bilibili-danmu",
   "link": "zxc7563598/php-bilibili-danmu",
   "from": "github",
-  "description": "PHP版弹幕姬，礼物答谢、定时广告与自动回复",
+  "description": "PHP弹幕姬，自动谢礼物、发定时广告和回复观众",
   "category": "live-tools",
   "icons": [
     "php",

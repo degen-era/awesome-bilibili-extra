@@ -4,7 +4,7 @@
   "name": "bilibili-bangumi-downloader",
   "link": "yaoxi-std/bilibili-bangumi-downloader",
   "from": "github",
-  "description": "专门用于下载B站番剧到本地保存的工具",
+  "description": "把整部番剧下载到本地慢慢看的Python脚本",
   "category": "download",
   "icons": [
     "py",

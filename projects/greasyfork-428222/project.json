@@ -4,7 +4,7 @@
   "name": "哔哩哔哩深色模式",
   "link": "428222",
   "from": "greasyfork",
-  "description": "油猴脚本，为B站网页端添加深色夜间模式",
+  "description": "油猴脚本，给网页端加深色模式，晚上看不刺眼",
   "category": "userscript-main",
   "icons": [
     "js"

@@ -4,7 +4,7 @@
   "name": "bili-bot",
   "link": "orangelckc/bili-bot",
   "from": "github",
-  "description": "B站直播间管家机器人，协助管理直播间",
+  "description": "直播间管家机器人，帮主播管理直播间",
   "category": "live-tools",
   "icons": [
     "ts"

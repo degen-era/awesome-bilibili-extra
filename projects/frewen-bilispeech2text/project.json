@@ -4,7 +4,7 @@
   "name": "BiliSpeech2Text",
   "link": "Frewen/BiliSpeech2Text",
   "from": "github",
-  "description": "用 Whisper 将 B 站视频语音转成文本的工具",
+  "description": "给个视频链接，用 Whisper 把语音转成文字稿",
   "category": "data-analysis",
   "icons": [
     "py"

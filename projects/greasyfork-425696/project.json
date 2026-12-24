@@ -4,7 +4,7 @@
   "name": "Bilibili Vesiter",
   "link": "425696",
   "from": "greasyfork",
-  "description": "油猴脚本，去除B站广告并自动宽屏全屏播放",
+  "description": "油猴脚本，去广告，打开视频自动宽屏全屏播",
   "category": "userscript-main",
   "icons": [
     "js"

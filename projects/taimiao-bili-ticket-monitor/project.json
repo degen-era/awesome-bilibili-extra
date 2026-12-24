@@ -4,7 +4,7 @@
   "name": "Bili_Ticket_Monitor",
   "link": "TaiMiao/Bili_Ticket_Monitor",
   "from": "github",
-  "description": "实时监测B站会员购漫展的开票与回流票状态",
+  "description": "盯着会员购漫展余票，有回流票及时发现",
   "category": "other",
   "icons": [
     "py",

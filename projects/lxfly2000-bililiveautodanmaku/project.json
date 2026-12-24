@@ -4,7 +4,7 @@
   "name": "BililiveAutoDanmaku",
   "link": "lxfly2000/BililiveAutoDanmaku",
   "from": "github",
-  "description": "B站直播自动弹幕机，按设定自动发送弹幕",
+  "description": "安卓自动弹幕机，按设定定时往直播间发弹幕",
   "category": "live-tools",
   "icons": [
     "jar"

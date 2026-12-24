@@ -4,7 +4,7 @@
   "name": "BiliBili-tasks",
   "link": "wenshancheng/BiliBili-tasks",
   "from": "github",
-  "description": "Python 脚本自动做每日经验任务与直播签到",
+  "description": "每天自动做经验任务、投币和直播签到的Python脚本",
   "category": "daily-tasks",
   "icons": [
     "py"

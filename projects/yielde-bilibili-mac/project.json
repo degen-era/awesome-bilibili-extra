@@ -4,7 +4,7 @@
   "name": "bilibili-mac",
   "link": "yielde/bilibili-mac",
   "from": "github",
-  "description": "macOS直播小工具，扫码登录获取推流码开播下播",
+  "description": "Mac上扫码登录拿推流码，快速开播下播",
   "category": "live-tools",
   "icons": [
     "c++"

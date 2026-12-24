@@ -4,7 +4,7 @@
   "name": "BiliLoader",
   "link": "JoinChang/BiliLoader",
   "from": "github",
-  "description": "为B站PC客户端提供插件加载能力的加载器",
+  "description": "给B站PC客户端装插件的加载器",
   "category": "related-plugins",
   "icons": [
     "js"

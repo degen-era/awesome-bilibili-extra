@@ -4,7 +4,7 @@
   "name": "BiliFilter",
   "link": "RSSYLY/BiliFilter",
   "from": "github",
-  "description": "按用户、内容或时长过滤不想看内容的扩展",
+  "description": "油猴脚本，按UP主和标题屏蔽不想看的视频",
   "category": "browser-extension-main",
   "icons": [
     "js"

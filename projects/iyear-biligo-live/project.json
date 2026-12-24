@@ -4,7 +4,7 @@
   "name": "biligo-live",
   "link": "iyear/biligo-live",
   "from": "github",
-  "description": "B站直播WebSocket协议的Go语言封装",
+  "description": "Go写的B站直播WebSocket协议封装库",
   "category": "development",
   "icons": [
     "go"

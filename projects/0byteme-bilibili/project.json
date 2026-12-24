@@ -4,7 +4,7 @@
   "name": "bilibili",
   "link": "0byteme/bilibili",
   "from": "github",
-  "description": "用Go编写的B站视频下载器，便于保存视频到本地",
+  "description": "Go写的命令行工具，把B站视频下载到本地存着",
   "category": "download",
   "icons": [
     "go"

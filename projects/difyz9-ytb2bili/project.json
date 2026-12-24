@@ -4,7 +4,7 @@
   "name": "YTB2BILI",
   "link": "difyz9/ytb2bili",
   "from": "github",
-  "description": "自动下载视频、生成翻译字幕与元数据并定时上传B站的系统",
+  "description": "自动下视频、配翻译字幕，再定时投到 B站",
   "category": "up-tools",
   "icons": [
     "go",

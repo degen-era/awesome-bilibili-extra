@@ -4,7 +4,7 @@
   "name": "🎬 BilibiliVideo",
   "link": "YsGqHY/BilibiliVideo",
   "from": "github",
-  "description": "基于TabooLib连接Minecraft服务器与B站的协议插件",
+  "description": "让Minecraft玩家在游戏里绑B站账号、做三连任务",
   "category": "related-plugins",
   "icons": [
     "kotlin"

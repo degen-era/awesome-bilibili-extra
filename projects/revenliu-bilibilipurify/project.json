@@ -4,7 +4,7 @@
   "name": "Bilibili Purify / Bilibili 纯粹化",
   "link": "RevenLiu/BilibiliPurify",
   "from": "github",
-  "description": "B站纯粹化脚本，隐藏广告推荐、重定向首页以减少成瘾干扰",
+  "description": "油猴脚本，首页直达搜索，藏起广告和推荐",
   "category": "userscript-main",
   "icons": [
     "js"

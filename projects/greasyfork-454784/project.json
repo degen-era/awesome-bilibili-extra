@@ -4,7 +4,7 @@
   "name": "B站笔记快捷键",
   "link": "454784",
   "from": "greasyfork",
-  "description": "为B站笔记添加快捷键，提高记笔记效率",
+  "description": "给笔记加一堆快捷键，截图加时间戳不用点鼠标",
   "category": "userscript-main",
   "icons": [
     "js"

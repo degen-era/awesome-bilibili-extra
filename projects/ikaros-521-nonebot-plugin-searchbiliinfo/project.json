@@ -4,7 +4,7 @@
   "name": "nonebot_plugin_searchBiliInfo",
   "link": "Ikaros-521/nonebot_plugin_searchBiliInfo",
   "from": "github",
-  "description": "NoneBot2插件，查询B站用户粉丝与舰团信息",
+  "description": "QQ机器人插件，查B站粉丝和舰团信息",
   "category": "monitoring-push",
   "icons": [
     "py"

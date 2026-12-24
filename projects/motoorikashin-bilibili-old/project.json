@@ -4,7 +4,7 @@
   "name": "Bilibili-Old",
   "link": "MotooriKashin/Bilibili-Old",
   "from": "github",
-  "description": "重写网页框架以恢复B站旧版页面布局的工具",
+  "description": "扩展加油猴脚本，把 B 站页面恢复成旧版布局",
   "category": "userscript-main",
   "icons": [
     "ts"

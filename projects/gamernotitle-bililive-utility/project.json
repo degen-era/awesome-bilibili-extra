@@ -4,7 +4,7 @@
   "name": "BiliLive-Utility",
   "link": "GamerNoTitle/BiliLive-Utility",
   "from": "github",
-  "description": "获取B站推流链接与密钥，一键改标题标签与分区",
+  "description": "粉丝不够也能开播，拿推流地址改标题分区",
   "category": "live-tools",
   "icons": [
     "py"

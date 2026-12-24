@@ -4,7 +4,7 @@
   "name": "BiliBili-EasyCopy",
   "link": "MehverSynRGB/BiliBili-EasyCopy",
   "from": "github",
-  "description": "去除B站专栏复制文本时附带的水印",
+  "description": "油猴脚本，复制专栏文字时去掉附带的水印尾巴",
   "category": "userscript-main",
   "icons": [
     "js"

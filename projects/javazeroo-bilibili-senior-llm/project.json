@@ -4,7 +4,7 @@
   "name": "bilibili_senior_llm",
   "link": "JavaZeroo/bilibili_senior_llm",
   "from": "github",
-  "description": "使用大模型自动解答B站硬核会员考试题目",
+  "description": "安卓上用大模型自动答硬核会员考试题",
   "category": "other",
   "icons": [
     "py"

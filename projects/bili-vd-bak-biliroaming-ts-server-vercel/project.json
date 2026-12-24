@@ -4,7 +4,7 @@
   "name": "biliroaming-ts-server-vercel",
   "link": "bili-vd-bak/biliroaming-ts-server-vercel",
   "from": "github",
-  "description": "为BiliRoaming等客户端提供哔哩漫游服务端支持",
+  "description": "可部署到Vercel的漫游服务端，给BiliRoaming等客户端用",
   "category": "other",
   "icons": [
     "ts"

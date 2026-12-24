@@ -4,7 +4,7 @@
   "name": "biliSendCommAntifraud",
   "link": "freedom-introvert/biliSendCommAntifraud",
   "from": "github",
-  "description": "B站发评论反诈工具，帮助识别评论区诈骗风险",
+  "description": "帮你识别评论区诈骗和控评套路，少上当",
   "category": "other",
   "icons": [
     "jar"

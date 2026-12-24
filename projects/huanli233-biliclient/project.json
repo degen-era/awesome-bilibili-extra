@@ -4,7 +4,7 @@
   "name": "BiliClient",
   "link": "huanli233/BiliClient",
   "from": "github",
-  "description": "适配安卓手表与低配设备的简易B站客户端",
+  "description": "给安卓手表和老设备用的极轻量B站客户端",
   "category": "third-party-clients",
   "icons": [
     "jar",

@@ -4,7 +4,7 @@
   "name": "BliveCharts",
   "link": "Seyyu0015/BliveCharts",
   "from": "github",
-  "description": "OBS直播插件，展示观众贡献排行榜",
+  "description": "OBS 插件，在直播里展示观众贡献排行",
   "category": "live-tools",
   "icons": [
     "py"

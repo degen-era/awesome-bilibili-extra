@@ -4,7 +4,7 @@
   "name": "Bili23-Downloader-CLI",
   "link": "ScottSloan/Bili23-Downloader-CLI",
   "from": "github",
-  "description": "Bili23 Downloader的命令行版本，用于下载B站资源",
+  "description": "命令行版下载器，下B站视频和番剧",
   "category": "download",
   "icons": [
     "py"

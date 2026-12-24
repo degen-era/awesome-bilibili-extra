@@ -4,7 +4,7 @@
   "name": "blive-ws",
   "link": "champkeh/blive-ws",
   "from": "github",
-  "description": "实时采集B站直播间弹幕的工具",
+  "description": "WebSocket代理服务，实时拿直播间弹幕数据",
   "category": "live-tools",
   "icons": [
     "node",

@@ -4,7 +4,7 @@
   "name": "Bilibili-Live-Danmaku-vscode",
   "link": "Discreater/Bilibili-Live-Danmaku-vscode",
   "from": "github",
-  "description": "VSCode里的B站弹幕机，边写代码边看弹幕",
+  "description": "写代码时在 VSCode 里顺手看直播弹幕",
   "category": "live-tools",
   "icons": [
     "ts"

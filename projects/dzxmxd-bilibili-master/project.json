@@ -4,7 +4,7 @@
   "name": "bilibili_master",
   "link": "dzxmxd/bilibili_master",
   "from": "github",
-  "description": "对B站排行榜数据进行分析与可视化展示",
+  "description": "把 B站排行榜数据做成图表，看哪些视频在火",
   "category": "data-analysis",
   "icons": [
     "py"

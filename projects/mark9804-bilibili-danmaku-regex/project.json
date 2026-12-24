@@ -4,7 +4,7 @@
   "name": "bilibili-danmaku-regex",
   "link": "Mark9804/bilibili-danmaku-regex",
   "from": "github",
-  "description": "配合pakku.js使用的B站弹幕屏蔽正则规则",
+  "description": "配 pakku.js 用的弹幕屏蔽正则，挡掉刷屏词",
   "category": "other",
   "icons": [
     "py"

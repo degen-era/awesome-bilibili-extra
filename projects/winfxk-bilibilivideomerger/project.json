@@ -4,7 +4,7 @@
   "name": "BiliBili 缓存视频合并工具",
   "link": "WinfXK/BiliBiliVideoMerger",
   "from": "github",
-  "description": "将B站缓存视频合并为完整文件的工具",
+  "description": "手机缓存里的音视频分开存着，这个工具把它们合成MP4",
   "category": "download",
   "icons": [
     "c#",

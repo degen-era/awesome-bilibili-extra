@@ -4,7 +4,7 @@
   "name": "bilibili-comment-cleaning",
   "link": "Initsnow/bilibili-comment-cleaning",
   "from": "github",
-  "description": "批量删除B站历史评论，清理个人评论记录",
+  "description": "把自己发过的历史评论批量删干净",
   "category": "other",
   "icons": [
     "rust",

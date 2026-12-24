@@ -4,7 +4,7 @@
   "name": "qtmdBili",
   "link": "xvhuan/qtmdBili",
   "from": "github",
-  "description": "收集B站营销号名单并支持一键批量拉黑",
+  "description": "收集营销号名单，一键把他们批量拉黑",
   "category": "other",
   "icons": [
     "js"

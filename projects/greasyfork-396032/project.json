@@ -4,7 +4,7 @@
   "name": "bilibili时间线筛选",
   "link": "396032",
   "from": "greasyfork",
-  "description": "按关注分组筛选B站动态时间线，只看想看的UP动态",
+  "description": "按关注分组筛动态，只看某一组 UP 的更新",
   "category": "userscript-main",
   "icons": [
     "js"

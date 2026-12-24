@@ -4,7 +4,7 @@
   "name": "Bili-api",
   "link": "simon300000/bili-api",
   "from": "github",
-  "description": "面向Node.js的B站API封装库",
+  "description": "Node.js 用的B站API封装库",
   "category": "development",
   "icons": [
     "node"

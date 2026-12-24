@@ -4,7 +4,7 @@
   "name": "Bilibili 自动打轴助手",
   "link": "AS042971/bili-auto-note",
   "from": "github",
-  "description": "将统一时间轴自动转换到不同录播笔记的打轴工具",
+  "description": "把统一时间轴换算到各份录播笔记的打轴工具",
   "category": "up-tools",
   "icons": [
     "py"

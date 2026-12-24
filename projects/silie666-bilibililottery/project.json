@@ -4,7 +4,7 @@
   "name": "bilibiliLottery",
   "link": "silie666/bilibiliLottery",
   "from": "github",
-  "description": "自动参与B站活动页抽奖并转发抽奖动态的脚本",
+  "description": "跟着抽奖号转发动态，自动参与抽奖",
   "category": "other",
   "icons": [
     "go"

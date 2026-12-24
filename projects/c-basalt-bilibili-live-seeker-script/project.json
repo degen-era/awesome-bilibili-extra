@@ -4,7 +4,7 @@
   "name": "Bilibili直播自动追帧",
   "link": "c-basalt/bilibili-live-seeker-script",
   "from": "github",
-  "description": "B站直播自动追帧，保持低延迟跟上实时画面",
+  "description": "直播自动追帧脚本，把延迟压低跟上实时画面",
   "category": "userscript-live",
   "icons": [
     "js"

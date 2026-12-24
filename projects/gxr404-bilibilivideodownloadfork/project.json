@@ -4,7 +4,7 @@
   "name": "BilibiliVideoDownloadFork",
   "link": "gxr404/BilibiliVideoDownloadFork",
   "from": "github",
-  "description": "跨平台的B站视频下载桌面软件，便于保存视频到本地",
+  "description": "跨平台桌面软件，把 B站视频批量下到本地",
   "category": "download",
   "icons": [
     "ts",

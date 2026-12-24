@@ -4,7 +4,7 @@
   "name": "Bilibili-Evolved",
   "link": "the1812/Bilibili-Evolved",
   "from": "github",
-  "description": "功能全面的B站增强脚本，含下载、界面简化、夜间模式等",
+  "description": "油猴增强脚本，下载、简化界面、夜间模式都有",
   "category": "userscript-all",
   "icons": [
     "ts"

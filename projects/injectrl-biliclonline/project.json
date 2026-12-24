@@ -4,7 +4,7 @@
   "name": "BiliCLOnline",
   "link": "InJeCTrL/BiliCLOnline",
   "from": "github",
-  "description": "B站评论区第三方抽奖工具，用于从评论中随机抽取中奖者",
+  "description": "网页版评论区抽奖，从评论里随机抽人",
   "category": "other",
   "icons": [
     "c#",

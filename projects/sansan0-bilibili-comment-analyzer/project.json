@@ -4,7 +4,7 @@
   "name": "哔哩哔哩评论观察者",
   "link": "sansan0/bilibili-comment-analyzer",
   "from": "github",
-  "description": "下载 B 站评论并可视化分析的桌面软件",
+  "description": "桌面软件，下载B站评论做可视化分析",
   "category": "data-analysis",
   "icons": [
     "py",

@@ -4,7 +4,7 @@
   "name": "Bilibili-Remove-Live-Giftbar",
   "link": "OnlyCharacters/Bilibili-Remove-Live-Giftbar",
   "from": "github",
-  "description": "移除B站直播间礼物条，腾出观看空间",
+  "description": "油猴脚本，删掉直播间礼物条，画面更干净",
   "category": "userscript-live",
   "icons": [
     "js"

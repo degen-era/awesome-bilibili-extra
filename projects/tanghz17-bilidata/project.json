@@ -4,7 +4,7 @@
   "name": "BiliData",
   "link": "TANGhz17/BiliData",
   "from": "github",
-  "description": "查询B站视频、UP主与热门排行榜的应用",
+  "description": "给UP主查视频数据和热门趋势的手机应用",
   "category": "third-party-clients",
   "icons": [
     "kotlin",

@@ -4,7 +4,7 @@
   "name": "bilibili-archiver",
   "link": "XiaoMiku01/bilibili-archiver",
   "from": "github",
-  "description": "自动同步收藏夹投稿、弹幕与元数据到本地归档",
+  "description": "收藏夹视频、弹幕和信息自动同步到本地存档",
   "category": "data-analysis",
   "icons": [
     "go",

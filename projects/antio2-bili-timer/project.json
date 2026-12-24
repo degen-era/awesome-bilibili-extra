@@ -4,7 +4,7 @@
   "name": "BiliTimer",
   "link": "AntiO2/Bili-Timer",
   "from": "github",
-  "description": "统计B站多P与合集视频观看进度的油猴脚本",
+  "description": "统计多P、合集观看进度的油猴脚本",
   "category": "userscript-main",
   "icons": [
     "js"

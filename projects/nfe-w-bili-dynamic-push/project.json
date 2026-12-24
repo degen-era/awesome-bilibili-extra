@@ -4,7 +4,7 @@
   "name": "bili_dynamic_push",
   "link": "nfe-w/bili_dynamic_push",
   "from": "github",
-  "description": "检测UP主动态与直播开播并及时推送提醒的工具",
+  "description": "盯着 UP 主动态和开播，有更新就推送提醒",
   "category": "monitoring-push",
   "icons": [
     "py"

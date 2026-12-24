@@ -4,7 +4,7 @@
   "name": "BiliShareMall",
   "link": "mikumifa/BiliShareMall",
   "from": "github",
-  "description": "图形化爬取与搜索B站会员购魔力赏市集商品",
+  "description": "图形界面爬会员购魔力赏市集，方便搜货扫货",
   "category": "other",
   "icons": [
     "ts",

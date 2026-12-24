@@ -4,7 +4,7 @@
   "name": "VideoAdGuard",
   "link": "VideoAIGuard/plugin",
   "from": "github",
-  "description": "用大模型检测并跳过视频植入广告的插件",
+  "description": "浏览器扩展，用大模型认出视频里的植入广告并跳过",
   "category": "browser-extension-main",
   "icons": [
     "js",

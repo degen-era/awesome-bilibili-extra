@@ -4,7 +4,7 @@
   "name": "Bilibili CC字幕工具",
   "link": "378513",
   "from": "greasyfork",
-  "description": "油猴脚本，为B站加载外挂字幕并下载CC字幕",
+  "description": "油猴脚本，给视频挂外挂字幕，也能下 CC 字幕",
   "category": "userscript-main",
   "icons": [
     "js"

@@ -4,7 +4,7 @@
   "name": "BiliTV 📺",
   "link": "Hyper-Beast/BiliTV",
   "from": "github",
-  "description": "基于BiliPai开发的B站TV电视客户端",
+  "description": "给安卓电视用的第三方B站客户端",
   "category": "third-party-clients",
   "icons": [
     "dart"

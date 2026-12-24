@@ -4,7 +4,7 @@
   "name": "哔哩内核",
   "link": "Richasy/bili-kernel",
   "from": "github",
-  "description": "帮助将B站API内容快速集成到应用中的内核库",
+  "description": ".NET 用的B站API封装库，拿来做客户端",
   "category": "development",
   "icons": [
     "c#"

@@ -4,7 +4,7 @@
   "name": "decode_bilibili_uwp_download_video",
   "link": "DuckBurnIncense/decode_bilibili_uwp_download_video",
   "from": "github",
-  "description": "解密B站UWP客户端下载视频文件的工具",
+  "description": "解开 UWP 客户端下载视频的加密，能正常播放",
   "category": "download",
   "icons": [
     "py",

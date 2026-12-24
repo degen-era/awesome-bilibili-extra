@@ -4,7 +4,7 @@
   "name": "BiliBili-Lucky-Draw",
   "link": "rongchenlin/BiliBili-Lucky-Draw",
   "from": "github",
-  "description": "自动转发B站抽奖动态以参与抽奖的脚本",
+  "description": "脚本自动关注转发抽奖动态，帮你薅羊毛",
   "category": "other",
   "icons": [
     "py"

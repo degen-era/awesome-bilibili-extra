@@ -4,7 +4,7 @@
   "name": "Edge-Bilibili",
   "link": "Missde/Edge-Bilibili",
   "from": "github",
-  "description": "集下载、过滤视频与副屏播放于一体的 Edge 插件",
+  "description": "Edge 插件，能下视频、屏蔽 UP、副屏播放",
   "category": "browser-extension-main",
   "icons": [
     "js"

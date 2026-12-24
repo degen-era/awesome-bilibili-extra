@@ -4,7 +4,7 @@
   "name": "Bilibili直播净化",
   "link": "21416",
   "from": "greasyfork",
-  "description": "屏蔽B站直播聊天室礼物与关键字，净化弹幕环境",
+  "description": "油猴脚本，屏蔽直播间礼物刷屏和讨厌的关键词",
   "category": "userscript-live",
   "icons": [
     "js"
