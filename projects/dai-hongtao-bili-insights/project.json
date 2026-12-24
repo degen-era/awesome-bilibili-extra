@@ -17,5 +17,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/dai-hongtao/Bili-Insights",
+    "images": [
+      "https://raw.githubusercontent.com/dai-hongtao/Bili-Insights/main/esp32/Bili-Insights.jpeg"
+    ],
+    "summary": "Bili-Insights 是一个用于抓取、统计并可视化 B 站 UP 主数据的轻量级工具。 特点是：本地部署、每日快照、可视化看板、支持视频数据与账号数据分析。 可使用 ESP32 墨水屏看板监视每日数据。",
+    "features": [
+      "获取 UP 主总粉丝、总播放、总点赞、总评论、总收藏等",
+      "自动记录每日快照，形成 日增趋势",
+      "涨粉量 / 播放量的 7 天 / 15 天 / 30 天增长曲线",
+      "自动拉取所有投稿",
+      "单条视频统计：",
+      "播放量、点赞、投币、收藏、评论、弹幕",
+      "日增趋势",
+      "各项互动率",
+      "视频排行榜（按播放 / 点赞 / 投币 / 收藏 / 评论排序）",
+      "纯静态前端（HTML + JS），无需 Node"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "1. 建议Python版本：3.13.5 建议使用虚拟环境： 2. 修改根目录下的配置文件 config-example.py： - Cookie 可以用浏览器登录B站后，自行从开发者模式中获取。 3. 将 config-example.py 改名为 config.py：",
+      "code": "python -m venv venv\nsource venv/bin/activate\n\npip install -r requirements.txt"
+    },
+    "stats": {
+      "stars": 21,
+      "forks": 2,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-11-21",
+      "pushedAt": "2025-12-31",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/43942741?v=4",
+      "latestRelease": null
+    }
   }
 }

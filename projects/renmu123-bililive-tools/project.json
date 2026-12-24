@@ -19,5 +19,48 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/renmu123/biliLive-tools",
+    "images": [
+      "https://raw.githubusercontent.com/renmu123/biliLive-tools/master/docs/public/preview.png"
+    ],
+    "summary": "这是一个直播的一站式工具，支持弹幕转换与视频压制并上传至B站，支持斗鱼、虎牙、B站、抖音、小红书、TikTok直播录制，支持B站录播姬、blrec、DDTV、oneliverec的webhook。 如果你是录播man正在寻找xml弹幕转换、弹幕压制、webhook上传工具，如果你是切片man正在寻找下载录播视频工具，如果你厌倦了b站的多p上传，你可以来试试本软件。 做这款工具的初衷是为了解决录播工具的碎片化，往往想完整处理一场带有弹幕的录播要使用多个软件的配合，一些工具只有CLI，加大了使用难度。 软件的目标是开箱即用，体验优先，默认配置下满足大部分人使用需求，同时支持个性化需求来增加可用性。 你可以在B站查看系列教程\n\n支持斗鱼、虎牙、B站、抖音、小红书、TikTok多平台直播录制，支持FFmpeg、mesio、录播姬多种录制引擎，支持弹幕录制及更多高级选项 支持录播姬、blrec、DDTV、onelivrec等多个平台的webhook自动化处理 支持录制文件自动压制弹幕、B站上传、同步至网盘 支持任意录制平台基于文件监听的自动化支持 支持基于Danmakufactory的现代化XML文件转ASS的GUI 支持利用弹幕及高能点进行视频粗剪 支持批量进行视频压制、转码、合并、FLV文件修复 支持自动下载搬运斗鱼、虎牙录播至B站 支持下载斗鱼、虎牙、B站、快手的直播录像 支持多种类型的通知 录播优化的视频切片，基于LLM的音乐翻唱分割以及歌词识别",
+    "features": [
+      "支持斗鱼、虎牙、B站、抖音、小红书、TikTok多平台直播录制，支持FFmpeg、mesio、录播姬多种录制引擎，支持弹幕录制及更多高级选项",
+      "支持录播姬、blrec、DDTV、onelivrec等多个平台的webhook自动化处理",
+      "支持录制文件自动压制弹幕、B站上传、同步至网盘",
+      "支持任意录制平台基于文件监听的自动化支持",
+      "支持基于Danmakufactory的现代化XML文件转ASS的GUI",
+      "支持利用弹幕及高能点进行视频粗剪",
+      "支持批量进行视频压制、转码、合并、FLV文件修复",
+      "支持自动下载搬运斗鱼、虎牙录播至B站",
+      "支持下载斗鱼、虎牙、B站、快手的直播录像",
+      "支持多种类型的通知"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "客户端可直接在 release 或 夸克网盘 中下载，更多内容见文档",
+      "code": ""
+    },
+    "stats": {
+      "stars": 1786,
+      "forks": 150,
+      "openIssues": 74,
+      "language": "TypeScript",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": "https://docs.irenmu.com",
+      "createdAt": "2023-08-30",
+      "pushedAt": "2026-12-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/26896790?v=4",
+      "latestRelease": {
+        "tag": "4.4.0",
+        "publishedAt": "2026-12-24",
+        "url": "https://github.com/renmu123/biliLive-tools/releases/tag/4.4.0"
+      }
+    }
   }
 }

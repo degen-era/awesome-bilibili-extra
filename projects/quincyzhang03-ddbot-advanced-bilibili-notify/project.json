@@ -17,5 +17,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/QuincyZhang03/DDbot-advanced-bilibili-notify",
+    "images": [
+      "https://raw.githubusercontent.com/QuincyZhang03/DDbot-advanced-bilibili-notify/master/doc/screenshot.png"
+    ],
+    "summary": "这是一个搭配QQ机器人 DDBot 使用的bilibili直播推送功能扩展后端，需要搭配DDBot的模板使用，可以实现主播更改直播标题提醒，以及下播时显示本场直播持续时间。",
+    "features": [],
+    "install": {
+      "title": "使用说明",
+      "text": "本工具在23466端口监听请求，当接收到GET请求后根据请求参数的不同返回不同的消息。 访问地址： http://localhost:23466/livedata 请求参数： | 参数名 | 数据类型 | 值 | |:-------|:--------|:----| | id | 字符串 | 主播昵称| | status| 字符串 | 直播状态，只能是online或offline| | title | 字符串 | 直播标题| 响应 | 参数名 | 数据类型 | 值 | |:-------|:---------|:----| | action | 字符串 | 主播行为，可选值有：begin（首次开播）rename（更改直播标题）end（下播）| | prevTitle| 字符串 | 前序标题，仅action为rename时有值| | timeSpan | 字符串 | 直播时长，仅action为end时有值|",
+      "code": ""
+    },
+    "stats": {
+      "stars": 2,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "C#",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-04-16",
+      "pushedAt": "2025-04-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/95672254?v=4",
+      "latestRelease": {
+        "tag": "1.1",
+        "publishedAt": "2025-04-27",
+        "url": "https://github.com/QuincyZhang03/DDbot-advanced-bilibili-notify/releases/tag/1.1"
+      }
+    }
   }
 }

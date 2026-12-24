@@ -17,5 +17,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/HCLonely/hexo-bilibili-bangumi",
+    "images": [
+      "https://nodei.co/npm/hexo-bilibili-bangumi.png?downloads=true&downloadRank=true&stars=true",
+      "https://raw.githubusercontent.com/HCLonely/hexo-bilibili-bangumi/master/example1.png?raw=true",
+      "https://raw.githubusercontent.com/HCLonely/hexo-bilibili-bangumi/master/example2.png?raw=true"
+    ],
+    "summary": "[](https://www.npmjs.com/package/hexo-bilibili-bangumi) [](https://www.npmjs.com/package/hexo-bilibili-bangumi) [](https://www.npmjs.com/package/hexo-bilibili-bangumi) [](https://github.com/HCLonely/hexo-bilibili-bangumi/blob/master/LICENSE)\n\n✨ 支持多个数据源（哔哩哔哩、Bangumi、AniList、Simkl） 🎨 支持自定义样式 🚀 支持图片懒加载 📊 支持进度展示 🔄 支持数据自动更新 📱 响应式设计 🖼️ 支持图片镜像缓存 📄 支持手动添加数据\n\n| 亮色模式 | 暗色模式 | | ------- | ------ | | | |",
+    "features": [],
+    "install": {
+      "title": "📦 安装",
+      "text": "",
+      "code": "npm install hexo-bilibili-bangumi --save"
+    },
+    "stats": {
+      "stars": 556,
+      "forks": 37,
+      "openIssues": 2,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "bangumi",
+        "bilibili",
+        "hexo",
+        "hexo-bilibili",
+        "hexo-plugin"
+      ],
+      "homepage": "https://hexo-bilibili-bangumi.vercel.app",
+      "createdAt": "2020-02-08",
+      "pushedAt": "2026-12-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/26346802?v=4",
+      "latestRelease": {
+        "tag": "2.1.9",
+        "publishedAt": "2026-08-05",
+        "url": "https://github.com/HCLonely/hexo-bilibili-bangumi/releases/tag/2.1.9"
+      }
+    }
   }
 }

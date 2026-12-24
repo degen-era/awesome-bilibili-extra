@@ -18,5 +18,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/RayWangQvQ/BiliBiliToolPro",
+    "images": [
+      "https://raw.githubusercontent.com/RayWangQvQ/BiliBiliToolPro/main/docs/imgs/2233.png",
+      "https://raw.githubusercontent.com/RayWangQvQ/BiliBiliToolPro/main/docs/imgs/donate.jpg",
+      "https://dartnode.com/branding/DN-Open-Source-sm.png",
+      "https://raw.githubusercontent.com/RayWangQvQ/BiliBiliToolPro/main/docs/imgs/web-index.png",
+      "https://raw.githubusercontent.com/RayWangQvQ/BiliBiliToolPro/main/docs/imgs/web-schedules.png",
+      "https://raw.githubusercontent.com/RayWangQvQ/BiliBiliToolPro/main/docs/imgs/web-schedules-log.png"
+    ],
+    "summary": "Automate recurring Bilibili tasks across one or more accounts.\n\n[](https://github.com/RayWangQvQ/BiliBiliToolPro/stargazers) [](https://github.com/RayWangQvQ/BiliBiliToolPro/network) [](https://github.com/RayWangQvQ/BiliBiliToolPro/issues) [](https://github.com/RayWangQvQ/BiliBiliToolPro/graphs/contributors) [](https://github.com/RayWangQvQ/BiliBiliToolPro/releases) [](https://github.com/RayWangQvQ/BiliBiliToolPro/releases) [](LICENSE)\n\nBiliTool runs scheduled Bilibili activities through the platform's APIs. Use the Web panel to manage accounts, configuration, schedules, and execution logs, or run tasks with the Console host and your preferred scheduler.",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 9274,
+      "forks": 1922,
+      "openIssues": 143,
+      "language": "C#",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili",
+        "blazor",
+        "netcore",
+        "quartz-net",
+        "serilog"
+      ],
+      "homepage": null,
+      "createdAt": "2021-12-08",
+      "pushedAt": "2026-12-21",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/31154238?v=4",
+      "latestRelease": {
+        "tag": "4.2.3",
+        "publishedAt": "2026-10-17",
+        "url": "https://github.com/RayWangQvQ/BiliBiliToolPro/releases/tag/4.2.3"
+      }
+    }
   }
 }

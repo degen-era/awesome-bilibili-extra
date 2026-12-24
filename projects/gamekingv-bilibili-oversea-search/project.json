@@ -17,5 +17,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/gamekingv/bilibili-oversea-search",
+    "images": [],
+    "summary": "首先安装Tampermonkey等脚本管理工具，然后点击这里安装脚本（旧版搜索页面）。\n\n如使用B站新版搜索页面的请点击这里安装。\n\n在搜索页面选中番剧标签，设置好代理服务器，代理服务器相关详见这里。\n\n设置好代理服务器后在下拉框选择相应的服务器点击“搜索”按钮即可搜索。\n\n港澳台可通过部署阿里云函数香港节点 HTTP 函数实现，下面为部署代码，代理服务器填写除了 https:// 外的完整路径。另外部分公共服务器可能不支持港澳台搜索，请自行选择使用。\n\njavascript var getRawBody = require('raw-body'); var getFormBody = require('body/form'); var body = require('body');\n\nexports.handler = (req, resp, context) = { 'use strict';\n\nconst params = { path: req.path, queries: req.queries, headers: req.headers, method: req.method, requestURI: req.url, clientIP: req.clientIP, } const https = require('https'); let queries = []; for (const key in req.queries) { queries.push(${key}=${encodeURIComponent(req.queries[key])}); } const options = { hostname: 'api.bilibili.com', port: 443, path: req.path + '?' + queries.join('&'), me",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 76,
+      "forks": 7,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-01-18",
+      "pushedAt": "2022-09-01",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/31853855?v=4",
+      "latestRelease": null
+    }
   }
 }

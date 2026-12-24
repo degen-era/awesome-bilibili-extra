@@ -17,5 +17,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/mengshouer/nonebot_plugin_analysis_bilibili",
+    "images": [
+      "https://v2.nonebot.dev/logo.png"
+    ],
+    "summary": "✨ NoneBot bilibili 视频、番剧解析插件 ✨\n\n私聊或群聊发送 bilibili 的小程序/链接，所有适配器均可使用，在不支持发送图片的适配器中仅发送文字。",
+    "features": [],
+    "install": {
+      "title": "使用方式",
+      "text": "私聊或群聊发送 bilibili 的小程序/链接，所有适配器均可使用，在不支持发送图片的适配器中仅发送文字。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 90,
+      "forks": 16,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [
+        "nonebot2"
+      ],
+      "homepage": null,
+      "createdAt": "2021-03-16",
+      "pushedAt": "2026-10-28",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/36481080?v=4",
+      "latestRelease": null
+    }
   }
 }

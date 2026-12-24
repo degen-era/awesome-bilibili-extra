@@ -17,5 +17,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lyzoris/Bilibili-UserComponentTag",
+    "images": [
+      "https://raw.githubusercontent.com/lyzoris/BilibiliComments-userTag/main/images/tag.png",
+      "https://raw.githubusercontent.com/lyzoris/BilibiliComments-userTag/main/images/block.png",
+      "https://raw.githubusercontent.com/lyzoris/BilibiliComments-userTag/main/images/setting.png",
+      "https://raw.githubusercontent.com/lyzoris/BilibiliComments-userTag/main/images/标签样式.png",
+      "https://raw.githubusercontent.com/lyzoris/BilibiliComments-userTag/main/images/hide.png",
+      "https://raw.githubusercontent.com/lyzoris/BilibiliComments-userTag/main/images/pb.png"
+    ],
+    "summary": "【Bilibili 油猴脚本】根据 Bilibili 用户近期动态、粉丝勋章内容检测其成分添加自定义标签",
+    "features": [],
+    "install": {
+      "title": "使用的库",
+      "text": "&ensp;&ensp;&ensp;&ensp;ElementGetter&ensp;&ensp;&ensp;&ensp;原文章链接",
+      "code": ""
+    },
+    "stats": {
+      "stars": 19,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-10-28",
+      "pushedAt": "2023-06-20",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/75029228?v=4",
+      "latestRelease": null
+    }
   }
 }

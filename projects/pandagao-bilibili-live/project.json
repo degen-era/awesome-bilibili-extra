@@ -17,5 +17,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/pandaGao/bilibili-live",
+    "images": [],
+    "summary": "[](https://badge.fury.io/js/bilibili-live) [](https://www.npmjs.com/package/bilibili-live) [](http://standardjs.com) [](https://gitmoji.carloscuesta.me)\n\nA Node.js Toolkit for Bilibili Live\n\nbash npm install bilibili-live --save",
+    "features": [],
+    "install": {
+      "title": "Install",
+      "text": "",
+      "code": "npm install bilibili-live --save"
+    },
+    "stats": {
+      "stars": 65,
+      "forks": 8,
+      "openIssues": 10,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-live"
+      ],
+      "homepage": null,
+      "createdAt": "2017-01-26",
+      "pushedAt": "2023-08-26",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/4037409?v=4",
+      "latestRelease": null
+    }
   }
 }

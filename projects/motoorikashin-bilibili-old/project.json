@@ -17,5 +17,50 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/MotooriKashin/Bilibili-Old",
+    "images": [],
+    "summary": "Manifest V3扩展和Tampermonkey用户脚本，恢复B站旧版网页，包括小电视播放器。\n\n1. 安装Tampermonkey脚本管理工具。 2. 到GreasyFork安装脚本。 3. 打开任意B站页面点击页面右下角浮动的齿轮图标调整脚本设置。 齿轮自动隐藏后，鼠标移动到对应位置会重新浮现",
+    "features": [
+      "恢复旧版页面",
+      "B站主页",
+      "av/BV：av2",
+      "bangumi：ss3398",
+      "稍后再看",
+      "全站排行榜",
+      "嵌入式播放器：拜年祭2021",
+      "专栏",
+      "搜索",
+      "播单"
+    ],
+    "install": {
+      "title": "安装使用",
+      "text": "以下两种方式二选一即可。 用户脚本 1. 安装Tampermonkey脚本管理工具。 2. 到GreasyFork安装脚本。 3. 打开任意B站页面点击页面右下角浮动的齿轮图标调整脚本设置。 齿轮自动隐藏后，鼠标移动到对应位置会重新浮现 浏览器扩展 扩展暂时未上架任何扩展商店，请使用【加载已解压的扩展程序】安装。 1. 到Actions页面最新工作流里下载名为bilibili-old的压缩包。 2. 使用解压缩软件解压该压缩包到任意目录。 3. 在chrome浏览器【拓展程序】页面打开右上角的【开发者模式】。 4. 点击【加载已解压的扩展程序】选择步骤2中解压的目录。 5. 点击扩展图标选择【设置选项】调整扩展设置。 拓展版不会自动更新，请自行到Actions下载最新构建解压覆盖之前版本的文件，然后重启chrome浏览器即可。 ---",
+      "code": ""
+    },
+    "stats": {
+      "stars": 691,
+      "forks": 62,
+      "openIssues": 2,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bangumi",
+        "bilibili",
+        "chrome",
+        "manifest-v3",
+        "tampermonkey",
+        "typescript",
+        "userscript"
+      ],
+      "homepage": null,
+      "createdAt": "2020-01-29",
+      "pushedAt": "2026-09-30",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/60416767?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -18,5 +18,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/LambdaExpression/BilibiliLiveMonitorDocker",
+    "images": [],
+    "summary": "yml services: mysql: image: mariadb:10.6 containername: bilibililivemariadb restart: always tty: true environment: TZ: Asia/Shanghai MARIADBDATABASE: bilibiliLiveMonitor MARIADBROOTPASSWORD: nu4x599Wq7u0Bn8EABh3J91G volumes: - /data/bilibiliLiveMonitor/mariadb/data:/var/lib/mysql - /data/bilibiliLiveMonitor/mariadb/init:/docker-entrypoint-initdb.d ports: - 3609:3306 healthcheck: test: \"mysql -h127.0.0.1 -uroot -p$$MARIADBROOTPASSWORD -e 'SHOW DATABASES;'\" interval: 10s timeout: 5s retries: 3 startperiod: 30s networks: - net",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 4,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Dockerfile",
+      "license": "Apache-2.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-06-21",
+      "pushedAt": "2024-08-20",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/17667040?v=4",
+      "latestRelease": null
+    }
   }
 }

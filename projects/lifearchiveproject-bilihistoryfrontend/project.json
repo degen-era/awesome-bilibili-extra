@@ -18,5 +18,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/LifeArchiveProject/BiliHistoryFrontend",
+    "images": [
+      "https://raw.githubusercontent.com/LifeArchiveProject/BiliHistoryFrontend/master/public/logo.png",
+      "https://raw.githubusercontent.com/LifeArchiveProject/BiliHistoryFrontend/master/public/QQ20250705-180733.png",
+      "https://raw.githubusercontent.com/LifeArchiveProject/BiliHistoryFrontend/master/public/layout-collage-1751711304790.jpg",
+      "https://raw.githubusercontent.com/LifeArchiveProject/BiliHistoryFrontend/master/public/layout-collage-1751711351462.jpg",
+      "https://raw.githubusercontent.com/LifeArchiveProject/BiliHistoryFrontend/master/public/layout-collage-1751711376523.jpg",
+      "https://raw.githubusercontent.com/LifeArchiveProject/BiliHistoryFrontend/master/public/layout-collage-1751711396674.jpg"
+    ],
+    "summary": "这是一个基于 Vue 3 开发的 B 站历史记录分析工具的前端项目，为用户提供丰富的 B 站观看历史数据分析功能。\n\n1. 下载 exe：后端 https://github.com/LifeArchiveProject/HistoryHub/releases/latest 2. 下载 exe：前端 https://github.com/LifeArchiveProject/BiliHistoryFrontend/releases/latest 3. 两个都双击运行即可",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 513,
+      "forks": 34,
+      "openIssues": 1,
+      "language": "Vue",
+      "license": "MIT",
+      "topics": [],
+      "homepage": "https://github.com/LifeArchiveProject/HistoryHub",
+      "createdAt": "2024-10-14",
+      "pushedAt": "2026-11-09",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/223821982?v=4",
+      "latestRelease": {
+        "tag": "v1.6.1",
+        "publishedAt": "2026-06-21",
+        "url": "https://github.com/LifeArchiveProject/BiliHistoryFrontend/releases/tag/v1.6.1"
+      }
+    }
   }
 }

@@ -20,5 +20,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/zsakvo/BiliMusic",
+    "images": [
+      "https://raw.githubusercontent.com/zsakvo/BiliMusic/main/images/logo.png",
+      "https://raw.githubusercontent.com/zsakvo/BiliMusic/main/images/discover.jpg",
+      "https://raw.githubusercontent.com/zsakvo/BiliMusic/main/images/local_favorite.jpg",
+      "https://raw.githubusercontent.com/zsakvo/BiliMusic/main/images/search_video.jpg",
+      "https://raw.githubusercontent.com/zsakvo/BiliMusic/main/images/user_detail.jpg",
+      "https://raw.githubusercontent.com/zsakvo/BiliMusic/main/images/app_config.jpg"
+    ],
+    "summary": "一个基于 Flutter 实现，使用哔哩哔哩作为音频源的音乐播放器（哔哩哔哩，但是只有声音！）\n\n| Linux | macOS | Windows | iOS | Android | | :---: | :---: | :-----: | :-: | :-----: | | - | ✔️ | ✔️ | - | - |",
+    "features": [
+      "有限的探索功能（展示音乐区部分首页数据）",
+      "媒体搜索",
+      "用户搜索",
+      "用户详情",
+      "个人收藏夹",
+      "收藏的播放列表",
+      "音乐播放",
+      "字幕展示（目前仅自动获取 AI 字幕，需要登录）",
+      "用户登陆",
+      "主题配色"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 92,
+      "forks": 11,
+      "openIssues": 3,
+      "language": "Dart",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-08-08",
+      "pushedAt": "2023-11-08",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/25399519?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -17,5 +17,59 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/cctyl/BiliRecommBehaviorCorrection",
+    "images": [
+      "https://raw.githubusercontent.com/cctyl/BiliRecommBehaviorCorrection/main/design/%E6%B5%81%E7%A8%8B%E5%9B%BE.png",
+      "https://raw.githubusercontent.com/cctyl/BiliRecommBehaviorCorrection/main/assets/img/example/01-2.png",
+      "https://raw.githubusercontent.com/cctyl/BiliRecommBehaviorCorrection/main/assets/img/example/01.png",
+      "https://raw.githubusercontent.com/cctyl/BiliRecommBehaviorCorrection/main/assets/img/example/02-1.png",
+      "https://raw.githubusercontent.com/cctyl/BiliRecommBehaviorCorrection/main/assets/img/example/02-2.png",
+      "https://raw.githubusercontent.com/cctyl/BiliRecommBehaviorCorrection/main/assets/img/example/02-3.png"
+    ],
+    "summary": "前言 核心原理 功能及特色 界面概览 下载与运行 快速开始 开发相关 后续开发计划 致谢\n\nandroid端项目地址（暂时废弃，等后续重构）\n\n用bilibili时间一长，就会发现bilibili的用户推荐，就是鱼的记忆。 稍微隔几天不看这一类视频，它就完全不给你推送了，\n\n例如，我喜欢看猫猫视频，但是我觉得有个视频不好看，点踩了。那么bilibili会减少所有与猫有关的推荐。\n\n又比如，我不喜欢某个视频，这个视频内容是其他分区的，但是下方挂的标签是搞笑分区，那么当我点踩以后 bilibili就会减少搞笑分区的投稿。\n\n再举一个例子，我喜欢看单机游戏视频，但是有几个游戏的我不喜欢，或者说某个up主的视频我不喜欢， 于是我就点踩了几次，结果bilibili大幅度减少了单机游戏视频的推荐，这让我难以接受。\n\n如果你想要反馈具体原因，只能去首页的推荐视频里反馈。其他渠道的视频无法详细反馈。\n\n而用户获取新视频的途径大部分来源于首页推荐、热门视频、排行榜等，这就人为的制造了知识盲区， 在这个范围外的消息你无法收到，你的消息来源是被控制的。 除非你主动搜索，否则你永远也不知道圈子之外还有什么东西。\n\n所以出现了这个项目，我们直接利用bilibili本身的推荐算法，编写了一个SpringBoot 程序。 启动后程序会定时 主动对关键词列表进行搜索、点赞、播放。对不喜欢的视频进行点踩 每天重复一次，相当于提醒bilibili，告诉它我们喜欢什么不喜欢什么。 如果哔哩哔哩的推荐算法没有问题的情况下，纠正一段时间效果就很明显。",
+    "features": [
+      "主动搜索设定的关键字，从而告知bilibili喜好",
+      "支持热门排行榜数据抓取",
+      "支持首页推荐视频数据抓取",
+      "多种视频识别方式",
+      "标题关键字识别",
+      "视频描述识别",
+      "视频标签识别",
+      "视频分区识别",
+      "up主id识别",
+      "视频封面识别"
+    ],
+    "install": {
+      "title": "下载与运行",
+      "text": "win用户 下载,解压，双击 运行.bat, 浏览器打开 http://127.0.0.1:9000即可。 注：浏览器是可关闭的，但是黑窗口不要关闭 linux用户 安装jdk21，然后执行 java -jar -Xmx150m BiliRecommBehaviorCorrection-1.0-SNAPSHOT.jar 即可",
+      "code": ""
+    },
+    "stats": {
+      "stars": 19,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Java",
+      "license": "MIT",
+      "topics": [
+        "axum",
+        "bilibili",
+        "java",
+        "rust",
+        "springboot"
+      ],
+      "homepage": "https://www.bilibili.com/video/BV124ASeJEzW/",
+      "createdAt": "2023-06-21",
+      "pushedAt": "2026-05-30",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/34262992?v=4",
+      "latestRelease": {
+        "tag": "v1.0.0",
+        "publishedAt": "2025-02-03",
+        "url": "https://github.com/cctyl/BiliRecommBehaviorCorrection/releases/tag/v1.0.0"
+      }
+    }
   }
 }

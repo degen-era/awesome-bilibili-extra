@@ -18,5 +18,55 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/niuhuan/bili-cli-rs",
+    "images": [
+      "https://raw.githubusercontent.com/niuhuan/bili-cli-rs/master/images/down_bv.gif"
+    ],
+    "summary": "[x] 用户 - [x] 登录 - [x] 个人信息 [x] 视频下载 - [x] 高清视频下载并合并 - [x] BV下载 - [x] EP/SS下载 - [x] 来自手机的短视频/短链接 - [x] 断点续传 - [x] dash模式 (-r 参数) - [x] 集合下载时选择EP - [x] 下载收藏夹",
+    "features": [
+      "用户",
+      "登录",
+      "个人信息",
+      "视频下载",
+      "高清视频下载并合并",
+      "BV下载",
+      "EP/SS下载",
+      "来自手机的短视频/短链接",
+      "断点续传",
+      "dash模式 (-r 参数)"
+    ],
+    "install": {
+      "title": "如何使用",
+      "text": "shell 登录线管",
+      "code": ""
+    },
+    "stats": {
+      "stars": 139,
+      "forks": 11,
+      "openIssues": 3,
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "anime",
+        "bilibili",
+        "bilibili-download",
+        "comics",
+        "rust",
+        "rust-lang"
+      ],
+      "homepage": null,
+      "createdAt": "2022-02-10",
+      "pushedAt": "2023-06-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/20847533?v=4",
+      "latestRelease": {
+        "tag": "releases-20230619",
+        "publishedAt": "2023-06-19",
+        "url": "https://github.com/niuhuan/bili-cli-rs/releases/tag/releases-20230619"
+      }
+    }
   }
 }

@@ -15,5 +15,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Rovniced/bilibili-skin",
+    "images": [],
+    "summary": "哔哩哔哩个性装扮主题",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 773,
+      "forks": 86,
+      "openIssues": 0,
+      "language": null,
+      "license": null,
+      "topics": [
+        "bilibili",
+        "json",
+        "skin"
+      ],
+      "homepage": null,
+      "createdAt": "2022-04-03",
+      "pushedAt": "2023-09-25",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/52170460?v=4",
+      "latestRelease": null
+    }
   }
 }

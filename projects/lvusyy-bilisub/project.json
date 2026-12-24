@@ -17,5 +17,39 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lvusyy/biliSub",
+    "images": [],
+    "summary": "一个功能强大的哔哩哔哩视频字幕下载和处理工具，支持官方字幕提取和自动语音识别。\n\n从视频URL或包含URL列表的文件批量下载字幕 支持多种字幕格式输出：SRT、ASS、VTT、JSON、TXT、LRC 当视频没有官方字幕时，自动使用语音识别生成字幕 支持双语字幕处理和对齐 字幕清理和优化，包括去除广告、合并相邻时间轴等 丰富的配置选项和错误处理机制 详细的下载报告和日志",
+    "features": [
+      "从视频URL或包含URL列表的文件批量下载字幕",
+      "支持多种字幕格式输出：SRT、ASS、VTT、JSON、TXT、LRC",
+      "当视频没有官方字幕时，自动使用语音识别生成字幕",
+      "支持双语字幕处理和对齐",
+      "字幕清理和优化，包括去除广告、合并相邻时间轴等",
+      "丰富的配置选项和错误处理机制",
+      "详细的下载报告和日志"
+    ],
+    "install": {
+      "title": "哔哩哔哩字幕下载工具 (BiliSub)",
+      "text": "一个功能强大的哔哩哔哩视频字幕下载和处理工具，支持官方字幕提取和自动语音识别。 主要功能 - 从视频URL或包含URL列表的文件批量下载字幕 - 支持多种字幕格式输出：SRT、ASS、VTT、JSON、TXT、LRC - 当视频没有官方字幕时，自动使用语音识别生成字幕 - 支持双语字幕处理和对齐 - 字幕清理和优化，包括去除广告、合并相邻时间轴等 - 丰富的配置选项和错误处理机制 - 详细的下载报告和日志 安装 环境要求 - Python 3.8+ 安装步骤 1. 克隆或下载本仓库 2. 安装依赖库 3. （可选）配置B站账号Cookie环境变量以访问会员专享内容 bash",
+      "code": "pip install -r requirements.txt"
+    },
+    "stats": {
+      "stars": 37,
+      "forks": 7,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-03-01",
+      "pushedAt": "2026-07-18",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/2316032?v=4",
+      "latestRelease": null
+    }
   }
 }

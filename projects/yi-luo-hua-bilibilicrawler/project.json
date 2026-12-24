@@ -18,5 +18,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Yi-luo-hua/BilibiliCrawler",
+    "images": [
+      "https://raw.githubusercontent.com/Yi-luo-hua/BilibiliCrawler/main/assets/app_logo.png",
+      "https://raw.githubusercontent.com/Yi-luo-hua/BilibiliCrawler/main/docs/image/ScreenShot_2026-07-20_145934_010.png",
+      "https://raw.githubusercontent.com/Yi-luo-hua/BilibiliCrawler/main/docs/image/ScreenShot_2026-07-20_150142_079.png"
+    ],
+    "summary": "面向用户与 AI Agent 的 B 站 / 抖音评论、B 站动态爬取与 LLM 舆论深度分析工具\n\n[](https://github.com/Yi-luo-hua/BilibiliCrawler/releases) [](https://github.com/Yi-luo-hua/BilibiliCrawler/stargazers) [](LICENSE) [](https://github.com/Yi-luo-hua/BilibiliCrawler/commits/main) [](https://github.com/Yi-luo-hua/BilibiliCrawler/pulls) [](https://github.com/Yi-luo-hua/BilibiliCrawler/releases)\n\n下载客户端 (Windows) • MCP 接入指南 • 开发计划与架构 • 更新日志\n\n本项目先后使用Cursor,Trae,Warp,antigravity,Claude Code,Codex完成。 如果有帮助的话，麻烦点个star⭐️谢谢喵！ 如果使用过程中遇到Bug或有新增功能需求请提Issue谢谢喵！",
+    "features": [
+      "跨重启登录态持久化：B 站扫码 Cookie 通过 Windows DPAPI 加密落盘并在启动时静默校验，抖音借助独立 WebView2 Profile 后台静默恢复会话并静音隐藏，评论爬取页顶部支持随时退出登录并清理本地会话。",
+      "动态与关注流爬取：支持指定用户 UID 空间动态，或通过 App 扫码登录（零依赖 SVG 二维码渲染）抓取个人关注页动态流。",
+      "并发分批 LLM 舆论洞察：对接兼容 OpenAI 格式的大语言模型（支持自定义 Base URL、模型名与 Key），通过并发分批请求与统一 HTTP/2 连接池加速抽样聚合与全量分批分析，输出情绪占比、主题排行、社会学/心理学深度透视与自定义分析视角。",
+      "严密的安全设计：LLM 凭据全程内存保密与自动脱敏、绝不落盘进报告与日志；抓取的评论内容自动封装安全标记 ，防止 Prompt 注入攻击；CSV 导出内置防公式注入保护。"
+    ],
+    "install": {
+      "title": "⚖️ 使用形态与能力对照",
+      "text": "本项目提供桌面端与原生命令行/MCP 两套使用形态，请根据场景选择： | 功能模块 | 桌面客户端 (GUI) | 命令行 (CLI) | MCP Server (AI Agent) | | :--- | :---: | :---: | :---: | | B 站视频 / 动态 / 专栏评论爬取 | ✅ (支持主评论+楼中楼) | ✅ | ✅ | | 抖音视频 / 图文评论爬取 | ✅ (隔离 WebView2 + 主/子评论) | ⚠️ (仅支持分析已持久化的抖音任务) | ⚠️ (仅 analyze-run 分析已持久化任务) | | 用户空间动态 / 关注流动态 | ✅ (含 B 站扫码登录) | ❌ | ❌ | | IP 属地解析 | ✅ (B 站扫码 / 抖音页面登录) | ✅ (B 站配置 BILIBILICOOKIE) | ✅ (B 站配置 BILIBILICOOKIE) | | LLM 舆论分析 | ✅ (并发抽样 / 全量分批) | ✅ | ✅ | | 自定义分析视角 (Prompt) | ✅ | ✅ | ✅ | | 交互式图表展示 | ✅ (Recharts + 地",
+      "code": ""
+    },
+    "stats": {
+      "stars": 69,
+      "forks": 11,
+      "openIssues": 0,
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-12-09",
+      "pushedAt": "2026-12-16",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/174794972?v=4",
+      "latestRelease": {
+        "tag": "v4.1.0",
+        "publishedAt": "2026-12-16",
+        "url": "https://github.com/Yi-luo-hua/BilibiliCrawler/releases/tag/v4.1.0"
+      }
+    }
   }
 }

@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "在bilibili网页端上方菜单添加[关注]的列表，可自定义更改关注列表，快速进入你关注的up主空间。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 918,
+      "dailyInstalls": 0,
+      "rating": 74.1,
+      "goodRatings": 11,
+      "version": "7.2",
+      "createdAt": "2019-06-07",
+      "pushedAt": "2022-11-18",
+      "author": "Navi_Studio",
+      "supportUrl": null
+    }
   }
 }

@@ -20,5 +20,63 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Rsplwe/bili-live-hime",
+    "images": [
+      "https://raw.githubusercontent.com/Rsplwe/bili-live-hime/main/imgs/screen_1.jpg",
+      "https://raw.githubusercontent.com/Rsplwe/bili-live-hime/main/imgs/screen_2.jpg",
+      "https://raw.githubusercontent.com/Rsplwe/bili-live-hime/main/imgs/screen_3.jpg",
+      "https://raw.githubusercontent.com/Rsplwe/bili-live-hime/main/imgs/screen_4.jpg",
+      "https://raw.githubusercontent.com/Rsplwe/bili-live-hime/main/imgs/screen_5.jpg",
+      "https://raw.githubusercontent.com/Rsplwe/bili-live-hime/main/imgs/screen_6.jpg"
+    ],
+    "summary": "[](https://github.com/Rsplwe/bili-live-hime/blob/main/LICENSE) [](https://github.com/Rsplwe/bili-live-hime/actions/workflows/publish-to-manual-release.yml)\n\n官方直播姬的轻量化、跨平台替代工具，支持 Windows / Linux / MacOS。\n\n[x] 获取 RTMP / SRT 推流地址及流密钥 [x] 支持直播间信息修改 （标题、分区） [x] 直播间弹幕推送 [x] 观众进入提示 [x] 打赏礼物推送 [x] 观众人次统计 [x] 弹幕发送 [x] 夜间模式 [x] SuperChat 提示 [x] 房间管理 - [x] 房管设置 - [x] 禁言设置 - [x] 黑名单设置 - [x] 屏蔽词 [x] 在线榜单 [x] 在线观众/观看人次 显示",
+    "features": [
+      "获取 RTMP / SRT 推流地址及流密钥",
+      "支持直播间信息修改 （标题、分区）",
+      "直播间弹幕推送",
+      "观众进入提示",
+      "打赏礼物推送",
+      "观众人次统计",
+      "弹幕发送",
+      "夜间模式",
+      "SuperChat 提示",
+      "房间管理"
+    ],
+    "install": {
+      "title": "使用说明",
+      "text": "1. 登入哔哩哔哩账号（扫码 / Cookie） 2. 获取直播间推流地址与流密钥 3. 将推流信息填入 OBS / 其他推流软件",
+      "code": ""
+    },
+    "stats": {
+      "stars": 117,
+      "forks": 16,
+      "openIssues": 6,
+      "language": "TypeScript",
+      "license": "GPL-2.0",
+      "topics": [
+        "bilibili",
+        "bilibili-live",
+        "danmaku",
+        "desktop",
+        "obs",
+        "obs-studio",
+        "rtmp",
+        "tauri",
+        "websocket"
+      ],
+      "homepage": null,
+      "createdAt": "2026-01-13",
+      "pushedAt": "2026-12-10",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/45302571?v=4",
+      "latestRelease": {
+        "tag": "LiveHime-v0.5.5",
+        "publishedAt": "2026-12-10",
+        "url": "https://github.com/Rsplwe/bili-live-hime/releases/tag/LiveHime-v0.5.5"
+      }
+    }
   }
 }

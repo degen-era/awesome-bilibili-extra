@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "為 B站 Windows 平台 解鎖杜比全景聲 & 8K &開啟 HDR &直播畫質PRO",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 85143,
+      "dailyInstalls": 1,
+      "rating": 79.1,
+      "goodRatings": 84,
+      "version": "2.7.1.1.13",
+      "createdAt": "2022-03-12",
+      "pushedAt": "2026-11-14",
+      "author": "tkp206093",
+      "supportUrl": null
+    }
   }
 }

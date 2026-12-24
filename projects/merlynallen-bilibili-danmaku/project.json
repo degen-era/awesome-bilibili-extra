@@ -17,5 +17,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/MerlynAllen/bilibili_danmaku",
+    "images": [],
+    "summary": "A python library for resolving Bilibili Danmaku with Flask-style API.\n\n一个提供Flask-style API的Bilibili直播弹幕协议解析器。 简体中文 English",
+    "features": [],
+    "install": {
+      "title": "Installation",
+      "text": "Git Clone Then copy livedanmaku directory into your working directory. Pip",
+      "code": "git clone https://github.com/MerlynAllen/bilibili_danmaku.git\ncd bilibili_danmaku\npip3 install -r requirements.txt"
+    },
+    "stats": {
+      "stars": 5,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-live",
+        "bilibili-live-tools",
+        "danmaku",
+        "flask-api",
+        "python3"
+      ],
+      "homepage": null,
+      "createdAt": "2022-01-12",
+      "pushedAt": "2022-06-13",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/53303863?v=4",
+      "latestRelease": {
+        "tag": "0.0.5",
+        "publishedAt": "2022-06-13",
+        "url": "https://github.com/MerlynAllen/bilibili_danmaku/releases/tag/0.0.5"
+      }
+    }
   }
 }

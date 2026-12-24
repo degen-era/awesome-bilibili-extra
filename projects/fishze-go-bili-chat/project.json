@@ -17,5 +17,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/FishZe/go-bili-chat",
+    "images": [],
+    "summary": "golang的b站信息流处理 支持近百种消息命令类型 高性能 低占用的信息流处理库，包含弹幕/礼物/大航海/SC等一切你想要的数据\n\ngo-bili-chat 是一个用于处理 Bilibili 直播间信息流库，可以用于开发自己的 Bilibili 直播间信息流处理程序。\n\nb站直播间信息流以Websocket传输并加密, 含有几十个不同的命令, 本项目对其进行了解析, 并提供了一些简单的处理方法, 以便于开发者快速开发自己的程序。",
+    "features": [],
+    "install": {
+      "title": "快速使用",
+      "text": "信息流处理流程为: 客户端收到信息 - 解析后由处理器进行分发 因此, 你需要先将命令处理函数绑定到处理器, 再开启直播间进行处理, 1. 一个简单的使用示例: 特殊地, 绑定函数的直播间号为0时，绑定所有房间 2. 也可以先运行命令处理器，再添加房间： 3. 当然了，也可以删除房间： 4. 还可以删除处理函数 5. 对于连接房间过多的情况, 建议先go h.Run()再添加房间, 否则会阻塞通道造成内存大量占用 关于为什么在处理绑定函数时, 多一个直播间号的参数, 因为考虑到可能会有根据不同的直播间分发处理消息的需求 6. 也可以获得当前的连接房间个数 7. 对于接入的服务器: 程序提供了3个模式: 默认使用的模式为DefaultPriority, 有需要的可以使用这种方式修改: 8. 默认使用的Json解析器为sonic, 有需要自定义json解析器的可以使用这种方式: 具体的示例代码可以查看example/main.gp 9. 对于需要查看DEBUG日志的情况, 可以修改日志等级 开启DEBUG日志后, 可以看到所有的数据包和分发过程, 如果想要直观的看到分发到的函数名称, 可以",
+      "code": "package main\n\nimport (\n\t\"fmt\"\n\tbili \"github.com/FishZe/go-bili-chat\"\n\thandle \"github.com/FishZe/go-bili-chat/handler\"\n\tclient \"github.com/FishZe/go-bili-chat/client\"\n)\n\nfunc main() {\n\t// 新建一个命令处理器\n\th := bili.GetNewHandler()\n\t// 注册一个处理，将该直播间的弹幕消息绑定到这个函数\n\th.AddOption(handle.CmdDanmuMsg, 26097368, func(event handle.MsgEvent) {\n\t\t// 打印出弹幕消息\n\t\tfmt.Printf(\"[%v] %v: %v\\n\", event.RoomId, event.DanMuMsg.Data.Sender.Name, event.DanMuMsg.Data.Content)\n\t})\n\t// 连接到直播间\n\t_ = h.AddRoom(26097368)\n\t//\n\t// 自定义AuthBody连接到直播间\n\t//\n\t//_ = h.AddRawRoom(client.WsAuthBody{\n\t//\tUID:      0,\n\t//\tRoomid:   26097368,\n\t//\tP"
+    },
+    "stats": {
+      "stars": 45,
+      "forks": 10,
+      "openIssues": 1,
+      "language": "Go",
+      "license": "AGPL-3.0",
+      "topics": [
+        "api",
+        "bilibili",
+        "live"
+      ],
+      "homepage": null,
+      "createdAt": "2022-12-19",
+      "pushedAt": "2024-12-09",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/65108397?v=4",
+      "latestRelease": null
+    }
   }
 }

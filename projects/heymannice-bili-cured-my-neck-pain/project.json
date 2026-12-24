@@ -17,5 +17,47 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/heyManNice/bili-cured-my-neck-pain",
+    "images": [
+      "https://raw.githubusercontent.com/heyManNice/bili-cured-my-neck-pain/main/config/assets/bcmnp-logo.png"
+    ],
+    "summary": "给B站PC网页版添加视频旋转与缩放功能，喜欢的话点点小星星哟😘\n\n将鼠标悬停在播放器控制栏右侧的旋转按钮上，弹出控制面板：\n\n滑条 0°–360° 任意角度，无步进限制 输入框 直接键入任意角度（clamp 到 0–360） 快捷预设 0° / 90° / 180° / 270°\n\n旋转时自动补偿 16:9 宽高比，视频始终占满播放区域，无黑边。",
+    "features": [
+      "滑条 0°–360° 任意角度，无步进限制",
+      "输入框 直接键入任意角度（clamp 到 0–360）",
+      "快捷预设 0° / 90° / 180° / 270°",
+      "滑条 10%–1000%，无步进限制",
+      "输入框 直接键入（clamp 到 ≥10%）",
+      "快捷预设 100% / 170% / 240% / 320%",
+      "16:9 视频预览实时呈现当前画面的旋转、缩放与位移",
+      "拖动预览画面即可按相同方向自由移动实际视频",
+      "平移不限制画面边界，可随时通过“重置位置”回到中心"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "点击 这里 选择你的安装方式。 支持：Chrome / Edge / Firefox 浏览器扩展，或 Tampermonkey 油猴脚本。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 125,
+      "forks": 8,
+      "openIssues": 1,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": "https://bcmnp.ydcdgo.com/",
+      "createdAt": "2025-12-06",
+      "pushedAt": "2026-10-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/114042062?v=4",
+      "latestRelease": {
+        "tag": "v0.3.2",
+        "publishedAt": "2026-09-24",
+        "url": "https://github.com/heyManNice/bili-cured-my-neck-pain/releases/tag/v0.3.2"
+      }
+    }
   }
 }

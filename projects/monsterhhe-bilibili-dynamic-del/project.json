@@ -17,5 +17,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/monSteRhhe/bilibili-dynamic-del",
+    "images": [
+      "https://raw.githubusercontent.com/monSteRhhe/bilibili-dynamic-del/main/screenshots/menu.webp",
+      "https://raw.githubusercontent.com/monSteRhhe/bilibili-dynamic-del/main/screenshots/settings.webp",
+      "https://raw.githubusercontent.com/monSteRhhe/bilibili-dynamic-del/main/screenshots/lottery.webp",
+      "https://raw.githubusercontent.com/monSteRhhe/bilibili-dynamic-del/main/screenshots/deleted.webp"
+    ],
+    "summary": "已经看到了大伙的反馈，最近这段时间来总是忙于各种事情，等做好了安排开始着手一些修改\n\n1. 自动删除B站 已开奖的转发抽奖 动态和 源动态已被删除 的动态；\n\n2. 自主选择删除转发的 某个用户动态 的转发动态；\n\n3. 删除 X天及之前 发布的源动态的转发动态。\n\n首先需要安装油猴扩展，然后安装用户脚本。\n\n之后可以在B站网站内点击油猴扩展菜单里的按钮使用：\n\n1. 自动判断：自动删除源动态有互动抽奖且已经开奖的动态和源动态已被删除的转发动态。\n\n2. 指定用户：点击后在弹出窗口输入用户名或者该用户的数字UID并确定，能够删除源动态的作者是该用户的转发动态。\n\n3. 删除X天前的转发动态：点击后在弹出窗口输入往前的天数，源动态在这天以及之前的日期发布的转发动态会被删除。 (issue 3) 输入为空时继续操作的问题已解决，时间间隔还没整。(issue 6)\n\n4. 打开设置：点击后弹出设置窗口，如下图：",
+    "features": [
+      "自动删除B站 已开奖的转发抽奖 动态和 源动态已被删除 的动态；",
+      "自主选择删除转发的 某个用户动态 的转发动态；",
+      "删除 X天及之前 发布的源动态的转发动态。",
+      "删除动态并取关用户"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 191,
+      "forks": 17,
+      "openIssues": 17,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-09-21",
+      "pushedAt": "2024-06-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/31578556?v=4",
+      "latestRelease": null
+    }
   }
 }

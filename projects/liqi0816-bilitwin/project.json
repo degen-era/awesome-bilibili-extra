@@ -17,5 +17,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/liqi0816/bilitwin",
+    "images": [],
+    "summary": "BiliMonkey 网络 抓取FLV 抓取MP4 抓取弹幕 缓存 缓存FLV到本地 断点续传 用缓存加速播放器 转码 合并FLV 弹幕转码ASS 软字幕打包FLV+ASS为MKV 集成 下载合并一条龙 一键下载所有超清FLV分段并自动合并 关标签页已下载的分段不消失 保留已经下载好的分段到缓存 断点续传 也保留部分下载的分段到缓存 用B站原生播放器播放下载好的缓存 如果发现缓存里有完整的分段，直接喂给网页播放器，不重新访问网络。小水管利器。如果实在搞不清怎么播放ASS弹幕，也可以就这样用。 BiliPolyfill 界面 稍后再看添加数字角标 弹幕列表换成相关视频 整合充电榜与换P倒计时 自动化 自动滚动到播放器 自动聚焦到播放器 新页面直接按空格会播放而不是向下滚动 关闭菜单后聚焦到播放器 记住防挡字幕 记住弹幕开关(顶端/底端/滚动/全部) 记住播放速度 记住宽屏 自动跳转上次看到 自动播放 自动全屏 标记后自动跳OP/ED 尝试自动找上下集 交互 双击全屏 首次回车键可全屏自动播放 功能 获取封面 小窗播放 自定义播放速度 彩蛋 不能 破解地区限制 破解10492 其他需要服务器辅助的功能 鄙人木有服务器 (๑•́ ₃ •̀๑)",
+    "features": [
+      "BiliMonkey",
+      "网络",
+      "抓取FLV",
+      "抓取MP4",
+      "抓取弹幕",
+      "缓存",
+      "缓存FLV到本地",
+      "断点续传",
+      "用缓存加速播放器",
+      "转码"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 372,
+      "forks": 106,
+      "openIssues": 33,
+      "language": "TypeScript",
+      "license": "MPL-2.0",
+      "topics": [],
+      "homepage": "https://greasyfork.org/scripts/27819",
+      "createdAt": "2017-06-23",
+      "pushedAt": "2026-04-02",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/20200613?v=4",
+      "latestRelease": null
+    }
   }
 }

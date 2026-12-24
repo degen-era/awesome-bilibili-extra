@@ -17,5 +17,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/chen310/plugin.video.bili",
+    "images": [
+      "https://raw.githubusercontent.com/chen310/plugin.video.bili/master/public/home.png",
+      "https://raw.githubusercontent.com/chen310/plugin.video.bili/master/public/settings.png",
+      "https://raw.githubusercontent.com/chen310/plugin.video.bili/master/public/video.png"
+    ],
+    "summary": "插件下载地址: plugin.video.bili-master.zip",
+    "features": [],
+    "install": {
+      "title": "下载",
+      "text": "插件下载地址: plugin.video.bili-master.zip",
+      "code": ""
+    },
+    "stats": {
+      "stars": 55,
+      "forks": 17,
+      "openIssues": 13,
+      "language": "Python",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "kodi",
+        "plugin",
+        "video",
+        "xbmc"
+      ],
+      "homepage": null,
+      "createdAt": "2023-08-17",
+      "pushedAt": "2024-04-16",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/33364396?v=4",
+      "latestRelease": null
+    }
   }
 }

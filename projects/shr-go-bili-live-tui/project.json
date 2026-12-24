@@ -17,5 +17,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/shr-go/bili_live_tui",
+    "images": [
+      "https://raw.githubusercontent.com/shr-go/bili_live_tui/master/img/bililive1.png"
+    ],
+    "summary": "查看弹幕、发送弹幕 友好的登录方式 彩色弹幕显示 自适应终端大小",
+    "features": [
+      "查看弹幕、发送弹幕",
+      "友好的登录方式",
+      "彩色弹幕显示",
+      "自适应终端大小"
+    ],
+    "install": {
+      "title": "如何使用",
+      "text": "配置文件 目前配置文件比较简单，只有两个设置选项 启动软件 linux或macos 直接打开二进制文件即可 windows 由于终端编码的支持，需要用以下参数启动 或者直接运行release内的start.bat 登录 直接扫描二维码即可。 由于在部分终端下，二维码无法正常显示，所以同时将二维码保存为文件login.png,扫描该文件也可完成登录 操作方式 按tab切换区域，在上方弹幕区域可以用上下左右或者类vim的方式或这直接鼠标滚轮移动 在下方区域则可以输入弹幕按回车发送",
+      "code": "room_id = 7777 # 想登录的直播间ID\nchat_buffer = 200 # 可以回滚多少条弹幕"
+    },
+    "stats": {
+      "stars": 34,
+      "forks": 5,
+      "openIssues": 2,
+      "language": "Go",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-09-20",
+      "pushedAt": "2025-08-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/72379200?v=4",
+      "latestRelease": {
+        "tag": "v1.2.3",
+        "publishedAt": "2025-08-24",
+        "url": "https://github.com/shr-go/bili_live_tui/releases/tag/v1.2.3"
+      }
+    }
   }
 }

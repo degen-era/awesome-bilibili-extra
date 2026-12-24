@@ -17,5 +17,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/xvhuan/qtmdBili",
+    "images": [],
+    "summary": "收集哔哩哔哩中的各种营销号，然后一键拉黑",
+    "features": [],
+    "install": {
+      "title": "使用方法",
+      "text": "访问项目中的main.js 然后打开b站首页，点击F12，打开开发者工具，找到Console或控制台 将代码粘贴进入，回车即可。等待代码运行完毕，即可享受清爽人生",
+      "code": ""
+    },
+    "stats": {
+      "stars": 39,
+      "forks": 1,
+      "openIssues": 2,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [
+        "bilibili"
+      ],
+      "homepage": "https://qaq.al",
+      "createdAt": "2024-04-02",
+      "pushedAt": "2024-04-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/50939413?v=4",
+      "latestRelease": null
+    }
   }
 }

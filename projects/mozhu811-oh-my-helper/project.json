@@ -17,5 +17,36 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/mozhu811/oh-my-helper",
+    "images": [
+      "https://cruii.io/upload/2021/10/1-c5f430c3f57c461580f04cfb8fdc06e2.png"
+    ],
+    "summary": "[](https://github.com/Cruii/bilibili-helper-hub/blob/master/LICENSE) [](https://github.com/Cruii/bilibili-helper-hub/stargazers) [](https://github.com/Cruii/bilibili-helper-hub/graphs/contributors)\n\n[](https://app.fossa.com/projects/git%2Bgithub.com%2FCruii%2Foh-my-helper?ref=badgeshield)\n\n🚀 oh-my-helper，Bilibili每日任务托管平台。 😎 项目前端地址: oh-my-helper-frontend 😺 本人搭建的平台地址：OhMyHelper\n\nGitHub上已经有许多优秀的B站相关项目，但都需要一定的动手能力。该项目的目标是为那些完全零基础的朋友提供一个能享受到相同便利的项目。 目前仅有哔哩哔哩相关的功能开发，未来也会分享自己在生活中有意思的方法并实现。 该项目域名已改为ohmyhelper.com，正如其名，目标是完成一个有趣的工具性的站点。 如果你有好的想法建议，可以提issues也可以发送邮件或在OhMyHelper的对话框与我联系。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 328,
+      "forks": 27,
+      "openIssues": 7,
+      "language": "Java",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili-helper",
+        "oh-my-helper"
+      ],
+      "homepage": "https://ohmyhelper.com/bilibili/",
+      "createdAt": "2021-06-06",
+      "pushedAt": "2023-08-07",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/41831520?v=4",
+      "latestRelease": {
+        "tag": "v2.0.7",
+        "publishedAt": "2023-03-12",
+        "url": "https://github.com/mozhu811/oh-my-helper/releases/tag/v2.0.7"
+      }
+    }
   }
 }

@@ -18,5 +18,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/mcl0z/bili_video_downloader",
+    "images": [],
+    "summary": "这是一个Bzhan视频下载工具，可以从B站下载视频并自动将音视频流合并为MP4格式。\n\n解析网站：https://bapi.mcl0.top\n\n支持登录用户下载需要权限的视频 自动获取视频信息和流媒体URL 支持多种视频质量选择（1080p、720p、480p等） 自动合并音视频流为MP4文件 显示实时下载进度条 支持DASH格式和传统格式视频",
+    "features": [
+      "支持登录用户下载需要权限的视频",
+      "自动获取视频信息和流媒体URL",
+      "支持多种视频质量选择（1080p、720p、480p等）",
+      "自动合并音视频流为MP4文件",
+      "显示实时下载进度条",
+      "支持DASH格式和传统格式视频"
+    ],
+    "install": {
+      "title": "Bilibili 视频下载工具",
+      "text": "这是一个Bzhan视频下载工具，可以从B站下载视频并自动将音视频流合并为MP4格式。 解析网站：https://bapi.mcl0.top 功能特点 - 支持登录用户下载需要权限的视频 - 自动获取视频信息和流媒体URL - 支持多种视频质量选择（1080p、720p、480p等） - 自动合并音视频流为MP4文件 - 显示实时下载进度条 - 支持DASH格式和传统格式视频 环境要求 - Python 3.7+ - ffmpeg（用于合并音视频流） - 已保存的Bilibili用户cookies 安装依赖 安装ffmpeg 在使用本工具前，需要先安装ffmpeg： macOS (使用Homebrew): Ubuntu/Debian: Windows: 1. 访问 https://ffmpeg.org/download.html 下载Windows版本 2. 解压并添加到系统PATH环境变量中 安装Python依赖 确保已安装项目所需的所有Python依赖： 使用方法 新手可以直接使用 tui 版本（tuixx.py）可以并发下载 基本用法 参数说明： - bvid: 必需，视频的BV号",
+      "code": "brew install ffmpeg"
+    },
+    "stats": {
+      "stars": 17,
+      "forks": 2,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-08-03",
+      "pushedAt": "2025-12-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/185571891?v=4",
+      "latestRelease": null
+    }
   }
 }

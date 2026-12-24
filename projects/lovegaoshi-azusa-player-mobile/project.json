@@ -18,5 +18,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lovegaoshi/azusa-player-mobile",
+    "images": [
+      "https://edgeone.ai/media/34fe3a45-492d-4ea4-ae5d-ea1087ca7b4b.png",
+      "https://raw.githubusercontent.com/kenmingwang/azusa-player/master/public/img/logo2-01.png?raw=true",
+      "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/3958211a07617d8e15e4be56da984dbd53d7e9fb/docs/docs/usage-tutorial/images/Screenshot_20230606_142623_APM.jpg",
+      "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/3958211a07617d8e15e4be56da984dbd53d7e9fb/docs/docs/usage-tutorial/images/Screenshot_20230606_142629_APM.jpg",
+      "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/3958211a07617d8e15e4be56da984dbd53d7e9fb/docs/docs/usage-tutorial/images/Screenshot_20230606_142636_APM.jpg",
+      "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/3958211a07617d8e15e4be56da984dbd53d7e9fb/docs/docs/usage-tutorial/images/Screenshot_20230606_142655_APM.jpg"
+    ],
+    "summary": "Azusa-Player-Mobile / 电梓播放器手机版 A 3rd party Bilibili audio player / 一个Bilibili第三方音频播放器\n\n项目简介&nbsp;&nbsp;&nbsp;安装&nbsp;&nbsp;&nbsp;界面&nbsp;&nbsp;&nbsp;捐助",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "安卓用户在右边的release下载最新版本apk。 苹果用户在右边的release下载最新版本ipa。然后按这个方法安装。大概。 主力机不是果子，仅能保证ios模拟器和ipad可以跑。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 1413,
+      "forks": 61,
+      "openIssues": 10,
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "topics": [
+        "bilibili",
+        "music-player",
+        "react-native"
+      ],
+      "homepage": "https://azusa-player-mobile.vercel.app/",
+      "createdAt": "2023-05-07",
+      "pushedAt": "2026-12-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/106490582?v=4",
+      "latestRelease": {
+        "tag": "v4.4.3",
+        "publishedAt": "2026-11-22",
+        "url": "https://github.com/lovegaoshi/azusa-player-mobile/releases/tag/v4.4.3"
+      }
+    }
   }
 }

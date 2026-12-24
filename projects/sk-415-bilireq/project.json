@@ -17,5 +17,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/SK-415/bilireq",
+    "images": [],
+    "summary": "原 HarukaBot 的哔哩哔哩请求库。\n\n因为现有的 Bilibili API 库无法满足需求，所以单独拆分出来方便其他项目复用。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 72,
+      "forks": 20,
+      "openIssues": 6,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "api",
+        "bilibili"
+      ],
+      "homepage": null,
+      "createdAt": "2021-07-18",
+      "pushedAt": "2026-10-13",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/36433929?v=4",
+      "latestRelease": {
+        "tag": "v0.2.13",
+        "publishedAt": "2024-04-06",
+        "url": "https://github.com/SK-415/bilireq/releases/tag/v0.2.13"
+      }
+    }
   }
 }

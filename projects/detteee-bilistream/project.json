@@ -20,5 +20,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Detteee/bilistream",
+    "images": [
+      "https://raw.githubusercontent.com/Detteee/bilistream/main/docs/images/screenshot_of_webui.png",
+      "https://raw.githubusercontent.com/Detteee/bilistream/main/assets/icons/icon.png"
+    ],
+    "summary": "Rebroadcast YouTube and Twitch to Bilibili Live. Open the browser control panel and follow the setup wizard.\n\n1. On Linux or Windows, download and extract the build from GitHub Releases. Run ./bilistream on Linux, or bilistream.exe on Windows. 2. On macOS, build from source, then run ./target/release/bilistream. Releases do not include a macOS build. 3. Open http://localhost:3150. 4. Follow the wizard to sign in to Bilibili, set your room, and choose channels and areas. Select a target for each platform you want to monitor; 不转播 leaves it off.",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 15,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "Rust",
+      "license": "Unlicense",
+      "topics": [
+        "bilibili",
+        "bilibili-live",
+        "m3u8",
+        "rust",
+        "twitch",
+        "webui",
+        "youtube"
+      ],
+      "homepage": null,
+      "createdAt": "2024-10-01",
+      "pushedAt": "2026-12-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/61314004?v=4",
+      "latestRelease": {
+        "tag": "v0.8.2",
+        "publishedAt": "2026-12-14",
+        "url": "https://github.com/Detteee/bilistream/releases/tag/v0.8.2"
+      }
+    }
   }
 }

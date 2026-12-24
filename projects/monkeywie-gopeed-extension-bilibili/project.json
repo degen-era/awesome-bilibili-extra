@@ -17,5 +17,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/monkeyWie/gopeed-extension-bilibili",
+    "images": [
+      "https://raw.githubusercontent.com/monkeyWie/gopeed-extension-bilibili/main/image/demo.gif",
+      "https://raw.githubusercontent.com/monkeyWie/gopeed-extension-bilibili/main/image/cookie-1.png",
+      "https://raw.githubusercontent.com/monkeyWie/gopeed-extension-bilibili/main/image/cookie-2.png",
+      "https://raw.githubusercontent.com/monkeyWie/gopeed-extension-bilibili/main/image/cookie-3.png"
+    ],
+    "summary": "使用 Gopeed 下载哔哩哔哩视频和分 P 视频。\n\n需要 Gopeed 版本 = 2.0.0。\n\n视频下载 — 粘贴 B 站视频链接或 b23.tv 分享短链即可下载。 分 P 批量下载 — 支持下载全部分 P、指定分 P 或分 P 范围。 最高 8K 画质 — 支持选择最高 8K 画质，实际可用画质取决于视频源和账号权限。 自动合并音视频 — 通过 FFmpeg 自动将分离的音视频合并为一个 MP4，无需手动操作。 画质选择 — 支持设置画质和备选画质，以及开启 HDR、杜比视界，需视频源及账号权限支持。",
+    "features": [
+      "视频下载 — 粘贴 B 站视频链接或 b23.tv 分享短链即可下载。",
+      "分 P 批量下载 — 支持下载全部分 P、指定分 P 或分 P 范围。",
+      "最高 8K 画质 — 支持选择最高 8K 画质，实际可用画质取决于视频源和账号权限。",
+      "自动合并音视频 — 通过 FFmpeg 自动将分离的音视频合并为一个 MP4，无需手动操作。",
+      "画质选择 — 支持设置画质和备选画质，以及开启 HDR、杜比视界，需视频源及账号权限支持。"
+    ],
+    "install": {
+      "title": "Gopeed B站视频下载扩展",
+      "text": "使用 Gopeed 下载哔哩哔哩视频和分 P 视频。 需要 Gopeed 版本 = 2.0.0。 功能特性 - 视频下载 — 粘贴 B 站视频链接或 b23.tv 分享短链即可下载。 - 分 P 批量下载 — 支持下载全部分 P、指定分 P 或分 P 范围。 - 最高 8K 画质 — 支持选择最高 8K 画质，实际可用画质取决于视频源和账号权限。 - 自动合并音视频 — 通过 FFmpeg 自动将分离的音视频合并为一个 MP4，无需手动操作。 - 画质选择 — 支持设置画质和备选画质，以及开启 HDR、杜比视界，需视频源及账号权限支持。 安装 打开 Gopeed 的扩展页面，输入 https://github.com/monkeyWie/gopeed-extension-bilibili，点击安装。 使用说明 打开 Gopeed 的创建任务面板，粘贴 B 站视频链接，点击下载即可。以下是链接示例，请将 BVID 或 SHORTCODE 替换为实际值： | 类型 | 示例链接 | | --- | --- | | 分享短链 | https://b23.tv/SHORTCODE | | 视频",
+      "code": ""
+    },
+    "stats": {
+      "stars": 277,
+      "forks": 14,
+      "openIssues": 8,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "bilibili-download",
+        "gopeed-extension"
+      ],
+      "homepage": null,
+      "createdAt": "2024-07-23",
+      "pushedAt": "2026-12-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/13160176?v=4",
+      "latestRelease": null
+    }
   }
 }

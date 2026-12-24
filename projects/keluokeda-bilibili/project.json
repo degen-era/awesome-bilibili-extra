@@ -18,5 +18,32 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/keluokeda/Bilibili",
+    "images": [],
+    "summary": "bilibili-API-collect: 哔哩哔哩-API收集整理",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 274,
+      "forks": 13,
+      "openIssues": 7,
+      "language": "Kotlin",
+      "license": null,
+      "topics": [
+        "android",
+        "android-tv",
+        "bilibili",
+        "compose-ui"
+      ],
+      "homepage": null,
+      "createdAt": "2025-04-09",
+      "pushedAt": "2026-05-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/16809185?v=4",
+      "latestRelease": null
+    }
   }
 }

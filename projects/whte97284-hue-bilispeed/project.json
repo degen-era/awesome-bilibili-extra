@@ -18,5 +18,40 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/whte97284-hue/Bilispeed",
+    "images": [],
+    "summary": "集成 舆情分析、智能归档、流量监测、港澳台番剧下载 及 弹幕溯源 于一体的桌面端效率工具。 基于 Python、Streamlit、SQLite 与 BBDown 构建，专为创作者与数据分析设计。\n\n为确保软件正常运行，请务必严格按照以下步骤操作：\n\n1. 解压文件：严禁在压缩包内直接运行，请务必将压缩包解压至独立的文件夹。 2. 环境自检：确认文件夹内包含以下核心文件（首次运行会自动生成或调用）： - BiliFinal.exe (主程序) - BBdown.exe (下载引擎) - ffmpeg.exe (转码引擎) - history/bilidata.db (核心数据库，运行后生成) 3. 启动程序：双击 BiliFinal.exe。稍等片刻，系统将自动调用默认浏览器打开可视化控制台。",
+    "features": [
+      "弹幕获取 - 输入BV号自动下载弹幕XML",
+      "关键词搜索 - 支持正则表达式、大小写敏感",
+      "UID溯源 - CRC32逆向，还原真实UID",
+      "快速跳转 - 一键打开B站用户主页"
+    ],
+    "install": {
+      "title": "B站数据分析与全能下载工具箱 (Ultimate Edition)",
+      "text": "集成 舆情分析、智能归档、流量监测、港澳台番剧下载 及 弹幕溯源 于一体的桌面端效率工具。 基于 Python、Streamlit、SQLite 与 BBDown 构建，专为创作者与数据分析设计。 --- 快速开始 为确保软件正常运行，请务必严格按照以下步骤操作： 1. 解压文件：严禁在压缩包内直接运行，请务必将压缩包解压至独立的文件夹。 2. 环境自检：确认文件夹内包含以下核心文件（首次运行会自动生成或调用）： - BiliFinal.exe (主程序) - BBdown.exe (下载引擎) - ffmpeg.exe (转码引擎) - history/bilidata.db (核心数据库，运行后生成) 3. 启动程序：双击 BiliFinal.exe。稍等片刻，系统将自动调用默认浏览器打开可视化控制台。 --- 账号与凭证管理 本工具采用 SESSDATA 与 本地凭证 (BBDown.data) 双轨制，确保最大的兼容性与稳定性。 方式一：扫码登录（推荐） 1. 在侧边栏点击 扫码登录 (BBDown) 按钮。 2. 等待控制台弹出二维码（或链接），使用手机B站APP扫码。 3.",
+      "code": "优先级   范围           用户群体\n-------------------------------------------\nP0      1-1000万       元老大V\nP1      1000万-5000万  活跃UP主\nP2      5000万-1亿     主流用户\nP3      1亿-2亿        普通用户\nP4      2亿-4亿        中期用户\nP5      4亿-6亿        新用户"
+    },
+    "stats": {
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-12-03",
+      "pushedAt": "2025-12-20",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/235716193?v=4",
+      "latestRelease": {
+        "tag": "修复",
+        "publishedAt": "2025-12-04",
+        "url": "https://github.com/whte97284-hue/Bilispeed/releases/tag/%E4%BF%AE%E5%A4%8D"
+      }
+    }
   }
 }

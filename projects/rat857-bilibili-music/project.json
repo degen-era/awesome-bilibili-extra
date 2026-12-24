@@ -17,5 +17,29 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/rat857/bilibili_music",
+    "images": [
+      "https://raw.githubusercontent.com/rat857/bilibili_music/main/Pictures.ass/231023_12h18m11s_screenshot.png"
+    ],
+    "summary": "bilibili的视频的音频下载及播放，TUI🥰\n\n目前全功能只支持Linux, windows也能运行，不过只能用来播放音乐，且画面有未知bug\n\n需要安装ffmpeg，因为下载下来的音乐文件是m4s格式，需要用ffmpeg转为mp3格式，程序会自动调用ffmpeg转换 需要有bash (应该所有的linux都自带，，) 目前在arch+hyprland上测试无问题",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 9,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Go",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-10-23",
+      "pushedAt": "2023-10-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/76930631?v=4",
+      "latestRelease": null
+    }
   }
 }

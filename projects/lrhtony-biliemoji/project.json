@@ -15,5 +15,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lrhtony/BiliEmoji",
+    "images": [],
+    "summary": "这是一个收集B站表情的仓库，主要用于各评论系统。当然，你也可以直接下载使用。\n\n通过爬取进行收集 详细信息可参考：SocialSisterYi/bilibili-API-collect",
+    "features": [],
+    "install": {
+      "title": "链接使用",
+      "text": "图片格式化，详情可参考：",
+      "code": ""
+    },
+    "stats": {
+      "stars": 376,
+      "forks": 37,
+      "openIssues": 7,
+      "language": null,
+      "license": null,
+      "topics": [
+        "bilibili",
+        "emoji",
+        "minivaline",
+        "valine",
+        "valine-magic",
+        "waline"
+      ],
+      "homepage": null,
+      "createdAt": "2020-11-05",
+      "pushedAt": "2023-07-09",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/54092711?v=4",
+      "latestRelease": {
+        "tag": "20221225",
+        "publishedAt": "2022-12-25",
+        "url": "https://github.com/lrhtony/BiliEmoji/releases/tag/20221225"
+      }
+    }
   }
 }

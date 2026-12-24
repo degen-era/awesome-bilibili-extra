@@ -17,5 +17,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/EugeneXXXie/BilibiliNarrowLayout",
+    "images": [],
+    "summary": "BilibiliNarrowLayout is a layout reconstruction script specifically designed for Bilibili video playback pages.\n\nBilibiliNarrowLayout 是一款专为 B 站（Bilibili）视频播放页设计的布局重构脚本。\n\nIts core purpose is to solve the poor viewing experience caused by Bilibili’s crowded sidebar and overlapping top-bar icons when using split-screen work setups, small windows, or low-resolution displays.\n\n它的核心使命是解决：在分屏办公、小窗口观看、或低分辨率屏幕下，B 站默认布局侧边栏过于拥挤、顶栏图标互相堆叠导致的体验不佳问题。\n\n📏 Dynamic Responsive Layout / 动态响应式布局： When the browser window width is less than 1000px, the script automatically activates “narrow-screen mode” and smoothly moves the recommended video list, live entry, and other right-side elements below the comment section, creating a vertical single-column layout similar to mobile devices. 当浏览器窗口宽度小于 1000px 时，脚本会自动触发“",
+    "features": [
+      "📏 Dynamic Responsive Layout / 动态响应式布局：",
+      "🧼 Minimal Top Bar Optimization / 顶栏极简优化：",
+      "🖼️ Lazy Load Protection / 懒加载保护机制：",
+      "⚡ Seamless Zero-Interruption Switching / 零干扰无感切换：",
+      "🚫 Player Overflow Fix / 播放器溢出修复："
+    ],
+    "install": {
+      "title": "🚀 Installation / 安装方式",
+      "text": "1. Prepare the environment / 准备环境：Make sure your browser has the Tampermonkey extension installed. 准备环境：确保你的浏览器已安装 Tampermonkey (篡改猴) 扩展。 2. One-click install / 一键安装：Click the link below to open the GreasyFork page, then click “Install this script”. 一键安装：点击下方链接进入 GreasyFork 详情页，点击“安装此脚本”： 👉 BilibiliNarrowLayout (GreasyFork) ---",
+      "code": ""
+    },
+    "stats": {
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-12-25",
+      "pushedAt": "2026-03-06",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/84636840?v=4",
+      "latestRelease": null
+    }
   }
 }

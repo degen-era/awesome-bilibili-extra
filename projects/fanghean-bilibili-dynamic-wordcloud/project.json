@@ -18,5 +18,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/FangHean/bilibili-dynamic-wordcloud",
+    "images": [],
+    "summary": "通过访问B站动态的api获得某个用户的动态文本内容，过滤无关内容，通过jieba分词，输出词云图。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 4,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-07-22",
+      "pushedAt": "2025-12-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/222276098?v=4",
+      "latestRelease": null
+    }
   }
 }

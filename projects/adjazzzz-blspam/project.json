@@ -18,5 +18,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/ADJazzzz/BLSPAM",
+    "images": [
+      "https://raw.githubusercontent.com/ADJazzzz/BLSPAM/main/images/panel.png"
+    ],
+    "summary": "[](https://github.com/ADJazzzz/BLSPAM/releases/latest) [](https://github.com/ADJazzzz/BLSPAM/actions/workflows/build.yaml) [](https://github.com/ADJazzzz/BLSPAM/releases) [](https://github.com/ADJazzzz/BLSPAM)\n\n需要在浏览器上安装 Tampermonkey最新正式版 扩展插件\n\n若Tampermonkey版本 = 5.3.2，需要在浏览器扩展页面开启开发者模式并在Tampermonkey的详细信息中打开运行用户脚本 详见 使用独轮车可能会对直播间环境造成污染，若你的账号被封禁或禁言，本脚本、作者以及贡献者不负任何责任 本脚本会使用你的账号信息用于对B站相关API请求 本脚本只会对B站相关域名、依赖CDN 和 Github API 发起请求 部分地区可能无法从 CDN 获取相关依赖，请尝试修改host或开魔法\n\n| Github min | Github | greasyfork | | :--------------------------------------------------------------------------------------------------: | :----------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------: | | 安装 | 安装 ",
+    "features": [
+      "文字车",
+      "表情车",
+      "弹幕+1",
+      "弹幕复制"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "使用环境 - 需要在浏览器上安装 Tampermonkey最新正式版 扩展插件 注意事项 - 若Tampermonkey版本 = 5.3.2，需要在浏览器扩展页面开启开发者模式并在Tampermonkey的详细信息中打开运行用户脚本 详见 - 使用独轮车可能会对直播间环境造成污染，若你的账号被封禁或禁言，本脚本、作者以及贡献者不负任何责任 - 本脚本会使用你的账号信息用于对B站相关API请求 - 本脚本只会对B站相关域名、依赖CDN 和 Github API 发起请求 - 部分地区可能无法从 CDN 获取相关依赖，请尝试修改host或开魔法 安装 | Github min | Github | greasyfork | | :--------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------",
+      "code": ""
+    },
+    "stats": {
+      "stars": 67,
+      "forks": 8,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "bilibili-live",
+        "bilibili-live-tools"
+      ],
+      "homepage": null,
+      "createdAt": "2023-12-06",
+      "pushedAt": "2026-12-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/68748165?v=4",
+      "latestRelease": {
+        "tag": "2.0.0",
+        "publishedAt": "2026-12-24",
+        "url": "https://github.com/ADJazzzz/BLSPAM/releases/tag/2.0.0"
+      }
+    }
   }
 }

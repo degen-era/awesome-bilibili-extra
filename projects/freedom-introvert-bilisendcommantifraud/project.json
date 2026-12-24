@@ -17,5 +17,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/freedom-introvert/biliSendCommAntifraud",
+    "images": [
+      "https://raw.githubusercontent.com/freedom-introvert/biliSendCommAntifraud/main/截图1.jpg",
+      "https://raw.githubusercontent.com/freedom-introvert/biliSendCommAntifraud/main/截图2.jpg",
+      "https://raw.githubusercontent.com/freedom-introvert/biliSendCommAntifraud/main/Screenshot_2024-03-10-00-33-33-106_icu.freedomIntrovert.biliSendCommAntifraud.jpg",
+      "https://raw.githubusercontent.com/freedom-introvert/biliSendCommAntifraud/main/IMG_20230910_180229.jpg",
+      "https://raw.githubusercontent.com/freedom-introvert/biliSendCommAntifraud/main/IMG_20230910_180248.jpg",
+      "https://raw.githubusercontent.com/freedom-introvert/biliSendCommAntifraud/main/Screenshot_2024-03-05-11-42-14-854_icu.freedomIntrovert.biliSendCommAntifraud.jpg"
+    ],
+    "summary": "使用软件之前，如果你不了解阿瓦隆系统，请先阅读这篇文档：深挖b站如何控评-对阿瓦隆系统探究\n\n| 首页 | 菜单 | | -------------- | -------------- | | | |",
+    "features": [],
+    "install": {
+      "title": "使用方法",
+      "text": "首页的手动发送检查 先输入BV号、cv号或者链接，支持bilibili\\.com 标准链接和 b23\\.tv 短链接。支持视频、专栏、动态类型的评论区。 在评论输入框输入要发的评论，点击“发送并检测”，发出去会自动帮你检查一下，评论是否正常显示，或者被ShandowBan或者是系统秒删。如果被ban，你可以进一步操作，检查评论区将会去检查评论区是否戒严，如果没有戒严继续检查是否该评论仅在此评论区被ban；更多评论选项可以[扫描敏感词]、[申诉]、[删除发布的评论]……这里不多介绍。 如果你觉得输入表情之类的不方便，你可以在b站的评论输入框打好评论然后复制粘贴到这里。不过你在这里直接打方括号表情[doge]也无伤大雅。 Xposed劫持APP评论发送 在Xposed模块里启用并勾选哔哩哔哩，在哔哩哔哩APP里评论发送成功后，会调起本发评反诈进行检查，方便快捷！支持对评论回复的检查！ 测试用例，若发现失效（指不被ShadowBan或删）请发issues - 原批 - 依托答辩 - 文字狱",
+      "code": ""
+    },
+    "stats": {
+      "stars": 912,
+      "forks": 34,
+      "openIssues": 78,
+      "language": "Java",
+      "license": "AGPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-03-27",
+      "pushedAt": "2026-09-10",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/127455583?v=4",
+      "latestRelease": {
+        "tag": "6.4.5-fix",
+        "publishedAt": "2026-09-10",
+        "url": "https://github.com/freedom-introvert/biliSendCommAntifraud/releases/tag/6.4.5-fix"
+      }
+    }
   }
 }

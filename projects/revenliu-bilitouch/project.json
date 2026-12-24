@@ -17,5 +17,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/RevenLiu/BiliTouch",
+    "images": [],
+    "summary": "一个为移动端打造的Web端B站网页播放器交互重构的篡改猴脚本（Tampermonkey UserScript）。 支持两侧滑动调节亮度与音量、横向滑动调节时间进度、单击显隐工具栏、双击播放/暂停。让网页版拥有原生 App 般的使用体验。\n\n替换原生交互逻辑，单击显隐工具栏，双击播放/暂停。",
+    "features": [
+      "两侧手势滑动调节亮度与音量",
+      "横向手势滑动调节视频时间进度",
+      "替换原生交互逻辑，单击显隐工具栏，双击播放/暂停。",
+      "双指缩放及自由拖拽",
+      "按住倍速播放"
+    ],
+    "install": {
+      "title": "🔍 安装方式",
+      "text": "- 安装 Tampermonkey 插件 - 点击此处安装脚本 或 下载并手动导入",
+      "code": ""
+    },
+    "stats": {
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-12-23",
+      "pushedAt": "2026-04-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/142894908?v=4",
+      "latestRelease": null
+    }
   }
 }

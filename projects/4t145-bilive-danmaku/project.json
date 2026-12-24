@@ -17,5 +17,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/4t145/bilive-danmaku",
+    "images": [],
+    "summary": "[![Crates.io][crates-badge]][crates-url] [![Publish][ci-publish-badge]][ci-publish-url] [![Build][ci-build-badge]][ci-build-url]\n\n[crates-badge]: https://img.shields.io/crates/v/bilive-danmaku.svg [crates-url]: https://crates.io/crates/bilive-danmaku [ci-publish-badge]: https://github.com/4t145/bilive-danmaku/actions/workflows/publish.yml/badge.svg?branch=publish [ci-publish-url]: https://github.com/4t145/bilive-danmaku/actions/workflows/publish.yml/?branch=publish [ci-build-badge]: https://github.com/4t145/bilive-danmaku/actions/workflows/rust.yml/badge.svg?branch=master [ci-build-url]: https://github.com/4t145/bilive-danmaku/actions/workflows/rust.yml/?branch=master",
+    "features": [],
+    "install": {
+      "title": "使用",
+      "text": "通过websocket 通过使用 https://github.com/4t145/rudanmaku-core 这使你可以通过ws来获取事件，计划在未来支持ipc通讯（uds for linux，命名管道 for windows） 在Cargo.toml中加入 使用 数据类型在model模块中, 事件类型在event模块中",
+      "code": "bilive-danmaku = { version = \"0.3\", features = [\"rt_tokio\"] }"
+    },
+    "stats": {
+      "stars": 25,
+      "forks": 3,
+      "openIssues": 4,
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "topics": [
+        "bilibili",
+        "bilibili-api",
+        "bilibili-live",
+        "rudanmaku",
+        "rust",
+        "tokio",
+        "typescript",
+        "wasm"
+      ],
+      "homepage": null,
+      "createdAt": "2022-05-22",
+      "pushedAt": "2023-10-31",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/34513116?v=4",
+      "latestRelease": {
+        "tag": "v0.3.0",
+        "publishedAt": "2023-07-15",
+        "url": "https://github.com/4t145/bilive-danmaku/releases/tag/v0.3.0"
+      }
+    }
   }
 }

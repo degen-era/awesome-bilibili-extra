@@ -17,5 +17,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/xlz122/bilibili",
+    "images": [
+      "https://raw.githubusercontent.com/xlz122/bilibili/master/preview/home.jpg",
+      "https://raw.githubusercontent.com/xlz122/bilibili/master/preview/live.jpg",
+      "https://raw.githubusercontent.com/xlz122/bilibili/master/preview/ranking.jpg",
+      "https://raw.githubusercontent.com/xlz122/bilibili/master/preview/space.jpg",
+      "https://raw.githubusercontent.com/xlz122/bilibili/master/preview/search.jpg",
+      "https://raw.githubusercontent.com/xlz122/bilibili/master/preview/search-suggest.jpg"
+    ],
+    "summary": "需要 NodeJS 24.12.0+ 环境\n\n项目接口及接口文档请查看 bilibili-server",
+    "features": [],
+    "install": {
+      "title": "项目使用技术栈",
+      "text": "Next React TypeScript",
+      "code": ""
+    },
+    "stats": {
+      "stars": 34,
+      "forks": 18,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "nextjs-app-router",
+        "react",
+        "typescipt"
+      ],
+      "homepage": null,
+      "createdAt": "2022-10-23",
+      "pushedAt": "2026-05-20",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/39209777?v=4",
+      "latestRelease": null
+    }
   }
 }

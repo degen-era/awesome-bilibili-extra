@@ -17,5 +17,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/ChaceQC/bilibili_live_stream_code",
+    "images": [],
+    "summary": "1. 用于在准备直播时获取第三方推流码，以便可以绕开哔哩哔哩直播姬，直接在如OBS等软件中进行直播； 2. 支持开播时定义标题和分区； 3. 支持弹幕监控（含进场消息和礼物消息）以及发送弹幕；\n\n本程序仅用于学习和交流，禁止用于商业或其他目的，任何不当使用导致的问题自行负责。",
+    "features": [],
+    "install": {
+      "title": "使用教程",
+      "text": "1. 扫码登录B站账号； 2. 填写标题并选择分区（首次使用需要点击同步）； 3. 点击 开始直播 来开始直播； 4. 在 推流码 复制链接和推流码至第三方推流工具； 5. 在 弹幕 界面，可以查看并发送弹幕； 6. 点击 停止直播 或关闭软件来停止直播，使用 OBS 的 停止直播 并不会停止直播；",
+      "code": ""
+    },
+    "stats": {
+      "stars": 870,
+      "forks": 55,
+      "openIssues": 4,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-02-10",
+      "pushedAt": "2026-11-30",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/104264914?v=4",
+      "latestRelease": {
+        "tag": "v2.3.17",
+        "publishedAt": "2026-10-22",
+        "url": "https://github.com/ChaceQC/bilibili_live_stream_code/releases/tag/v2.3.17"
+      }
+    }
   }
 }

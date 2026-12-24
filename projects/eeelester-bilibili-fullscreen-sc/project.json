@@ -17,5 +17,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/eeelester/bilibili-fullscreen-sc",
+    "images": [],
+    "summary": "一款 Chrome 扩展，在 B 站直播全屏时显示醒目留言（SC），并在评论区显示 IP 属地。\n\n支持直播全屏和网页全屏显示 SC。 调整 SC 显示大小和初始位置，支持拖动和关闭留言。 在评论区显示 IP 属地。",
+    "features": [
+      "支持直播全屏和网页全屏显示 SC。",
+      "调整 SC 显示大小和初始位置，支持拖动和关闭留言。",
+      "在评论区显示 IP 属地。"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "Chrome 应用商店 1. 使用 Chrome 打开 Chrome 应用商店。 2. 搜索「B站助手，全屏显示SC，评论显示IP属地」。 3. 点击「添加至 Chrome」，按提示完成安装。 本地安装 1. 从 Releases 下载以 -chrome.zip 结尾的扩展包，并解压到固定目录。 2. 在 Chrome 地址栏输入 chrome://extensions，开启「开发者模式」。 3. 点击「加载已解压的扩展程序」，选择解压后包含 manifest.json 的文件夹。 安装或更新后，刷新已打开的 B 站页面使扩展生效。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 32,
+      "forks": 4,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "fullscreen",
+        "iplocation",
+        "sc"
+      ],
+      "homepage": "https://chromewebstore.google.com/detail/jjdikoohpkmojclibdjmmbdjdmnoigaa",
+      "createdAt": "2023-12-12",
+      "pushedAt": "2026-11-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/11475842?v=4",
+      "latestRelease": {
+        "tag": "0.11.1",
+        "publishedAt": "2026-11-03",
+        "url": "https://github.com/eeelester/bilibili-fullscreen-sc/releases/tag/0.11.1"
+      }
+    }
   }
 }

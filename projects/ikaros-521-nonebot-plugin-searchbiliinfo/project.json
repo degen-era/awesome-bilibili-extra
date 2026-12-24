@@ -17,5 +17,43 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Ikaros-521/nonebot_plugin_searchBiliInfo",
+    "images": [
+      "https://raw.githubusercontent.com/Ikaros-521/nonebot_plugin_searchBiliInfo/master/docs/search.png",
+      "https://raw.githubusercontent.com/Ikaros-521/nonebot_plugin_searchBiliInfo/master/docs/live_info.png",
+      "https://raw.githubusercontent.com/Ikaros-521/nonebot_plugin_searchBiliInfo/master/docs/guard.png",
+      "https://raw.githubusercontent.com/Ikaros-521/nonebot_plugin_searchBiliInfo/master/docs/search_name.png",
+      "https://raw.githubusercontent.com/Ikaros-521/nonebot_plugin_searchBiliInfo/master/docs/income.png",
+      "https://raw.githubusercontent.com/Ikaros-521/nonebot_plugin_searchBiliInfo/master/docs/watch.png"
+    ],
+    "summary": "✨ NoneBot b站用户信息查询插件 ✨\n\n适用于nonebot2 v11/red 的b站用户信息查询插件【粉丝、舰团信息；直播收益数据；直播观看信息；关键词搜昵称、UID；主播营收榜单；查成分；查牌子等】 （ps：微调源码可以兼容其他版本） 调用的相关API源自b站官方接口、danmakus.com和vtbs.fun\n\n本项目部分功能已经失效，多是第三方接口挂了，也懒得修了，不能用的功能就无视吧。\n\n🔧 开发环境 💿 安装 - 1. nb-cli安装（推荐） - 2. 本地安装 - 3. pip安装 - 更新版本 🔧 配置 - cookie获取方式 - env配置 🎉 功能 👉 命令(命令前缀自行替换喵) - /查帮助 - /查 - /查直播 - /查舰团 - /查昵称 - /查收益 - /查观看 - /查观看2 - /查弹幕 - /查弹幕2 - /查牌子 - /查人气 - /查装扮 - /营收 - /涨粉 - /DD风云榜 或 /dd风云榜 或 /风云榜 (寄了) - /v详情 或 /V详情 或 /v详细 或 /V详细 - /v直播势 或 /V直播势 - /v急上升 或 /V急上升 - /v急下降 或 /V急下降 - /v舰团 或 /V舰团 - /vdd 或 /VDD 或 /VDD风云榜 或 /vdd风云榜 - /V宏观 或 /v宏观 - /dmk查用户 或 /DMK查用户 - /dmk查直播 或 /DMK查直播 - /dmk分析 或 /DMK分析 - /blg查弹幕 或 /BLG查弹幕 - /blg查入场 或 /BLG查入场 - /blg查礼物 或 /BLG查礼物 - /blg直播记录 或 /BLG直播记录 - /blg直播间sc 或 /BLG直播间SC - /icu查直播 或 /ICU查直播 或 /matsuri查直播 - /lap查用户 或 /LAP",
+    "features": [],
+    "install": {
+      "title": "💿 安装",
+      "text": "环境依赖aiohttp和nonebotpluginhtmlrender库 部分功能需要获取自己的cookie，配置env后才能正常使用！ 1. nb-cli安装（推荐） 在你bot工程的文件夹下，运行cmd（运行路径要对啊），执行nb命令安装插件，插件配置会自动添加至配置文件 2. 本地安装 先安装下 aiohttp 和 htmlrender 将项目clone到你的机器人插件下的对应插件目录内（一般为机器人文件夹下的src/plugins），然后把nonebotpluginsearchBiliInfo文件夹里的内容拷贝至上一级目录即可。 clone命令参考（得先装git，懂的都懂）： 也可以直接下载压缩包到插件目录解压，然后同样提取nonebotpluginsearchBiliInfo至上一级目录。 目录结构： 3. pip安装 打开 nonebot2 项目的 文件, 在其中写入 当然，如果是默认nb-cli创建的nonebot2的话，在bot路径的的中添加即可 pyproject.toml配置例如： 更新版本",
+      "code": "nb plugin install nonebot_plugin_searchBiliInfo"
+    },
+    "stats": {
+      "stars": 81,
+      "forks": 6,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "nonebot-plugin",
+        "nonebot2",
+        "plugin",
+        "python"
+      ],
+      "homepage": "https://www.bilibili.com/video/BV1sR4y1y7Bo",
+      "createdAt": "2022-10-24",
+      "pushedAt": "2024-04-30",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/40910637?v=4",
+      "latestRelease": null
+    }
   }
 }

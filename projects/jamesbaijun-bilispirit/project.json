@@ -18,5 +18,32 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/JamesBaiJun/BiliSpirit",
+    "images": [
+      "https://raw.githubusercontent.com/JamesBaiJun/BiliSpirit/master/BiliSpirit/Images/bilibili.png",
+      "https://raw.githubusercontent.com/JamesBaiJun/BiliSpirit/master/BiliSpirit/image/Snipaste_1.png",
+      "https://raw.githubusercontent.com/JamesBaiJun/BiliSpirit/master/BiliSpirit/image/Snipaste_2.png",
+      "https://raw.githubusercontent.com/JamesBaiJun/BiliSpirit/master/BiliSpirit/image/Snipaste_3.png"
+    ],
+    "summary": "用来自娱自乐的WPF B站客户端项目，主要用于练手。有什么好的想法可以告诉我，我们相互学习，共同进步！",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 10,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "C#",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-09-13",
+      "pushedAt": "2024-06-17",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/42957381?v=4",
+      "latestRelease": null
+    }
   }
 }

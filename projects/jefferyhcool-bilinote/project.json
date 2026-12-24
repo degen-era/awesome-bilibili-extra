@@ -19,5 +19,53 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/JefferyHcool/BiliNote",
+    "images": [
+      "https://raw.githubusercontent.com/JefferyHcool/BiliNote/master/doc/image1.png",
+      "https://raw.githubusercontent.com/JefferyHcool/BiliNote/master/doc/image3.png",
+      "https://raw.githubusercontent.com/JefferyHcool/BiliNote/master/doc/image.png",
+      "https://raw.githubusercontent.com/JefferyHcool/BiliNote/master/doc/image4.png",
+      "https://raw.githubusercontent.com/JefferyHcool/BiliNote/master/doc/image5.png",
+      "https://raw.githubusercontent.com/JefferyHcool/BiliNote/master/doc/remote-install-wechat.png"
+    ],
+    "summary": "AI 视频笔记生成工具 让 AI 为你的视频做笔记\n\n🚀 BiliNote Pro · 在线版\n\n不想折腾部署？访问 www.bilinote.app 即开即用 —— 免安装、免配置环境、免下模型，注册即可把视频转成笔记。 本地部署遇到的依赖、代理、模型下载这些坑，云端版统统不用管。\n\nBiliNote 是一个开源的 AI 视频笔记助手，支持通过哔哩哔哩、YouTube、抖音等视频链接，自动提取内容并生成结构清晰、重点明确的 Markdown 格式笔记。支持插入截图、原片跳转、AI 问答等功能。\n\n💡 想直接用、不想本地部署？ —— BiliNote Pro 在线版 www.bilinote.app 已上线，云端托管、开箱即用，省去依赖安装 / 代理配置 / 模型下载的全部麻烦。\n\n直接访问 www.bilinote.app 即可使用 BiliNote Pro 在线版，无需本地部署。",
+    "features": [
+      "支持多平台：Bilibili、YouTube、本地视频、抖音、快手",
+      "支持返回笔记格式选择",
+      "支持笔记风格选择",
+      "支持多模态视频理解",
+      "支持多版本记录保留",
+      "支持自行配置 GPT 大模型（OpenAI、DeepSeek、Qwen 等）",
+      "本地模型音频转写（支持 Fast-Whisper、MLX-Whisper、Groq、BCut）",
+      "GPT 大模型总结视频内容",
+      "自动生成结构化 Markdown 笔记",
+      "可选插入截图（自动截取）"
+    ],
+    "install": {
+      "title": "🌐 在线使用（推荐）",
+      "text": "直接访问 www.bilinote.app 即可使用 BiliNote Pro 在线版，无需本地部署。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 7988,
+      "forks": 1015,
+      "openIssues": 193,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": "https://www.bilinote.app/",
+      "createdAt": "2025-04-13",
+      "pushedAt": "2026-12-18",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/63531681?v=4",
+      "latestRelease": {
+        "tag": "v2.4.5",
+        "publishedAt": "2026-08-25",
+        "url": "https://github.com/JefferyHcool/BiliNote/releases/tag/v2.4.5"
+      }
+    }
   }
 }

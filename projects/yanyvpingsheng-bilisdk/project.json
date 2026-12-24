@@ -17,5 +17,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/yanyvpingsheng/biliSDK",
+    "images": [],
+    "summary": "2022年8月6日 - 哔哩哔哩直播弹幕JAVA-SDK，提供自动化的用户信息持久化管理、用户头像下载及管理等功能(最新版V0.1.0)。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 9,
+      "forks": 2,
+      "openIssues": 1,
+      "language": "Java",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-08-03",
+      "pushedAt": "2022-08-06",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/26628962?v=4",
+      "latestRelease": null
+    }
   }
 }

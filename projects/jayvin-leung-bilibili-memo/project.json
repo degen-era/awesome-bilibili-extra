@@ -17,5 +17,49 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Jayvin-Leung/Bilibili-Memo",
+    "images": [],
+    "summary": "B站收藏视频备注+自动备份、视频笔记下载、分p/合集视频随机播放……\n\nGreasyfork：https://greasyfork.org/zh-CN/scripts/528432 Greasyfork镜像：https://gfork.dahi.icu/zh-CN/scripts/528432 Github：https://github.com/Jayvin-Leung/Bilibili-Memo/releases Gitee：https://gitee.com/JayvinLeung/Bilibili-Memo/releases\n\n该项目是一款油猴脚本插件，需要依赖脚本管理器来运行，如Tampermonkey（篡改猴）或Violentmonkey（暴力猴）等 该插件是个三合一功能合集，可以单独使用其中的一个或多个，但所有功能的代码逻辑会完整加载 该插件基于B站的「新版」网页端（B站个人空间可切换新版/旧版）制作，部分功能在旧版网页端中无法使用 本人能力有限，只对插件进行了轻度测试以确保功能正常稳定，但仍可能存在未测试到的bug，当然，有问题我会尽快跟进处理，同时也希望大家多多提出改进建议\n\n如果您能接受以上几点，那么请继续往下查看该插件的功能描述，如果符合您的需求，欢迎安装使用！！！",
+    "features": [
+      "支持在收藏视频时添加备注信息",
+      "支持在收藏夹中快速查看和管理各个视频的备注信息",
+      "支持将插件数据（如收藏视频的备注信息等）备份到云端（金山文档WPS），并按情况从云端恢复到本地",
+      "支持按时间间隔自动备份，减轻老是忘记备份的烦恼",
+      "同时也提供常见的导入导出功能，多种备份手段组合使用"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "- Greasyfork：https://greasyfork.org/zh-CN/scripts/528432 - Greasyfork镜像：https://gfork.dahi.icu/zh-CN/scripts/528432 - Github：https://github.com/Jayvin-Leung/Bilibili-Memo/releases - Gitee：https://gitee.com/JayvinLeung/Bilibili-Memo/releases",
+      "code": ""
+    },
+    "stats": {
+      "stars": 14,
+      "forks": 0,
+      "openIssues": 2,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "memo",
+        "note",
+        "remark",
+        "tampermonkey",
+        "userscript",
+        "violentmonkey"
+      ],
+      "homepage": "https://www.bilibili.com/video/BV1Q2XRYyETJ",
+      "createdAt": "2025-03-01",
+      "pushedAt": "2025-07-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/118683529?v=4",
+      "latestRelease": {
+        "tag": "v1.1.1",
+        "publishedAt": "2025-07-03",
+        "url": "https://github.com/Jayvin-Leung/Bilibili-Memo/releases/tag/v1.1.1"
+      }
+    }
   }
 }

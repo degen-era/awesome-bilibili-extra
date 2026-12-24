@@ -17,5 +17,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lemonmindyes/bilibili_comment_crawl",
+    "images": [],
+    "summary": "本人比较喜欢做情感分析的NLP项目，因此突发奇想想到去B站收集信息。\n\n1、声明 2、url参数解析 3、如何爬取想要的视频评论 4、核心代码 5、BUG提示 6、资源包获取方式\n\n⭐重点：但是本项目只是学习使用，如果用作任何其他用途，本人概不负责！！！⚠⚠⚠",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 69,
+      "forks": 6,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "corpus-data",
+        "crawler",
+        "python",
+        "requests",
+        "spider"
+      ],
+      "homepage": null,
+      "createdAt": "2022-12-13",
+      "pushedAt": "2026-02-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/64630255?v=4",
+      "latestRelease": null
+    }
   }
 }

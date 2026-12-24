@@ -17,5 +17,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/kaze-k/bilibili-bangumi",
+    "images": [
+      "https://github.com/kaze-k/bilibili-bangumi/raw/main/public/icon.png"
+    ],
+    "summary": "Bilibili Bangumi是一个bilibili追番时间表的浏览器插件，可以查看番剧时间表（前后共15天的番剧更新），查看最新番剧的评分、播放数、弹幕数、追番数、点赞量、投币量、收藏量、分享量、评论量，番剧更新提醒，搜索bilibili的番剧。\n\n[x] Microsoft Edge [x] Google Chrome [ ] Firefox\n\nGithub Microsoft Edge Addons",
+    "features": [],
+    "install": {
+      "title": "下载",
+      "text": "- Github - Microsoft Edge Addons",
+      "code": ""
+    },
+    "stats": {
+      "stars": 1,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili",
+        "chrome-extension",
+        "edge-extension"
+      ],
+      "homepage": null,
+      "createdAt": "2023-08-17",
+      "pushedAt": "2025-12-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/74790971?v=4",
+      "latestRelease": {
+        "tag": "v0.4.2",
+        "publishedAt": "2025-12-14",
+        "url": "https://github.com/kaze-k/bilibili-bangumi/releases/tag/v0.4.2"
+      }
+    }
   }
 }

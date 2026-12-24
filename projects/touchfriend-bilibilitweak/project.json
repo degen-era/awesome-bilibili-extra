@@ -18,5 +18,55 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/TouchFriend/BiliBiliTweak",
+    "images": [
+      "https://raw.githubusercontent.com/TouchFriend/BiliBiliTweak/main/Screenshot/combined_original_resolution.png",
+      "https://raw.githubusercontent.com/TouchFriend/BiliBiliTweak/main/Screenshot/3x_speed.PNG",
+      "https://raw.githubusercontent.com/TouchFriend/BiliBiliTweak/main/Screenshot/setting.PNG"
+    ],
+    "summary": "[](https://github.com/TouchFriend/BiliBiliTweak/releases)\n\n一个基于 iOS 逆向分析 的 哔哩哔哩无广告越狱插件，用于移除客户端广告并优化播放体验。\n\n⚠️ 插件适用于 越狱设备，支持巨魔注入",
+    "features": [
+      "🚫 去除启动页、信息流、详情页等广告",
+      "👁️ 可选隐藏底部加号、会员购及「我的」中的不常用服务",
+      "⏩ 新增 3 倍速播放功能（仅限 8.41.0、8.76.0 版本）",
+      "修改默认播放速度",
+      "修改关注页的默认版块"
+    ],
+    "install": {
+      "title": "🚀 快速安装（推荐）",
+      "text": "在 越狱设备 上打开 Cydia 应用： 1. 进入 软件源 → 编辑 → 添加 2. 添加以下软件源地址： 1. 确认源列表中出现 TouchFriend's Repo 2. 打开 TouchFriend's Repo → 插件 3. 安装 BiliBiliTweak 4. 重启 App（或 Respring） ------",
+      "code": "https://touchfriend.github.io"
+    },
+    "stats": {
+      "stars": 49,
+      "forks": 2,
+      "openIssues": 1,
+      "language": "Objective-C",
+      "license": "MIT",
+      "topics": [
+        "arm64",
+        "bilibili",
+        "bilibili-danmaku",
+        "hook",
+        "ios",
+        "ios-reverse",
+        "ios-tweak",
+        "objective-c",
+        "reverse-engineering"
+      ],
+      "homepage": "https://t.me/TouchWorldFuckAd",
+      "createdAt": "2025-06-05",
+      "pushedAt": "2026-04-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/17745878?v=4",
+      "latestRelease": {
+        "tag": "2.6.1",
+        "publishedAt": "2026-04-19",
+        "url": "https://github.com/TouchFriend/BiliBiliTweak/releases/tag/2.6.1"
+      }
+    }
   }
 }

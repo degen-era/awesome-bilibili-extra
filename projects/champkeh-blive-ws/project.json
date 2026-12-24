@@ -18,5 +18,40 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/champkeh/blive-ws",
+    "images": [
+      "https://raw.githubusercontent.com/champkeh/blive-ws/master/assets/demo.png",
+      "https://raw.githubusercontent.com/champkeh/blive-ws/master/assets/deploy-step1.png",
+      "https://raw.githubusercontent.com/champkeh/blive-ws/master/assets/deploy-step2.png",
+      "https://raw.githubusercontent.com/champkeh/blive-ws/master/assets/deploy-step3.png"
+    ],
+    "summary": "B站直播间 WebSocket 代理服务，可用于实时获取直播间弹幕相关数据。\n\n关于这个代理服务，可查看 websocket重构 了解更多细节。\n\n演示地址: https://blive.deno.dev\n\n⚠️⚠️⚠️ 上面这个演示地址采用的是 公共代理 服务，这个服务是部署在免费的 Deno Deploy 上面的，稳定性不能保证，仅用于演示的目的。 如果需要使用，请 自行部署。\n\n目前仅支持部署到 Deno Deploy，请自行注册账号。如果需要部署到其他平台，欢迎PR。",
+    "features": [],
+    "install": {
+      "title": "部署指南",
+      "text": "目前仅支持部署到 Deno Deploy，请自行注册账号。如果需要部署到其他平台，欢迎PR。 部署到 Deno Deploy 1. fork本仓库 2. 在 Deploy 上创建项目 选择 Deploy an existing GitHub repository，如下图所示： 3. 项目配置 & 部署 选择刚 fork 的仓库及分支，构建模式选择 Github Action，然后点击 Add Build Step，如下图所示： 4. 获取代理地址 恭喜你，到这一步，就已经部署成功了。 切换到 设置 选项卡下面获取 ws 地址，如下图所示，ws 地址为：wss://bright-coyote-40.deno.dev",
+      "code": ""
+    },
+    "stats": {
+      "stars": 84,
+      "forks": 33,
+      "openIssues": 6,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "danmaku",
+        "live"
+      ],
+      "homepage": "https://blive.deno.dev",
+      "createdAt": "2022-07-09",
+      "pushedAt": "2024-01-31",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/7316006?v=4",
+      "latestRelease": null
+    }
   }
 }

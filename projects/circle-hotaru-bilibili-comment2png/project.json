@@ -17,5 +17,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/circle-hotaru/bilibili-comment2png",
+    "images": [],
+    "summary": "供 Bilibili UP 主与观众互动，将 Bilibili 视频评论区的评论转换成 PNG，应用场景如：呈现观众评论、评论互动、频道 Q&A，将会陆续完善其他功能，敬请期待！\n\nAI 总结评论 无评论获取数量上限 自由修改评论外观 ZIP 压缩包打包下载 评论内容为文件名",
+    "features": [],
+    "install": {
+      "title": "Installation & Usage",
+      "text": "1. Clone or Download the repository (Depending on whether you are using HTTPS or SSH) 2. Install dependencies 3. Start the application After the application starts visit http://localhost:8080 to view it in the browser.",
+      "code": "git clone https://github.com/circle-hotaru/bilibili-comment2png.git\ncd bilibili-comment2png"
+    },
+    "stats": {
+      "stars": 16,
+      "forks": 4,
+      "openIssues": 5,
+      "language": "Vue",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "vuejs"
+      ],
+      "homepage": "https://bilibili.incircle.dev",
+      "createdAt": "2020-07-02",
+      "pushedAt": "2026-06-11",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/48060080?v=4",
+      "latestRelease": {
+        "tag": "v0.1.1",
+        "publishedAt": "2022-05-16",
+        "url": "https://github.com/circle-hotaru/bilibili-comment2png/releases/tag/v0.1.1"
+      }
+    }
   }
 }

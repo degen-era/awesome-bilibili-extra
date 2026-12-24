@@ -17,5 +17,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/insorker/Bilibili-Minus-Minus",
+    "images": [
+      "https://insorker-bucket.oss-cn-hangzhou.aliyuncs.com/img/blog/BMM_README_1.PNG",
+      "https://insorker-bucket.oss-cn-hangzhou.aliyuncs.com/img/blog/BMM_README_2.PNG"
+    ],
+    "summary": "简化网页版B站视频界面",
+    "features": [],
+    "install": {
+      "title": "使用",
+      "text": "油猴脚本安装",
+      "code": ""
+    },
+    "stats": {
+      "stars": 3,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-08-30",
+      "pushedAt": "2023-02-15",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/55915168?v=4",
+      "latestRelease": null
+    }
   }
 }

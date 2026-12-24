@@ -17,5 +17,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/knva/nonebot_plugin_biliav",
+    "images": [
+      "https://v2.nonebot.dev/logo.png"
+    ],
+    "summary": "✨ NoneBot biliav小程序 查看插件 ✨\n\n或者https://b23.tv/m9e5LbH (可以通过bb23tv配置项开关是否解析b23.tv的链接)\n\n或者av170001BV17x411w7KChttps://b23.tv/m9e5LbH ,会返回3条视频信息(即支持单条消息解析多条不同类型或同类型的视频号,可以通过bsleeptime配置项配置返回的消息之间的延迟)",
+    "features": [],
+    "install": {
+      "title": "使用方式",
+      "text": "发送: av170001 或者BV17x411w7KC 或者https://b23.tv/m9e5LbH (可以通过bb23tv配置项开关是否解析b23.tv的链接) 或者av170001BV17x411w7KChttps://b23.tv/m9e5LbH ,会返回3条视频信息(即支持单条消息解析多条不同类型或同类型的视频号,可以通过bsleeptime配置项配置返回的消息之间的延迟) 返回b站小程序对应的视频",
+      "code": ""
+    },
+    "stats": {
+      "stars": 17,
+      "forks": 5,
+      "openIssues": 4,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-03-04",
+      "pushedAt": "2024-09-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/9247530?v=4",
+      "latestRelease": {
+        "tag": "1.0.11",
+        "publishedAt": "2023-01-19",
+        "url": "https://github.com/knva/nonebot_plugin_biliav/releases/tag/1.0.11"
+      }
+    }
   }
 }

@@ -17,5 +17,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/xuzhb24/BiliPlayer",
+    "images": [
+      "https://raw.githubusercontent.com/xuzhb24/BiliPlayer/master/screenshot/1_首页_推荐1.webp",
+      "https://raw.githubusercontent.com/xuzhb24/BiliPlayer/master/screenshot/2_首页_推荐2.webp",
+      "https://raw.githubusercontent.com/xuzhb24/BiliPlayer/master/screenshot/4_首页_社区.webp",
+      "https://raw.githubusercontent.com/xuzhb24/BiliPlayer/master/screenshot/5_首页_周榜.webp",
+      "https://raw.githubusercontent.com/xuzhb24/BiliPlayer/master/screenshot/6_动态_综合.webp",
+      "https://raw.githubusercontent.com/xuzhb24/BiliPlayer/master/screenshot/7_动态_视频.webp"
+    ],
+    "summary": "因为觉得哔哩哔哩的播放器UI和设计挺不错的，所以就模仿哔哩哔哩播放器部分搭建了一个大体的框架，自己做了一个视频应用，先看一下效果。\n\n| | | | | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | | | | | | | | | | | | |\n\n如果图片加载不出来的话，可以直接查看screenshot目录里面的截图，在screenshot目录里面也有一个BiliPlayer.apk，可以直接安装体验。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 18,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "Kotlin",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-03-04",
+      "pushedAt": "2025-06-13",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/43301503?v=4",
+      "latestRelease": null
+    }
   }
 }

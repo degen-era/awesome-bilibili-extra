@@ -17,5 +17,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/rxliuli/bilibili-markdown",
+    "images": [
+      "https://raw.githubusercontent.com/rxliuli/bilibili-markdown/main/docs/assets/feat.png"
+    ],
+    "summary": "为 bilibili 专栏的新版编辑器增加粘贴 markdown 的功能，将 markdown 内容导入到专栏的编辑器中。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 32,
+      "forks": 0,
+      "openIssues": 4,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": "https://chromewebstore.google.com/detail/bilibili-markdown/gnhfnomkebeabllbfnodhhhebnieehoe",
+      "createdAt": "2024-01-26",
+      "pushedAt": "2025-01-01",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/24560368?v=4",
+      "latestRelease": {
+        "tag": "v0.3.2",
+        "publishedAt": "2025-01-01",
+        "url": "https://github.com/rxliuli/bilibili-markdown/releases/tag/v0.3.2"
+      }
+    }
   }
 }

@@ -18,5 +18,48 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/pandaGao/bilibili-live-helper",
+    "images": [],
+    "summary": "[](http://forthebadge.com) [](http://forthebadge.com) [](http://forthebadge.com)\n\nBilibili直播弹幕库 for Mac / Windows / Linux\n\n由于历史包袱比较多,弹幕库v1版本即将停止维护,模块化的v2版本正在开发中,后续发布新版本时会使用新的仓库，这个仓库马上会被Archive,目前的issue我都会考虑在v2中实现",
+    "features": [
+      "支持 MacOS Windows Linux",
+      "老爷、用户等级、勋章等级标识同步B站原生颜色体系",
+      "支持显示粉丝勋章和活动头衔",
+      "支持舰队相关弹幕",
+      "舰队船员进入提示",
+      "舰队船员弹幕标识",
+      "购买舰队提示",
+      "实时更新房间关注",
+      "实时显示房间关注数",
+      "新用户关注时弹幕提示"
+    ],
+    "install": {
+      "title": "Download",
+      "text": "最新版本 v1.1.3 点此前往下载",
+      "code": ""
+    },
+    "stats": {
+      "stars": 562,
+      "forks": 56,
+      "openIssues": 29,
+      "language": "Vue",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-live",
+        "electron",
+        "electron-vue",
+        "vue"
+      ],
+      "homepage": null,
+      "createdAt": "2017-04-15",
+      "pushedAt": "2023-01-04",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/4037409?v=4",
+      "latestRelease": null
+    }
   }
 }

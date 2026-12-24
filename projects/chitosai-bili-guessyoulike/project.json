@@ -17,5 +17,29 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/chitosai/bili-guessYouLike",
+    "images": [
+      "https://wx2.sinaimg.cn/mw1024/9bd81530gy1forjvhrv60j20zk0m87eb.jpg"
+    ],
+    "summary": "制作本插件基于一个很常见的现象，就是虽然B站首页列了一万个视频，但是我一个都不想看！ 每次都很羡慕app上的猜你喜欢，为什么PC上没有猜你喜欢啊！！ 只能自己做一个了！！！（并没有",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 97,
+      "forks": 18,
+      "openIssues": 3,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2018-02-23",
+      "pushedAt": "2022-01-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/1511411?v=4",
+      "latestRelease": null
+    }
   }
 }

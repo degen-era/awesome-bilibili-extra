@@ -18,5 +18,50 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/ddiu8081/bilicli",
+    "images": [
+      "https://raw.githubusercontent.com/ddiu8081/bilicli/main/screenshot.gif"
+    ],
+    "summary": "[](https://www.npmjs.com/package/bilicli)\n\nApi driven by blive-message-listener.\n\nbash npx bilicli live [...options] npx bilicli live-full [...options]",
+    "features": [
+      "舰长与房管标识",
+      "分类查看",
+      "数据统计",
+      "本地记录保存",
+      "筛选面板",
+      "发送弹幕"
+    ],
+    "install": {
+      "title": "Usage",
+      "text": "Arguments - roomid: B站直播间房间号，支持短id Options - -h, --help: 显示帮助信息 - --no-badge: 隐藏用户牌子信息 - --no-rank: 隐藏用户榜单排名信息",
+      "code": "npx bilicli live <room_id> [...options]\nnpx bilicli live-full <room_id> [...options]"
+    },
+    "stats": {
+      "stars": 121,
+      "forks": 2,
+      "openIssues": 4,
+      "language": "Vue",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "bilibili-live",
+        "danmaku",
+        "terminal",
+        "tui"
+      ],
+      "homepage": "https://npmjs.com/bilicli",
+      "createdAt": "2022-09-03",
+      "pushedAt": "2022-12-21",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/1998168?v=4",
+      "latestRelease": {
+        "tag": "v0.4.3",
+        "publishedAt": "2022-12-01",
+        "url": "https://github.com/ddiu8081/bilicli/releases/tag/v0.4.3"
+      }
+    }
   }
 }

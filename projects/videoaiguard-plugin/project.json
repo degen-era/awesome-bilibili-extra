@@ -18,5 +18,52 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/VideoAIGuard/plugin",
+    "images": [
+      "https://raw.githubusercontent.com/VideoAIGuard/plugin/main/icons/icon128.png",
+      "https://raw.githubusercontent.com/VideoAIGuard/plugin/main/docs/assets/readme-ai-script-feedback.png",
+      "https://raw.githubusercontent.com/VideoAIGuard/plugin/main/docs/assets/readme-ai-comment-feedback.png",
+      "https://imgbed.xiaobaozi.cn/file/blog/插件管理界面.webp"
+    ],
+    "summary": "面向 B 站、抖音与小红书网页端的开源 AI 内容治理浏览器扩展。\n\n项目官网 · vag.xiaobaozi.cn · 实时审核看板\n\n功能展示 · 安装 · 快速开始 · 反馈机制 · 使用教程 · English\n\n如果 VideoAIGuard 帮你高效辨别 AI 文案并净化了评论区，欢迎点一个 Star，让更多 B 站用户找到它。\n\nVideoAIGuard 是一款面向 B 站、抖音与小红书网页端的 AI 内容治理浏览器扩展。在 B 站提供视频 AI 文案评分与标注，在三平台统一提供突破平台黑名单人数上限的本地十万级外部黑名单与 AI 复核社区共享屏蔽池，帮你快速筛出好内容、长久保持评论区清爽。\n\n视频 AI 文案检测与标注 分析视频标题、简介与字幕给出 AI 感评分，支持在视频信息区提交「疑似 AI 文案」或「非 AI 文案」标注。 AI 评论识别与屏蔽 从 B 站原生评论菜单提交「疑似 AI 评论」，本机立即折叠该作者评论，并由服务端复核后同步至共享名单。\n\n| 平台 | 视频 AI 文案评分 | 评论区三分类屏蔽 | 个人主页三分类屏蔽 | 十万级本机外部黑名单 | 社区共享屏蔽池 | | :--- | :---: | :---: | :---: | :---: | :---: | | B 站（bilibili.com） | ✅ | ✅ 评论右侧「⋯」 | ✅ 主页右上角「⋯」 | ✅ | ✅ | | 抖音（douyin.com） | — | ✅ 评论右侧「⋯」 | ✅ 主页右上角「⋯」 | ✅ | ✅ | | 小红书（xiaohongshu.com） | — | ✅ 评论右侧「⋯」 | ✅ 主页右上角「⋯」 | ✅ | ✅ |",
+    "features": [],
+    "install": {
+      "title": "为什么使用它",
+      "text": "- 突破平台黑名单上限（十万级外部黑名单）：不占用 B 站（1000 人上限）、抖音、小红书原生拉黑名额，本地可容纳 10 万+ 屏蔽账号，并在独立高级设置页支持按平台检索、一键解封与 JSON 导入/导出备份。 - 三平台评论与主页治理：在 B 站、抖音、小红书评论区及个人主页原生菜单中一键标记 AI 账号、广告号或诈骗引流，本机零延迟隐藏，并由社区 AI 复核后同步至全网共享屏蔽池。 - 视频 AI 文案评分：分析 B 站视频标题、简介与字幕内容，在首页卡片与播放页展示三档 AI 感评分和社区标注。 - 识别无字幕视频：可选用 Groq Whisper 转录音频，再进行视频 AI 文案分析。 - 社区共享与众包：检测评分、文案标注与三平台屏蔽名单均在后台静默同步，并开放实时共享审核数据看板与开源后端。 - 模型与后端自由：支持 OpenAI 兼容、Anthropic 兼容、System One 与本地模型（Ollama / LM Studio / vLLM），并可在高级设置页自由配置多个主用/备用共享后端。 - 保留完全控制权：高级设置页提供分平台屏蔽开关、封面角标开关、共享屏蔽池",
+      "code": ""
+    },
+    "stats": {
+      "stars": 857,
+      "forks": 52,
+      "openIssues": 2,
+      "language": "TypeScript",
+      "license": "GPL-2.0",
+      "topics": [
+        "ai-content-detection",
+        "bilibili",
+        "blocklist",
+        "browser-extension",
+        "chrome-extension",
+        "douyin",
+        "edge-extension",
+        "firefox-extension",
+        "llm",
+        "typescript",
+        "xiaohongshu"
+      ],
+      "homepage": "https://vag.xiaobaozi.cn/",
+      "createdAt": "2025-03-24",
+      "pushedAt": "2026-12-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/372556666?v=4",
+      "latestRelease": {
+        "tag": "v2.0.4",
+        "publishedAt": "2026-12-23",
+        "url": "https://github.com/VideoAIGuard/plugin/releases/tag/v2.0.4"
+      }
+    }
   }
 }

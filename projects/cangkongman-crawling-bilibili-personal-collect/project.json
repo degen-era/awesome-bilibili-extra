@@ -17,5 +17,29 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/cangkongman/crawling-bilibili-personal-collect",
+    "images": [
+      "https://user-images.githubusercontent.com/70691271/162960207-bcc4f770-df3d-4c91-8198-340d664fe6e7.png"
+    ],
+    "summary": "爬取bilibili的自己账号的收藏夹信息，并且json转excel存储 防止自己收藏夹什么视频被删都不知道\n\n2.通过爬取的收藏夹的id，再爬取各个收藏夹的每一页（一页最多20个视频）\n\n3.再稍微整理，得到每个收藏夹的json文件\n\n1.从上一步的json文件中，提取出图片url\n\n可视化 写入excel 大概如下图所示，不过上次没失效，而这次失效的视频会在右下角标记出来。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 75,
+      "forks": 5,
+      "openIssues": 2,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-05-19",
+      "pushedAt": "2022-09-07",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/70691271?v=4",
+      "latestRelease": null
+    }
   }
 }

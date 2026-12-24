@@ -17,5 +17,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/hakadao/bilibili-simple-home",
+    "images": [
+      "https://user-images.githubusercontent.com/33394391/203888936-3c80b16d-f6ee-4bf0-adfe-18df11cca975.jpg",
+      "https://cdn.jsdelivr.net/gh/hakadao/bilibili-simple-home@master/preview/setting-preview.png",
+      "https://i.loli.net/2020/09/22/OeU6xdqKCujzIL4.png"
+    ],
+    "summary": "事实上现在我对该项目的更新维护没有甚么激情，可能多数是问题修正\n\n请先在浏览器安装 Stylus 插件，再进行以下安装\n\n1. 安装 Stylus for Chrome, Firefox\n\n4. UserStyles.world 安装",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "请先在浏览器安装 Stylus 插件，再进行以下安装 1. 安装 Stylus for Chrome, Firefox 2. 点击此处安装或更新样式 3. xStyle插件的在此处安装 4. UserStyles.world 安装",
+      "code": ""
+    },
+    "stats": {
+      "stars": 294,
+      "forks": 20,
+      "openIssues": 1,
+      "language": "CSS",
+      "license": "AGPL-3.0",
+      "topics": [
+        "bilibili",
+        "usercss"
+      ],
+      "homepage": "bilibili-simple-home.vercel.app",
+      "createdAt": "2019-12-09",
+      "pushedAt": "2025-12-30",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/33394391?v=4",
+      "latestRelease": {
+        "tag": "v1.9.1",
+        "publishedAt": "2025-12-30",
+        "url": "https://github.com/hakadao/bilibili-simple-home/releases/tag/v1.9.1"
+      }
+    }
   }
 }

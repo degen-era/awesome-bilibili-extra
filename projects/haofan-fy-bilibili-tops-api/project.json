@@ -18,5 +18,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/HaoFan-Fy/bilibili-tops-API",
+    "images": [],
+    "summary": "一个用于获取哔哩哔哩（Bilibili）各分类TOP排行榜数据的Python爬虫工具。\n\n本项目提供了两个主要功能： 全站TOP100爬取：获取B站全站TOP100视频数据 分类排行榜爬取：支持25+个分类的排行榜数据获取",
+    "features": [
+      "🎯 支持全站及各分类排行榜数据爬取",
+      "📊 自动保存为CSV格式，便于数据分析",
+      "🕒 包含完整的视频元数据（标题、作者、播放量、点赞数等）",
+      "📝 详细的日志记录功能",
+      "🔄 支持多种排行榜类型（全部、原创、新人等）"
+    ],
+    "install": {
+      "title": "📦 安装依赖",
+      "text": "",
+      "code": "pip install requests pandas jsonpath-ng loguru"
+    },
+    "stats": {
+      "stars": 3,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-06-11",
+      "pushedAt": "2025-06-11",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/125726213?v=4",
+      "latestRelease": null
+    }
   }
 }

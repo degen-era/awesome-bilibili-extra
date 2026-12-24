@@ -17,5 +17,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/mengxinyuan638/nonebot-plugin-bilibili-yuan",
+    "images": [
+      "https://zsy.mxycn.cn/i/img/bili_menu.png",
+      "https://zsy.mxycn.cn/i/img/bili_login_qrcode.png",
+      "https://zsy.mxycn.cn/i/img/bili_check.png",
+      "https://zsy.mxycn.cn/i/img/bili_no.png",
+      "https://zsy.mxycn.cn/i/img/bili_data_person.png",
+      "https://zsy.mxycn.cn/i/img/mxy.png"
+    ],
+    "summary": "本插件依赖httpx库以及nonebot2,qrcode,pillow\n\nbash pip install nonebot-plugin-bilibili-yuan",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "",
+      "code": "pip install nonebot-plugin-bilibili-yuan"
+    },
+    "stats": {
+      "stars": 7,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-01-15",
+      "pushedAt": "2023-09-05",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/90902259?v=4",
+      "latestRelease": null
+    }
   }
 }

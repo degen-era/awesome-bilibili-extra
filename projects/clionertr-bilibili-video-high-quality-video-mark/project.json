@@ -17,5 +17,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/clionertr/bilibili-video-High-quality-video-mark",
+    "images": [],
+    "summary": "在主页和视频界面计算 点赞数/视频播放量=0.042 标记为优质，过滤播放量小于1000的新视频",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 8,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-02-06",
+      "pushedAt": "2025-02-25",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/47635292?v=4",
+      "latestRelease": null
+    }
   }
 }

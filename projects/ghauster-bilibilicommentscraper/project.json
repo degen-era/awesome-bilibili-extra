@@ -17,5 +17,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Ghauster/BilibiliCommentScraper",
+    "images": [
+      "https://raw.githubusercontent.com/Ghauster/BilibiliCommentScraper/main/image/output_sample.png"
+    ],
+    "summary": "能批量爬取B站多个视频的评论，使用Selenium而非B站api，能爬取到更全面的数据。 能够断点续爬，可以随时关闭程序，等到有网络时再继续运行。 遇到错误自动重试，非常省心，可以让它自己爬一整晚。",
+    "features": [
+      "能爬取二级评论 爬取字段更丰富。输出文件将包含以下字段：一级评论计数、隶属关系（一级/二级评论）、被评论者昵称、被评论者 ID、评论者昵称、评论者用户 ID、评论内容、发布时间、点赞数。",
+      "批量爬取多个视频的评论：把要爬取的网址写进 videolist.txt 即可，每个视频的评论都会输出一个以视频ID命名的 CSV 文件。",
+      "只需一次登录：一次手动登录后，程序会记下你的 cookies ，存放在代码同级文件夹 cookies.pkl 内。在 cookies.pkl 被手动删除前，程序每次运行都会自动登录（cookies失效后请删除cookies.pkl文件）。",
+      "断点续爬：中断后，爬虫可以根据 progress.txt 文件中的进度继续爬取。写入到一半的 CSV 文件也会继续写入。",
+      "断点续爬功能依托progress.txt记录实现：程序运行时，如果代码同级文件夹内存在progress.txt文件，它会读取其中进度；如果没有，则自动创建。",
+      "如果想要从头开始爬取，只需删除 progress.txt 文件即可。",
+      "如果想要修改爬虫任务，跳过某些视频/一级评论/二级评论页，建议直接修改progress.txt文件。",
+      "progress含义："
+    ],
+    "install": {
+      "title": "安装",
+      "text": "1. 安装 Python 3。 2. 安装所需的库。在命令行中输入以下命令：pip install selenium beautifulsoup4 webdriver-manager",
+      "code": ""
+    },
+    "stats": {
+      "stars": 490,
+      "forks": 43,
+      "openIssues": 23,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-04-10",
+      "pushedAt": "2024-02-21",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/75056601?v=4",
+      "latestRelease": null
+    }
   }
 }

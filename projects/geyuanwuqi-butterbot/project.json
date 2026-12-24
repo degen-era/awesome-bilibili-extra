@@ -18,5 +18,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/GEYUANwuqi/ButterBot",
+    "images": [],
+    "summary": "一个基于 Python 3.12+ 和 asyncio 的事件驱动机器人框架。项目把外部输入抽象为 Source，把数据与状态包装为 Event，再由 EventBus 分发给异步 Handler。\n\n当前版本为 3.1.1.post1 正式稳定版。已文档化的公共 API 在 3.x 内遵守 SemVer 兼容承诺；第三方 Source 继续由应用显式装配，这是稳定的设计边界。\n\nNapCat OneBot WebSocket 事件与 API； Bilibili 动态轮询、直播状态轮询和直播弹幕事件源； Source、API、Data、Type 和 Filter 扩展契约； 统一启动、回调排空与资源关闭流程。\n\nButterBot 已发布到 PyPI。发行包名是 butterbot-python，Python 导入名是 butterbot：\n\nbash python -m pip install butterbot-python uv add butterbot-python\n\nbash python -m pip install \"butterbot-python[all]\" uv add \"butterbot-python[all]\"",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "ButterBot 已发布到 PyPI。发行包名是 butterbot-python，Python 导入名是 butterbot： 按需安装内置 adapter： 更多 extra 与安装说明见安装指南。",
+      "code": "python -m pip install butterbot-python\nuv add butterbot-python"
+    },
+    "stats": {
+      "stars": 8,
+      "forks": 1,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili",
+        "bot",
+        "butterbot",
+        "napcat",
+        "ntqq",
+        "python",
+        "qq",
+        "qq-bot",
+        "qqbot",
+        "qqnt"
+      ],
+      "homepage": "https://geyuanwuqi.github.io/ButterBot/",
+      "createdAt": "2025-02-11",
+      "pushedAt": "2026-08-11",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/131480549?v=4",
+      "latestRelease": {
+        "tag": "v3.1.1.post1",
+        "publishedAt": "2026-08-11",
+        "url": "https://github.com/GEYUANwuqi/ButterBot/releases/tag/v3.1.1.post1"
+      }
+    }
   }
 }

@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/renmu123/biliAPI",
+    "images": [],
+    "summary": "bilibili 接口的 node 包装库，快速迭代中，不保证接口稳定性，部分接口参数和返回值参考接口说明。\n\n支持 WebQrcode,TvQrcode 登录方式，完整支持视频的上传与下载功能，并支持监听进度以及暂停取消等操作。\n\n示例可参考 example 更新记录参考 CHANGELOG\n\nnpm install @renmu/bili-api 需要 node=18",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "npm install @renmu/bili-api 需要 node=18",
+      "code": ""
+    },
+    "stats": {
+      "stars": 56,
+      "forks": 10,
+      "openIssues": 1,
+      "language": "TypeScript",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-11-13",
+      "pushedAt": "2026-12-20",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/26896790?v=4",
+      "latestRelease": null
+    }
   }
 }

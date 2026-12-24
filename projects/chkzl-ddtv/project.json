@@ -18,5 +18,51 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/CHKZL/DDTV",
+    "images": [],
+    "summary": "一个B站直播伴侣工具：监控你关注的主播，开播自动录制直播流，并同步录制弹幕/SC/礼物/舰队等信息，保证时间轴正确。\n\n开播气泡提醒：让你对自己单推列表的开播状态一目了然 开播自动录制：再也不错过精彩内容 完善的弹幕录制：弹幕\\SC\\舰队\\礼物信息完整记录，不让你错过任何一个瞬间 正确的时间轴：录制机制保证时间轴正确，不用忍受修复等待时间 直播间原生功能：支持弹幕发送、备线切换、清晰度切换等除送礼外的所有原生直播间功能 自动后处理：支持自动文件合并和转码（基于 ffmpeg） 完善的API和WEBUI：带鉴权的 REST API + WebSocket 推送，方便大家二次开发 多种部署形态：Windows 桌面 GUI、跨平台 Server（无头模式）、Docker 部署",
+    "features": [
+      "开播气泡提醒：让你对自己单推列表的开播状态一目了然",
+      "开播自动录制：再也不错过精彩内容",
+      "完善的弹幕录制：弹幕\\SC\\舰队\\礼物信息完整记录，不让你错过任何一个瞬间",
+      "正确的时间轴：录制机制保证时间轴正确，不用忍受修复等待时间",
+      "直播间原生功能：支持弹幕发送、备线切换、清晰度切换等除送礼外的所有原生直播间功能",
+      "自动后处理：支持自动文件合并和转码（基于 ffmpeg）",
+      "完善的API和WEBUI：带鉴权的 REST API + WebSocket 推送，方便大家二次开发",
+      "多种部署形态：Windows 桌面 GUI、跨平台 Server（无头模式）、Docker 部署"
+    ],
+    "install": {
+      "title": "快速开始",
+      "text": "普通用户 无需安装任何开发环境，直接前往 Releases 页面下载对应平台的压缩包，解压即用： | 你的情况 | 下载哪个版本 | |---|---| | Windows 用户（推荐） | Desktop：带完整 GUI、开播提醒、在线观看等全部功能 | | Windows 用户（轻量） | Client：精简桌面壳，内嵌 WEBUI | | Linux / macOS / 服务器 / NAS | Server：无头模式，通过浏览器访问 WEBUI 管理 | | Docker 用户 | 见下方 Docker 部署 | 下载后解压运行即可，已内置运行环境，无需安装 .NET。 注意：Linux / macOS 平台需要自行安装 ffmpeg 并加入 PATH，否则录制文件的自动修复/转码功能不可用。 开发者 环境要求 .NET 10 SDK 非 Windows 平台需自行安装 ffmpeg 并加入 PATH（录制修复/转码功能依赖） 构建与运行 Docker 部署 推荐使用社区提供的 moomiji/docker-ddtv。",
+      "code": "dotnet build DDTV.sln              # 构建整个解决方案\n\ndotnet run --project Server        # 无头服务器模式（API + WEBUI）\ndotnet run --project Desktop       # Windows 桌面 GUI（含 Core + Server）\ndotnet run --project Client        # WPF 壳，内嵌 WEBUI"
+    },
+    "stats": {
+      "stars": 1502,
+      "forks": 93,
+      "openIssues": 39,
+      "language": "C#",
+      "license": "GPL-2.0",
+      "topics": [
+        "bilibili",
+        "bilibili-download",
+        "bilibili-live",
+        "bilibili-live-tools",
+        "live",
+        "wpf"
+      ],
+      "homepage": null,
+      "createdAt": "2019-09-12",
+      "pushedAt": "2026-11-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/20613600?v=4",
+      "latestRelease": {
+        "tag": "release5.7.12",
+        "publishedAt": "2026-11-24",
+        "url": "https://github.com/CHKZL/DDTV/releases/tag/release5.7.12"
+      }
+    }
   }
 }

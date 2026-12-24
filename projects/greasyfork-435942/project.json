@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "听说有人想要把高能榜当同接参考？",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 2560,
+      "dailyInstalls": 0,
+      "rating": 43.8,
+      "goodRatings": 3,
+      "version": "0.4",
+      "createdAt": "2021-11-23",
+      "pushedAt": "2023-11-05",
+      "author": "eric2788",
+      "supportUrl": null
+    }
   }
 }

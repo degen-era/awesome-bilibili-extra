@@ -17,5 +17,48 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/wzy403/BiliSmartSkip",
+    "images": [
+      "https://raw.githubusercontent.com/wzy403/BiliSmartSkip/master/img/full_screen.png"
+    ],
+    "summary": "一款智能的Chrome/Firefox浏览器插件，通过多信号源分析自动识别B站视频中的嵌入式广告段，并提供自动或手动的跳过功能。\n\n多信号智能识别: 综合视频章节、简介、字幕、弹幕等多种数据源，精准识别广告段落 自动跳过: 支持自动跳过广告段，无需手动操作 手动跳过: 在广告段显示跳过按钮，用户可选择性跳过 自定义快捷键: 支持设置键盘快捷键，在手动模式下一键跳过广告 模式切换: 支持在自动和手动模式间自由切换 轻量高效: 无后台常驻，不影响页面性能 界面友好: 美观的跳过按钮和设置界面",
+    "features": [
+      "多信号智能识别: 综合视频章节、简介、字幕、弹幕等多种数据源，精准识别广告段落",
+      "自动跳过: 支持自动跳过广告段，无需手动操作",
+      "手动跳过: 在广告段显示跳过按钮，用户可选择性跳过",
+      "自定义快捷键: 支持设置键盘快捷键，在手动模式下一键跳过广告",
+      "模式切换: 支持在自动和手动模式间自由切换",
+      "轻量高效: 无后台常驻，不影响页面性能",
+      "界面友好: 美观的跳过按钮和设置界面"
+    ],
+    "install": {
+      "title": "安装方法",
+      "text": "方法一：商店安装（推荐） | 浏览器 | 安装步骤 | |--------|----------| | Chrome | 1. 打开 Chrome Web Store2. 点击 「添加至Chrome」 | | Firefox | 1. 打开 Firefox 附加组件2. 点击 「添加到Firefox」 | 方法二：开发者模式安装 1. 下载并解压源码。 2. 打开 chrome://extensions/，开启“开发者模式”。 3. 点击“加载已解压的扩展程序”，选择包含 manifest.json 的目录。 更新源码后，需要在扩展管理页点击“重新加载”，再刷新视频页面。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 177,
+      "forks": 4,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "GPL-2.0",
+      "topics": [
+        "adskip",
+        "bilibili"
+      ],
+      "homepage": null,
+      "createdAt": "2025-08-08",
+      "pushedAt": "2026-12-11",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/95310061?v=4",
+      "latestRelease": {
+        "tag": "v2.3.0",
+        "publishedAt": "2026-12-11",
+        "url": "https://github.com/wzy403/BiliSmartSkip/releases/tag/v2.3.0"
+      }
+    }
   }
 }

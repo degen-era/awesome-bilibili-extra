@@ -19,5 +19,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/xbclub/BilibiliDanmuRobot",
+    "images": [],
+    "summary": "本项目是基于github.com/k-si/bilibililive项目二开完成",
+    "features": [
+      "弹幕欢迎（普通用户，舰长用户）",
+      "指定用户欢迎",
+      "荣耀等级欢迎",
+      "分时段欢迎词",
+      "自定义欢迎词",
+      "三档欢迎（新人 / 回头客 / 老粉）",
+      "兼容 INTERACTWORDV2",
+      "欢迎黑名单（模糊匹配，精准匹配）",
+      "关注答谢",
+      "分享感谢"
+    ],
+    "install": {
+      "title": "使用教程",
+      "text": "点此访问使用教程",
+      "code": ""
+    },
+    "stats": {
+      "stars": 95,
+      "forks": 29,
+      "openIssues": 6,
+      "language": "Vue",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-08-03",
+      "pushedAt": "2026-11-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/33245941?v=4",
+      "latestRelease": {
+        "tag": "v1.3.13",
+        "publishedAt": "2026-11-22",
+        "url": "https://github.com/xbclub/BilibiliDanmuRobot/releases/tag/v1.3.13"
+      }
+    }
   }
 }

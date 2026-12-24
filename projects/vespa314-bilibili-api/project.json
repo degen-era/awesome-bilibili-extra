@@ -17,5 +17,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Vespa314/bilibili-api",
+    "images": [],
+    "summary": "B站API收集整理及开发，测试【开发中】 ============\n\npython API/：python版本API bilibili-po/：测试爬取B站up的关注关系网，以便后期分析【已完成】 bilibili-po/爬取结果:爬取的原始数据，包括每一个up的id，昵称，投稿数，粉丝数以及关注列表 bilibili-po/分析：分析爬取的数据的python代码和Mathematica代码 bilibili-video/:爬取B站所有视频信息【已完成，数据暂不公开】 bili-monitor/:监视B站新番各种数据脚本【已完成】 Alfred/:几个基于此API开发的Workflow，此处不再更新，具体参见Github【已完成】 GetDanmuAss/：通过输入av号获得本地弹幕播放用的ASS文件【已完成】 spview danmaku/:批量获取专题弹幕文件【已完成】 GetVideoUrl/：输入视频URL地址获得下载URL（改造自biligrab】）【已完成】 BiliMerge/：随手写的合并来自B站手机客户端离线下载的视频【已完成】 danmu-Delay/：随手写的弹幕字幕文件延时。。【已完成】 bililiveguaji/:直播经验挂机脚本【已完成】",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 1355,
+      "forks": 190,
+      "openIssues": 17,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2014-05-23",
+      "pushedAt": "2022-06-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/6339395?v=4",
+      "latestRelease": null
+    }
   }
 }

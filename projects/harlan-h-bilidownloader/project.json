@@ -18,5 +18,48 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Harlan-H/BiliDownloader",
+    "images": [
+      "https://user-images.githubusercontent.com/39378318/190370716-7810086c-7e4c-4c22-a555-5d9593e9b068.png",
+      "https://user-images.githubusercontent.com/39378318/190370730-f8facf8c-61a2-41f1-84dd-b7ac6b4ade87.png",
+      "https://user-images.githubusercontent.com/39378318/190890312-ab314b1e-24e8-4237-aa24-2f49752b49ab.png",
+      "https://user-images.githubusercontent.com/39378318/190890316-d16156a1-88bb-487a-a7a4-664cf0a5e4da.png"
+    ],
+    "summary": "BiliDownloader是一款界面精简操作简单的b站视频下载工具。只需要输入b站视频的链接地址或者bv号即可实现下载。 软件分两个版本： - BiliDownloader.zip 为需要.net 9的运行库的版本 - BiliDownloader-SingleFile.zip 不需要.net运行库 但是win7一样需要安装KB4457144更新\n\n- 自动选择最高码率下载 - cookie登录可以下载更高的码率 - 自动下载字幕",
+    "features": [
+      "自动选择最高码率下载",
+      "cookie登录可以下载更高的码率",
+      "自动下载字幕"
+    ],
+    "install": {
+      "title": "BiliDownloader",
+      "text": "BiliDownloader是一款界面精简操作简单的b站视频下载工具。只需要输入b站视频的链接地址或者bv号即可实现下载。 软件分两个版本： - BiliDownloader.zip 为需要.net 9的运行库的版本 - BiliDownloader-SingleFile.zip 不需要.net运行库 但是win7一样需要安装KB4457144更新",
+      "code": ""
+    },
+    "stats": {
+      "stars": 155,
+      "forks": 28,
+      "openIssues": 2,
+      "language": "C#",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-download",
+        "bilibili-downloader"
+      ],
+      "homepage": null,
+      "createdAt": "2022-09-07",
+      "pushedAt": "2024-12-18",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/39378318?v=4",
+      "latestRelease": {
+        "tag": "1.0.8",
+        "publishedAt": "2024-12-18",
+        "url": "https://github.com/Harlan-H/BiliDownloader/releases/tag/1.0.8"
+      }
+    }
   }
 }

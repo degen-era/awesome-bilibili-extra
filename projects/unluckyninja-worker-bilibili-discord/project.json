@@ -17,5 +17,36 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/UnluckyNinja/worker-bilibili-discord",
+    "images": [
+      "https://raw.githubusercontent.com/UnluckyNinja/worker-bilibili-discord/main/misc/screenshot_cfdash.png"
+    ],
+    "summary": "部署在Cloudflare Worker上，定时抓取特定用户的B站动态并推送到Discord中\n\n因B站激进反爬，不想与其玩猫鼠游戏，目前B站投稿监控功能不可用 参见 SocialSisterYi/bilibili-API-collect/issues/686 以及 SocialSisterYi/bilibili-API-collect/issues/868\n\n确保你已经安装了node环境以及npm等包管理器（https://nodejs.org/en）\n\n克隆本项目到本地，打开命令行，输入 bash npm i -g pnpm 若已安装 pnpm，可跳过",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "确保你已经安装了node环境以及npm等包管理器（https://nodejs.org/en） 克隆本项目到本地，打开命令行，输入",
+      "code": "npm i -g pnpm # 若已安装 pnpm，可跳过\n\npnpm i"
+    },
+    "stats": {
+      "stars": 13,
+      "forks": 1,
+      "openIssues": 2,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "discord"
+      ],
+      "homepage": null,
+      "createdAt": "2022-09-26",
+      "pushedAt": "2026-05-15",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/1270155?v=4",
+      "latestRelease": null
+    }
   }
 }

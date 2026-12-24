@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/gaoxiaoduan/YoutubeToBilibiliHelp",
+    "images": [],
+    "summary": "目前仅支持B站：自动监听油管频道更新-自动加字幕-上传B站\n\n[x] 使用docker内置依赖 [ ] 拓展平台\n\nbash git clone https://github.com/gaoxiaoduan/YoutubeToBilibiliHelp.git",
+    "features": [],
+    "install": {
+      "title": "下载项目代码",
+      "text": "bash git clone https://github.com/gaoxiaoduan/YoutubeToBilibiliHelp.git",
+      "code": ""
+    },
+    "stats": {
+      "stars": 59,
+      "forks": 9,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-04-14",
+      "pushedAt": "2026-10-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/69953511?v=4",
+      "latestRelease": null
+    }
   }
 }

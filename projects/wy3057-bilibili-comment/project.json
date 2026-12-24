@@ -18,5 +18,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/wy3057/bilibili-comment",
+    "images": [],
+    "summary": "这是一个功能强大？的 Bilibili 视频评论区监控 Python 脚本。它能实时追踪您关注的视频下的新评论（包括所有楼中楼回复），并通过控制台和 Webhook 两种方式进行通知。\n\n此增强版新增了 自动导入稿件 功能：当您首次通过脚本登录后，它会自动获取您B站账号下的所有已发布视频，并将其加入监控列表，省去了手动添加的繁琐步骤。\n\n脚本支持自定义检查频率，并允许用户随时手动触发检查，还提供了完整的交互式菜单来管理监控列表，极大地提高了使用的灵活性和便利性。",
+    "features": [
+      "实时监控：自动检测指定 Bilibili 视频下的最新评论和回复。",
+      "Webhook 通知：当发现新评论时，可自动通过 Webhook (支持飞书、钉钉、Discord 等) 发送格式化好的实时通知。",
+      "智能去重：通过本地 SQLite 数据库记录已发现的评论 ID，确保程序重启也不会重复通知。",
+      "深度评论抓取：能够智能检测并抓取所有分页的楼中楼回复，确保不遗漏任何被折叠的子评论。",
+      "交互式菜单：提供友好的命令行菜单，方便地添加、移除和选择要监控的视频。",
+      "自动 Cookie 处理：若 bilicookie.txt 不存在或为空，脚本会自动尝试调用 loginbilibili.py 来完成登录并获取 Cookie。",
+      "自动导入稿件：首次通过脚本登录后，会自动获取并添加您B站账号下的所有已发布视频到监控列表，免去手动添加的繁琐。",
+      "双重触发机制：",
+      "定时触发：用户可自定义每次检查的间隔时间。",
+      "手动触发：在等待期间，可随时按 Enter 键立即开始新一轮检查。"
+    ],
+    "install": {
+      "title": "🛠️ 安装与设置",
+      "text": "1. 准备环境 确保您的系统已安装 Python 3.6+ 和 pip 包管理器。 2. 下载文件 将 main.py, database.py, notifier.py, bvget.py 和 loginbilibili.py (可选) 文件下载到同一个文件夹中。 3. 安装依赖库 打开您的终端或命令提示符，进入项目文件夹，然后运行以下命令来安装所有必需的库： requests: 用于发送 HTTP 请求，与 Bilibili API 和 Webhook URL 交互。 pandas: 用于处理时间戳，将其转换为易于阅读的日期时间格式。",
+      "code": "pip install requests pandas"
+    },
+    "stats": {
+      "stars": 11,
+      "forks": 5,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-07-28",
+      "pushedAt": "2025-08-31",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/87601913?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -18,5 +18,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Gingmzmzx/TubeToBili",
+    "images": [],
+    "summary": "YouTube视频自动一键转载到Bilibili，带GUI界面\n\n本程序使用python编写，主要使用biliup和pytube编写，GUI使用PyQt5编写，所有ui文件均位于/ui目录",
+    "features": [],
+    "install": {
+      "title": "使用",
+      "text": "进入界面，填写YouTube视频地址和B站分区。（B站分区ID见使用说明书） Bilibili Cookie可以从浏览器获取，建议使用biliup-rs命令行工具登陆，在生成的cookies.json中获取Cookie 一次填写，程序就会自动保存Cookie配置！ 下载/上传时，请注意： - 下载完成后，会有五秒间隔时间 下载或上传失败后，三秒后会自动重试",
+      "code": ""
+    },
+    "stats": {
+      "stars": 14,
+      "forks": 1,
+      "openIssues": 2,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-10-26",
+      "pushedAt": "2023-12-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/49107602?v=4",
+      "latestRelease": {
+        "tag": "1.1.0",
+        "publishedAt": "2022-10-26",
+        "url": "https://github.com/Gingmzmzx/TubeToBili/releases/tag/1.1.0"
+      }
+    }
   }
 }

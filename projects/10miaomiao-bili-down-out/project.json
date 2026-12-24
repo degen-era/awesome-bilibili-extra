@@ -18,5 +18,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/10miaomiao/bili-down-out",
+    "images": [
+      "https://10miaomiao.github.io/icon/bili-down-out.png"
+    ],
+    "summary": "[](https://github.com/10miaomiao/bili-down-out/releases)\n\nBiliDownOut(哔哩缓存导出)是一个用于导出哔哩哔哩APP离线缓存视频的工具。\n\n高版本安卓(13+)需要使用Shizuku授权访问Andoird/data文件夹。\n\n主要功能： 导出哔哩哔哩APP离线缓存视频 无其它功能",
+    "features": [],
+    "install": {
+      "title": "下载",
+      "text": "1. 从GithubRelease下载 2. 从GiteeRelease下载 [](https://f-droid.org/packages/cn.a10miaomiao.bilidown)",
+      "code": ""
+    },
+    "stats": {
+      "stars": 395,
+      "forks": 23,
+      "openIssues": 15,
+      "language": "Kotlin",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili",
+        "compose",
+        "jetpack",
+        "jetpack-compose",
+        "kotlin",
+        "kotlin-android"
+      ],
+      "homepage": null,
+      "createdAt": "2023-10-25",
+      "pushedAt": "2026-07-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/17176337?v=4",
+      "latestRelease": {
+        "tag": "v1.0",
+        "publishedAt": "2024-10-28",
+        "url": "https://github.com/10miaomiao/bili-down-out/releases/tag/v1.0"
+      }
+    }
   }
 }

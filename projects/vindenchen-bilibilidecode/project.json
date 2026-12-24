@@ -18,5 +18,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/VindenChen/BilibiliDecode",
+    "images": [],
+    "summary": "B站pc端缓存的视频被加密了 怎么解除？ - 知乎 https://www.zhihu.com/question/481632922/answer/2501018804",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 14,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-06-10",
+      "pushedAt": "2022-06-10",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/50797889?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -18,5 +18,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/varieget/bilibili-ws-client",
+    "images": [],
+    "summary": "适用于 Bilibili 直播的 WebSocket 客户端。\n\n可用于实时获取弹幕 DANMUMSG、收到礼物 SENDGIFT、开播 LIVE、下播 PREPARING 等信息。\n\nbilibili-ws-client 支持以 CommonJS 或 ESM 的方式使用。",
+    "features": [],
+    "install": {
+      "title": "通过以下方式安装",
+      "text": "",
+      "code": "npm install bilibili-ws-client"
+    },
+    "stats": {
+      "stars": 4,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-live",
+        "websocket"
+      ],
+      "homepage": null,
+      "createdAt": "2022-03-04",
+      "pushedAt": "2026-12-06",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/17785439?v=4",
+      "latestRelease": null
+    }
   }
 }

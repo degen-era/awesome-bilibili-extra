@@ -17,5 +17,39 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/reveever/biliapi",
+    "images": [],
+    "summary": "[](https://pkg.go.dev/github.com/reveever/biliapi)\n\n部分 bilibili API SDK，大致定了个框架，挑着用得到的 API 先实现了\n\nAPI 接口信息大多来自 bilibili-API-collect 项目，B站官方代码结构和接口也是可以参考一下的\n\n引用：go get -u github.com/reveever/biliapi.\n\n获取用户投稿 go package main\n\nimport ( \"encoding/json\" \"fmt\"\n\n\"github.com/reveever/biliapi\" \"github.com/reveever/biliapi/interface/space\" )\n\nfunc main() { api, err := biliapi.NewBiliApi(biliapi.WithUserAgent(\"Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:98.0) Gecko/20100101 Firefox/98.0\")) if err != nil { panic(err) }",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 6,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Go",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-api",
+        "bilibili-live",
+        "danmaku",
+        "go",
+        "golang",
+        "sdk"
+      ],
+      "homepage": null,
+      "createdAt": "2022-04-03",
+      "pushedAt": "2022-04-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/9657612?v=4",
+      "latestRelease": {
+        "tag": "v0.1.0",
+        "publishedAt": "2022-04-03",
+        "url": "https://github.com/reveever/biliapi/releases/tag/v0.1.0"
+      }
+    }
   }
 }

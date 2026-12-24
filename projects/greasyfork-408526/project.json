@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "BBMUH - 一键开关弹幕|播放暂停|调整倍速|开关全屏|能让你用bilibili更加愉快的助手",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 891,
+      "dailyInstalls": 0,
+      "rating": 48.7,
+      "goodRatings": 6,
+      "version": "0.0.11",
+      "createdAt": "2020-08-10",
+      "pushedAt": "2023-07-20",
+      "author": "jiubook",
+      "supportUrl": null
+    }
   }
 }

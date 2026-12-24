@@ -17,5 +17,29 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Discreater/Bilibili-Live-Danmaku-vscode",
+    "images": [
+      "https://raw.githubusercontent.com/Discreater/Bilibili-Live-Danmaku-vscode/master/images/danmaku.gif"
+    ],
+    "summary": "在 OutputChannel 中显示弹幕，弹幕以双感叹号开头，会以消息形式突出显示在右下角。状态栏显示人气值。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 18,
+      "forks": 2,
+      "openIssues": 2,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2020-05-05",
+      "pushedAt": "2025-02-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/41231596?v=4",
+      "latestRelease": null
+    }
   }
 }

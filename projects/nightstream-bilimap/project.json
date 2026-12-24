@@ -17,5 +17,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/nightstream/bilimap",
+    "images": [
+      "https://nightstream.github.io/bilimap/images/0_charts.png",
+      "https://nightstream.github.io/bilimap/images/5_setpermission.gif",
+      "https://nightstream.github.io/bilimap/images/1_addrule.gif",
+      "https://nightstream.github.io/bilimap/images/2_editrule.gif",
+      "https://nightstream.github.io/bilimap/images/3_imptrule.gif",
+      "https://nightstream.github.io/bilimap/images/4_getchart.gif"
+    ],
+    "summary": "bilimap是一个浏览器插件，实现的主要功能是：利用B站（bilibili）良好的弹幕生态系统，在B站视频页面生成弹幕图表，展示符合特定规则的弹幕在某一时刻的数量。\n\nbilimap 作为一个浏览器插件，目前只在B站的普通视频、番剧、电影等视频页面有效，不支持直播页面的弹幕。\n\nbilimap只与B站服务器存在网络交互，不会向任何B站和其他服务器上传用户的个人信息，用户的所有设置全部保存在本地浏览器端。\n\n当您从浏览器删除bilimap时，浏览器将清空您对bilimap的所有设置，即使重新安装bilimap，之前的设置无法找回，您可以在卸载bilimap前导出您的设置。\n\n由于每条弹幕大概会在页面停留6秒时间，并且同一弹幕可能多次匹配同一项规则，所以bilimap生成的图表只能粗略展示视频某时刻的同屏弹幕趋势指标，并非视频实际的总弹幕数量。\n\n注意：bilimap会修改B站视频页面的右键菜单，添加新的菜单项（功能入口），并且根据用户的操作，bilimap会修改B站页面的展示内容（添加图表），请明确知晓。",
+    "features": [],
+    "install": {
+      "title": "安装方式",
+      "text": "chrome 您可以使用chrome浏览器访问bilimap的chrome商店页面点击“添加至chrome”直接安装(版本略低，有些新功能可能不支持) 或者下载github库到电脑，将版本库内的src目录下chrome.manifest.json文件名修改为manifest.json，然后开启chrome浏览器的“开发者模式”，点击“加载已解压的扩展程序”，选择版本库内的src目录加载(chrome官方不推荐) firefox 推荐您使用firefox浏览器访问bilimap的add-ons产品页面, 点击“添加到firefox”直接安装(版本略低，有些新功能可能不支持) firefox已于2022年年底开始支持manifest V3, bilimap 1.4.0版本作为预览版已使用manifest V3标准进行开发, 您需要在安装1.4.0版本后手动设置标签权限, 设置方式如下: 1). 在firefox地址栏输入about:addons, 回车进入附加组件页面 2). 点击左侧的“扩展”选项（英文版点击“Extensions”选项） 3). 点击bilimap条目, 进入扩展管理页",
+      "code": ""
+    },
+    "stats": {
+      "stars": 6,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2019-12-07",
+      "pushedAt": "2023-04-18",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/11496537?v=4",
+      "latestRelease": {
+        "tag": "bilimap-1.2.5-firefox",
+        "publishedAt": "2023-04-16",
+        "url": "https://github.com/nightstream/bilimap/releases/tag/bilimap-1.2.5-firefox"
+      }
+    }
   }
 }

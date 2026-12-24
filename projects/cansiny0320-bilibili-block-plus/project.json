@@ -17,5 +17,50 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Cansiny0320/bilibili-block-plus",
+    "images": [
+      "https://cansiny.oss-cn-shanghai.aliyuncs.com/images/1660536198914.png",
+      "https://raw.githubusercontent.com/Cansiny0320/bilibili-block-plus/master/.github/sponsorship/sponsorship-cats.png"
+    ],
+    "summary": "b 站黑名单 plus 油猴脚本，可屏蔽指定用户作品、评论等\n\n[x] 首页 [x] 热门推荐/排行榜 [x] 视频播放 [ ] 动态 [ ] 专栏页",
+    "features": [
+      "屏蔽作品",
+      "屏蔽评论",
+      "首页",
+      "热门推荐/排行榜",
+      "视频播放",
+      "动态",
+      "专栏页"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 14,
+      "forks": 0,
+      "openIssues": 2,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "blacklist",
+        "block",
+        "script",
+        "tampermonkey",
+        "tampermonkey-script",
+        "tampermonkey-userscript"
+      ],
+      "homepage": null,
+      "createdAt": "2022-07-28",
+      "pushedAt": "2026-10-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/51797219?v=4",
+      "latestRelease": {
+        "tag": "v0.3.9",
+        "publishedAt": "2024-01-27",
+        "url": "https://github.com/Cansiny0320/bilibili-block-plus/releases/tag/v0.3.9"
+      }
+    }
   }
 }

@@ -17,5 +17,56 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/BestBcz/BiliURL",
+    "images": [],
+    "summary": "[](https://github.com/BestBcz/BiliURL) [](https://mirai.mamoe.net/topic/2795/biliurl%E4%B8%80%E4%B8%AA%E7%AE%80%E5%8D%95%E7%9A%84%E8%A7%A3%E6%9E%90qq%E5%88%86%E4%BA%AB%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E5%B0%8F%E7%A8%8B%E5%BA%8F%E8%A7%86%E9%A2%91%E5%9C%B0%E5%9D%80%E7%9A%84%E5%B0%8F%E6%8F%92%E4%BB%B6)\n\n-------------------------\n\n---------------------------",
+    "features": [
+      "视频解析下载",
+      "封面图下载并单独发送",
+      "视频链接解析",
+      "视频详细信息解析",
+      "自动删除下载视频",
+      "Config文件",
+      "长链接bilibili.com/video/BVxxx 和 短链接b23.tv/xxxx 的选择",
+      "指令支持",
+      "设置管理员",
+      "群组黑白名单控制"
+    ],
+    "install": {
+      "title": "🌱 一个智能解析B站视频链接和动态链接并支持自动下载发送到QQ群的Mirai插件",
+      "text": "---------------------------",
+      "code": ""
+    },
+    "stats": {
+      "stars": 33,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "Kotlin",
+      "license": "AGPL-3.0",
+      "topics": [
+        "bilibili",
+        "bilibili-download",
+        "lightapp",
+        "mirai",
+        "mirai-plugin",
+        "qq",
+        "qq-bot",
+        "qqbot",
+        "qqqun"
+      ],
+      "homepage": null,
+      "createdAt": "2025-03-06",
+      "pushedAt": "2026-12-11",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/148305549?v=4",
+      "latestRelease": {
+        "tag": "v2.4.2",
+        "publishedAt": "2026-12-11",
+        "url": "https://github.com/BestBcz/BiliURL/releases/tag/v2.4.2"
+      }
+    }
   }
 }

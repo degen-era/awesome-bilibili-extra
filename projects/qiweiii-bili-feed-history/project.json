@@ -17,5 +17,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/qiweiii/bili-feed-history",
+    "images": [],
+    "summary": "Back and forward buttons for recommendations on the Bilibili homepage. Use 换一换 as usual, then revisit the sets you just saw.\n\nThe extension keeps up to fifteen sets locally. History is temporary and clears when the extension is updated or reloaded.\n\nsh pnpm install --frozen-lockfile pnpm build\n\nLoad .output/chrome-mv3 through Load unpacked in chrome://extensions.\n\nFor bug reproduction and log exports, see Diagnostics.",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 34,
+      "forks": 4,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": null,
+      "topics": [],
+      "homepage": "https://chromewebstore.google.com/detail/bilibili-%E2%80%9D%E6%8D%A2%E4%B8%80%E6%8D%A2%E2%80%9C-%E5%8E%86%E5%8F%B2/npfopljnjbamegincfjelhjhnonnjloo",
+      "createdAt": "2025-04-21",
+      "pushedAt": "2026-11-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/32790369?v=4",
+      "latestRelease": null
+    }
   }
 }

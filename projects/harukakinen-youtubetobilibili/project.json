@@ -17,5 +17,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/HarukaKinen/YoutubeToBilibili",
+    "images": [
+      "https://i.imgur.com/uNhrUPC.png",
+      "https://i.imgur.com/TQK6FHF.png"
+    ],
+    "summary": "一个自动搬运youtube视频到哔哩哔哩的python脚本\n\n如果遇到不能用的情况请自行排查, 请勿跟图下这个人一样到别的repository开无关issue. 目前脚本可以正常运行(2022-04-26 12:32 UTC+8)",
+    "features": [],
+    "install": {
+      "title": "使用前注意事项",
+      "text": "请在 config.ini 的所在目录下运行py文件 1. 使用 pip install -r requirements.txt --upgrade 安装依赖项 2. 更改 config.ini 里的配置文件 - sessdata 与 bilijct 的获取方法看这里 - 如果你想通过数据库来管理视频请看下面 - 数据库表结构可以参考 database.py 进行创建 或 在连接到数据库服务器后，输入以下指令进行创建 - 更改 tid 以指定上传视频的分区 - 更改 tag 以指定上传视频的标签 - 更改 desclen 以指定简介最大长度（这个怪b站，因为每个分区的简介长度都不一样） - 同时在数据库里给 channeltype 插入数据，以指定上传时的信息（如果有则优先用数据库里的） - 如果需要使用订阅服务器的话，更改 callbackserver 的值 - 如果你只想手动用脚本完成下载上传就用 src/manuallydl.py，如果需要数据库管理则加 --db 或 -d (比如python3 src/manuallydl.py -d） 3. 确保有安装 ffmpeg - Wi",
+      "code": "create database youtube_video character set utf8mb4 collate utf8mb4_unicode_ci;\n\n            use youtube_video;\n\n            create table channel (channel_id varchar(255), subscribe_mode varchar(255), type int, primary key(channel_id));\n\n            create table task (id varchar(255), status int, primary key(id));\n\n            create table channel_type (row_ int not null auto_increment, tag varchar(255), category_id int not null, description_length int not null, primary key(row_)); \n            \n            如果已经有channel这个表则输入这个指令:\n            alter table channel add type int;"
+    },
+    "stats": {
+      "stars": 122,
+      "forks": 40,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "WTFPL",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-01-28",
+      "pushedAt": "2022-04-26",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/75992647?v=4",
+      "latestRelease": null
+    }
   }
 }

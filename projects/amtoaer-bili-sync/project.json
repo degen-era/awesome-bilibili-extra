@@ -19,5 +19,55 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/amtoaer/bili-sync",
+    "images": [
+      "https://raw.githubusercontent.com/amtoaer/bili-sync/main/assets/webui.webp",
+      "https://raw.githubusercontent.com/amtoaer/bili-sync/main/assets/overview.webp",
+      "https://raw.githubusercontent.com/amtoaer/bili-sync/main/assets/detail.webp",
+      "https://raw.githubusercontent.com/amtoaer/bili-sync/main/assets/play.webp",
+      "https://raw.githubusercontent.com/amtoaer/bili-sync/main/assets/dir.webp"
+    ],
+    "summary": "[!NOTE] 查看文档 ｜ 加入 Telegram 交流群\n\nbili-sync 是一款专为 NAS 用户编写的哔哩哔哩同步工具，由 Rust & Tokio 驱动。",
+    "features": [
+      "使用用户填写的凭据认证，并在必要时自动刷新",
+      "支持收藏夹与视频列表/视频合集的下载",
+      "自动选择用户设置范围内最优的视频和音频流，并在下载完成后使用 FFmpeg 合并",
+      "使用 Tokio 与 Reqwest，对视频、视频分页进行异步并发下载",
+      "使用媒体服务器支持的文件命名，方便一键作为媒体库导入",
+      "当前轮次下载失败会在下一轮下载时重试，失败次数过多自动丢弃",
+      "使用数据库保存媒体信息，避免对同个视频的多次请求",
+      "打印日志，并在请求出现风控时自动终止，等待下一轮执行",
+      "提供多平台的二进制可执行文件，为 Linux 平台提供了立即可用的 Docker 镜像",
+      "支持对“稍后再看”内视频的自动扫描与下载"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 2693,
+      "forks": 261,
+      "openIssues": 13,
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-api",
+        "bilibili-download",
+        "emby",
+        "jellyfin",
+        "nas"
+      ],
+      "homepage": "https://bili-sync.amto.cc",
+      "createdAt": "2023-11-20",
+      "pushedAt": "2026-12-20",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/32017007?v=4",
+      "latestRelease": {
+        "tag": "v2.12.1",
+        "publishedAt": "2026-12-19",
+        "url": "https://github.com/amtoaer/bili-sync/releases/tag/v2.12.1"
+      }
+    }
   }
 }

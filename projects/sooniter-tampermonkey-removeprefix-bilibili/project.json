@@ -17,5 +17,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/SoonIter/tampermonkey-removePrefix-bilibili",
+    "images": [
+      "https://raw.githubusercontent.com/SoonIter/tampermonkey-removePrefix-bilibili/main/docs/imgs/effect.jpg",
+      "https://raw.githubusercontent.com/SoonIter/tampermonkey-removePrefix-bilibili/2885558aab6f297dd44fa2e74d376cb529742bc3/docs/imgs/section-list.png",
+      "https://raw.githubusercontent.com/SoonIter/tampermonkey-removePrefix-bilibili/main/docs/imgs/worked.png"
+    ],
+    "summary": "一个脚本解决 bilibili 视频分集过长的问题\n\n下载链接(Go to Greasyfork and Download)",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 12,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "script",
+        "tampermonkey",
+        "tampermonkey-script",
+        "tampermonkey-userscript",
+        "useful",
+        "useful-scripts",
+        "userscript",
+        "utility"
+      ],
+      "homepage": null,
+      "createdAt": "2022-07-18",
+      "pushedAt": "2024-02-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/79413249?v=4",
+      "latestRelease": {
+        "tag": "V0.5",
+        "publishedAt": "2022-12-18",
+        "url": "https://github.com/SoonIter/tampermonkey-removePrefix-bilibili/releases/tag/V0.5"
+      }
+    }
   }
 }

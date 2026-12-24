@@ -17,5 +17,40 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/HsiangNianian/OlivaBiliLive",
+    "images": [
+      "https://cdn.jsdelivr.net/gh/HsiangNianian/OlivaBiliLive@main/src/OlivaBiliLive.png"
+    ],
+    "summary": "Due to the lack of updates and maintenance over an extended period of time, there may be various big and small issues with using this plugin.\n\nTo continue using the OlivaBiliLive plugin directly on OlivOS, I recommend upgrading OlivOS to the latest version and choosing to login with the Bilibili Danmaku protocol.",
+    "features": [],
+    "install": {
+      "title": "⬇Download",
+      "text": "Yes you can download the packaged and uncompressed opk plugin file in the release section on the right side. Alternatively, you can also fork this project and find the compressed file under artifact in the actions section.",
+      "code": ""
+    },
+    "stats": {
+      "stars": 7,
+      "forks": 0,
+      "openIssues": 4,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [
+        "olivabililive",
+        "olivos"
+      ],
+      "homepage": null,
+      "createdAt": "2022-12-11",
+      "pushedAt": "2024-03-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/44714368?v=4",
+      "latestRelease": {
+        "tag": "v3.14",
+        "publishedAt": "2023-03-09",
+        "url": "https://github.com/HsiangNianian/OlivaBiliLive/releases/tag/v3.14"
+      }
+    }
   }
 }

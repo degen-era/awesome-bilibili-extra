@@ -17,5 +17,49 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/iceriny/BiliVideoInfo",
+    "images": [],
+    "summary": "鼠标悬停1秒显示视频信息 - 信息暂时包括: - 视频标题 - 视频简介 - 视频标签 - 视频播放数 - 视频收藏数 - 视频弹幕数 - 视频硬币数 - 视频分类 在视频页面的左侧边缘处添加 分享 按钮，默认显示未淡粉色半圆，鼠标悬浮显示按钮，点击后将视频信息和链接输出到剪切板。",
+    "features": [
+      "鼠标悬停1秒显示视频信息",
+      "信息暂时包括:",
+      "视频标题",
+      "视频简介",
+      "视频标签",
+      "视频播放数",
+      "视频收藏数",
+      "视频弹幕数",
+      "视频硬币数",
+      "视频分类"
+    ],
+    "install": {
+      "title": "安装说明",
+      "text": "注意 - 因为拓展插件商店需要审核，所以可能会慢一些更新，一般发布页面更新之后的三五天商店的插件才会更新。 - Edge商店页面安装 - Chrome商店安装 - 手动安装，步骤如下 ↓ 具体步骤: 1. 下载发布页面的压缩包(\"BiliVideoInfo.zip\") 2. 解压到一个自定义永久位置 3. 打开Edge或Chrome 4. - Chrome步骤: 1. 点击右上角三点 2. 扩展程序 3. 管理扩展程序 4. 页面右上角打开\"开发者模式\"开关 5. 页面的左上角的\"加载已解压的扩展程序\" 6. 选择第2步解压的文件夹 7. 完成 - Edge步骤: 1. 右上角插件按钮(拼图图样的按钮) 2. 管理扩展 3. 右侧打开\"开发者模式\"开关 4. 页面中上部\"加载解压缩的扩展\" 5. 选择第2步解压的文件夹 6. 完成",
+      "code": ""
+    },
+    "stats": {
+      "stars": 5,
+      "forks": 2,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-helper"
+      ],
+      "homepage": null,
+      "createdAt": "2023-11-19",
+      "pushedAt": "2023-12-21",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/54878570?v=4",
+      "latestRelease": {
+        "tag": "v1.0.3",
+        "publishedAt": "2023-12-21",
+        "url": "https://github.com/iceriny/BiliVideoInfo/releases/tag/v1.0.3"
+      }
+    }
   }
 }

@@ -17,5 +17,54 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Taosky/BiliMini",
+    "images": [
+      "https://raw.githubusercontent.com/Taosky/BiliMini/manifestv3/preview/logo.png",
+      "https://raw.githubusercontent.com/Taosky/BiliMini/manifestv3/preview/small.png",
+      "https://raw.githubusercontent.com/Taosky/BiliMini/manifestv3/preview/medium-1.png",
+      "https://raw.githubusercontent.com/Taosky/BiliMini/manifestv3/preview/medium-2.png",
+      "https://raw.githubusercontent.com/Taosky/BiliMini/manifestv3/preview/medium-3.png"
+    ],
+    "summary": "Bilibili辅助扩展，用于提示并快速查看更新。\n\n[](https://addons.mozilla.org/zh-CN/firefox/addon/bilimini/)\n\n[](https://chrome.google.com/webstore/detail/bilimini/fcibfbohheekhmgachjjghbhligddmcl?hl=zh-CN&authuser=0)\n\n[](https://microsoftedge.microsoft.com/addons/detail/bilimini/bpfhljkccknkkngaoklgcabllbpdfaie)",
+    "features": [
+      "角标数字提醒",
+      "Popup展开查看",
+      "支持普通投稿、番剧、直播、历史记录",
+      "支持添加和取消稍后再看",
+      "支持Tab切换、滚动加载",
+      "Tab更新提示",
+      "快捷键操作（Alt+B / Option+B弹出, 1,2,3,4切换标签）"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "从浏览器扩展商店下载 [](https://addons.mozilla.org/zh-CN/firefox/addon/bilimini/) [](https://chrome.google.com/webstore/detail/bilimini/fcibfbohheekhmgachjjghbhligddmcl?hl=zh-CN&authuser=0) [](https://microsoftedge.microsoft.com/addons/detail/bilimini/bpfhljkccknkkngaoklgcabllbpdfaie)",
+      "code": ""
+    },
+    "stats": {
+      "stars": 15,
+      "forks": 4,
+      "openIssues": 0,
+      "language": "Vue",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "browser-extension",
+        "chrome-extension",
+        "firefox-addon"
+      ],
+      "homepage": null,
+      "createdAt": "2019-02-08",
+      "pushedAt": "2026-07-30",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/7688350?v=4",
+      "latestRelease": {
+        "tag": "v2.1.2",
+        "publishedAt": "2022-08-27",
+        "url": "https://github.com/Taosky/BiliMini/releases/tag/v2.1.2"
+      }
+    }
   }
 }

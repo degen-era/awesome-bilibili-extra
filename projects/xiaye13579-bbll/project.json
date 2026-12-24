@@ -17,5 +17,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/xiaye13579/BBLL",
+    "images": [
+      "https://user-images.githubusercontent.com/4136777/207619332-6f4f2959-32d6-4596-9d8f-a9eff20edd4f.png",
+      "https://user-images.githubusercontent.com/4136777/212796202-8e657da6-c3ab-4fdc-8eaa-4d9d3e054811.jpg",
+      "https://user-images.githubusercontent.com/4136777/212796211-4bf81778-629a-4699-b160-19544269920d.jpg",
+      "https://user-images.githubusercontent.com/4136777/212796218-fb232a52-559e-41b4-a410-f21362093522.jpg",
+      "https://user-images.githubusercontent.com/4136777/212796225-ecbbc505-7dde-4466-948c-de07b51ca4fa.jpg",
+      "https://user-images.githubusercontent.com/4136777/212796234-cf71c072-1ccc-4142-ba09-7e924ea54f7a.jpg"
+    ],
+    "summary": "一个第三方哔哩哔哩客户端，A third-party bilibili client。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 17499,
+      "forks": 538,
+      "openIssues": 1244,
+      "language": null,
+      "license": null,
+      "topics": [
+        "android",
+        "apk",
+        "bilibili",
+        "bilibili-client",
+        "bilibili-tv",
+        "tv"
+      ],
+      "homepage": null,
+      "createdAt": "2022-12-12",
+      "pushedAt": "2025-02-28",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/4136777?v=4",
+      "latestRelease": {
+        "tag": "v1.5.2",
+        "publishedAt": "2025-02-28",
+        "url": "https://github.com/xiaye13579/BBLL/releases/tag/v1.5.2"
+      }
+    }
   }
 }

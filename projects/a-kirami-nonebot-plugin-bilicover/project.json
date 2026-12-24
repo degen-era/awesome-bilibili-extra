@@ -17,5 +17,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/A-kirami/nonebot-plugin-bilicover",
+    "images": [
+      "https://raw.githubusercontent.com/A-kirami/nonebot-plugin-template/resources/nbp_logo.png"
+    ],
+    "summary": "提取B站视频的封面, 支持链接、av号、bv号",
+    "features": [],
+    "install": {
+      "title": "💿 安装",
+      "text": "使用 nb-cli 安装 在 nonebot2 项目的根目录下打开命令行, 输入以下指令即可安装 nb plugin install nonebot-plugin-bilicover 使用包管理器安装 在 nonebot2 项目的插件目录下, 打开命令行, 根据你使用的包管理器, 输入相应的安装命令 pip pip install nonebot-plugin-bilicover pdm pdm add nonebot-plugin-bilicover poetry poetry add nonebot-plugin-bilicover conda conda install nonebot-plugin-bilicover 打开 nonebot2 项目的 bot.py 文件, 在其中写入 nonebot.loadplugin('nonebotpluginbilicover') 从 github 安装 在 nonebot2 项目的插件目录下, 打开命令行, 输入以下命令克隆此储存库 git clone https://github.com/A-kirami/nonebot-plugin",
+      "code": ""
+    },
+    "stats": {
+      "stars": 8,
+      "forks": 1,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-04-27",
+      "pushedAt": "2023-05-07",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/66513481?v=4",
+      "latestRelease": null
+    }
   }
 }

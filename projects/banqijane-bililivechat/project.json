@@ -17,5 +17,32 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/BanqiJane/BiliLiveChat",
+    "images": [
+      "https://images.acproject.xyz/chat_view.gif"
+    ],
+    "summary": "完全的前端b站弹幕显示语音读取姬 能读取弹幕转成语音播放出来,是一条一条弹幕的读，多弹幕可能跟不上 点击index.html 连接真实房间号即可使用 注意是真实房间号 而不是短号",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 62,
+      "forks": 16,
+      "openIssues": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "chat"
+      ],
+      "homepage": null,
+      "createdAt": "2020-08-17",
+      "pushedAt": "2022-06-06",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/44255558?v=4",
+      "latestRelease": null
+    }
   }
 }

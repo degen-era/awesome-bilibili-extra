@@ -17,5 +17,47 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/iyear/biligo-live",
+    "images": [
+      "https://raw.githubusercontent.com/iyear/biligo-live/v0/img/logo.png"
+    ],
+    "summary": "BiliBili Live WebSocket Protocol SDK in Golang\n\n[](https://pkg.go.dev/github.com/iyear/biligo-live)\n\nv0版本不保证对外函数、结构的不变性，请勿大规模用于生产环境\n\n哔哩哔哩直播 WebSocket 协议的 Golang 封装\n\n良好的设计，自定义程度高 代码、结构体注释完善，开箱即用 功能简单，封装程度高",
+    "features": [
+      "良好的设计，自定义程度高",
+      "代码、结构体注释完善，开箱即用",
+      "功能简单，封装程度高"
+    ],
+    "install": {
+      "title": "快速开始",
+      "text": "安装 使用 查看代码",
+      "code": "go get -u github.com/iyear/biligo-live"
+    },
+    "stats": {
+      "stars": 31,
+      "forks": 9,
+      "openIssues": 1,
+      "language": "Go",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili",
+        "bilibili-api",
+        "bilibili-helper",
+        "bilibili-live",
+        "websocket"
+      ],
+      "homepage": "https://pkg.go.dev/github.com/iyear/biligo-live",
+      "createdAt": "2021-11-03",
+      "pushedAt": "2024-07-15",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/61452000?v=4",
+      "latestRelease": {
+        "tag": "v0.1.5",
+        "publishedAt": "2022-12-20",
+        "url": "https://github.com/iyear/biligo-live/releases/tag/v0.1.5"
+      }
+    }
   }
 }

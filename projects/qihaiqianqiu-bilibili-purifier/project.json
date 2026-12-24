@@ -17,5 +17,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/qihaiqianqiu/bilibili-purifier",
+    "images": [
+      "https://raw.githubusercontent.com/qihaiqianqiu/bilibili-purifier/main/images/panel-1.png",
+      "https://raw.githubusercontent.com/qihaiqianqiu/bilibili-purifier/main/images/panel-2.png",
+      "https://raw.githubusercontent.com/qihaiqianqiu/bilibili-purifier/main/images/effect.png"
+    ],
+    "summary": "🎯 分区精准过滤 - 基于B站视频分区ID(tid)过滤，只显示知识区、科技区等学习相关内容 🚫 去广告 - 移除首页广告、推广卡片、Banner轮播等 📝 关键词黑名单 - 标题包含指定关键词的视频自动隐藏 👤 UP主黑名单 - 屏蔽指定UP主的所有视频 📺 导航栏精简 - 隐藏游戏、直播、娱乐等频道入口 ⚙️ 可视化配置 - 所有设置都可通过面板调整，支持导入/导出",
+    "features": [
+      "🎯 分区精准过滤 - 基于B站视频分区ID(tid)过滤，只显示知识区、科技区等学习相关内容",
+      "🚫 去广告 - 移除首页广告、推广卡片、Banner轮播等",
+      "📝 关键词黑名单 - 标题包含指定关键词的视频自动隐藏",
+      "👤 UP主黑名单 - 屏蔽指定UP主的所有视频",
+      "📺 导航栏精简 - 隐藏游戏、直播、娱乐等频道入口",
+      "⚙️ 可视化配置 - 所有设置都可通过面板调整，支持导入/导出"
+    ],
+    "install": {
+      "title": "🚀 安装",
+      "text": "1. 安装浏览器扩展 首先安装 Tampermonkey 浏览器扩展： - Chrome 应用商店 - Firefox 附加组件 - Edge 外接程序 2. 安装脚本 点击下方链接安装脚本： 📥 点击安装 bilibili-purifier.user.js",
+      "code": ""
+    },
+    "stats": {
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2026-01-28",
+      "pushedAt": "2026-01-28",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/44798852?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -18,5 +18,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/hexie2108/bilibili_dynamic_lottery",
+    "images": [
+      "https://raw.githubusercontent.com/hexie2108/bilibili_dynamic_lottery/master/vue/public/logo.png"
+    ],
+    "summary": "本工具可以从B站 (视频/动态) 中提取出 (评论/转发/点赞) 用户列表, 然后随机选出中奖者。\n\n支持以下功能： 从视频或动态中提取评论、转发、点赞用户 随机抽取中奖用户 检测用户是否完成评论+点赞+转发全部要求 登陆B站账号后查询，可降低触发风控的概率 一键查询目标用户是否为自己的粉丝",
+    "features": [],
+    "install": {
+      "title": "在线使用地址",
+      "text": "https://bilibili.mikuc.top/",
+      "code": ""
+    },
+    "stats": {
+      "stars": 122,
+      "forks": 9,
+      "openIssues": 3,
+      "language": "PHP",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2020-06-12",
+      "pushedAt": "2026-12-21",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/40892639?v=4",
+      "latestRelease": null
+    }
   }
 }

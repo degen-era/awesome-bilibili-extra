@@ -18,5 +18,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lanbinleo/bili2text",
+    "images": [
+      "https://raw.githubusercontent.com/lanbinleo/bili2text/main/assets/new_v_sc.png",
+      "https://raw.githubusercontent.com/lanbinleo/bili2text/main/assets/light_logo2.png"
+    ],
+    "summary": "bili2text 是一个把 Bilibili 视频转成文字的命令行工具。\n\n贴一个 Bilibili 链接或 BV 号进去，它会自动下载视频、提取音频、跑语音识别，最后输出一份文字稿。支持多种转写引擎，可以在本地离线跑，也可以接云端服务。\n\n除了命令行，还附带了简单的 Web 界面和桌面窗口，方便不习惯终端的用户使用。\n\n| 引擎 | 类型 | 说明 | | --- | --- | --- | | Whisper | 本地模型 | OpenAI 开源的语音识别模型，离线运行，通用性强 | | SenseVoice | 本地模型 | 阿里云开源本地语音识别模型，中文识别效果好 | | 火山引擎 | 云端 API | 字节跳动旗下的商用语音识别服务，识别很准很推荐 | | MiMo | 云端 API | 小米 MiMo 语音识别（mimo-v2.5-asr），OpenAI 兼容协议，长音频自动切片并发转写 |",
+    "features": [],
+    "install": {
+      "title": "快速开始",
+      "text": "安装 需要 Python 3.10–3.12 和 uv。 uv 是一个现代化的 Python 包管理工具，速速扔掉你手中的 Conda、Anaconda、venv和pip吧！ 这只会安装核心依赖。转写引擎和额外功能需要通过 extras 安装，比如要用 Whisper 和 Web 界面： 可选的 extras：whisper、sensevoice、volcengine、mimo、web、server。可以暂时不用安装，详看下方的初始化文档。 注意：多个 extra 要写在同一条命令里（如 uv sync --extra whisper --extra web）。分成多条 uv sync 执行会互相覆盖，后一条会把前一条装上的依赖移除。 准备 SenseVoice ONNX 模型 选择 SenseVoice 时，先下载 iic/SenseVoiceSmall-onnx 到本地目录。该 ONNX 仓库缺少运行时必需的 chnjpnyueengkospectok.bpe.model，还需要从 iic/SenseVoiceSmall 下载这个同名文件，并放进同一目录。最终目录至少应包含： 配置",
+      "code": "git clone https://github.com/lanbinleo/bili2text.git\ncd bili2text\nuv sync"
+    },
+    "stats": {
+      "stars": 2043,
+      "forks": 253,
+      "openIssues": 6,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-11-25",
+      "pushedAt": "2026-11-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/163615422?v=4",
+      "latestRelease": {
+        "tag": "v0.4.1",
+        "publishedAt": "2026-11-03",
+        "url": "https://github.com/lanbinleo/bili2text/releases/tag/v0.4.1"
+      }
+    }
   }
 }
