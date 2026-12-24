@@ -4,7 +4,7 @@
   "name": "gopeed-extension-bilibili",
   "link": "monkeyWie/gopeed-extension-bilibili",
   "from": "github",
-  "description": "Gopeed扩展，解析并下载B站视频",
+  "description": "Gopeed 扩展，粘贴链接就下载 B 站视频和分 P",
   "category": "related-plugins",
   "icons": [
     "js"

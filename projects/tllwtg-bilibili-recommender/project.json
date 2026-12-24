@@ -4,7 +4,7 @@
   "name": "bilibili-Recommender",
   "link": "tLLWtG/bilibili-Recommender",
   "from": "github",
-  "description": "基于用户行为与深度学习的个性化视频推荐系统",
+  "description": "用你的观看收藏记录，个性化推荐B站视频",
   "category": "data-analysis",
   "icons": [
     "py"

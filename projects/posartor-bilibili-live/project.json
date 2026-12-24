@@ -4,7 +4,7 @@
   "name": "bilibili_live",
   "link": "Posartor/bilibili_live",
   "from": "github",
-  "description": "Home Assistant集成，监控B站直播间开播状态",
+  "description": "给 Home Assistant 用的，盯着喜欢的主播开没开播",
   "category": "related-plugins",
   "icons": [
     "py"

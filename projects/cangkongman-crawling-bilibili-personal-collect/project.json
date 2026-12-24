@@ -4,7 +4,7 @@
   "name": "crawling-bilibili-personal-collect",
   "link": "cangkongman/crawling-bilibili-personal-collect",
   "from": "github",
-  "description": "爬取个人B站收藏夹信息并导出为Excel",
+  "description": "把自己收藏夹爬下来导出Excel，失效了也知道",
   "category": "data-analysis",
   "icons": [
     "py"

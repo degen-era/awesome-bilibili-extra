@@ -4,7 +4,7 @@
   "name": "bilibili-markdown",
   "link": "rxliuli/bilibili-markdown",
   "from": "github",
-  "description": "让专栏编辑器支持粘贴导入 Markdown 的扩展",
+  "description": "扩展让专栏编辑器能直接粘贴 Markdown",
   "category": "browser-extension-main",
   "icons": [
     "ts"

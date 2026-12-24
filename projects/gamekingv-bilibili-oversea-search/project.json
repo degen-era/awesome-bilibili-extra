@@ -4,7 +4,7 @@
   "name": "bilibili海外区域搜索",
   "link": "gamekingv/bilibili-oversea-search",
   "from": "github",
-  "description": "搜索B站海外区域内容，查找港澳台等地区番剧",
+  "description": "搜港澳台等海外区才有的番剧，配合代理用",
   "category": "userscript-main",
   "icons": [
     "js"

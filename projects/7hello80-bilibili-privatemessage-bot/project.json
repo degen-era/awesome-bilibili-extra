@@ -4,7 +4,7 @@
   "name": "Bilibili PrivateMessage Bot",
   "link": "7Hello80/Bilibili_PrivateMessage_Bot",
   "from": "github",
-  "description": "B站私信自动回复机器人，支持关键词回复与Web面板管理",
+  "description": "自动回B站私信的机器人，关键词规则在网页后台改",
   "category": "monitoring-push",
   "icons": [
     "py",

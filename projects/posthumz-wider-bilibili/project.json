@@ -4,7 +4,7 @@
   "name": "Wider Bilibili",
   "link": "posthumz/wider-bilibili",
   "from": "github",
-  "description": "拓宽B站网页布局，获得更宽的观看区域",
+  "description": "把B站网页拉宽，播放器占满整个窗口",
   "category": "userscript-main",
   "icons": [
     "ts"

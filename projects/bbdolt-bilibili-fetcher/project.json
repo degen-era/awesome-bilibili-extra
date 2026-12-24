@@ -4,7 +4,7 @@
   "name": "Bilibili_fetcher",
   "link": "Bbdolt/Bilibili_fetcher",
   "from": "github",
-  "description": "获取B站资源并支持在线与本地播放音乐的GUI工具",
+  "description": "GUI工具，下B站资源，还能在线或本地放音乐",
   "category": "download",
   "icons": [
     "py",

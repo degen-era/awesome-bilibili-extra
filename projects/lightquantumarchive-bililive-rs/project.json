@@ -4,7 +4,7 @@
   "name": "bililive-rs",
   "link": "LightQuantumArchive/bililive-rs",
   "from": "github",
-  "description": "基于流式处理的B站直播客户端库",
+  "description": "Rust写的流式B站直播客户端库",
   "category": "development",
   "icons": [
     "rust"

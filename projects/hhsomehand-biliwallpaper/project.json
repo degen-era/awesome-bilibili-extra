@@ -4,7 +4,7 @@
   "name": "BiliWallpaper",
   "link": "HHsomeHand/BiliWallpaper",
   "from": "github",
-  "description": "高度自定义B站背景图片，美化网页界面",
+  "description": "给B站网页换自定义背景，顺带挡掉推送分心",
   "category": "userscript-main",
   "icons": [
     "js"

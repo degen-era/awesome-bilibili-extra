@@ -4,7 +4,7 @@
   "name": "bilidown_lite",
   "link": "MNTMDEV/bilidown_lite",
   "from": "github",
-  "description": "下载 B 站源视频与番剧的 Chrome 扩展",
+  "description": "Chrome 扩展，一键下载 B 站源视频和番剧",
   "category": "browser-extension-main",
   "icons": [
     "js"

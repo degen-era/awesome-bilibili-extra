@@ -4,7 +4,7 @@
   "name": "bilibili-download",
   "link": "lecepin/bilibili-download",
   "from": "github",
-  "description": "安装即可使用的极简B站视频下载工具",
+  "description": "装上就能下1080p，不用登录不用配置",
   "category": "download",
   "icons": [
     "node",

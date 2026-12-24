@@ -4,7 +4,7 @@
   "name": "Bilibili-Live-Record",
   "link": "chandou-code/Bilibili-Live-Record",
   "from": "github",
-  "description": "自动抓取UP主直播回放并批量管理的Web工具",
+  "description": "网页工具，自动抓UP主直播回放并标记看没看",
   "category": "live-tools",
   "icons": [],
   "tags": [],

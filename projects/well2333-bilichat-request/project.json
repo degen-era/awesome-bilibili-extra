@@ -4,7 +4,7 @@
   "name": "BiliChat Request",
   "link": "Well2333/bilichat-request",
   "from": "github",
-  "description": "为bilichat提供视频解析能力的API服务",
+  "description": "给bilichat用的后端，负责解析视频、动态并截图",
   "category": "monitoring-push",
   "icons": [
     "py",

@@ -4,7 +4,7 @@
   "name": "nonebot-plugin-bilichat",
   "link": "Well2333/nonebot-plugin-bilichat",
   "from": "github",
-  "description": "NoneBot插件，用OpenAI解析并总结B站视频内容",
+  "description": "群里发B站链接，机器人用OpenAI帮你总结内容",
   "category": "monitoring-push",
   "icons": [
     "py"

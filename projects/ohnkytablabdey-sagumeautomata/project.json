@@ -4,7 +4,7 @@
   "name": "SagumeAutomata",
   "link": "OhnkytaBlabdey/SagumeAutomata",
   "from": "github",
-  "description": "订阅 B 站视频、直播与动态的 QQ 机器人",
+  "description": "QQ 机器人，订阅 UP 的视频、直播和动态",
   "category": "monitoring-push",
   "icons": [
     "ts"

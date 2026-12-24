@@ -4,7 +4,7 @@
   "name": "bilibili-parse",
   "link": "injahow/bilibili-parse",
   "from": "github",
-  "description": "提供B站视频解析能力的API服务",
+  "description": "给别人调用的B站视频解析API服务",
   "category": "other",
   "icons": [
     "php"

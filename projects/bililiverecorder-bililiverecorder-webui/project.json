@@ -4,7 +4,7 @@
   "name": "BililiveRecorder-WebUI",
   "link": "BililiveRecorder/BililiveRecorder-WebUI",
   "from": "github",
-  "description": "B站录播姬的Web管理界面",
+  "description": "给录播姬Cli套的网页管理界面，浏览器里就能管",
   "category": "live-tools",
   "icons": [
     "vue"

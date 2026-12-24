@@ -4,7 +4,7 @@
   "name": "react-bilibili",
   "link": "dxx/react-bilibili",
   "from": "github",
-  "description": "用React高仿B站移动端网页的练手项目",
+  "description": "练手复刻的 B站手机网页，看看 React 怎么搭",
   "category": "third-party-clients",
   "icons": [
     "node",

@@ -4,7 +4,7 @@
   "name": "BiliOutils",
   "link": "catlair/BiliOutils",
   "from": "github",
-  "description": "自动直播心跳、漫画阅读积分与赛事竞猜的工具",
+  "description": "自动做直播心跳、漫画积分、赛事竞猜等日常",
   "category": "daily-tasks",
   "icons": [
     "ts",

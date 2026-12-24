@@ -4,7 +4,7 @@
   "name": "Bilibili 视频下载工具",
   "link": "mcl0z/bili_video_downloader",
   "from": "github",
-  "description": "下载B站视频并自动合并音视频流为MP4的工具",
+  "description": "下载 B 站视频并自动合并音视频成 MP4",
   "category": "download",
   "icons": [
     "py",

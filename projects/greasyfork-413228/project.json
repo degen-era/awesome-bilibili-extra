@@ -4,7 +4,7 @@
   "name": "bilibili视频下载",
   "link": "413228",
   "from": "greasyfork",
-  "description": "B站视频下载脚本，支持多种下载方式与 FLV、DASH、MP4 格式",
+  "description": "油猴脚本下视频，FLV、DASH、MP4 都能下，还带字幕弹幕",
   "category": "userscript-main",
   "icons": [
     "js"

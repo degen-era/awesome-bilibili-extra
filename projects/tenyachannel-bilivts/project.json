@@ -4,7 +4,7 @@
   "name": "biliVTS",
   "link": "TenyaChannel/biliVTS",
   "from": "github",
-  "description": "用B站直播弹幕控制Live2D模型的工具",
+  "description": "用直播弹幕控制 Live2D 模型的工具",
   "category": "live-tools",
   "icons": [
     "py"

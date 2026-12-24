@@ -4,7 +4,7 @@
   "name": "BiliLiveChat",
   "link": "BanqiJane/BiliLiveChat",
   "from": "github",
-  "description": "纯前端网页弹幕姬，支持语音朗读弹幕",
+  "description": "纯网页弹幕姬，还能把弹幕一条条读出声",
   "category": "live-tools",
   "icons": [
     "js"

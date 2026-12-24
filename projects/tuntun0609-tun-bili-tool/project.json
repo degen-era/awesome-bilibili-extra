@@ -4,7 +4,7 @@
   "name": "tun-bili-tool",
   "link": "tuntun0609/tun-bili-tool",
   "from": "github",
-  "description": "优化 B 站网页界面与使用体验的插件",
+  "description": "给B站网页版修修补补、让界面更好用的浏览器插件",
   "category": "browser-extension-all",
   "icons": [
     "ts"

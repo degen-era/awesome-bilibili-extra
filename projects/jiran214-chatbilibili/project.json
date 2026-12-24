@@ -4,7 +4,7 @@
   "name": "chatBilibili",
   "link": "jiran214/chatBilibili",
   "from": "github",
-  "description": "基于 ChatGPT 生成视频概要并支持上下文问答的工具",
+  "description": "用ChatGPT总结视频，还能追问视频内容",
   "category": "data-analysis",
   "icons": [
     "py"

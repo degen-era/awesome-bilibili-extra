@@ -4,7 +4,7 @@
   "name": "oh-my-helper",
   "link": "mozhu811/oh-my-helper",
   "from": "github",
-  "description": "托管 B 站每日任务的自动完成平台",
+  "description": "托管账号自动做 B 站每日任务的平台",
   "category": "daily-tasks",
   "icons": [
     "jar"

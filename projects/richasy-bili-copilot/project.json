@@ -4,7 +4,7 @@
   "name": "哔哩助理",
   "link": "Richasy/Bili.Copilot",
   "from": "github",
-  "description": "面向B站用户的个人助理桌面应用",
+  "description": "Windows 11 上的第三方B站桌面应用",
   "category": "third-party-clients",
   "icons": [
     "c#",

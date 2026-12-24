@@ -4,7 +4,7 @@
   "name": "bilibili-plugin",
   "link": "muedsa/bilibili-plugin",
   "from": "github",
-  "description": "TvBox插件，为影视应用提供B站数据源",
+  "description": "TvBox 插件，给影视应用接上 B 站数据源",
   "category": "related-plugins",
   "icons": [
     "kotlin"

@@ -4,7 +4,7 @@
   "name": "Yutto",
   "link": "yutto-dev/yutto",
   "from": "github",
-  "description": "一款定位简洁的B站视频下载器，便于保存视频到本地",
+  "description": "命令行下载器，投稿、番剧、课程都能下",
   "category": "download",
   "icons": [
     "py",

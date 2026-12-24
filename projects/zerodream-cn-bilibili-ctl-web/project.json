@@ -4,7 +4,7 @@
   "name": "bilibili-ctl-web",
   "link": "ZeroDream-CN/bilibili-ctl-web",
   "from": "github",
-  "description": "按关键词、黑名单或正则自动清理评论的管理工具",
+  "description": "按关键词或正则自动删评论，UP主不用手动清理",
   "category": "data-analysis",
   "icons": [
     "php",

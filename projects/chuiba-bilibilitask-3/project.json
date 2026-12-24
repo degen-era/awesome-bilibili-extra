@@ -4,7 +4,7 @@
   "name": "BilibiliTask_3",
   "link": "chuiba/BilibiliTask_3",
   "from": "github",
-  "description": "用于 B 站账号挂机自动完成日常任务的工具",
+  "description": "自动做每日任务攒经验，帮账号升到Lv6",
   "category": "daily-tasks",
   "icons": [
     "jar",

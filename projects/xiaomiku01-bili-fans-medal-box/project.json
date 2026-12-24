@@ -4,7 +4,7 @@
   "name": "bili-fans-medal-box",
   "link": "XiaoMiku01/bili-fans-medal-box",
   "from": "github",
-  "description": "在GitHub Gist中展示B站粉丝牌等级与升级进度",
+  "description": "在GitHub Gist里秀你的粉丝牌等级和升级进度",
   "category": "other",
   "icons": [
     "py"

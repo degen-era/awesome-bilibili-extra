@@ -4,7 +4,7 @@
   "name": "🎯 B站评论爬虫",
   "link": "Roinflam/bilibili_spider",
   "from": "github",
-  "description": "批量采集、管理和分析 B 站评论的桌面应用",
+  "description": "桌面应用，批量爬B站评论存下来慢慢查",
   "category": "data-analysis",
   "icons": [
     "py",

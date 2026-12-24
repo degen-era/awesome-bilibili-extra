@@ -4,7 +4,7 @@
   "name": "bilibili-download",
   "link": "imzusheng/bilibili-download",
   "from": "github",
-  "description": "免登录的B站视频下载Web平台，支持多档清晰度",
+  "description": "不用登录的网页下载器，能下720p视频",
   "category": "download",
   "icons": [
     "node",

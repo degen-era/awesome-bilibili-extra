@@ -4,7 +4,7 @@
   "name": "BiliBiliDecryptor",
   "link": "lc6464/BiliBiliDecryptor",
   "from": "github",
-  "description": "解密哔哩哔哩UWP客户端所下载视频的工具",
+  "description": "解密UWP版B站下载的加密视频文件",
   "category": "download",
   "icons": [
     "c#",

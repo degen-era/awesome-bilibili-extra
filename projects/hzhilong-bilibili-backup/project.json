@@ -4,7 +4,7 @@
   "name": "bilibili-backup",
   "link": "hzhilong/bilibili-backup",
   "from": "github",
-  "description": "一键备份与还原B站账号数据，便于迁移账号",
+  "description": "换新号时一键把老号数据备份搬过去",
   "category": "other",
   "icons": [
     "jar",

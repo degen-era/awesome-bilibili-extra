@@ -4,7 +4,7 @@
   "name": "BiliBiliTimer",
   "link": "Whimmey/BiliBiliTimer",
   "from": "github",
-  "description": "计算分集视频所选区间总时长的插件",
+  "description": "选好分集范围，一眼算出这段一共要看多久",
   "category": "browser-extension-main",
   "icons": [
     "js"

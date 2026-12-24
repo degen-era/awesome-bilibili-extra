@@ -4,7 +4,7 @@
   "name": "ATV-Bilibili-demo",
   "link": "yichengchen/ATV-Bilibili-demo",
   "from": "github",
-  "description": "tvOS平台的B站客户端演示项目",
+  "description": "在Apple TV上看B站的tvOS客户端演示",
   "category": "third-party-clients",
   "icons": [
     "swift",

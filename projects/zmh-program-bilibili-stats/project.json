@@ -4,7 +4,7 @@
   "name": "bilibili-stats",
   "link": "zmh-program/bilibili-stats",
   "from": "github",
-  "description": "动态生成展示B站用户简介的SVG图片",
+  "description": "生成一张SVG卡片，展示你的B站用户简介",
   "category": "other",
   "icons": [
     "ts"

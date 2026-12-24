@@ -4,7 +4,7 @@
   "name": "vue3-vant4-bilibili",
   "link": "chunxiao01/vue3-vant4-bilibili",
   "from": "github",
-  "description": "用Vue3与Vant仿制B站小程序的项目",
+  "description": "照着B站小程序的样子，用Vue3和Vant复刻了一版",
   "category": "third-party-clients",
   "icons": [
     "vue"

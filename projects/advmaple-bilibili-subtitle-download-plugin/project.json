@@ -4,7 +4,7 @@
   "name": "bilibili-subtitle-download-plugin",
   "link": "AdvMaple/bilibili-subtitle-download-plugin",
   "from": "github",
-  "description": "从B站下载字幕、视频与音频的浏览器插件",
+  "description": "看bilibili.tv时顺手下字幕、视频和音频的插件",
   "category": "userscript-main",
   "icons": [
     "js"

@@ -4,7 +4,7 @@
   "name": "bili-fav-sniffer",
   "link": "SummerLiu95/bili-fav-sniffer",
   "from": "github",
-  "description": "定时嗅探并下载指定收藏夹新视频到本地的工具",
+  "description": "定时检查收藏夹，有新视频就下到本地存好",
   "category": "download",
   "icons": [
     "shell",

@@ -4,7 +4,7 @@
   "name": "Bilibili 账号已注销修正",
   "link": "528706",
   "from": "greasyfork",
-  "description": "修正已注销账号的主页链接，跳转其投稿列表页",
+  "description": "已注销账号的主页打不开时，改跳到他的投稿列表",
   "category": "userscript-main",
   "icons": [
     "js"

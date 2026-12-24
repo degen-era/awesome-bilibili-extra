@@ -4,7 +4,7 @@
   "name": "DD_Monitor-android-kotlin",
   "link": "congHu/DD_Monitor-android-kotlin",
   "from": "github",
-  "description": "DD监控室的安卓版，手机上监控多个直播间",
+  "description": "安卓版DD监控室，手机上同屏盯多个直播间",
   "category": "live-tools",
   "icons": [
     "kotlin"

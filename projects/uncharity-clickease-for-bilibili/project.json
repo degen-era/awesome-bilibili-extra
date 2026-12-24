@@ -4,7 +4,7 @@
   "name": "ClickEase-for-Bilibili",
   "link": "uncharity/ClickEase-for-Bilibili",
   "from": "github",
-  "description": "为B站设计的键盘操作方案，用键盘完成常用操作",
+  "description": "不用鼠标，靠键盘在B站里完成常用操作",
   "category": "userscript-main",
   "icons": [
     "js"

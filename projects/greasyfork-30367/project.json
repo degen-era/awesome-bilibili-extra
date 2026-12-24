@@ -4,7 +4,7 @@
   "name": "BilibiliTimer",
   "link": "30367",
   "from": "greasyfork",
-  "description": "油猴脚本，全屏播放时显示系统时间与进度",
+  "description": "全屏看视频时，角落里显示现在几点和播放进度",
   "category": "userscript-main",
   "icons": [
     "js"

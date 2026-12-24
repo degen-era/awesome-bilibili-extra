@@ -4,7 +4,7 @@
   "name": "tiny-bilibili-ws",
   "link": "starknt/tiny-bilibili-ws",
   "from": "github",
-  "description": "轻量级B站直播WebSocket API封装库",
+  "description": "轻量的B站直播 WebSocket 封装库",
   "category": "development",
   "icons": [
     "ts"

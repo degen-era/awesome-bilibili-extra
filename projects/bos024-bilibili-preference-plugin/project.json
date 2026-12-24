@@ -4,7 +4,7 @@
   "name": "B站兴趣画像与推荐算法控制插件",
   "link": "bos024/Bilibili-Preference-Plugin",
   "from": "github",
-  "description": "分析兴趣画像并可干预推荐算法的浏览器扩展",
+  "description": "浏览器扩展，看清自己的兴趣画像，还能干预推荐",
   "category": "browser-extension-main",
   "icons": [
     "js"

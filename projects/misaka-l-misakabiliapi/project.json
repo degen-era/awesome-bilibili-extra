@@ -4,7 +4,7 @@
   "name": "MisakaBiliApi",
   "link": "Misaka-L/MisakaBiliApi",
   "from": "github",
-  "description": "提供B站视频流解析能力的API项目",
+  "description": "提供 B 站视频流解析接口的 API 服务",
   "category": "development",
   "icons": [
     "c#"

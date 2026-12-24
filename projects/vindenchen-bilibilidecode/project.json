@@ -4,7 +4,7 @@
   "name": "BilibiliDecode",
   "link": "VindenChen/BilibiliDecode",
   "from": "github",
-  "description": "批量解密B站UWP客户端下载视频的工具",
+  "description": "B站UWP客户端缓存的加密视频，批量解密出来",
   "category": "download",
   "icons": [
     "py",

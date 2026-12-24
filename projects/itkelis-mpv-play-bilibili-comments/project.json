@@ -4,7 +4,7 @@
   "name": "MPV-Play-BiliBili-Comments",
   "link": "itKelis/MPV-Play-BiliBili-Comments",
   "from": "github",
-  "description": "mpv脚本，播放时自动下载并加载B站弹幕",
+  "description": "用mpv看B站时自动把弹幕加载进来",
   "category": "related-plugins",
   "icons": [
     "py"

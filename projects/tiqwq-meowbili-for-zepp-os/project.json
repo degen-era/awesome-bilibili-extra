@@ -4,7 +4,7 @@
   "name": "MeowBili-For-Zepp-OS",
   "link": "tiqwq/MeowBili-For-Zepp-OS",
   "from": "github",
-  "description": "Amazfit Zepp OS手表上的B站应用",
+  "description": "给 Amazfit Zepp OS 手表用的B站应用",
   "category": "third-party-clients",
   "icons": [
     "js"

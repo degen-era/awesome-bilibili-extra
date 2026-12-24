@@ -4,7 +4,7 @@
   "name": "Bili-LiveLuckDraw",
   "link": "grtsinry43/Bili-LiveLuckDraw",
   "from": "github",
-  "description": "B站直播抽奖工具，按弹幕关键词抽取中奖观众",
+  "description": "直播抽奖工具，观众发关键词弹幕就能参与抽",
   "category": "live-tools",
   "icons": [
     "ts",

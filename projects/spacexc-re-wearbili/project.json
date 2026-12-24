@@ -4,7 +4,7 @@
   "name": "Re-WearBili",
   "link": "SpaceXC/Re-WearBili",
   "from": "github",
-  "description": "在智能手表上观看B站的第三方客户端",
+  "description": "给智能手表用的第三方B站客户端",
   "category": "third-party-clients",
   "icons": [
     "kotlin"

@@ -4,7 +4,7 @@
   "name": "bilibili-fullscreen-sc",
   "link": "eeelester/bilibili-fullscreen-sc",
   "from": "github",
-  "description": "直播全屏时也能展示醒目留言 SC 的插件",
+  "description": "直播全屏时也能看到醒目留言的 Chrome 扩展",
   "category": "browser-extension-live",
   "icons": [
     "ts"

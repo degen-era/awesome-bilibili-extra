@@ -4,7 +4,7 @@
   "name": "基于数据挖掘的 B 站博主数据预测平台",
   "link": "bilibini/biliData",
   "from": "github",
-  "description": "用数据挖掘预测 B 站 UP 主数据趋势的平台",
+  "description": "预测UP主播放量等数据走势的数据分析平台",
   "category": "data-analysis",
   "icons": [
     "vue",

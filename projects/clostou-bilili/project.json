@@ -4,7 +4,7 @@
   "name": "Bilili",
   "link": "clostou/Bilili",
   "from": "github",
-  "description": "下载B站番剧与影视内容到本地保存的工具",
+  "description": "命令行工具，下载番剧和影视到本地慢慢看",
   "category": "download",
   "icons": [
     "py",

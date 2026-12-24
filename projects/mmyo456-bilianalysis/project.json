@@ -4,7 +4,7 @@
   "name": "BiliAnalysis",
   "link": "mmyo456/BiliAnalysis",
   "from": "github",
-  "description": "获取B站视频真实播放直链的油猴脚本",
+  "description": "油猴脚本，扒出视频的真实播放直链",
   "category": "userscript-main",
   "icons": [
     "js"

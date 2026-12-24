@@ -4,7 +4,7 @@
   "name": "Bililive-go",
   "link": "bililive-go/bililive-go",
   "from": "github",
-  "description": "多平台直播录制工具，自动保存直播回放",
+  "description": "多个直播平台都能录，自动保存回放的录播工具",
   "category": "live-tools",
   "icons": [
     "go",

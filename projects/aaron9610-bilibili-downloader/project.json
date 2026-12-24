@@ -4,7 +4,7 @@
   "name": "bilibili-downloader",
   "link": "aaron9610/bilibili-downloader",
   "from": "github",
-  "description": "支持下载大会员4K清晰度的B站视频下载工具",
+  "description": "能下大会员4K和充电专属视频的下载工具",
   "category": "download",
   "icons": [
     "py"

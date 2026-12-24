@@ -4,7 +4,7 @@
   "name": "Ding-Prize",
   "link": "ItsTimeTooSleep/Ding-Prize---Your-Bilibili-Lottery-Notifier",
   "from": "github",
-  "description": "监控私信中奖通知并及时推送提醒的扩展",
+  "description": "扩展盯着私信，中奖通知一来马上提醒",
   "category": "browser-extension-all",
   "icons": [
     "js"

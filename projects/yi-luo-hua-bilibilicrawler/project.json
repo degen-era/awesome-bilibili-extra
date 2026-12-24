@@ -4,7 +4,7 @@
   "name": "B站视频评论爬虫工具",
   "link": "Yi-luo-hua/BilibiliCrawler",
   "from": "github",
-  "description": "带图形界面、爬取视频动态文章评论的爬虫工具",
+  "description": "带界面的爬虫，爬视频、动态和文章的评论",
   "category": "data-analysis",
   "icons": [
     "py",

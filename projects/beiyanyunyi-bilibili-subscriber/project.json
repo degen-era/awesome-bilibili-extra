@@ -4,7 +4,7 @@
   "name": "bilibili_subscriber",
   "link": "BeiyanYunyi/bilibili_subscriber",
   "from": "github",
-  "description": "B站第三方关注系统，用于管理关注关系",
+  "description": "纯客户端的第三方关注系统，自己管理关注列表",
   "category": "other",
   "icons": [
     "dart"

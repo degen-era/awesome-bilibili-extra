@@ -4,7 +4,7 @@
   "name": "BLTH",
   "link": "andywang425/BLTH",
   "from": "github",
-  "description": "B站油猴辅助脚本，整合常用观看与操作增强",
+  "description": "帮着做B站直播日常任务的油猴辅助脚本",
   "category": "userscript-all",
   "icons": [
     "ts"

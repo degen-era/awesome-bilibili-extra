@@ -4,7 +4,7 @@
   "name": "bilibili-comment-checker",
   "link": "trychen/bilibili-comment-checker",
   "from": "github",
-  "description": "在B站评论区自动标注用户成分的油猴脚本",
+  "description": "油猴脚本，在评论区自动标注用户成分",
   "category": "userscript-main",
   "icons": [
     "js"

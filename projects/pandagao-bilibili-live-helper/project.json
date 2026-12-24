@@ -4,7 +4,7 @@
   "name": "bilibili-live-helper",
   "link": "pandaGao/bilibili-live-helper",
   "from": "github",
-  "description": "跨平台B站直播弹幕库，方便二次开发接入",
+  "description": "直播弹幕库，三系统可用，方便二次开发接入",
   "category": "live-tools",
   "icons": [
     "vue",

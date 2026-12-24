@@ -4,7 +4,7 @@
   "name": "HomeAssistant-BililiveRecorder",
   "link": "mikephemera/HomeAssistant-BililiveRecorder",
   "from": "github",
-  "description": "Home Assistant集成，在其中运行B站录播姬",
+  "description": "Home Assistant 加载项，在里面跑录播姬录直播",
   "category": "related-plugins",
   "icons": [
     "shell"

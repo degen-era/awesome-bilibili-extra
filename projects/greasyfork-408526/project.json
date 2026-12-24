@@ -4,7 +4,7 @@
   "name": "BILIBILI MoeUseHelper",
   "link": "408526",
   "from": "greasyfork",
-  "description": "油猴脚本，用快捷键控制B站弹幕倍速与全屏",
+  "description": "用快捷键开关弹幕、调倍速和全屏，不用摸鼠标",
   "category": "userscript-main",
   "icons": [
     "js"

@@ -4,7 +4,7 @@
   "name": "bili-sync",
   "link": "amtoaer/bili-sync",
   "from": "github",
-  "description": "基于Python asyncio同步下载B站收藏夹的工具",
+  "description": "给NAS用的，把收藏夹视频自动同步下载到本地",
   "category": "download",
   "icons": [
     "py",

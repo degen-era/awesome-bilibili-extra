@@ -4,7 +4,7 @@
   "name": "bilibili-ws-client",
   "link": "varieget/bilibili-ws-client",
   "from": "github",
-  "description": "适用于B站直播的WebSocket客户端库",
+  "description": "给开发者接B站直播弹幕、礼物等消息的WebSocket库",
   "category": "development",
   "icons": [
     "js",

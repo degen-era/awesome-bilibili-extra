@@ -4,7 +4,7 @@
   "name": "bilibili-activity-theme",
   "link": "xiaofeiTM233/bilibili-newsfeed-theme",
   "from": "github",
-  "description": "为B站动态页提供自定义主题样式",
+  "description": "Stylus样式，给B站动态页换一套自定义主题",
   "category": "other",
   "icons": [],
   "tags": [],

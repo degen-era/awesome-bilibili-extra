@@ -4,7 +4,7 @@
   "name": "bili-auth",
   "link": "icyux/bili-auth",
   "from": "github",
-  "description": "基于私信鉴权的第三方B站OAuth API",
+  "description": "发条私信就能让应用接入B站账号登录",
   "category": "development",
   "icons": [
     "py",

@@ -4,7 +4,7 @@
   "name": "biliapi",
   "link": "reveever/biliapi",
   "from": "github",
-  "description": "使用Go语言编写的B站API SDK",
+  "description": "Go 语言的B站API库，挑常用接口先做了",
   "category": "development",
   "icons": [
     "go"

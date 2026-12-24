@@ -4,7 +4,7 @@
   "name": "直播处理服务",
   "link": "Stubborn-one/bilibili-live-processor",
   "from": "github",
-  "description": "自动监控B站直播并用AI分析归档录播的服务",
+  "description": "盯着直播状态，用AI分析整理录播文件",
   "category": "live-tools",
   "icons": [
     "py",

@@ -4,7 +4,7 @@
   "name": "BiliGet",
   "link": "OtomadWiki/mediawiki-extension-BilibiliInfo",
   "from": "github",
-  "description": "获取B站视频信息的MediaWiki扩展插件",
+  "description": "MediaWiki 扩展，在页面里获取 B 站视频信息",
   "category": "data-analysis",
   "icons": [
     "php"

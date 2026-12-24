@@ -4,7 +4,7 @@
   "name": "B站缓存工具箱",
   "link": "CN-GuoXiaoYao/BiliBili_Export",
   "from": "github",
-  "description": "B站缓存工具箱，支持视频下载、重载与合并",
+  "description": "图形界面工具箱，下载视频、重载缓存、合并文件",
   "category": "download",
   "icons": [
     "py",

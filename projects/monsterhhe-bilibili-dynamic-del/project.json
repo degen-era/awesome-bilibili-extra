@@ -4,7 +4,7 @@
   "name": "bilibili-dynamic-del",
   "link": "monSteRhhe/bilibili-dynamic-del",
   "from": "github",
-  "description": "自动删除B站转发抽奖动态，清理动态页",
+  "description": "油猴脚本，自动清掉已开奖的转发抽奖动态",
   "category": "userscript-main",
   "icons": [
     "js"

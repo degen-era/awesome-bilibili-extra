@@ -4,7 +4,7 @@
   "name": "biliscope",
   "link": "gaogaotiantian/biliscope",
   "from": "github",
-  "description": "在任意 B 站页面快速查询 UP 主详细信息的扩展",
+  "description": "浏览器扩展，随手查 UP 主的详细资料不用进主页",
   "category": "browser-extension-all",
   "icons": [
     "js"

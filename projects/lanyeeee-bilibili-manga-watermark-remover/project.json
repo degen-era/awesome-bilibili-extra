@@ -4,7 +4,7 @@
   "name": "bilibili-manga-watermark-remover",
   "link": "lanyeeee/bilibili-manga-watermark-remover",
   "from": "github",
-  "description": "带图形界面与下载功能的B站漫画去水印工具",
+  "description": "把B漫图片水印去掉，带图形界面",
   "category": "download",
   "icons": [
     "rust",

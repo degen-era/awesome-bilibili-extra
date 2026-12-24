@@ -4,7 +4,7 @@
   "name": "bili-hardcore",
   "link": "Karben233/bili-hardcore",
   "from": "github",
-  "description": "利用大模型自动解答B站硬核会员考试题目",
+  "description": "用大模型自动答硬核会员试炼的题",
   "category": "other",
   "icons": [
     "py",

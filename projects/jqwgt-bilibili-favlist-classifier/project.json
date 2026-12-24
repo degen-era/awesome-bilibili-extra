@@ -4,7 +4,7 @@
   "name": "Bilibili收藏夹自动分类",
   "link": "jqwgt/bilibili-favlist-classifier",
   "from": "github",
-  "description": "按视频分区自动分类B站收藏夹到不同收藏夹",
+  "description": "按分区把收藏夹视频自动分到不同夹子",
   "category": "userscript-all",
   "icons": [
     "js"

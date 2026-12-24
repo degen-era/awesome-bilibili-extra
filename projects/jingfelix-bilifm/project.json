@@ -4,7 +4,7 @@
   "name": "BiliFM",
   "link": "jingfelix/BiliFM",
   "from": "github",
-  "description": "下载指定UP主全部或定量视频音频的工具",
+  "description": "把某个UP主的视频音频批量下下来",
   "category": "download",
   "icons": [
     "py"

@@ -4,7 +4,7 @@
   "name": "Bilibili 自定义倍速控制器",
   "link": "chenty2333/bilibili-speed-controller",
   "from": "github",
-  "description": "高度可定制的B站倍速控制脚本，带可拖动悬浮控件",
+  "description": "倍速控制油猴脚本，悬浮控件可拖动、速度随便定",
   "category": "userscript-main",
   "icons": [
     "js"

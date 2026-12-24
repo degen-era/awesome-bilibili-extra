@@ -4,7 +4,7 @@
   "name": "【WIP】Bilibili音乐播放器(Biu)",
   "link": "wood3n/biu",
   "from": "github",
-  "description": "基于B站接口的跨平台桌面音乐播放器",
+  "description": "把B站收藏夹当歌单听的桌面音乐播放器",
   "category": "third-party-clients",
   "icons": [
     "ts",

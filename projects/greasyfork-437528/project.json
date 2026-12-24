@@ -4,7 +4,7 @@
   "name": "b站首页黑名单",
   "link": "437528",
   "from": "greasyfork",
-  "description": "屏蔽B站首页推荐中的指定UP，减少不想看的内容",
+  "description": "首页推荐里屏蔽指定 UP，不想看的别推了",
   "category": "userscript-main",
   "icons": [
     "js"

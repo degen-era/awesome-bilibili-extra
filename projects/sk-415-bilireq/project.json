@@ -4,7 +4,7 @@
   "name": "bilireq",
   "link": "SK-415/bilireq",
   "from": "github",
-  "description": "原HarukaBot使用的B站请求封装库",
+  "description": "从 HarukaBot 拆出来的B站请求库，可复用",
   "category": "development",
   "icons": [
     "py"

@@ -4,7 +4,7 @@
   "name": "Bilibili-monitoring-system-server",
   "link": "ashaowena/Bilibili-monitoring-system-server",
   "from": "github",
-  "description": "仿飞瓜数据的B站数据监控平台服务端",
+  "description": "仿飞瓜的服务端，盯账号和视频的各项数据变化",
   "category": "data-analysis",
   "icons": [
     "jar"

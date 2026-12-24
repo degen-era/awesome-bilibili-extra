@@ -4,7 +4,7 @@
   "name": "bilibili-block-plus",
   "link": "Cansiny0320/bilibili-block-plus",
   "from": "github",
-  "description": "B站黑名单增强，可屏蔽指定用户的作品与评论",
+  "description": "油猴脚本，拉黑某人后连作品和评论一起屏蔽",
   "category": "userscript-main",
   "icons": [
     "ts"

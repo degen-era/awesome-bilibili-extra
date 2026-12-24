@@ -4,7 +4,7 @@
   "name": "BLSPAM",
   "link": "ADJazzzz/BLSPAM",
   "from": "github",
-  "description": "B站直播独轮车脚本，自动循环发送弹幕",
+  "description": "直播独轮车脚本，自动循环发同一条弹幕",
   "category": "userscript-live",
   "icons": [
     "js",

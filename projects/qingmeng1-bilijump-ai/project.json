@@ -4,7 +4,7 @@
   "name": "bilijump-ai",
   "link": "qingmeng1/bilijump-ai",
   "from": "github",
-  "description": "用 AI 自动跳过 B 站视频广告的 Chrome 扩展",
+  "description": "Chrome 扩展，用 AI 认出广告自动跳过",
   "category": "browser-extension-main",
   "icons": [
     "js"

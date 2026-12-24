@@ -4,7 +4,7 @@
   "name": "Imit_Bilibili",
   "link": "LanMeiX/Imit_Bilibili",
   "from": "github",
-  "description": "基于SpringBoot仿B站后端的高性能项目",
+  "description": "仿B站做后端练手，视频弹幕动态都有",
   "category": "development",
   "icons": [
     "jar"

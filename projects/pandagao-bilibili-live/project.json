@@ -4,7 +4,7 @@
   "name": "bilibili-live",
   "link": "pandaGao/bilibili-live",
   "from": "github",
-  "description": "汇总B站直播相关功能的开发工具包",
+  "description": "Node.js 工具包，汇总 B 站直播相关功能",
   "category": "development",
   "icons": [
     "js"

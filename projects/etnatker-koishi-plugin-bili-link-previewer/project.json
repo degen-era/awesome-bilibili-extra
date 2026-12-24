@@ -4,7 +4,7 @@
   "name": "koishi-plugin-bili-link-previewer",
   "link": "etnAtker/koishi-plugin-bili-link-previewer",
   "from": "github",
-  "description": "Koishi插件，将B站链接渲染为视频预览图",
+  "description": "Koishi 插件，群里发 B站链接自动出预览图",
   "category": "related-plugins",
   "icons": [
     "ts"

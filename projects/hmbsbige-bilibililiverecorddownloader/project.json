@@ -4,7 +4,7 @@
   "name": "BilibiliLiveRecordDownLoader",
   "link": "HMBSbige/BilibiliLiveRecordDownLoader",
   "from": "github",
-  "description": "录制B站直播并下载官方回放的工具",
+  "description": "盯多个直播间自动录制，也能下官方回放",
   "category": "live-tools",
   "icons": [
     "c#",

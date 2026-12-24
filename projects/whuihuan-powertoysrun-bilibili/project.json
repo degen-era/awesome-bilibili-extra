@@ -4,7 +4,7 @@
   "name": "PowerToysRun-Bilibili",
   "link": "Whuihuan/PowerToysRun-Bilibili",
   "from": "github",
-  "description": "PowerToys Run插件，解析并打开B站链接",
+  "description": "在PowerToys Run里粘贴B站链接，直接解析打开",
   "category": "related-plugins",
   "icons": [
     "c#"

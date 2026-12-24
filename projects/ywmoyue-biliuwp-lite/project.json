@@ -4,7 +4,7 @@
   "name": "biliuwp-lite",
   "link": "ywmoyue/biliuwp-lite",
   "from": "github",
-  "description": "轻量版B站UWP Windows客户端",
+  "description": "Windows上轻量版的B站UWP客户端",
   "category": "third-party-clients",
   "icons": [
     "c#",

@@ -4,7 +4,7 @@
   "name": "BiliLine_GUI",
   "link": "RemKeeper/BiliLine_GUI",
   "from": "github",
-  "description": "B站排队姬GUI版，管理观众排队上车",
+  "description": "带界面的排队姬，管观众排队上车",
   "category": "live-tools",
   "icons": [
     "go",

@@ -4,7 +4,7 @@
   "name": "BilibiliJS",
   "link": "iconquestion/bilibili-js",
   "from": "github",
-  "description": "B站 JavaScript 自动化脚本，自动执行网页操作",
+  "description": "自己攒的B站网页自动化JS脚本合集",
   "category": "userscript-all",
   "icons": [
     "js"

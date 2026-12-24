@@ -4,7 +4,7 @@
   "name": "BiliTicketRush",
   "link": "Violiate/bili_ticket_rush",
   "from": "github",
-  "description": "基于Rust的B站会员购自动抢票工具",
+  "description": "Rust写的桌面工具，帮你在会员购自动抢票",
   "category": "other",
   "icons": [
     "rust",

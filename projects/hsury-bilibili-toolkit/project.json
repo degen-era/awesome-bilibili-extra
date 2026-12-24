@@ -4,7 +4,7 @@
   "name": "Bilibili-Toolkit",
   "link": "Hsury/Bilibili-Toolkit",
   "from": "github",
-  "description": "B站辅助工具箱，支持多种登录方式与多用户操作",
+  "description": "B站工具箱，多账号登录一起管的那种",
   "category": "development",
   "icons": [
     "py",

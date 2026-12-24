@@ -4,7 +4,7 @@
   "name": "bilibili-viewcount-booster",
   "link": "liqwang/bilibili-viewcount-booster",
   "from": "github",
-  "description": "自动刷取B站视频播放量的脚本工具",
+  "description": "用代理池轮询刷视频播放量的脚本",
   "category": "other",
   "icons": [
     "py",

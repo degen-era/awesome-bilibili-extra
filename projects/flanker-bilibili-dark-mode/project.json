@@ -4,7 +4,7 @@
   "name": "bilibili-dark-mode",
   "link": "flanker/bilibili-dark-mode",
   "from": "github",
-  "description": "让 bilibili.com 进入夜间模式的浏览器插件",
+  "description": "浏览器插件，让 B站网页变成夜间深色模式",
   "category": "browser-extension-all",
   "icons": [
     "ts"

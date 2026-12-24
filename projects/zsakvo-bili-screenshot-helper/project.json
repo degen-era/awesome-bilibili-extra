@@ -4,7 +4,7 @@
   "name": "bili-screenshot-helper",
   "link": "zsakvo/bili-screenshot-helper",
   "from": "github",
-  "description": "图形化B站会员购抢票工具，纯接口抢票适合新手",
+  "description": "让B站网页截图更好用的用户脚本",
   "category": "userscript-main",
   "icons": [
     "ts"

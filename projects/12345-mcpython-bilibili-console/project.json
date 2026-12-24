@@ -4,7 +4,7 @@
   "name": "bilibili-console",
   "link": "12345-mcpython/bilibili-console",
   "from": "github",
-  "description": "在命令行中浏览使用B站的客户端",
+  "description": "不开网页，在终端里刷B站的命令行客户端",
   "category": "third-party-clients",
   "icons": [
     "py",

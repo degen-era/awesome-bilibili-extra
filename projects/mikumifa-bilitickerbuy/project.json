@@ -4,7 +4,7 @@
   "name": "biliTickerBuy",
   "link": "mikumifa/biliTickerBuy",
   "from": "github",
-  "description": "带图形界面的B站会员购购票辅助工具",
+  "description": "带界面的会员购抢票辅助工具",
   "category": "other",
   "icons": [
     "py",

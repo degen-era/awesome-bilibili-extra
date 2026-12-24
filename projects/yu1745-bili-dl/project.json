@@ -4,7 +4,7 @@
   "name": "bili-dl",
   "link": "yu1745/bili-dl",
   "from": "github",
-  "description": "一款将B站视频下载到本地保存的工具",
+  "description": "把B站视频下载到本地保存的小工具",
   "category": "download",
   "icons": [
     "go",

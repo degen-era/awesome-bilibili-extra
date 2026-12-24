@@ -4,7 +4,7 @@
   "name": "biliTicker_gt",
   "link": "Amorter/biliTicker_gt",
   "from": "github",
-  "description": "biliTicker抢票工具的自动验证模块",
+  "description": "给抢票工具用的验证码自动过验证模块",
   "category": "development",
   "icons": [
     "rust",

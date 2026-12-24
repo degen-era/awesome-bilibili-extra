@@ -4,7 +4,7 @@
   "name": "Bilibili弹幕查询发送者",
   "link": "qianjiachun/bilibili-danmaku-tracker",
   "from": "github",
-  "description": "查询弹幕发送者信息的浏览器插件",
+  "description": "浏览器插件，查一条弹幕到底是谁发的",
   "category": "browser-extension-main",
   "icons": [
     "js"

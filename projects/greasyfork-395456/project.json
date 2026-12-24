@@ -4,7 +4,7 @@
   "name": "B站稍后再看功能增强",
   "link": "395456",
   "from": "greasyfork",
-  "description": "增强B站稍后再看功能，方便管理待看视频列表",
+  "description": "油猴脚本，补强稍后再看，待看列表更好管",
   "category": "userscript-main",
   "icons": [
     "js"

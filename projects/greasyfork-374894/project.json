@@ -4,7 +4,7 @@
   "name": "B站搜索页面、个人主页已看视频标记",
   "link": "374894",
   "from": "greasyfork",
-  "description": "在B站搜索页与个人主页标记已看过的视频，避免重复点开",
+  "description": "给看过的视频打个标记，搜索时别重复点开",
   "category": "userscript-main",
   "icons": [
     "js"

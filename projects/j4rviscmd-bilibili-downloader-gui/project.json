@@ -4,7 +4,7 @@
   "name": "BILIBILI-DOWNLOADER-GUI",
   "link": "j4rviscmd/bilibili-downloader-gui",
   "from": "github",
-  "description": "基于Tauri与React的轻量跨平台B站视频下载器",
+  "description": "带图形界面的跨平台B站视频下载器",
   "category": "download",
   "icons": [
     "ts",

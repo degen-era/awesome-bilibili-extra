@@ -4,7 +4,7 @@
   "name": "bili_live_tui",
   "link": "shr-go/bili_live_tui",
   "from": "github",
-  "description": "跨平台终端客户端，黑听B站直播",
+  "description": "终端里黑听B站直播，还能看发弹幕",
   "category": "live-tools",
   "icons": [
     "go"

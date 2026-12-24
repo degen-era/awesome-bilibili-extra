@@ -4,7 +4,7 @@
   "name": "BiLiBiLi_DanMu_Crawling",
   "link": "HengXin666/BiLiBiLi_DanMu_Crawling",
   "from": "github",
-  "description": "爬取B站历史与全部弹幕的工具，支持高级弹幕",
+  "description": "把B站历史弹幕全爬下来存本地，删了也还在",
   "category": "download",
   "icons": [
     "py",

@@ -4,7 +4,7 @@
   "name": "nonebot_plugin_biliav",
   "link": "knva/nonebot_plugin_biliav",
   "from": "github",
-  "description": "在 QQ 中查看 B 站视频信息的 NoneBot 插件",
+  "description": "在QQ里发BV号就回视频信息的插件",
   "category": "monitoring-push",
   "icons": [
     "py"

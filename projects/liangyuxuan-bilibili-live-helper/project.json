@@ -4,7 +4,7 @@
   "name": "Bilibili-live-helper",
   "link": "LiangYuxuan/bilibili-live-helper",
   "from": "github",
-  "description": "B站直播相关自动化脚本集合",
+  "description": "一堆B站直播相关的自动化脚本",
   "category": "live-tools",
   "icons": [
     "ts"

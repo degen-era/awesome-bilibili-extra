@@ -4,7 +4,7 @@
   "name": "OlivaBiliLive",
   "link": "HsiangNianian/OlivaBiliLive",
   "from": "github",
-  "description": "基于OlivOS的可插件化B站直播间机器人",
+  "description": "挂在OlivOS上的B站直播间机器人插件",
   "category": "live-tools",
   "icons": [
     "py"

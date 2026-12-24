@@ -4,7 +4,7 @@
   "name": "bilitwin",
   "link": "liqi0816/bilitwin",
   "from": "github",
-  "description": "B站下载与播放增强，支持超清 FLV、MP4、弹幕 ASS 与 MKV 打包",
+  "description": "下载超清视频和弹幕，打包成MKV看",
   "category": "userscript-main",
   "icons": [
     "ts"

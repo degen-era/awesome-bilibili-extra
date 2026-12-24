@@ -4,7 +4,7 @@
   "name": "bilimini",
   "link": "chitosai/bilimini",
   "from": "github",
-  "description": "用于隐藏B站页面内容、减少干扰的工具",
+  "description": "置顶小窗口刷B站，快捷键一键隐藏，Win和Mac都能用",
   "category": "other",
   "icons": [
     "node",

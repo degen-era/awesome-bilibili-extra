@@ -4,7 +4,7 @@
   "name": "BilibiliBOT-1",
   "link": "catandA/BilibiliBOT-1",
   "from": "github",
-  "description": "自动推荐B站视频的机器人，帮用户发现值得看的内容",
+  "description": "QQ机器人，定时或按指令在群里推荐视频",
   "category": "monitoring-push",
   "icons": [
     "jar"

@@ -4,7 +4,7 @@
   "name": "bilibili 游戏中心 脚本",
   "link": "findmio/bilibili-game-signin",
   "from": "github",
-  "description": "自动完成B站游戏中心每日签到的脚本",
+  "description": "每天自动去游戏中心签到，省得手动点",
   "category": "other",
   "icons": [
     "node",

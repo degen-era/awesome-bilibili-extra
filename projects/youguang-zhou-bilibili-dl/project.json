@@ -4,7 +4,7 @@
   "name": "bilibili-dl",
   "link": "Youguang-Zhou/bilibili-dl",
   "from": "github",
-  "description": "用于解析B站视频信息的工具模块",
+  "description": "下载B站音视频的工具，视频最高720P",
   "category": "download",
   "icons": [
     "py",

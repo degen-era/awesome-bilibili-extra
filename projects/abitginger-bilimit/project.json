@@ -4,7 +4,7 @@
   "name": "Bilimit",
   "link": "ABitGinger/Bilimit",
   "from": "github",
-  "description": "通过自主限制减少在B站无用内容上浪费时间的油猴脚本",
+  "description": "油猴脚本，打开视频先问你看哪类，逼自己少刷废片",
   "category": "userscript-main",
   "icons": [
     "js"

@@ -4,7 +4,7 @@
   "name": "bilistream",
   "link": "limitcool/bilistream",
   "from": "github",
-  "description": "B站直播转播工具，一键转播YouTube、Twitch等直播",
+  "description": "盯着YouTube和Twitch开播自动转播到B站",
   "category": "live-tools",
   "icons": [
     "rust",

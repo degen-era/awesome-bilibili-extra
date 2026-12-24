@@ -4,7 +4,7 @@
   "name": "hexo-tag-bilibili-card",
   "link": "wherewhere/hexo-tag-bilibili-card",
   "from": "github",
-  "description": "Hexo标签插件，在文章中插入B站内容卡片",
+  "description": "在Hexo博客文章里插入B站视频等内容卡片",
   "category": "related-plugins",
   "icons": [
     "js"

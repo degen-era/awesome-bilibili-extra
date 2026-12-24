@@ -4,7 +4,7 @@
   "name": "hexo-bilibili-bangumi",
   "link": "HCLonely/hexo-bilibili-bangumi",
   "from": "github",
-  "description": "Hexo插件，为博客生成B站追番列表页面",
+  "description": "Hexo 插件，给博客生成一页自己的追番列表",
   "category": "related-plugins",
   "icons": [
     "js"

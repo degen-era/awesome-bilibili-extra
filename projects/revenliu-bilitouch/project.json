@@ -4,7 +4,7 @@
   "name": "BiliTouch",
   "link": "RevenLiu/BiliTouch",
   "from": "github",
-  "description": "重构移动端B站网页播放器手势，滑动调亮度音量与进度",
+  "description": "油猴脚本，让手机网页版也能滑动调亮度音量",
   "category": "userscript-main",
   "icons": [
     "js"

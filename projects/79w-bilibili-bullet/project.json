@@ -4,7 +4,7 @@
   "name": "bilibili-bullet",
   "link": "79W/bilibili-bullet",
   "from": "github",
-  "description": "通过WebSocket实时爬取B站直播弹幕",
+  "description": "JS写的工具，用WebSocket实时抓取直播间弹幕",
   "category": "development",
   "icons": [
     "vue"

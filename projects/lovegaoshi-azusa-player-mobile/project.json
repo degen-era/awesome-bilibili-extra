@@ -4,7 +4,7 @@
   "name": "azusa-player-mobile",
   "link": "lovegaoshi/azusa-player-mobile",
   "from": "github",
-  "description": "移动端第三方B站音乐播放器应用",
+  "description": "手机上的第三方 B 站音乐播放器，拿视频当歌听",
   "category": "third-party-clients",
   "icons": [
     "ts",

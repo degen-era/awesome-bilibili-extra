@@ -4,7 +4,7 @@
   "name": "TubeToBili",
   "link": "Gingmzmzx/TubeToBili",
   "from": "github",
-  "description": "带图形界面、一键将YouTube视频转载到B站的工具",
+  "description": "有图形界面，点几下就把 YouTube 视频搬到 B站",
   "category": "up-tools",
   "icons": [
     "py",

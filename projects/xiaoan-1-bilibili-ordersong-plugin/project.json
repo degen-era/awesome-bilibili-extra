@@ -4,7 +4,7 @@
   "name": "bilibili-ordersong-plugin",
   "link": "xiaoan-1/bilibili-ordersong-plugin",
   "from": "github",
-  "description": "B站直播姬点歌插件，观众弹幕点歌",
+  "description": "观众发弹幕点歌，直播间自动找歌来放",
   "category": "live-tools",
   "icons": [
     "js"

@@ -4,7 +4,7 @@
   "name": "LiveAutoRecord",
   "link": "WhiteMinds/LiveAutoRecord",
   "from": "github",
-  "description": "基于Electron的多平台直播自动录制软件",
+  "description": "多个直播平台都能盯，开播就自动录下来",
   "category": "live-tools",
   "icons": [
     "ts"

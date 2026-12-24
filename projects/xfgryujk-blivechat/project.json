@@ -4,7 +4,7 @@
   "name": "Blivechat",
   "link": "xfgryujk/blivechat",
   "from": "github",
-  "description": "OBS用仿YouTube风格B站直播评论栏",
+  "description": "给OBS加一条仿YouTube样式的B站评论栏",
   "category": "live-tools",
   "icons": [
     "node",

@@ -4,7 +4,7 @@
   "name": "BiliDown-GUI",
   "link": "LunaShiori/BiliDown-GUI",
   "from": "github",
-  "description": "带简洁操作界面的B站视频下载器",
+  "description": "Windows 上带界面的 B 站视频下载器，点点就能下",
   "category": "download",
   "icons": [
     "py",

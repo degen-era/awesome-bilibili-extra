@@ -4,7 +4,7 @@
   "name": "LotteryAutoScript",
   "link": "shanmiteko/LotteryAutoScript",
   "from": "github",
-  "description": "辅助处理B站动态抽奖的自动化工具",
+  "description": "自动处理B站抽奖，还能查有没有中奖",
   "category": "other",
   "icons": [
     "node",

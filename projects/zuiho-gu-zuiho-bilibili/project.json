@@ -4,7 +4,7 @@
   "name": "zuiho_bilibili",
   "link": "zuiho-gu/zuiho_bilibili",
   "from": "github",
-  "description": "基于ESP8266与Python的粉丝数和播放量显示器",
+  "description": "ESP8266小屏幕，实时显示粉丝数和播放量",
   "category": "development",
   "icons": [
     "c++",

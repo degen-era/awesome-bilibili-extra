@@ -4,7 +4,7 @@
   "name": "bilibili-downloader",
   "link": "foamzou/bilibili-downloader",
   "from": "github",
-  "description": "B站音视频下载脚本，保存视频与音频到本地",
+  "description": "油猴脚本，配合本地 Docker 后端把音视频下到电脑",
   "category": "userscript-main",
   "icons": [
     "js"

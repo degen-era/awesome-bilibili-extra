@@ -4,7 +4,7 @@
   "name": "bilibili_Data_Analysis-Clout_Prediction",
   "link": "RubyRose-TAT/bilibili_Data_Analysis-Clout_Prediction",
   "from": "github",
-  "description": "分析并预测B站视频热度的数据项目",
+  "description": "网页应用，分析B站热门视频并预测播放量",
   "category": "data-analysis",
   "icons": [
     "py"

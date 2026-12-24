@@ -4,7 +4,7 @@
   "name": "BilibiliProgressBar",
   "link": "zweix123/BilibiliProgressBar",
   "from": "github",
-  "description": "显示B站合集与多P视频的总进度条，把握整体观看进度",
+  "description": "给合集和多P视频加总进度条，知道还剩多少没看",
   "category": "userscript-main",
   "icons": [
     "js"

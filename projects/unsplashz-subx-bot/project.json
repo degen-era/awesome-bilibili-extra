@@ -4,7 +4,7 @@
   "name": "SubX-bot",
   "link": "UnsplashZ/SubX-bot",
   "from": "github",
-  "description": "NapCat机器人，解析B站链接并生成预览卡片",
+  "description": "NapCat机器人，群里发B站链接就回预览卡片",
   "category": "related-plugins",
   "icons": [
     "js",

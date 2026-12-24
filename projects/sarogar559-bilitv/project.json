@@ -4,7 +4,7 @@
   "name": "BiliTV",
   "link": "sarogar559/BiliTV",
   "from": "github",
-  "description": "用Flutter构建的Android TV版B站客户端",
+  "description": "给安卓电视用的B站客户端",
   "category": "third-party-clients",
   "icons": [
     "dart"

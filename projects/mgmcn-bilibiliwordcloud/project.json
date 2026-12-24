@@ -4,7 +4,7 @@
   "name": "bilibiliWordCloud",
   "link": "MGMCN/bilibiliWordCloud",
   "from": "github",
-  "description": "爬取番剧短评分词后生成词云展示的工具",
+  "description": "爬番剧短评做成词云，看大家都在吐槽啥",
   "category": "data-analysis",
   "icons": [
     "py",

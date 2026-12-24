@@ -4,7 +4,7 @@
   "name": "bilibili_dynamic_lottery",
   "link": "hexie2108/bilibili_dynamic_lottery",
   "from": "github",
-  "description": "用于B站动态转发抽奖活动的小程序",
+  "description": "从动态的转发评论里抽人，帮UP主开奖",
   "category": "other",
   "icons": [
     "node",

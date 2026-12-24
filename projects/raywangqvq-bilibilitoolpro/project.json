@@ -4,7 +4,7 @@
   "name": "BiliBiliToolPro",
   "link": "RayWangQvQ/BiliBiliToolPro",
   "from": "github",
-  "description": "支持 Docker、青龙等多方式部署的 B 站自动任务工具",
+  "description": "自动跑B站日常任务，能用Docker或青龙部署",
   "category": "daily-tasks",
   "icons": [
     "c#",

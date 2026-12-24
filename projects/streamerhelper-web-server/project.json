@@ -4,7 +4,7 @@
   "name": "StreamerHelper",
   "link": "StreamerHelper/web-server",
   "from": "github",
-  "description": "多平台主播录制工具，录完自动投稿到B站",
+  "description": "多平台录播的后端，录完处理好投稿到B站",
   "category": "live-tools",
   "icons": [
     "ts",

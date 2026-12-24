@@ -4,7 +4,7 @@
   "name": "Youtube2Bili",
   "link": "INSIinc/Youtube2Bili",
   "from": "github",
-  "description": "下载指定YouTuber的视频并上传B站的Python脚本",
+  "description": "盯YouTuber更新，自动搬运上传到B站",
   "category": "up-tools",
   "icons": [
     "py"

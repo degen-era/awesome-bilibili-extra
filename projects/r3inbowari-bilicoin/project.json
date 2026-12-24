@@ -4,7 +4,7 @@
   "name": "bilicoin",
   "link": "r3inbowari/bilicoin",
   "from": "github",
-  "description": "自动投币补经验、支持多账号与扫码登录的工具",
+  "description": "自动投币刷满每日经验，支持多账号扫码登录",
   "category": "daily-tasks",
   "icons": [
     "go",

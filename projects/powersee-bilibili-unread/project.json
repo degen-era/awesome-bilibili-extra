@@ -4,7 +4,7 @@
   "name": "bilibili_unread",
   "link": "powersee/bilibili_unread",
   "from": "github",
-  "description": "提醒B站未读消息、避免遗漏的提示工具",
+  "description": "有B站未读消息就让开发板上的灯亮起来",
   "category": "other",
   "icons": [
     "py"

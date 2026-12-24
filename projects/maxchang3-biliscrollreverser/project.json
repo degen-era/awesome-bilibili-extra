@@ -4,7 +4,7 @@
   "name": "Bilibili-Trackpad-Scroll-Reverser",
   "link": "maxchang3/BiliScrollReverser",
   "from": "github",
-  "description": "优化触控板在B站视频上调节音量的体验",
+  "description": "油猴脚本，修触控板在视频上调音量的方向",
   "category": "userscript-all",
   "icons": [
     "ts",

@@ -4,7 +4,7 @@
   "name": "bilibili-gist-py",
   "link": "luyanci/bilibili-gist-py",
   "from": "github",
-  "description": "将 B 站个人信息与近期投稿同步到置顶 Gist",
+  "description": "把 B 站个人信息和近期投稿同步到置顶 Gist",
   "category": "data-analysis",
   "icons": [
     "py"

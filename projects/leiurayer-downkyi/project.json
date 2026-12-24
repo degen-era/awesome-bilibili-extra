@@ -4,7 +4,7 @@
   "name": "哔哩下载姬",
   "link": "leiurayer/downkyi",
   "from": "github",
-  "description": "简单易用的B站视频下载工具，便于保存视频到本地",
+  "description": "把B站视频简单下到本地保存的工具",
   "category": "download",
   "icons": [
     "c#",

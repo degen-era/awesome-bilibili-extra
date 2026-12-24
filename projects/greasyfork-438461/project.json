@@ -4,7 +4,7 @@
   "name": "B站动态首页展示所有正在直播列表",
   "link": "438461",
   "from": "greasyfork",
-  "description": "在B站动态首页展示全部正在直播的关注UP，而非默认十个",
+  "description": "动态首页列出全部在播的关注 UP，不止默认十个",
   "category": "userscript-main",
   "icons": [
     "js"

@@ -4,7 +4,7 @@
   "name": "Bilivideoinfo",
   "link": "Ghauster/Bilivideoinfo",
   "from": "github",
-  "description": "批量爬取指定 B 站视频信息的爬虫工具",
+  "description": "批量爬指定视频的数据，拿去做分析",
   "category": "data-analysis",
   "icons": [
     "py"

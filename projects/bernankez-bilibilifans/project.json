@@ -4,7 +4,7 @@
   "name": "BilibiliFans",
   "link": "Bernankez/BilibiliFans",
   "from": "github",
-  "description": "生成B站粉丝装扮卡片，展示个人粉丝身份",
+  "description": "生成粉丝装扮卡片，晒自己的粉丝身份",
   "category": "other",
   "icons": [
     "vue"

@@ -4,7 +4,7 @@
   "name": "Bilirec - Bilibili 直播录制工具",
   "link": "bilirec/bilirec",
   "from": "github",
-  "description": "为树莓派优化的轻量B站直播录制系统",
+  "description": "为低配设备优化的轻量录播，树莓派和手机都能跑",
   "category": "live-tools",
   "icons": [
     "cli",

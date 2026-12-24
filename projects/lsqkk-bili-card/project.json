@@ -4,7 +4,7 @@
   "name": "Bili Card - 一行代码返回B站展示SVG卡片",
   "link": "lsqkk/bili-card",
   "from": "github",
-  "description": "通过UID生成可嵌入网页的B站用户SVG卡片",
+  "description": "填个 UID 就生成 B 站名片图，贴博客或 README",
   "category": "other",
   "icons": [
     "js"

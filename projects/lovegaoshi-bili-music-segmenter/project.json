@@ -4,7 +4,7 @@
   "name": "bili-music-segmenter",
   "link": "lovegaoshi/bili-music-segmenter",
   "from": "github",
-  "description": "自动录播、歌切并上传B站的脚本，支持Docker部署",
+  "description": "自动录播、切歌再传回 B 站，Docker 挂着跑",
   "category": "up-tools",
   "icons": [
     "py",

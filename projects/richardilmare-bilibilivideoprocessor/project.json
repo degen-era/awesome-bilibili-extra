@@ -4,7 +4,7 @@
   "name": "bilibiliVideoProcessor",
   "link": "RichardILMARE/bilibiliVideoProcessor",
   "from": "github",
-  "description": "面向B站审核处理电影资源的工具，含烧字幕、分割与拼接",
+  "description": "给电影烧字幕、切段拼接，方便投稿过审",
   "category": "up-tools",
   "icons": [
     "py"

@@ -4,7 +4,7 @@
   "name": "Raycast-Bilibili",
   "link": "Fatpandac/Raycast-Bilibili",
   "from": "github",
-  "description": "Raycast扩展，在启动器中快速浏览搜索B站",
+  "description": "不用开网页，在 Raycast 里刷动态、搜 B站视频",
   "category": "related-plugins",
   "icons": [
     "ts"

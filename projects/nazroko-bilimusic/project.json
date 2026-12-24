@@ -4,7 +4,7 @@
   "name": "BiliMusic - 哔哩音乐🎵",
   "link": "nazroko/BiliMusic",
   "from": "github",
-  "description": "界面简洁的第三方B站音乐客户端",
+  "description": "界面简洁的第三方 B 站音乐客户端",
   "category": "third-party-clients",
   "icons": [
     "c#",

@@ -4,7 +4,7 @@
   "name": "BiliPala-Downloader",
   "link": "Kis2Show/BiliPala-Downloader",
   "from": "github",
-  "description": "从播放链接自动提取播放列表有声书到本地的工具",
+  "description": "贴个链接就把有声书音频提取到本地",
   "category": "download",
   "icons": [
     "py",

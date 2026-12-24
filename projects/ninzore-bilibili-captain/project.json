@@ -4,7 +4,7 @@
   "name": "bilibili-captain",
   "link": "Ninzore/bilibili-captain",
   "from": "github",
-  "description": "简易封装的B站API调用开发库",
+  "description": "封装好的 B 站 API 调用库，开发时省事",
   "category": "development",
   "icons": [
     "ts"

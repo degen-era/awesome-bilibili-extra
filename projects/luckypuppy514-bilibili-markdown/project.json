@@ -4,7 +4,7 @@
   "name": "Bilibili-Markdown",
   "link": "LuckyPuppy514/Bilibili-Markdown",
   "from": "github",
-  "description": "B站专栏 Markdown 编辑器，用 Markdown 写作发布专栏",
+  "description": "油猴脚本，让 B 站专栏能用 Markdown 写",
   "category": "userscript-main",
   "icons": [
     "js"

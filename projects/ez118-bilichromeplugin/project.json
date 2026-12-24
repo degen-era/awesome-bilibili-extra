@@ -4,7 +4,7 @@
   "name": "BiliChromePlugin",
   "link": "EZ118/BiliChromePlugin",
   "from": "github",
-  "description": "适用于BiliScape浏览器的官方JS插件",
+  "description": "给第三方客户端 BiliScape 装的 JS 插件",
   "category": "related-plugins",
   "icons": [
     "js"

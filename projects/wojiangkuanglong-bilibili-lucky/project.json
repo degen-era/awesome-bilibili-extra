@@ -4,7 +4,7 @@
   "name": "bilibili-lucky",
   "link": "wojiangkuanglong/bilibili-lucky",
   "from": "github",
-  "description": "自动参与B站各类抽奖活动的脚本工具",
+  "description": "自动帮你参加B站各种抽奖，省得挨个点",
   "category": "other",
   "icons": [
     "js",

@@ -4,7 +4,7 @@
   "name": "BiliSpirit",
   "link": "JamesBaiJun/BiliSpirit",
   "from": "github",
-  "description": "WPF桌面工具，查看B站热门动态与历史记录",
+  "description": "练手做的桌面B站客户端，看热门和历史",
   "category": "third-party-clients",
   "icons": [
     "c#",

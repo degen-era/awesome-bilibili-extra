@@ -4,7 +4,7 @@
   "name": "bili-live-machine",
   "link": "phy-lei/bili-live-machine",
   "from": "github",
-  "description": "B站直播姬与弹幕姬合一的直播辅助工具",
+  "description": "直播姬和弹幕姬合一的直播辅助工具",
   "category": "live-tools",
   "icons": [
     "ts"

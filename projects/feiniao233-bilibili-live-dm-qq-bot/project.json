@@ -4,7 +4,7 @@
   "name": "bilibili-live-dm-qq-bot",
   "link": "FEINIAO233/bilibili-live-dm-qq-bot",
   "from": "github",
-  "description": "QQ频道机器人，获取并转发B站直播弹幕",
+  "description": "把直播弹幕、礼物和上舰消息转发到 QQ 频道留档",
   "category": "monitoring-push",
   "icons": [
     "py"

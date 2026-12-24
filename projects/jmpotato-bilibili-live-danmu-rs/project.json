@@ -4,7 +4,7 @@
   "name": "bilibili-live-danmu-rs",
   "link": "JmPotato/bilibili-live-danmu-rs",
   "from": "github",
-  "description": "Rust命令行工具，查看B站直播间弹幕",
+  "description": "命令行里看B站直播弹幕的Rust工具",
   "category": "live-tools",
   "icons": [
     "rust",

@@ -4,7 +4,7 @@
   "name": "哔哩哔哩自动增强",
   "link": "437941",
   "from": "greasyfork",
-  "description": "B站自动增强脚本，含功能快捷键、视频解析与每日任务",
+  "description": "油猴脚本，快捷键、解析会员番剧、每日任务一锅烩",
   "category": "userscript-main",
   "icons": [
     "js"

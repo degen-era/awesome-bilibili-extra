@@ -4,7 +4,7 @@
   "name": "nonebot-plugin-bilicover",
   "link": "A-kirami/nonebot-plugin-bilicover",
   "from": "github",
-  "description": "提取 B 站视频封面的 NoneBot2 插件",
+  "description": "NoneBot2插件，发链接或BV号就把视频封面扒出来",
   "category": "monitoring-push",
   "icons": [
     "py"

@@ -4,7 +4,7 @@
   "name": "bilibili-save-nodejs",
   "link": "Youky1/bilibili-save-nodejs",
   "from": "github",
-  "description": "下载B站视频与音频的命令行工具及Node.js API",
+  "description": "命令行下载B站音视频，也能当Node.js库调用",
   "category": "download",
   "icons": [
     "node",

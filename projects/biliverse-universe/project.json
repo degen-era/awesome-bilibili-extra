@@ -4,7 +4,7 @@
   "name": "BiliUniverse",
   "link": "Biliverse/Universe",
   "from": "github",
-  "description": "哔哩哔哩流媒体平台功能增强系列模块集合",
+  "description": "一套给B站流媒体功能做增强的模块集合",
   "category": "other",
   "icons": [
     "js"

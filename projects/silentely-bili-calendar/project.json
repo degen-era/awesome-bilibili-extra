@@ -4,7 +4,7 @@
   "name": "B站追番日历",
   "link": "Silentely/bili-calendar",
   "from": "github",
-  "description": "将B站追番列表转换为日历订阅，同步更新提醒",
+  "description": "把追番列表变成日历订阅，更新自动提醒",
   "category": "other",
   "icons": [
     "js",

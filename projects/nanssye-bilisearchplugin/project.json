@@ -4,7 +4,7 @@
   "name": "BiliSearchPlugin",
   "link": "NanSsye/BiliSearchPlugin",
   "from": "github",
-  "description": "XYBotV2插件，在聊天中搜索B站番剧链接",
+  "description": "XYBotV2 插件，聊天里搜 B 站视频和番剧链接",
   "category": "related-plugins",
   "icons": [
     "py"

@@ -4,7 +4,7 @@
   "name": "Bilibili Blocked Videos By Tags",
   "link": "tjxwork/bilibili_blocked_videos_by_tags",
   "from": "github",
-  "description": "按标签、标题、时长、UP等规则屏蔽B站视频卡片",
+  "description": "油猴脚本，按标签标题等规则屏蔽视频卡片",
   "category": "userscript-main",
   "icons": [
     "js"

@@ -4,7 +4,7 @@
   "name": "u2bili",
   "link": "OtaDou/ytb-dl-bilibili-playwright-uploader",
   "from": "github",
-  "description": "将YouTube视频下载后上传到B站的搬运脚本",
+  "description": "脚本把 YouTube 视频下载后自动传到 B 站",
   "category": "up-tools",
   "icons": [
     "node",

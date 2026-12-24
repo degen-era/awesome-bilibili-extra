@@ -4,7 +4,7 @@
   "name": "hexo-bilibili-card",
   "link": "maxchang3/hexo-bilibili-card",
   "from": "github",
-  "description": "Hexo插件，在文章中插入仿B站样式的视频卡片",
+  "description": "Hexo 插件，在博客文章里插 B 站样式视频卡片",
   "category": "related-plugins",
   "icons": [
     "js"

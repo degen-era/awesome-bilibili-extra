@@ -4,7 +4,7 @@
   "name": "Bilibili-Gate",
   "link": "magicdawn/Bilibili-Gate",
   "from": "github",
-  "description": "自定义B站首页布局与内容，按喜好重排首页",
+  "description": "油猴脚本，按自己喜好重排 B 站首页布局",
   "category": "userscript-main",
   "icons": [
     "ts"

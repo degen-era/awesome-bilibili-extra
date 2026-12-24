@@ -4,7 +4,7 @@
   "name": "bilibili-live-recorder",
   "link": "NetherXiaoYu/bilibili-live-recorder",
   "from": "github",
-  "description": "录制B站直播，完成后自动打包上传到OSS",
+  "description": "录制 B 站直播，录完自动打包传到阿里云 OSS",
   "category": "live-tools",
   "icons": [
     "py"

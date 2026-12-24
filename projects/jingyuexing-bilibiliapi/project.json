@@ -4,7 +4,7 @@
   "name": "bilibiliAPI",
   "link": "jingyuexing/bilibiliAPI",
   "from": "github",
-  "description": "B站API接口封装库，便于程序调用站内数据",
+  "description": "把B站接口封装好，写程序直接调用",
   "category": "development",
   "icons": [
     "py"

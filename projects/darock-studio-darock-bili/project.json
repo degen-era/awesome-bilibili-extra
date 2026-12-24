@@ -4,7 +4,7 @@
   "name": "Darock-Bili",
   "link": "Darock-Studio/Darock-Bili",
   "from": "github",
-  "description": "Apple Watch上的第三方B站客户端",
+  "description": "在Apple Watch上刷B站的第三方客户端",
   "category": "third-party-clients",
   "icons": [
     "swift"

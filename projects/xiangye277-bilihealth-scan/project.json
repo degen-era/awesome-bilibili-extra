@@ -4,7 +4,7 @@
   "name": "BiliHealth Scan (一键三连健康探针)",
   "link": "xiangye277/BiliHealth-Scan",
   "from": "github",
-  "description": "显示B站视频点赞、投币、收藏、转发率等健康指标",
+  "description": "在视频页看点赞、投币、收藏等比率，判断数据健不健康",
   "category": "userscript-main",
   "icons": [
     "js"

@@ -4,7 +4,7 @@
   "name": "GPTForBiliBiliLive",
   "link": "yxc0915/GPTForBiliBiliLive",
   "from": "github",
-  "description": "由ChatGPT驱动的虚拟主播，可在B站直播中实时互动",
+  "description": "ChatGPT当虚拟主播，在直播间实时回观众的话",
   "category": "other",
   "icons": [
     "py"

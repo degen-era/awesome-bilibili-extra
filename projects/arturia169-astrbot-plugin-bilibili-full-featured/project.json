@@ -4,7 +4,7 @@
   "name": "📺 AstrBot Bilibili Full Featured Plugin",
   "link": "Arturia169/astrbot_plugin_Bilibili-Full-Featured",
   "from": "github",
-  "description": "AstrBot插件，查询B站视频用户直播并AI总结",
+  "description": "AstrBot插件，在聊天里查视频直播，还能AI总结",
   "category": "related-plugins",
   "icons": [
     "py"

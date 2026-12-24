@@ -4,7 +4,7 @@
   "name": "BiliPlayer",
   "link": "xuzhb24/BiliPlayer",
   "from": "github",
-  "description": "仿B站样式的视频播放器实现项目",
+  "description": "照着B站播放器的样子，自己实现了一个播放器",
   "category": "development",
   "icons": [
     "kotlin"

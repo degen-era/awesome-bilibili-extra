@@ -4,7 +4,7 @@
   "name": "lucky_bilibili_web",
   "link": "nasawz/lucky_bilibili_web",
   "from": "github",
-  "description": "帮助UP主为恰饭视频开展抽奖活动的工具",
+  "description": "帮 UP 主给恰饭视频办抽奖活动的工具",
   "category": "up-tools",
   "icons": [
     "js"

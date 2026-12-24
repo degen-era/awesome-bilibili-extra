@@ -4,7 +4,7 @@
   "name": "vup_monitors",
   "link": "eric2788/vup_monitors",
   "from": "github",
-  "description": "高亮指定用户弹幕并捕捉进房的 QQ 机器人工具",
+  "description": "QQ 机器人盯直播间，谁进房发弹幕都报到群里",
   "category": "monitoring-push",
   "icons": [
     "js",

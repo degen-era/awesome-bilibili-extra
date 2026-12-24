@@ -4,7 +4,7 @@
   "name": "bilibili_live_tui",
   "link": "yaocccc/bilibili_live_tui",
   "from": "github",
-  "description": "终端弹幕服务，收发B站直播弹幕",
+  "description": "在终端里看直播弹幕，也能发弹幕出去",
   "category": "live-tools",
   "icons": [
     "go",

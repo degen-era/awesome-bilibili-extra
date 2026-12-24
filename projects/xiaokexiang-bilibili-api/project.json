@@ -4,7 +4,7 @@
   "name": "bilibili_api",
   "link": "xiaokexiang/bilibili_api",
   "from": "github",
-  "description": "用 Python 推送 UP 主动态更新的小程序",
+  "description": "UP主一更新，Python小程序就把动态推给你",
   "category": "monitoring-push",
   "icons": [
     "py"

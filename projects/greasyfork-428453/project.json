@@ -4,7 +4,7 @@
   "name": "B站共同关注快速查看",
   "link": "428453",
   "from": "greasyfork",
-  "description": "快速查看自己与某位B站用户的共同关注",
+  "description": "一键看你和某个用户共同关注了谁",
   "category": "userscript-all",
   "icons": [
     "js"

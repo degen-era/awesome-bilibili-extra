@@ -4,7 +4,7 @@
   "name": "bili-msg-read",
   "link": "monSteRhhe/bili-msg-read",
   "from": "github",
-  "description": "一键将B站消息设为已读的油猴脚本",
+  "description": "油猴脚本，一键把 B 站消息全部标为已读",
   "category": "userscript-main",
   "icons": [
     "js"

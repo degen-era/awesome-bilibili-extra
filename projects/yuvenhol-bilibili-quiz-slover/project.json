@@ -4,7 +4,7 @@
   "name": "bilibili-quiz-slover",
   "link": "yuvenhol/bilibili-quiz-slover",
   "from": "github",
-  "description": "B站答题自动解答工具，辅助完成站内答题",
+  "description": "用AI看题答题，帮你自动完成B站站内答题",
   "category": "other",
   "icons": [
     "py",

@@ -4,7 +4,7 @@
   "name": "BiliNote v1.8.1",
   "link": "JefferyHcool/BiliNote",
   "from": "github",
-  "description": "用 AI 自动为 B 站视频生成笔记的工具",
+  "description": "丢个视频链接，AI帮你整理成笔记",
   "category": "data-analysis",
   "icons": [
     "py",

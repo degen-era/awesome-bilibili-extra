@@ -4,7 +4,7 @@
   "name": "bilibili_draw",
   "link": "Ikaros-521/bilibili_draw",
   "from": "github",
-  "description": "用JavaScript为UP主编写的B站抽奖脚本",
+  "description": "贴到浏览器控制台就能给评论区开奖",
   "category": "other",
   "icons": [
     "js",

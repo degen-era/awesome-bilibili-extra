@@ -4,7 +4,7 @@
   "name": "BiliHardcore_AI",
   "link": "ZyphrZero/bilihardcore_ai",
   "from": "github",
-  "description": "跨平台B站硬核会员试炼AI自动答题应用",
+  "description": "硬核会员试炼太难，用AI帮你自动答题",
   "category": "other",
   "icons": [
     "py",

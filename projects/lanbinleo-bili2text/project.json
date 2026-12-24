@@ -4,7 +4,7 @@
   "name": "bili2text",
   "link": "lanbinleo/bili2text",
   "from": "github",
-  "description": "输入视频链接即可将 B 站视频转成文字的工具",
+  "description": "贴链接就把B站视频转成文字稿",
   "category": "data-analysis",
   "icons": [
     "py",

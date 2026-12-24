@@ -4,7 +4,7 @@
   "name": "Bilibili-api",
   "link": "Vespa314/bilibili-api",
   "from": "github",
-  "description": "收集整理并开发测试B站API接口的项目",
+  "description": "把B站的API接口收集起来，逐个整理和测试",
   "category": "development",
   "icons": [
     "py"

@@ -4,7 +4,7 @@
   "name": "bilibilijson2srt",
   "link": "QwQIsHidden/bilibilijson2srt",
   "from": "github",
-  "description": "将B站CC字幕JSON文件转换为SRT格式",
+  "description": "把B站CC字幕的JSON转成SRT文件",
   "category": "other",
   "icons": [
     "c++",

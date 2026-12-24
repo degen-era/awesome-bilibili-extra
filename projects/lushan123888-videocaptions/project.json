@@ -4,7 +4,7 @@
   "name": "VideoCaptions",
   "link": "LuShan123888/VideoCaptions",
   "from": "github",
-  "description": "支持API获取与Whisper生成的B站字幕下载工具",
+  "description": "命令行扒字幕，B 站没字幕时用 Whisper 语音转",
   "category": "download",
   "icons": [
     "py",

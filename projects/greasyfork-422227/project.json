@@ -4,7 +4,7 @@
   "name": "B站动态自定义过滤",
   "link": "422227",
   "from": "greasyfork",
-  "description": "自定义过滤B站动态，可屏蔽转发等动态类型",
+  "description": "动态不想看转发之类的，自己设规则过滤掉",
   "category": "userscript-main",
   "icons": [
     "js"

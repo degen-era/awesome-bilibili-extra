@@ -4,7 +4,7 @@
   "name": "youlive2bili",
   "link": "LucasLee99/youlive2bili",
   "from": "github",
-  "description": "监控YouTube直播并自动发布到B站的工具",
+  "description": "盯着 YouTube 直播，自动转推到 B 站",
   "category": "up-tools",
   "icons": [
     "shell"

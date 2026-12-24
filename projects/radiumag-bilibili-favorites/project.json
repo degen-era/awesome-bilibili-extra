@@ -4,7 +4,7 @@
   "name": "Bilibili 收藏夹管理助手",
   "link": "RadiumAg/bilibili-favorites",
   "from": "github",
-  "description": "快速对默认收藏夹视频分类整理的助手",
+  "description": "浏览器扩展，帮你把默认收藏夹快速分类",
   "category": "browser-extension-main",
   "icons": [
     "ts"

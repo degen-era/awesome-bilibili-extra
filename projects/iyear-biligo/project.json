@@ -4,7 +4,7 @@
   "name": "biligo",
   "link": "iyear/biligo",
   "from": "github",
-  "description": "使用Go语言编写的B站API SDK封装",
+  "description": "Go写的B站API封装，已接一百多个接口",
   "category": "development",
   "icons": [
     "go"

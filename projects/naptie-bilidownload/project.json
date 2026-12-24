@@ -4,7 +4,7 @@
   "name": "BiliDownload",
   "link": "Naptie/BiliDownload",
   "from": "github",
-  "description": "用于下载B站视频到本地保存的简易工具",
+  "description": "调用网页和 TV 端接口下载 B 站视频",
   "category": "download",
   "icons": [
     "jar"

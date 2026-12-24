@@ -4,7 +4,7 @@
   "name": "bilibili-video-downloader",
   "link": "lanyeeee/bilibili-video-downloader",
   "from": "github",
-  "description": "支持字幕弹幕、NFO刮削与批量下载的B站下载器",
+  "description": "下视频带字幕弹幕，刮好信息进媒体库",
   "category": "download",
   "icons": [
     "rust",

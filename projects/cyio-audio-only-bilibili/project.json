@@ -4,7 +4,7 @@
   "name": "audio-only-bilibili",
   "link": "cyio/audio-only-bilibili",
   "from": "github",
-  "description": "B 站网页端音频模式扩展，只听声音不看画面",
+  "description": "网页音频模式扩展，只听声音，省带宽和解码开销",
   "category": "browser-extension-main",
   "icons": [
     "ts"

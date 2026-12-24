@@ -4,7 +4,7 @@
   "name": "解锁b站vip视频+弹幕字幕移植",
   "link": "428746",
   "from": "greasyfork",
-  "description": "油猴脚本，尝试解除B站大会员观影限制",
+  "description": "油猴脚本，试着绕开大会员限制看番剧和放映厅",
   "category": "userscript-main",
   "icons": [
     "js"

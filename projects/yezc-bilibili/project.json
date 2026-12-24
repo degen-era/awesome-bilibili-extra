@@ -4,7 +4,7 @@
   "name": "bilibili",
   "link": "YeZC/bilibili",
   "from": "github",
-  "description": "高仿B站移动端界面的前端练手项目",
+  "description": "高仿B站手机端界面的前端练手项目",
   "category": "third-party-clients",
   "icons": [
     "kotlin",

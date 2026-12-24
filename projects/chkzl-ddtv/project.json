@@ -4,7 +4,7 @@
   "name": "DDTV",
   "link": "CHKZL/DDTV",
   "from": "github",
-  "description": "跨平台B站直播工具，集开播提醒、录制、转码与上传于一体",
+  "description": "盯关注的主播，开播提醒并自动录制弹幕礼物",
   "category": "live-tools",
   "icons": [
     "c#",

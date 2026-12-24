@@ -4,7 +4,7 @@
   "name": "BiliMini",
   "link": "Taosky/BiliMini",
   "from": "github",
-  "description": "提示并快速查看关注 UP 更新的辅助扩展",
+  "description": "浏览器扩展，提醒关注UP主有新投稿",
   "category": "browser-extension-main",
   "icons": [
     "vue"

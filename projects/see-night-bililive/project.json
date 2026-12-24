@@ -4,7 +4,7 @@
   "name": "BiliLive",
   "link": "See-Night/BiliLive",
   "from": "github",
-  "description": "B站直播录播工具，自动录制关注的直播间",
+  "description": "Python 脚本，自动录关注的B站直播间",
   "category": "live-tools",
   "icons": [
     "py"

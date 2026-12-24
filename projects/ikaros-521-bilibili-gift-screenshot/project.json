@@ -4,7 +4,7 @@
   "name": "bilibili_gift_screenshot",
   "link": "Ikaros-521/bilibili_gift_screenshot",
   "from": "github",
-  "description": "直播送礼时自动截图的工具，可自定义截图区域",
+  "description": "观众一送礼就自动截图，区域自己框",
   "category": "live-tools",
   "icons": [
     "py"

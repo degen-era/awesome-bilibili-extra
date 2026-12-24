@@ -4,7 +4,7 @@
   "name": "Minimal Bilibili",
   "link": "reorx/minimal-bilibili",
   "from": "github",
-  "description": "纯净化 B 站首页视频发现体验的浏览器扩展",
+  "description": "浏览器扩展，把B站首页清理得只剩视频",
   "category": "browser-extension-main",
   "icons": [
     "ts"

@@ -4,7 +4,7 @@
   "name": "B站直播自动抢红包",
   "link": "439169",
   "from": "greasyfork",
-  "description": "在B站直播间自动抢红包，省去手动点击等待",
+  "description": "进直播间自动抢红包，抢完还能自动取关",
   "category": "userscript-live",
   "icons": [
     "js"

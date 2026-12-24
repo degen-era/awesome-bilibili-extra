@@ -4,7 +4,7 @@
   "name": "bilibili-cleaner",
   "link": "festoney8/bilibili-cleaner",
   "from": "github",
-  "description": "净化B站页面，去除广告与冗余元素的油猴脚本",
+  "description": "油猴脚本，清掉页面广告，还能按关键词过滤视频评论",
   "category": "userscript-all",
   "icons": [
     "ts"

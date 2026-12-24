@@ -4,7 +4,7 @@
   "name": "Bilibili-Memo",
   "link": "Jayvin-Leung/Bilibili-Memo",
   "from": "github",
-  "description": "B站收藏备注、视频笔记下载与列表随机播放三合一脚本",
+  "description": "脚本给收藏加备注、下载笔记，还能随机播放",
   "category": "userscript-main",
   "icons": [
     "js"

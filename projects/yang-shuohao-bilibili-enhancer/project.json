@@ -4,7 +4,7 @@
   "name": "bilibili-enhancer 🎬",
   "link": "yang-shuohao/bilibili-enhancer",
   "from": "github",
-  "description": "提供倍速、AB 循环、画中画与截图的视频增强插件",
+  "description": "给播放器加倍速、AB循环、画中画和截图的插件",
   "category": "browser-extension-main",
   "icons": [
     "js"

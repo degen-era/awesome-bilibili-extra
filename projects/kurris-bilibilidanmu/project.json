@@ -4,7 +4,7 @@
   "name": "BilibiliDanMu",
   "link": "Kurris/BilibiliDanMu",
   "from": "github",
-  "description": "B站弹幕工具，查看与处理直播弹幕",
+  "description": "看和处理B站直播弹幕的工具",
   "category": "live-tools",
   "icons": [
     "c#",

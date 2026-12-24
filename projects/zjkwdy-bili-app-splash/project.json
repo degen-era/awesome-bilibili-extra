@@ -4,7 +4,7 @@
   "name": "bili_app_splash",
   "link": "zjkwdy/bili_app_splash",
   "from": "github",
-  "description": "自动下载B站壁纸娘与开屏图，并通过Actions每日同步",
+  "description": "每天自动下载B站开屏图和壁纸娘并同步更新",
   "category": "other",
   "icons": [
     "py"

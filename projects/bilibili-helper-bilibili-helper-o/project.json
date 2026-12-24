@@ -4,7 +4,7 @@
   "name": "哔哩哔哩助手",
   "link": "bilibili-helper/bilibili-helper-o",
   "from": "github",
-  "description": "为视频区与直播区提供多项辅助功能的扩展",
+  "description": "浏览器扩展，给视频区和直播区加一堆辅助功能",
   "category": "browser-extension-all",
   "icons": [
     "js"

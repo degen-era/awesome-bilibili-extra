@@ -4,7 +4,7 @@
   "name": "Bilibili-live",
   "link": "filwsx/Bilibili-live",
   "from": "github",
-  "description": "监听B站直播并下载直播内容的工具",
+  "description": "挂机盯着主播，开播就自动录直播和弹幕",
   "category": "live-tools",
   "icons": [
     "py"

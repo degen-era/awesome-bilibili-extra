@@ -4,7 +4,7 @@
   "name": "Bili_Video_Speed_Controller",
   "link": "NicerWang/Bili_Video_Speed_Controller",
   "from": "github",
-  "description": "B站网页播放器倍速控制插件，自由调节视频播放速度",
+  "description": "油猴脚本，自由调网页播放器倍速，番剧也行",
   "category": "userscript-main",
   "icons": [
     "js"

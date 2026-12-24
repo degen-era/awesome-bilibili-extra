@@ -4,7 +4,7 @@
   "name": "bilibili-comment-crawler",
   "link": "1dyer/bilibili-comment-crawler",
   "from": "github",
-  "description": "爬取一级评论及二级回复并导出 CSV 的爬虫",
+  "description": "把视频评论和楼中楼爬下来，导出成CSV",
   "category": "data-analysis",
   "icons": [
     "py",

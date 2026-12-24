@@ -4,7 +4,7 @@
   "name": "TS3AudioBot-bilibili 插件",
   "link": "HuxiaoRoar/TS3AudioBot-bilibili",
   "from": "github",
-  "description": "TS3AudioBot插件，在语音频道播放B站视频音频",
+  "description": "在TS语音频道里放B站视频的声音",
   "category": "related-plugins",
   "icons": [
     "c#"

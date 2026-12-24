@@ -4,7 +4,7 @@
   "name": "Bilibili Watcher",
   "link": "krisxia0506/bilibili-watcher",
   "from": "github",
-  "description": "追踪并分析 B 站视频观看时长的工具",
+  "description": "记录你在B站看了多久，画成图表分析",
   "category": "data-analysis",
   "icons": [
     "go",

@@ -4,7 +4,7 @@
   "name": "ButterBot",
   "link": "GEYUANwuqi/ButterBot",
   "from": "github",
-  "description": "无需机器人框架，将B站动态与开播通知推送到QQ",
+  "description": "把 B站动态和开播消息推到 QQ 群里",
   "category": "monitoring-push",
   "icons": [
     "py",

@@ -4,7 +4,7 @@
   "name": "OBSscripts-bilibili-live",
   "link": "lanyangyin/OBSscripts-bilibili-live",
   "from": "github",
-  "description": "OBS脚本插件，辅助在B站开播推流",
+  "description": "给OBS用的脚本，帮你在B站开播推流",
   "category": "related-plugins",
   "icons": [
     "py"

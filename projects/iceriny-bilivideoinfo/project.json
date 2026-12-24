@@ -4,7 +4,7 @@
   "name": "BiliVideoInfo",
   "link": "iceriny/BiliVideoInfo",
   "from": "github",
-  "description": "在视频页侧边展示并分享格式化视频详情的扩展",
+  "description": "浏览器扩展，悬停看视频详情并一键分享",
   "category": "browser-extension-main",
   "icons": [
     "js"

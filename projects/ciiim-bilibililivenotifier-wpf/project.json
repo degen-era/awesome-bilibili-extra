@@ -4,7 +4,7 @@
   "name": "BilibiliLiveNotifier_WPF",
   "link": "ciiim/BilibiliLiveNotifier_WPF",
   "from": "github",
-  "description": "WPF直播通知小工具，提醒B站主播开播",
+  "description": "WPF小工具，主播一开播就弹窗提醒你",
   "category": "live-tools",
   "icons": [
     "c#"

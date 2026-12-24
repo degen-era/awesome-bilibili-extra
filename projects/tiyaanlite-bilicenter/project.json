@@ -4,7 +4,7 @@
   "name": "BiliCenter",
   "link": "TiyaAnlite/BiliCenter",
   "from": "github",
-  "description": "B站番剧数据中心与分布式数据挖掘框架",
+  "description": "B站番剧数据中心，兼做分布式数据挖掘",
   "category": "development",
   "icons": [
     "py"

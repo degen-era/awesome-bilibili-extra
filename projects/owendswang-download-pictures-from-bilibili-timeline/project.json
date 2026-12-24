@@ -4,7 +4,7 @@
   "name": "Download-Pictures-from-Bilibili-Timeline",
   "link": "owendswang/Download-Pictures-from-Bilibili-Timeline",
   "from": "github",
-  "description": "从B站动态页面批量下载图片到本地",
+  "description": "油猴脚本，从动态页批量下载图片和视频",
   "category": "userscript-main",
   "icons": [
     "js"
