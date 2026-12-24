@@ -1,33 +1,27 @@
 - name: Bilive_client
   link: bilive/bilive_client
   from: github
-  description: 基于Node.JS的哔哩哔哩账号活跃系统
+  description: 基于 Node.js 保持 B 站账号活跃的系统
   icon:
     - ts
     - docker
 - name: BiliHelper-personal
   link: lkeme/BiliHelper-personal
   from: github
-  description: 哔哩哔哩助手 - PHP 版
+  description: PHP 版哔哩哔哩助手，辅助账号日常操作
   icon:
     - php
 - name: BiliBiliToolPro
   link: RayWangQvQ/BiliBiliToolPro
   from: github
-  description: B 站（bilibili）自动任务工具，支持docker、青龙、腾讯云函数等多种部署方式
+  description: 支持 Docker、青龙等多方式部署的 B 站自动任务工具
   icon:
     - c#
     - docker
-- name: BiliBili_Checkin
-  link: arcturus-script/bilibili
-  from: github
-  description: 腾讯云函数实现 BiliBili 每日观看视频、自动投币、分享、漫画签到、直播签到
-  icon:
-    - py
 - name: bilicoin
   link: r3inbowari/bilicoin
   from: github
-  description: B站自动投币工具 批量用户处理 Lv6经验补全 手机客户端二维码登录 支持docker
+  description: 自动投币补经验、支持多账号与扫码登录的工具
   icon:
     - go
     - cli
@@ -35,57 +29,45 @@
 - name: oh-my-helper
   link: mozhu811/oh-my-helper
   from: github
-  description: Bilibili每日任务托管平台
+  description: 托管 B 站每日任务的自动完成平台
   icon:
     - jar
 - name: BilibiliTask_3
   link: chuiba/BilibiliTask_3
   from: github
-  description: B站挂机用
+  description: 用于 B 站账号挂机自动完成日常任务的工具
   icon:
     - jar
     - docker
-- name: fansMedalHelper
-  link: XiaoMiku01/fansMedalHelper
-  from: github
-  description: 每日获取B站直播间每日小心心及直播间自动打卡脚本
-  icon:
-    - py
-    - docker
-- name: BilibiliDailyUp
-  link: Wyatt1026/BilibiliDailyUp
-  from: github
-  description: 哔哩哔哩每日任务脚本
-  icon:
-    - py
 - name: bilibili-helper
   link: RealBeBetter/bilibili-helper
   from: github
-  description: bilibili 签到助手
+  description: 自动完成 B 站每日签到的助手工具
   icon:
     - jar
 - name: BiliOutils
   link: catlair/BiliOutils
   from: github
-  description: 直播心跳，漫画每日阅读积分，漫读券兑换，赛事竞猜
+  description: 自动直播心跳、漫画阅读积分与赛事竞猜的工具
   icon:
     - ts
     - docker
 - name: bilibili_checkin
   link: Dangks/bilibili_checkin
   from: github
-  description: B站自动打卡程序，自动完成分享视频、观看视频、直播签到和漫画签到。通过使用GitHub Actions每日自动完成签到任务并获取相应的奖励
+  description: 用 GitHub Actions 每日自动完成 B 站签到任务
   icon:
     - py
 - name: bilibiliTask
   link: JiaQiZJQ/bilibiliTask
   from: github
-  description: B站签到利器
+  description: 自动完成 B 站每日签到的脚本工具
   icon:
     - java
+    - jar
 - name: BiliBili-tasks
   link: wenshancheng/BiliBili-tasks
   from: github
-  description: Python脚本自动完成B站每日经验任务、直播签到等
+  description: Python 脚本自动做每日经验任务与直播签到
   icon:
     - py
