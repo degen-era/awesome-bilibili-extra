@@ -23,7 +23,7 @@
   "bugs": {
     "url": "https://github.com/degenerate-era/awesome-bilibili-extra/issues"
   },
-  "homepage": "https://degenerate-era.github.io/awesome-bilibili-extra/",
+  "homepage": "https://bilibili.devs.dev/",
   "devDependencies": {
     "axios": "^0.34.0",
     "dayjs": "^1.10.8",

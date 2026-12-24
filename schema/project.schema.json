@@ -1,5 +1,5 @@
 {
-  "$id": "https://degenerate-era.github.io/awesome-bilibili-extra/schema/project.schema.json",
+  "$id": "https://bilibili.devs.dev/schema/project.schema.json",
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "additionalProperties": false,
   "properties": {
