@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "yutto-dev-yutto",
+  "name": "Yutto",
+  "link": "yutto-dev/yutto",
+  "from": "github",
+  "description": "一款定位简洁的B站视频下载器，便于保存视频到本地",
+  "category": "download",
+  "icons": [
+    "py",
+    "cli",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

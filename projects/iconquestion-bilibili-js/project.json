@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "iconquestion-bilibili-js",
+  "name": "BilibiliJS",
+  "link": "iconquestion/bilibili-js",
+  "from": "github",
+  "description": "B站 JavaScript 自动化脚本，自动执行网页操作",
+  "category": "userscript-all",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

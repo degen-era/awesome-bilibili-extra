@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "otomadwiki-mediawiki-extension-bilibiliinfo",
+  "name": "BiliGet",
+  "link": "OtomadWiki/mediawiki-extension-BilibiliInfo",
+  "from": "github",
+  "description": "获取B站视频信息的MediaWiki扩展插件",
+  "category": "data-analysis",
+  "icons": [
+    "php"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

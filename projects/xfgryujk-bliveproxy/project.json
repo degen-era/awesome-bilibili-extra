@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "xfgryujk-bliveproxy",
+  "name": "Bliveproxy",
+  "link": "xfgryujk/bliveproxy",
+  "from": "github",
+  "description": "B站直播 WebSocket Hook 框架，供开发者拦截直播消息",
+  "category": "userscript-live",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

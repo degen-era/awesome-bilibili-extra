@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-413228",
+  "name": "bilibili视频下载",
+  "link": "413228",
+  "from": "greasyfork",
+  "description": "B站视频下载脚本，支持多种下载方式与 FLV、DASH、MP4 格式",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

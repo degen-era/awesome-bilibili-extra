@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lililili-student-bilibili-newvideo-tracker",
+  "name": "bilibili-newvideo-tracker",
+  "link": "lililili-student/bilibili-newvideo-tracker",
+  "from": "github",
+  "description": "找回B站首页点换一换前刷掉的推荐视频",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

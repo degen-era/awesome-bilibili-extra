@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "msojocs-bilibili-linux",
+  "name": "bilibili-linux",
+  "link": "msojocs/bilibili-linux",
+  "from": "github",
+  "description": "基于官方客户端修改的B站Linux版本",
+  "category": "third-party-clients",
+  "icons": [
+    "node",
+    "exe",
+    "linux",
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

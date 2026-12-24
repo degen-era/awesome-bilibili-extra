@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "flamego-examples-bilibili-lottery",
+  "name": "bilibili-lottery",
+  "link": "flamego-examples/bilibili-lottery",
+  "from": "github",
+  "description": "对B站视频或动态评论进行抽奖的小程序",
+  "category": "other",
+  "icons": [
+    "go",
+    "ts",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

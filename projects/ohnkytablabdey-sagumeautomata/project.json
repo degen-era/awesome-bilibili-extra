@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ohnkytablabdey-sagumeautomata",
+  "name": "SagumeAutomata",
+  "link": "OhnkytaBlabdey/SagumeAutomata",
+  "from": "github",
+  "description": "订阅 B 站视频、直播与动态的 QQ 机器人",
+  "category": "monitoring-push",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

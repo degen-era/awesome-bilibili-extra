@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "bililive-go-bililive-go",
+  "name": "Bililive-go",
+  "link": "bililive-go/bililive-go",
+  "from": "github",
+  "description": "多平台直播录制工具，自动保存直播回放",
+  "category": "live-tools",
+  "icons": [
+    "go",
+    "exe",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

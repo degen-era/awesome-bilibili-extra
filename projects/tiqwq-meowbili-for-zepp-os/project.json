@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "tiqwq-meowbili-for-zepp-os",
+  "name": "MeowBili-For-Zepp-OS",
+  "link": "tiqwq/MeowBili-For-Zepp-OS",
+  "from": "github",
+  "description": "Amazfit Zepp OS手表上的B站应用",
+  "category": "third-party-clients",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-428746",
+  "name": "解锁b站vip视频+弹幕字幕移植",
+  "link": "428746",
+  "from": "greasyfork",
+  "description": "油猴脚本，尝试解除B站大会员观影限制",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

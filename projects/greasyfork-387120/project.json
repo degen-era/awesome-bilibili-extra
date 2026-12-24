@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-387120",
+  "name": "Bilibili直播自定义皮肤背景",
+  "link": "387120",
+  "from": "greasyfork",
+  "description": "自定义B站直播间皮肤与背景，仅自己可见",
+  "category": "userscript-live",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

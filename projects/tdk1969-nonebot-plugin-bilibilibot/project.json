@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "tdk1969-nonebot-plugin-bilibilibot",
+  "name": "nonebot_plugin_bilibilibot",
+  "link": "TDK1969/nonebot_plugin_bilibilibot",
+  "from": "github",
+  "description": "将 UP 主与番剧更新推送到 QQ 的 NoneBot 插件",
+  "category": "monitoring-push",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

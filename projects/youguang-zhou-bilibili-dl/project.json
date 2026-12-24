@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "youguang-zhou-bilibili-dl",
+  "name": "bilibili-dl",
+  "link": "Youguang-Zhou/bilibili-dl",
+  "from": "github",
+  "description": "用于解析B站视频信息的工具模块",
+  "category": "download",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

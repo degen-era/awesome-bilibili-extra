@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "hd80606b-bilibili-private-msg",
+  "name": "BiliBili_Private_Msg",
+  "link": "hd80606b/BiliBili_Private_Msg",
+  "from": "github",
+  "description": "导出B站私信，包括已撤回或无法查看的消息",
+  "category": "data-analysis",
+  "icons": [
+    "c#",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

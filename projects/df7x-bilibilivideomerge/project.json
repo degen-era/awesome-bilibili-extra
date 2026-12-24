@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "df7x-bilibilivideomerge",
+  "name": "BiliBiliVideoMerge",
+  "link": "df7x/BiliBiliVideoMerge",
+  "from": "github",
+  "description": "合并B站缓存视频文件为完整视频的工具",
+  "category": "download",
+  "icons": [
+    "java",
+    "exe",
+    "jar"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "vtb-link-bianka",
+  "name": "bianka",
+  "link": "VTB-LINK/bianka",
+  "from": "github",
+  "description": "B站开放平台Go语言SDK封装库",
+  "category": "development",
+  "icons": [
+    "go"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

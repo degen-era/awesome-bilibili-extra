@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "timerring-bilive",
+  "name": "bilive",
+  "link": "timerring/bilive",
+  "from": "github",
+  "description": "7×24无人值守录制、渲染弹幕并自动上传的录播工具",
+  "category": "live-tools",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

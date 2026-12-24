@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "niuhuan-bilirust",
+  "name": "bilirust",
+  "link": "niuhuan/bilirust",
+  "from": "github",
+  "description": "使用Rust开发的B站第三方客户端",
+  "category": "development",
+  "icons": [
+    "rust"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

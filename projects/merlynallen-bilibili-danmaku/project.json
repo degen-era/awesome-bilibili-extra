@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "merlynallen-bilibili-danmaku",
+  "name": "bilibili_danmaku",
+  "link": "MerlynAllen/bilibili_danmaku",
+  "from": "github",
+  "description": "提供Flask风格API的B站直播弹幕协议解析器",
+  "category": "development",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

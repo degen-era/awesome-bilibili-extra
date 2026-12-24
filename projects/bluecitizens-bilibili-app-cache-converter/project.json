@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "bluecitizens-bilibili-app-cache-converter",
+  "name": "bilibili-app-cache-converter",
+  "link": "BlueCitizens/bilibili-app-cache-converter",
+  "from": "github",
+  "description": "将手机客户端缓存批量合并为MP4与ASS字幕的工具",
+  "category": "download",
+  "icons": [
+    "py",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

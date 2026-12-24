@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "summerliu95-bili-fav-sniffer",
+  "name": "bili-fav-sniffer",
+  "link": "SummerLiu95/bili-fav-sniffer",
+  "from": "github",
+  "description": "定时嗅探并下载指定收藏夹新视频到本地的工具",
+  "category": "download",
+  "icons": [
+    "shell",
+    "docker",
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

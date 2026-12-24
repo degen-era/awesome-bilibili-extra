@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "bilive-bilive-client",
+  "name": "Bilive_client",
+  "link": "bilive/bilive_client",
+  "from": "github",
+  "description": "基于 Node.js 保持 B 站账号活跃的系统",
+  "category": "daily-tasks",
+  "icons": [
+    "ts",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

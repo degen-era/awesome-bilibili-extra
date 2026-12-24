@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "vindenchen-bilibilidecode",
+  "name": "BilibiliDecode",
+  "link": "VindenChen/BilibiliDecode",
+  "from": "github",
+  "description": "批量解密B站UWP客户端下载视频的工具",
+  "category": "download",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

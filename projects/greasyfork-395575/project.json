@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-395575",
+  "name": "B站封面获取",
+  "link": "395575",
+  "from": "greasyfork",
+  "description": "在B站视频、番剧与直播页添加获取封面按钮",
+  "category": "userscript-all",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

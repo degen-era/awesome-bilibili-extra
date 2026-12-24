@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "gweesin-bilicon",
+  "name": "bilicon",
+  "link": "gweesin/bilicon",
+  "from": "github",
+  "description": "在其他场景中便捷使用B站表情包的工具",
+  "category": "development",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

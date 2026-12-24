@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "monkeywie-gopeed-extension-bilibili",
+  "name": "gopeed-extension-bilibili",
+  "link": "monkeyWie/gopeed-extension-bilibili",
+  "from": "github",
+  "description": "Gopeed扩展，解析并下载B站视频",
+  "category": "related-plugins",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ltxlong-bilibili-sc-record",
+  "name": "bilibili-sc-record",
+  "link": "ltxlong/bilibili-sc-record",
+  "from": "github",
+  "description": "记录B站直播间醒目留言（SC）的记录板",
+  "category": "userscript-live",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

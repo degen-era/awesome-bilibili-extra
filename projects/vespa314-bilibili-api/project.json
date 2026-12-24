@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "vespa314-bilibili-api",
+  "name": "Bilibili-api",
+  "link": "Vespa314/bilibili-api",
+  "from": "github",
+  "description": "收集整理并开发测试B站API接口的项目",
+  "category": "development",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

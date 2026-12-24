@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "whte97284-hue-bilispeed",
+  "name": "B站数据分析与全能下载工具箱",
+  "link": "whte97284-hue/Bilispeed",
+  "from": "github",
+  "description": "集视频番剧数据分析、下载与监测于一体的工具箱",
+  "category": "data-analysis",
+  "icons": [
+    "py",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

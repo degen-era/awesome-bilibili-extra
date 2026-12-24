@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "wxsms-bilibili-video2mp3",
+  "name": "bilibili-video2mp3",
+  "link": "wxsms/bilibili-video2mp3",
+  "from": "github",
+  "description": "下载B站视频并转换为MP3音频的工具",
+  "category": "download",
+  "icons": [
+    "node",
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

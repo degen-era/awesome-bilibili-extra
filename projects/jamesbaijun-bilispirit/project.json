@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "jamesbaijun-bilispirit",
+  "name": "BiliSpirit",
+  "link": "JamesBaiJun/BiliSpirit",
+  "from": "github",
+  "description": "WPF桌面工具，查看B站热门动态与历史记录",
+  "category": "third-party-clients",
+  "icons": [
+    "c#",
+    "web"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

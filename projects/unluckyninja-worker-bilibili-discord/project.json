@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "unluckyninja-worker-bilibili-discord",
+  "name": "worker-bilibili-discord",
+  "link": "UnluckyNinja/worker-bilibili-discord",
+  "from": "github",
+  "description": "基于Cloudflare Worker监测B站动态并推送到Discord",
+  "category": "monitoring-push",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

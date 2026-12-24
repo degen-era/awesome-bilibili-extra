@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "varieget-bilibili-ws-client",
+  "name": "bilibili-ws-client",
+  "link": "varieget/bilibili-ws-client",
+  "from": "github",
+  "description": "适用于B站直播的WebSocket客户端库",
+  "category": "development",
+  "icons": [
+    "js",
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

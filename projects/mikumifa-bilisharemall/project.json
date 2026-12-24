@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "mikumifa-bilisharemall",
+  "name": "BiliShareMall",
+  "link": "mikumifa/BiliShareMall",
+  "from": "github",
+  "description": "图形化爬取与搜索B站会员购魔力赏市集商品",
+  "category": "other",
+  "icons": [
+    "ts",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

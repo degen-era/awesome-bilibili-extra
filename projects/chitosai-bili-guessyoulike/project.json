@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "chitosai-bili-guessyoulike",
+  "name": "bili-guessYouLike",
+  "link": "chitosai/bili-guessYouLike",
+  "from": "github",
+  "description": "为 PC 版 B 站首页增加「猜你喜欢」推荐的扩展",
+  "category": "browser-extension-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

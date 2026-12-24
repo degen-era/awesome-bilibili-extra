@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "karben233-bili-hardcore",
+  "name": "bili-hardcore",
+  "link": "Karben233/bili-hardcore",
+  "from": "github",
+  "description": "利用大模型自动解答B站硬核会员考试题目",
+  "category": "other",
+  "icons": [
+    "py",
+    "exe",
+    "rust"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

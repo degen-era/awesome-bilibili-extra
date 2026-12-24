@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "zuiho-gu-zuiho-bilibili",
+  "name": "zuiho_bilibili",
+  "link": "zuiho-gu/zuiho_bilibili",
+  "from": "github",
+  "description": "基于ESP8266与Python的粉丝数和播放量显示器",
+  "category": "development",
+  "icons": [
+    "c++",
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

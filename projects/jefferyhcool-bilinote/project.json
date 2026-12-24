@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "jefferyhcool-bilinote",
+  "name": "BiliNote v1.8.1",
+  "link": "JefferyHcool/BiliNote",
+  "from": "github",
+  "description": "用 AI 自动为 B 站视频生成笔记的工具",
+  "category": "data-analysis",
+  "icons": [
+    "py",
+    "exe",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "misaka10571-bilibili-cheese-downloader",
+  "name": "bilibili-cheese-downloader",
+  "link": "Misaka10571/bilibili-cheese-downloader",
+  "from": "github",
+  "description": "下载已购买或免费B站课程的工具",
+  "category": "download",
+  "icons": [
+    "py",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

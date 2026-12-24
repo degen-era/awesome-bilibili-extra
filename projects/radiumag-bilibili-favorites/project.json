@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "radiumag-bilibili-favorites",
+  "name": "Bilibili 收藏夹管理助手",
+  "link": "RadiumAg/bilibili-favorites",
+  "from": "github",
+  "description": "快速对默认收藏夹视频分类整理的助手",
+  "category": "browser-extension-main",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

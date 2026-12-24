@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lightquantumarchive-bililive-rs",
+  "name": "bililive-rs",
+  "link": "LightQuantumArchive/bililive-rs",
+  "from": "github",
+  "description": "基于流式处理的B站直播客户端库",
+  "category": "development",
+  "icons": [
+    "rust"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

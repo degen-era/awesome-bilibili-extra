@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "greasyfork-398500",
+  "name": "哔哩哔哩站内链接信息显示",
+  "link": "398500",
+  "from": "greasyfork",
+  "description": "油猴脚本，将站内链接替换为视频专栏标题",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

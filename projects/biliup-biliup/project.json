@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "biliup-biliup",
+  "name": "Biliup",
+  "link": "biliup/biliup",
+  "from": "github",
+  "description": "自动录制各大直播平台实时流并上传B站的录播工具",
+  "category": "up-tools",
+  "icons": [
+    "py",
+    "cli",
+    "docker",
+    "rust"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

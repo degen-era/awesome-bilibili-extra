@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ghauster-bilivideoinfo",
+  "name": "Bilivideoinfo",
+  "link": "Ghauster/Bilivideoinfo",
+  "from": "github",
+  "description": "批量爬取指定 B 站视频信息的爬虫工具",
+  "category": "data-analysis",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

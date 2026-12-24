@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "wtwang1998-bilibili-danmu-block-list",
+  "name": "bilibili-danmu-block-list",
+  "link": "wtwang1998/bilibili-danmu-block-list",
+  "from": "github",
+  "description": "汇总的B站弹幕屏蔽规则列表，用于过滤弹幕",
+  "category": "other",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

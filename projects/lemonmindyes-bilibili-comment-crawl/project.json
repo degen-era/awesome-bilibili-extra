@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lemonmindyes-bilibili-comment-crawl",
+  "name": "bilibili评论爬取",
+  "link": "lemonmindyes/bilibili_comment_crawl",
+  "from": "github",
+  "description": "爬取 B 站视频评论的学习用爬虫脚本",
+  "category": "data-analysis",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

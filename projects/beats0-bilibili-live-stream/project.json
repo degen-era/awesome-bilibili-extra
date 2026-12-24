@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "beats0-bilibili-live-stream",
+  "name": "bilibili-live-stream",
+  "link": "Beats0/bilibili-live-stream",
+  "from": "github",
+  "description": "B站直播代理转发工具，用flv.js拉流播放",
+  "category": "live-tools",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

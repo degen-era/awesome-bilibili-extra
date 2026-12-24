@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "yxc0915-gptforbilibililive",
+  "name": "GPTForBiliBiliLive",
+  "link": "yxc0915/GPTForBiliBiliLive",
+  "from": "github",
+  "description": "由ChatGPT驱动的虚拟主播，可在B站直播中实时互动",
+  "category": "other",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

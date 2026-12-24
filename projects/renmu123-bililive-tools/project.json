@@ -1,0 +1,23 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "renmu123-bililive-tools",
+  "name": "biliLive-tools",
+  "link": "renmu123/biliLive-tools",
+  "from": "github",
+  "description": "B站录播一站式工具，支持录播姬Webhook自动上传",
+  "category": "live-tools",
+  "icons": [
+    "vue",
+    "exe",
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

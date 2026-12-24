@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lc6464-bilibilidecryptor",
+  "name": "BiliBiliDecryptor",
+  "link": "lc6464/BiliBiliDecryptor",
+  "from": "github",
+  "description": "解密哔哩哔哩UWP客户端所下载视频的工具",
+  "category": "download",
+  "icons": [
+    "c#",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

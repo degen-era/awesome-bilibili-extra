@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "gamekingv-bilibili-oversea-search",
+  "name": "bilibili海外区域搜索",
+  "link": "gamekingv/bilibili-oversea-search",
+  "from": "github",
+  "description": "搜索B站海外区域内容，查找港澳台等地区番剧",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

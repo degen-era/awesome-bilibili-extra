@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "bili-vd-bak-biliroaming-ts-server-vercel",
+  "name": "biliroaming-ts-server-vercel",
+  "link": "bili-vd-bak/biliroaming-ts-server-vercel",
+  "from": "github",
+  "description": "为BiliRoaming等客户端提供哔哩漫游服务端支持",
+  "category": "other",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

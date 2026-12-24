@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "luern0313-wristbilibili",
+  "name": "WristBilibili",
+  "link": "luern0313/WristBilibili",
+  "from": "github",
+  "description": "在智能手表上使用的简易B站客户端",
+  "category": "third-party-clients",
+  "icons": [
+    "jar"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

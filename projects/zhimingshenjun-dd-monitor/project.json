@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "zhimingshenjun-dd-monitor",
+  "name": "DD_Monitor",
+  "link": "zhimingshenjun/DD_Monitor",
+  "from": "github",
+  "description": "DD监控室，同时盯多个主播直播状态的工具",
+  "category": "live-tools",
+  "icons": [
+    "py",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

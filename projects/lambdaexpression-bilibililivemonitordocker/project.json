@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lambdaexpression-bilibililivemonitordocker",
+  "name": "BilibiliLiveMonitorDocker",
+  "link": "LambdaExpression/BilibiliLiveMonitorDocker",
+  "from": "github",
+  "description": "Docker部署的B站直播监控与数据统计工具",
+  "category": "live-tools",
+  "icons": [
+    "java",
+    "docker"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

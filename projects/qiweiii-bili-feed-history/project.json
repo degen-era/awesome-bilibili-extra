@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "qiweiii-bili-feed-history",
+  "name": "Bilibili feed history",
+  "link": "qiweiii/bili-feed-history",
+  "from": "github",
+  "description": "回看错过的首页「换一换」推荐视频的扩展",
+  "category": "browser-extension-main",
+  "icons": [
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

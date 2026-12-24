@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "7hello80-bilibili-privatemessage-bot",
+  "name": "Bilibili PrivateMessage Bot",
+  "link": "7Hello80/Bilibili_PrivateMessage_Bot",
+  "from": "github",
+  "description": "B站私信自动回复机器人，支持关键词回复与Web面板管理",
+  "category": "monitoring-push",
+  "icons": [
+    "py",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

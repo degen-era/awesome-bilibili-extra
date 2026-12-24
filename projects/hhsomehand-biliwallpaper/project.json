@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "hhsomehand-biliwallpaper",
+  "name": "BiliWallpaper",
+  "link": "HHsomeHand/BiliWallpaper",
+  "from": "github",
+  "description": "高度自定义B站背景图片，美化网页界面",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

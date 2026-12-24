@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "rev-unit-bilirec",
+  "name": "BiliRec",
+  "link": "REV-Unit/BiliRec",
+  "from": "github",
+  "description": "录制B站直播的工具，保存直播回放",
+  "category": "live-tools",
+  "icons": [
+    "kotlin"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

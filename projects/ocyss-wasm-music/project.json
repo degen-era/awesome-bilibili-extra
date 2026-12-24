@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ocyss-wasm-music",
+  "name": "Bilibili🎶音乐姬",
+  "link": "Ocyss/wasm-music",
+  "from": "github",
+  "description": "从B站视频页下载音乐，并写入封面、标签与歌词",
+  "category": "userscript-main",
+  "icons": [
+    "vue",
+    "ts"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

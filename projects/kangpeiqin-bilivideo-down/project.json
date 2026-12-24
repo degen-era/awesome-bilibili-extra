@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "kangpeiqin-bilivideo-down",
+  "name": "bilivideo_down",
+  "link": "kangpeiqin/bilivideo_down",
+  "from": "github",
+  "description": "基于Flutter开发的桌面端B站视频下载器",
+  "category": "download",
+  "icons": [
+    "dart",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

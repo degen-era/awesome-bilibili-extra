@@ -9,18 +9,20 @@
     "link-checker": "node src/link-checker.js",
     "double-link-checker": "node src/double-link-checker.js",
     "sort-format": "node src/sort-format.js",
-    "push": "git add . && git commit -F CHANGELOG.md && git push"
+    "push": "git add . && git commit -F CHANGELOG.md && git push",
+    "validate": "node src/validate-projects.js",
+    "build-site": "node src/build-site.js"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/HCLonely/awesome-bilibili-extra.git"
+    "url": "git+https://github.com/degenerate-era/awesome-bilibili-extra.git"
   },
   "author": "HCLonely",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/HCLonely/awesome-bilibili-extra/issues"
+    "url": "https://github.com/degenerate-era/awesome-bilibili-extra/issues"
   },
-  "homepage": "https://github.com/HCLonely/awesome-bilibili-extra#readme",
+  "homepage": "https://degenerate-era.github.io/awesome-bilibili-extra/",
   "devDependencies": {
     "axios": "^0.34.0",
     "dayjs": "^1.10.8",

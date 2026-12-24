@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "zimoyin-bilibiliapi",
+  "name": "BilibiliAPI",
+  "link": "zimoyin/BilibiliAPI",
+  "from": "github",
+  "description": "使用Java访问B站API的接口封装库",
+  "category": "development",
+  "icons": [
+    "jar"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

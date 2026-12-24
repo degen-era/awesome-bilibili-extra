@@ -1,0 +1,25 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "xfgryujk-blivechat",
+  "name": "Blivechat",
+  "link": "xfgryujk/blivechat",
+  "from": "github",
+  "description": "OBS用仿YouTube风格B站直播评论栏",
+  "category": "live-tools",
+  "icons": [
+    "node",
+    "py",
+    "exe",
+    "docker",
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

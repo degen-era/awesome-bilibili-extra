@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "goldreneggs-biliveir",
+  "name": "BiLiveir",
+  "link": "GoldrenEggs/BiLiveir",
+  "from": "github",
+  "description": "异步处理B站直播弹幕、礼物等信息流的框架",
+  "category": "development",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

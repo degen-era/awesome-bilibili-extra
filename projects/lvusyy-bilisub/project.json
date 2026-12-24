@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "lvusyy-bilisub",
+  "name": "哔哩哔哩字幕下载工具 (BiliSub)",
+  "link": "lvusyy/biliSub",
+  "from": "github",
+  "description": "下载B站字幕并解析画面、总结视频内容的工具",
+  "category": "download",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

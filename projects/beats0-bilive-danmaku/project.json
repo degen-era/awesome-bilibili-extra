@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "beats0-bilive-danmaku",
+  "name": "Bilive-danmaku",
+  "link": "Beats0/bilive-danmaku",
+  "from": "github",
+  "description": "非官方B站直播弹幕姬，支持Windows与macOS",
+  "category": "live-tools",
+  "icons": [
+    "ts",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

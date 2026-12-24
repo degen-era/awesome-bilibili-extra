@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "richasy-bili-copilot",
+  "name": "哔哩助理",
+  "link": "Richasy/Bili.Copilot",
+  "from": "github",
+  "description": "面向B站用户的个人助理桌面应用",
+  "category": "third-party-clients",
+  "icons": [
+    "c#",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

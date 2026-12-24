@@ -1,0 +1,22 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "siroine-bilimessagepush",
+  "name": "biliMessagePush",
+  "link": "Siroine/biliMessagePush",
+  "from": "github",
+  "description": "监控B站私信并推送新消息提醒的软件",
+  "category": "monitoring-push",
+  "icons": [
+    "py",
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

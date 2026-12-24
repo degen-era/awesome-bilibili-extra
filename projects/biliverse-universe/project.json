@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "biliverse-universe",
+  "name": "BiliUniverse",
+  "link": "Biliverse/Universe",
+  "from": "github",
+  "description": "哔哩哔哩流媒体平台功能增强系列模块集合",
+  "category": "other",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "cndiandian-bilibili-focus",
+  "name": "Bilibili专注模式",
+  "link": "cndiandian/bilibili-focus",
+  "from": "github",
+  "description": "B站专注模式，隐藏播放页推荐、广告与未读消息等干扰",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

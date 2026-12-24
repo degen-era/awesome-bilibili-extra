@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "powersee-bilibili-unread",
+  "name": "bilibili_unread",
+  "link": "powersee/bilibili_unread",
+  "from": "github",
+  "description": "提醒B站未读消息、避免遗漏的提示工具",
+  "category": "other",
+  "icons": [
+    "py"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}

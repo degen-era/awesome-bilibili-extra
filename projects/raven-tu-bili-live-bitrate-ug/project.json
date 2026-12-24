@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "raven-tu-bili-live-bitrate-ug",
+  "name": "bili_live_average_bitrate_display",
+  "link": "Raven-tu/bili_live_bitrate_ug",
+  "from": "github",
+  "description": "在B站直播页面上显示当前直播流的平均码率",
+  "category": "userscript-live",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": null,
+  "updatedAt": null,
+  "migratedAt": "2026-12-24",
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}
