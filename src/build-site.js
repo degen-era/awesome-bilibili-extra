@@ -12,7 +12,7 @@ const fs = require('fs');
 const path = require('path');
 
 const root = process.cwd();
-const SITE = 'https://degenerate-era.github.io/awesome-bilibili-extra';
+const SITE = 'https://bilibili.devs.dev';
 const FROM_LINK = {
   github: 'https://github.com/',
   greasyfork: 'https://greasyfork.org/zh-CN/scripts/',
@@ -639,6 +639,7 @@ const siteDir = path.join(root, '_site');
 fs.rmSync(siteDir, { recursive: true, force: true });
 fs.mkdirSync(siteDir, { recursive: true });
 fs.writeFileSync(path.join(siteDir, 'index.html'), indexHtml);
+fs.writeFileSync(path.join(siteDir, 'CNAME'), 'bilibili.devs.dev\n');
 const ogSrc = path.join(root, 'assets', 'og.png');
 if (fs.existsSync(ogSrc)) fs.copyFileSync(ogSrc, path.join(siteDir, 'og.png'));
 const svgDir = path.join(root, 'svg');
