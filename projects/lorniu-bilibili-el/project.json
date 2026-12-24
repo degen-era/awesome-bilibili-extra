@@ -15,5 +15,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lorniu/bilibili.el",
+    "images": [],
+    "summary": "[](https://opensource.org/licenses/MIT) [](https://melpa.org//bilibili)\n\n在 Emacs 中看 B 站 (https://bilibili.com) 视频。\n\n一些辅助方法（命令），配合 mpvi 刷视频、学习很方便。\n\n1. 安装 mpvi 包，(use-package bilibili :ensure t) 2. 扫码登录: M-x bilibili-login (某些功能需要登录状态) 3. 在 org mode 中调用 bilibili-insert-xxx 插入视频链接 4. 点击链接进行视频播放",
+    "features": [],
+    "install": {
+      "title": "使用步骤",
+      "text": "1. 安装 mpvi 包，(use-package bilibili :ensure t) 2. 扫码登录: M-x bilibili-login (某些功能需要登录状态) 3. 在 org mode 中调用 bilibili-insert-xxx 插入视频链接 4. 点击链接进行视频播放",
+      "code": ""
+    },
+    "stats": {
+      "stars": 10,
+      "forks": 4,
+      "openIssues": 2,
+      "language": "Emacs Lisp",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "emacs",
+        "video"
+      ],
+      "homepage": null,
+      "createdAt": "2023-05-09",
+      "pushedAt": "2025-07-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/265192?v=4",
+      "latestRelease": null
+    }
   }
 }

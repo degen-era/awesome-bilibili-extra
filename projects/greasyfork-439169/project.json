@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "进房间自动抢红包，抢完自动取关（需满足条件）",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 6920,
+      "dailyInstalls": 0,
+      "rating": 77.5,
+      "goodRatings": 31,
+      "version": "0.2.13",
+      "createdAt": "2022-01-26",
+      "pushedAt": "2024-10-23",
+      "author": "Newell Gabe L.",
+      "supportUrl": null
+    }
   }
 }

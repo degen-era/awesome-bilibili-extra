@@ -18,5 +18,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Searchstars/HyperBilibili",
+    "images": [],
+    "summary": "在Vela嵌入式设备上基于QuickApp实现的第三方B站客户端\n\n1. 澎湃哔哩“米环版”：https://github.com/OnDriveLine/HyperBilibiliBand - 专为 小米手环9（band9分支） 小米手环9 Pro（MB9P分支） 等设备移植的澎湃哔哩客户端 - MB9P分支基于v2.4版本修改，具有完整的功能并引入了部分v2.5版本的特性 - band9分支基于v2.3版本修改，砍掉了绝大多数功能 - band9分支默认启用interconnect联网，MB9P使用fetch",
+    "features": [],
+    "install": {
+      "title": "使用",
+      "text": "对于普通用户而非开发者，你只需要下载本应用的release版本（RPK文件）然后安装到你的设备上就行了。目前，官方版本只会在官网发布，如果你想获得经过测试的稳定版本，请前往官网获取。如果你想紧跟代码提交的步伐，在手表上运行本项目最新且未经测试的不稳定开发版代码，请从本仓库的actions中直接下载实时构建的rpk next-gen分支的开发版本和release版本的包名不一样，因此事实上两个版本可以共存，可以分别登录不同的账号。 - 开发版包名：com.searchstars.hyperbilibili.dev - release版包名：com.searchstars.hyperbilibili",
+      "code": ""
+    },
+    "stats": {
+      "stars": 73,
+      "forks": 9,
+      "openIssues": 4,
+      "language": "TypeScript",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-02-28",
+      "pushedAt": "2026-07-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/47274115?v=4",
+      "latestRelease": null
+    }
   }
 }

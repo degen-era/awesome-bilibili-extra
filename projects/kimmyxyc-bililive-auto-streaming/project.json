@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/KimmyXYC/BiliLive-Auto-Streaming",
+    "images": [],
+    "summary": "安装 Python3.7 或更高的版本 安装依赖 shell pip install -r requirements.txt 执行 python3 login.py 扫码登录哔哩哔哩账号 或从 https://api.bilibili.com/x/web-interface/nav 请求中获取 Cookies 填入 复制配置文件 shell cp Config/config.example.yaml Config/config.yaml 填写 Config/config.yaml 文件 安装并配置 ffmpeg 启动程序 shell python3 main.py",
+    "features": [],
+    "install": {
+      "title": "使用方法",
+      "text": "- 安装 Python3.7 或更高的版本 - 安装依赖 - 执行 python3 login.py 扫码登录哔哩哔哩账号 或从 https://api.bilibili.com/x/web-interface/nav 请求中获取 Cookies 填入 - 复制配置文件 - 填写 Config/config.yaml 文件 - 安装并配置 ffmpeg - 启动程序",
+      "code": "pip install -r requirements.txt"
+    },
+    "stats": {
+      "stars": 75,
+      "forks": 7,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-02-05",
+      "pushedAt": "2023-08-07",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/69386744?v=4",
+      "latestRelease": null
+    }
   }
 }

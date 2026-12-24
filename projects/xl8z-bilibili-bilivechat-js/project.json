@@ -17,5 +17,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/XL8Z/BiliBili_BiLiveChat.js",
+    "images": [
+      "https://raw.githubusercontent.com/XL8Z/BiliBili_BiLiveChat.js/master/预览_Chrome.png",
+      "https://raw.githubusercontent.com/XL8Z/BiliBili_BiLiveChat.js/master/添加到OBS.png",
+      "https://raw.githubusercontent.com/XL8Z/BiliBili_BiLiveChat.js/master/预览_直播.png"
+    ],
+    "summary": "基于PlayWithMeJS二次开发的纯前端弹幕展示板 纯前端，H5+ES6+CSS3实现\n\n通过B站官方开放平台接口接收B站直播间数据，长期有效 纯前端实现，直接导入OBS或直播姬 完全开源，简单易懂 从弹幕和礼物事件的处理到构建HTML的Document Element，整个流程结构清晰完全透明，可以自己自由定义 妈宝级的注释【十年来写的最多的一次】",
+    "features": [
+      "通过B站官方开放平台接口接收B站直播间数据，长期有效",
+      "纯前端实现，直接导入OBS或直播姬",
+      "完全开源，简单易懂",
+      "从弹幕和礼物事件的处理到构建HTML的Document Element，整个流程结构清晰完全透明，可以自己自由定义",
+      "妈宝级的注释【十年来写的最多的一次】",
+      "2022年5月21日 傍晚 更新了多个相同礼物的连击合并功能",
+      "2022年5月22日 深夜 更新了内置的礼物数据库，并重做了礼物显示",
+      "黑白名单屏蔽功能",
+      "过低等级和无粉丝团路人屏蔽功能",
+      "舰长和高等级老粉进入事件【待官方提供】"
+    ],
+    "install": {
+      "title": "使用方式",
+      "text": "1. 同步仓库到本地 2. 加Q群248810727申请直播间的白名单激活代签服务 3. 复制一个完整Demo，改名为你的项目名 4. 修改[BiLiveChat\\你的项目\\BiLiveChat.html]文件里45行左右的默认直播间ID，如： 5. 在[BiLiveChat\\你的项目\\BiLiveChat.html]的[divBiLiveChatOutputer]里做静态的前端代码样式，如： 【可以使用[Ctrl]+[F]快速定位】【如果使用默认HTML模板，直接单改CSS也行】 6. 在[BiLiveChat\\你的项目\\CustomStyle.css]里编写CSS样式，调试到正确的显示效果 7. 在[BiLiveChat\\你的项目\\BiLiveChat.html]里重写替换原有绑定事件，按照你的模板插入HTML代码，如： 8. 测试效果，无问题后交付使用 - 可以使用代码唤起测试 - 也可以使用已经加入白名单的测试房间 目前已经有白名单，且弹幕够多便于测试的直播间",
+      "code": "BiliBili_PlayWithMe.LiveRoomID = 4639581;"
+    },
+    "stats": {
+      "stars": 32,
+      "forks": 2,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "LGPL-2.1",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-05-19",
+      "pushedAt": "2023-04-08",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/108767951?v=4",
+      "latestRelease": null
+    }
   }
 }

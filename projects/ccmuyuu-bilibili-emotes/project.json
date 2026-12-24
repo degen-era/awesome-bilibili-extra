@@ -15,5 +15,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/ccmuyuu/bilibili-emotes",
+    "images": [],
+    "summary": "tree 包名 图片 json文件 现已将所有表情包上传至tg贴纸包，请进入频道获得更多消息 LFS额度用完了，可以通过这里直接获取表情包 截至目前 最新的表情为:白雾 ID:10747",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 261,
+      "forks": 12,
+      "openIssues": 2,
+      "language": null,
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-08-24",
+      "pushedAt": "2026-12-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/105057037?v=4",
+      "latestRelease": null
+    }
   }
 }

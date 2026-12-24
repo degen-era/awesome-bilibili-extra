@@ -19,5 +19,40 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/mikumifa/biliTickerBuy",
+    "images": [],
+    "summary": "这是一个开源免费，简单易用的 B 站会员购辅助工具\n\n前往飞书： https://n1x87b5cqay.feishu.cn/wiki/Eg4xwt3Dbiah02k1WqOcVk2YnMd",
+    "features": [],
+    "install": {
+      "title": "💻 快速安装",
+      "text": "请查看完整的 安装指南。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 4551,
+      "forks": 557,
+      "openIssues": 47,
+      "language": "Python",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "bilibili-api",
+        "manga",
+        "tickets"
+      ],
+      "homepage": "https://github.com/mikumifa/biliTickerBuy",
+      "createdAt": "2023-04-23",
+      "pushedAt": "2026-11-20",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/99951454?v=4",
+      "latestRelease": {
+        "tag": "v2.15.18",
+        "publishedAt": "2026-09-30",
+        "url": "https://github.com/mikumifa/biliTickerBuy/releases/tag/v2.15.18"
+      }
+    }
   }
 }

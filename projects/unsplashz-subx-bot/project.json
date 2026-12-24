@@ -18,5 +18,53 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/UnsplashZ/SubX-bot",
+    "images": [
+      "https://raw.githubusercontent.com/UnsplashZ/SubX-bot/main/docs/images/帮助菜单-浅色模式.webp",
+      "https://raw.githubusercontent.com/UnsplashZ/SubX-bot/main/docs/images/管理菜单-浅色模式.webp",
+      "https://raw.githubusercontent.com/UnsplashZ/SubX-bot/main/docs/images/用户卡片-浅色模式.png",
+      "https://raw.githubusercontent.com/UnsplashZ/SubX-bot/main/docs/images/直播-浅色模式.png",
+      "https://raw.githubusercontent.com/UnsplashZ/SubX-bot/main/docs/images/动态-浅色模式.png",
+      "https://raw.githubusercontent.com/UnsplashZ/SubX-bot/main/docs/images/视频动态-浅色模式.png"
+    ],
+    "summary": "基于 OneBot 11 开发的 订阅和链接解析机器人，可选 QQ 官方机器人 OpenAPI Provider。它能智能识别并解析B站、抖音、小红书等平台的链接，并为这些内容生成高清预览卡片，还支持订阅直播/投稿推送。\n\n✨ 核心特性 📸 预览效果 🚀 一键快速部署 🖥️ WebUI 管理面板 💬 指令列表",
+    "features": [
+      "🚀 全类型解析：精准识别并解析以下内容",
+      "视频 (BV/av)、番剧/影视 (ss/ep/md)、直播间 (live)",
+      "专栏文章 (cv) - 统一渲染为紧凑预览卡，支持封面、标题、摘要预览、作者装扮与统计信息",
+      "动态 (t.bilibili.com) - 支持长文、多图、转发动态，完美还原装扮卡片与粉丝编号",
+      "用户主页 (space) - 展示用户数据，自动抓取并展示最新一条动态",
+      "Opus 图文 (opus) - 自动区分普通动态与“文章型 opus”，文章型 opus 按专栏语义解析并渲染",
+      "收藏夹、音频/歌单、话题、合集/系列、文集、笔记、课堂视频等扩展类型",
+      "小程序/短链 (b23.tv) - 自动还原目标链接",
+      "🌐 外部平台解析：识别并解析抖音、小红书链接",
+      "抖音视频 / 图集 / Live Photo，小红书图文笔记 / 视频笔记，自动生成高清预览卡片"
+    ],
+    "install": {
+      "title": "一键快速部署",
+      "text": "视频教程 Windows（PowerShell） 需要 Docker Desktop（脚本检测到缺失时会引导安装）。 powershell",
+      "code": ""
+    },
+    "stats": {
+      "stars": 14,
+      "forks": 3,
+      "openIssues": 1,
+      "language": "JavaScript",
+      "license": "ISC",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2026-01-04",
+      "pushedAt": "2026-12-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/54697623?v=4",
+      "latestRelease": {
+        "tag": "v3.35.6",
+        "publishedAt": "2026-12-24",
+        "url": "https://github.com/UnsplashZ/SubX-bot/releases/tag/v3.35.6"
+      }
+    }
   }
 }

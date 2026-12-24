@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/reorx/minimal-bilibili",
+    "images": [],
+    "summary": "安装地址: Chrome Web Store",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 64,
+      "forks": 4,
+      "openIssues": 4,
+      "language": "TypeScript",
+      "license": null,
+      "topics": [],
+      "homepage": "https://chrome.google.com/webstore/detail/minimal-bilibili/bjadgbkojfkbhlbflnaceikoedpehjld",
+      "createdAt": "2023-02-24",
+      "pushedAt": "2024-08-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/405972?v=4",
+      "latestRelease": {
+        "tag": "1.2.1",
+        "publishedAt": "2023-02-26",
+        "url": "https://github.com/reorx/minimal-bilibili/releases/tag/1.2.1"
+      }
+    }
   }
 }

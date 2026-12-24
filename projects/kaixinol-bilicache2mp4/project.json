@@ -19,5 +19,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/kaixinol/BiliCache2MP4",
+    "images": [],
+    "summary": "GUI套壳：https://github.com/kaixinol/BiliCache2MP4-GUI\n\n哔哩哔哩 BiliBili 视频缓存的\\.m4s 文件批量转换为.mp4 文件工具。\n\n安卓内部儲存地址：Android\\data\\tv.danmaku.bili\\download",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 27,
+      "forks": 2,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilbili-tv",
+        "cache",
+        "converter",
+        "danmaku",
+        "ffmpeg",
+        "m4s",
+        "mp4",
+        "toolkit",
+        "xml"
+      ],
+      "homepage": null,
+      "createdAt": "2022-08-16",
+      "pushedAt": "2026-04-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/100816732?v=4",
+      "latestRelease": {
+        "tag": "v3.0",
+        "publishedAt": "2025-07-12",
+        "url": "https://github.com/kaixinol/BiliCache2MP4/releases/tag/v3.0"
+      }
+    }
   }
 }

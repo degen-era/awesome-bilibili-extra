@@ -19,5 +19,49 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/XiaoMiku01/bilibili-archiver",
+    "images": [
+      "https://raw.githubusercontent.com/XiaoMiku01/bilibili-archiver/master/demo.gif"
+    ],
+    "summary": "[](https://github.com/XiaoMiku01/bilibili-archiver/releases/latest) [](https://github.com/XiaoMiku01/bilibili-archiver/blob/main/LICENSE) [](https://go.dev/) [](https://goreportcard.com/report/github.com/XiaoMiku01/bilibili-archiver)\n\n自动同步B站收藏夹投稿、弹幕、元数据至本地\n\n实现功能 TODO 使用方法 - 安装 - 方法一: 直接下载可执行文件 - 方法二: 从源码编译 - 快速开始 - 命令说明 - 全局参数 - 可用命令 - Docker 部署 注意事项 配置文件示例 第三方库和参考项目",
+    "features": [
+      "扫码登录, 自动保活账号",
+      "同步下载收藏夹投稿、弹幕",
+      "收藏夹关键词过滤",
+      "定时更新数据",
+      "多渠道发送通知",
+      "自定义留档后、更新元数据脚本",
+      "收藏夹投稿失效通知",
+      "下载视频时规避 PCDN",
+      "支持 Docker 部署"
+    ],
+    "install": {
+      "title": "使用方法",
+      "text": "安装 方法一: 直接下载可执行文件 从 Release页面 下载对应系统的可执行文件。 方法二: 从源码编译 快速开始 1. 首先登录获取 cookie 2. 按照提示使用手机扫码完成登录 3. 创建配置文件 config.yaml(参考配置文件示例) 4. 测试配置是否正确: 5. 启动程序: 命令说明 全局参数 - -h, --help: 显示帮助信息 - -v, --debug: 开启调试日志输出 - -c, --config=\"./config.yaml\": 指定配置文件路径，默认为当前目录下的 config.yaml 可用命令 - login: 扫码登录B站获取 cookie.json - test: 测试登录状态和通知渠道配置 - refresh []: 更新 cookie.json 保持登录状态 - -u, --cookie=COOKIE: 指定要刷新的 cookie 文件 - start: 开始运行程序，按照配置自动同步收藏夹内容 Docker 部署 1. 拉取镜像 bash docker pull ghcr.io/xiaomiku01/bilibili-archive",
+      "code": "git clone https://github.com/XiaoMiku01/bilibili-archiver.git\ncd bilibili-archiver\ngo build ."
+    },
+    "stats": {
+      "stars": 51,
+      "forks": 3,
+      "openIssues": 3,
+      "language": "Go",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili"
+      ],
+      "homepage": null,
+      "createdAt": "2025-03-16",
+      "pushedAt": "2025-12-21",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/54094119?v=4",
+      "latestRelease": {
+        "tag": "v1.0.6",
+        "publishedAt": "2025-10-12",
+        "url": "https://github.com/XiaoMiku01/bilibili-archiver/releases/tag/v1.0.6"
+      }
+    }
   }
 }

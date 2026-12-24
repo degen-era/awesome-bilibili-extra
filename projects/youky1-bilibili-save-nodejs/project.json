@@ -19,5 +19,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Youky1/bilibili-save-nodejs",
+    "images": [],
+    "summary": "shell npm i bilibili-save-nodejs",
+    "features": [
+      "根据 URL 下载单个作品",
+      "根据 UP 主的主页 URL 下载所有作品",
+      "可选择下载视频或音频"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "",
+      "code": "npm i bilibili-save-nodejs"
+    },
+    "stats": {
+      "stars": 37,
+      "forks": 7,
+      "openIssues": 2,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-04-17",
+      "pushedAt": "2022-04-18",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/56068056?v=4",
+      "latestRelease": null
+    }
   }
 }

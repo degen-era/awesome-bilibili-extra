@@ -17,5 +17,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/yielde/bilibili-mac",
+    "images": [
+      "https://raw.githubusercontent.com/yielde/bilibili-mac/main/readmeimg/image-20240804232146172.png",
+      "https://raw.githubusercontent.com/yielde/bilibili-mac/main/readmeimg/image-20240805201515968.png",
+      "https://raw.githubusercontent.com/yielde/bilibili-mac/main/readmeimg/image-20240731144131050.png",
+      "https://raw.githubusercontent.com/yielde/bilibili-mac/main/readmeimg/image-20240731144349143.png",
+      "https://raw.githubusercontent.com/yielde/bilibili-mac/main/readmeimg/image-20240731144526022.png",
+      "https://raw.githubusercontent.com/yielde/bilibili-mac/main/readmeimg/image-20240731144615740.png"
+    ],
+    "summary": "阿B web直播功能已下线，本软件无法再正常使用。\n\n=====================================================================================================\n\n一款基于C++ QT的跨平台软件（UI毛坯风格），PS：主要是mac没找到类似win直播姬的客户端（windows直接用官方的直播姬就好啦） 实现功能：\n\n[x] 扫码登录 [x] 选取直播区，开播获取推流码 [x] 关闭直播 [x] 弹幕窗口 - [x] 接收弹幕 - [x] 发送弹幕",
+    "features": [],
+    "install": {
+      "title": "使用",
+      "text": "注：我没有开发者证书，打开dmg会显示文件无法运行或已损坏，请执行命令 sudo spctl --master-disable，然后隐私与安全会显示任何来源，选择任何来源，就可以打开client啦，如果还不行接着看下面 右键client.dmg，点击复制，然后双击client副本.dmg，打开后看到client.app。 终端输入 xattr -cr 空格，然后将client.app拖入终端，终端如下： xattr -cr /Volumes/\\:Users\\:tonghui\\:workspace\\:bilibili-mac\\:client/client.app ,后面再进去打开client就可以啦 1. 打开编译好的client.dmg 打包的链接(macos): https://pan.baidu.com/s/1iRfPR0o-YFdxzhfXMKkznA?pwd=62gv 提取码: 62gv 打包的链接(windows)，windows不存在mac的权限问题，直接使用: 通过百度网盘分享的文件：bilibili-build-share-win11.zip 链接：https://pa",
+      "code": ""
+    },
+    "stats": {
+      "stars": 24,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "C++",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-07-24",
+      "pushedAt": "2025-06-07",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/37295443?v=4",
+      "latestRelease": {
+        "tag": "v0.1",
+        "publishedAt": "2024-08-25",
+        "url": "https://github.com/yielde/bilibili-mac/releases/tag/v0.1"
+      }
+    }
   }
 }

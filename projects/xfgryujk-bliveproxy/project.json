@@ -17,5 +17,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/xfgryujk/bliveproxy",
+    "images": [
+      "https://raw.githubusercontent.com/xfgryujk/bliveproxy/master/screenshots/1.png",
+      "https://raw.githubusercontent.com/xfgryujk/bliveproxy/master/screenshots/2.png",
+      "https://raw.githubusercontent.com/xfgryujk/bliveproxy/master/screenshots/3.png"
+    ],
+    "summary": "B站直播websocket hook框架",
+    "features": [],
+    "install": {
+      "title": "使用例",
+      "text": "1. 把同传弹幕改成顶端弹幕并高亮 2. 把打赏全换成自己的名字",
+      "code": "// ==UserScript==\n// @name         bliveproxy-demo1\n// @namespace    http://tampermonkey.net/\n// @version      0.1\n// @description  把同传弹幕改成顶端弹幕并高亮\n// @author       xfgryujk\n// @include      /https?:\\/\\/live\\.bilibili\\.com\\/?\\??.*/\n// @include      /https?:\\/\\/live\\.bilibili\\.com\\/\\d+\\??.*/\n// @include      /https?:\\/\\/live\\.bilibili\\.com\\/(blanc\\/)?\\d+\\??.*/\n// @run-at       document-start\n// @require      https://cdn.jsdelivr.net/gh/google/brotli@5692e422da6af1e991f9182345d58df87866bc5e/js/decode.js\n// @require      https://cdn.jsdelivr.net/npm/pako@2.0.3/dist/pako_inflate.min.js\n// @require "
+    },
+    "stats": {
+      "stars": 29,
+      "forks": 5,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2020-12-04",
+      "pushedAt": "2022-04-29",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/8419596?v=4",
+      "latestRelease": null
+    }
   }
 }

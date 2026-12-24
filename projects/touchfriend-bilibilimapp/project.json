@@ -18,5 +18,54 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/TouchFriend/BiliBiliMApp",
+    "images": [
+      "https://raw.githubusercontent.com/TouchFriend/BiliBiliMApp/main/Screenshot/combined_original_resolution.png",
+      "https://raw.githubusercontent.com/TouchFriend/BiliBiliMApp/main/Screenshot/3x_speed.PNG",
+      "https://raw.githubusercontent.com/TouchFriend/BiliBiliMApp/main/Screenshot/setting.PNG"
+    ],
+    "summary": "[](https://github.com/TouchFriend/BiliBiliMApp/releases)\n\n一个通过 iOS 逆向分析 实现的 无广告版哔哩哔哩 客户端，在保留原有功能的基础上，专注于 广告移除与体验优化。",
+    "features": [
+      "🚫 去除启动页、信息流、详情页等广告",
+      "👁️ 可选隐藏底部加号、会员购及「我的」中的不常用服务",
+      "⏩ 新增 3 倍速播放功能（仅限 8.41.0、8.76.0 版本）",
+      "修改默认播放速度",
+      "修改关注页的默认版块"
+    ],
+    "install": {
+      "title": "使用 Lookin（默认）",
+      "text": "1. 下载 LookinServer.framework 2. 将其放入以下目录：",
+      "code": "/opt/MonkeyDev/Frameworks"
+    },
+    "stats": {
+      "stars": 617,
+      "forks": 31,
+      "openIssues": 7,
+      "language": "Objective-C",
+      "license": "MIT",
+      "topics": [
+        "arm64",
+        "bilibili",
+        "hook",
+        "ios",
+        "ios-reverse",
+        "ios-tweak",
+        "objective-c",
+        "reverse-engineering"
+      ],
+      "homepage": "https://t.me/TouchWorldFuckAd",
+      "createdAt": "2025-06-05",
+      "pushedAt": "2026-11-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/17745878?v=4",
+      "latestRelease": {
+        "tag": "3.2.0",
+        "publishedAt": "2026-11-19",
+        "url": "https://github.com/TouchFriend/BiliBiliMApp/releases/tag/3.2.0"
+      }
+    }
   }
 }

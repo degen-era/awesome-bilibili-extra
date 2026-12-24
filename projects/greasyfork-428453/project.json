@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "快速查看与特定用户的共同关注（视频播放页、动态页、用户空间、直播间）",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 1779,
+      "dailyInstalls": 0,
+      "rating": 87.1,
+      "goodRatings": 26,
+      "version": "1.14.0.20240827",
+      "createdAt": "2021-06-25",
+      "pushedAt": "2024-08-26",
+      "author": "Laster2800 Liang",
+      "supportUrl": null
+    }
   }
 }

@@ -18,5 +18,61 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/timerring/bilive",
+    "images": [
+      "https://cdn.jsdelivr.net/gh/timerring/scratchpad2023/2024/2025-05-03-22-09-56.png",
+      "https://cdn.jsdelivr.net/gh/timerring/scratchpad2023/2024/2024-12-11-17-33-15.png",
+      "https://cdn.jsdelivr.net/gh/timerring/scratchpad2023/2024/2024-12-11-19-07-12.png",
+      "https://cdn.jsdelivr.net/gh/timerring/scratchpad2023/2024/2024-12-11-19-08-58.png",
+      "https://raw.githubusercontent.com/timerring/bilive/main/assets/dmx.png"
+    ],
+    "summary": "Bilibili Intelligent Live-In Velocity Engine\n\n7 x 24 小时无人监守录制、渲染弹幕、识别字幕、自动切片、自动上传、兼容超低配机器，启动项目，人人都是录播员。\n\n:pagefacingup: English Documentation | :gear: Installation | :thinking: Reporting Issues | :speechballoon: Chat\n\n大模型API(DMXAPI) 行业领先的 api 聚合平台 详细介绍\n\nDMXAPI.cn 一个key用全球大模型 GPT Claude Gemini 6.8折起 ssvip.DMXAPI.com 提供生产级稳定服务\n\nHave you noticed that Live-In is a wordplay :) 如果您觉得项目不错，欢迎 :star: 也欢迎 PR 合作，如果有任何疑问，欢迎提 issue 交流。 敬告：本项目仅供学习交流使用，请在征得对方许可的情况下录制，请勿未经授权私自将内容用于商业用途，请勿用于大规模录制，违者会被官方封禁，法律后果自负。\n\n自动监听并录制B站直播和弹幕（含付费留言、礼物等），根据分辨率转换弹幕、语音识别字幕并渲染进视频，根据弹幕密度切分精彩片段并通过视频理解大模型生成有趣的标题，根据图像生成模型自动生成视频封面，自动投稿视频和切片至B站，兼容无GPU版本，兼容 x64 及 arm64 超低配置服务器与主机。",
+    "features": [
+      "速度快：采用 pipeline 流水线处理视频，理想情况下录播与直播相差半小时以内，没下播就能上线录播，已知 b 站录播最快的稳定版本！",
+      "( 🎉 NEW)多架构：适配 amd64 及 arm64 架构！",
+      "多房间：同时录制多个直播间内容视频以及弹幕文件（包含普通弹幕，付费弹幕以及礼物上舰等信息）。",
+      "占用小：自动删除本地已上传的视频，极致节省空间。",
+      "模版化：无需复杂配置，开箱即用，通过 b 站搜索建议接口自动抓取相关热门标签。",
+      "检测片段并合并：对于网络问题或者直播连线导致的视频流分段，能够自动检测合并成为完整视频。",
+      "自动渲染弹幕：自动转换xml为ass弹幕文件，该转换工具库已经开源 DanmakuConvert 并且渲染到视频中形成有弹幕版视频并自动上传。",
+      "硬件要求极低：无需GPU，只需最基础的单核CPU搭配最低的运存即可完成录制，弹幕渲染，上传等等全部过程，无最低配置要求，10年前的电脑或服务器依然可以使用！",
+      "( :tada: NEW)自动渲染字幕：采用 OpenAI 的开源模型 whisper，自动识别视频内语音并转换为字幕渲染至视频中。",
+      "( :tada: NEW)自动切片上传：根据弹幕密度计算寻找高能片段并切片，该自动切片工具库已开源 auto-slice-video，结合多模态视频理解大模型自动生成有意思的切片标题及内容，并且自动上传，目前已经支持的模型有："
+    ],
+    "install": {
+      "title": "Installation",
+      "text": "[!TIP] 如果你是 windows 用户，请使用 WSL 运行本项目。 0. clone 项目 由于项目引入了我写的 submodule DanmakuConvert，bilitool 和 auto-slice-video，因此推荐 clone 项目时就更新 submodules。 如果你没有采用上述方式 clone 项目，请更新 submodules： 1. 安装依赖(推荐创建虚拟环境) 此外请根据各自的系统类型安装对应的 ffmpeg，例如 ubuntu 安装 ffmpeg。 常见问题收集 2. 配置参数 2.1 whisper 语音识别（渲染字幕功能） [!TIP] - 有关语音识别的配置在 bilive.toml 文件的 [asr] 部分。 - asrmethod 默认为 none, 即不进行语音字幕识别。 2.1.1 采用 api 方式 将 bilive.toml 文件中的 asrmethod 参数设置为 api，然后填写 WHISPERAPIKEY 参数为你的 API Key。 本项目采用 groq 提供 free tier 的 whisper-large-v3-tur",
+      "code": "git clone --recurse-submodules https://github.com/timerring/bilive.git"
+    },
+    "stats": {
+      "stars": 3329,
+      "forks": 265,
+      "openIssues": 21,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "ass",
+        "bili",
+        "bilibili",
+        "bilive",
+        "danmaku",
+        "live-recording",
+        "stream",
+        "xml"
+      ],
+      "homepage": "https://bilive.timerring.com",
+      "createdAt": "2024-07-21",
+      "pushedAt": "2026-04-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/89397553?v=4",
+      "latestRelease": {
+        "tag": "v0.3.1",
+        "publishedAt": "2025-04-27",
+        "url": "https://github.com/timerring/bilive/releases/tag/v0.3.1"
+      }
+    }
   }
 }

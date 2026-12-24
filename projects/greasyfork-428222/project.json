@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "(新增深浅色可跟随系统设置) 熬夜必备 呵护眼睛 沉浸体验 优化布局 适用于网页端 深色/夜间/黑色/暗色模式 深色模式样式美化（新增工具箱：深色模式可以选择随日出日落自动切换及自由切换深浅色 调节页面亮度 关闭广告 提取封面 关闭新版推广和赛事栏等功能）",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 23279,
+      "dailyInstalls": 1,
+      "rating": 79.1,
+      "goodRatings": 48,
+      "version": "0.7.6",
+      "createdAt": "2021-06-20",
+      "pushedAt": "2022-12-24",
+      "author": "ChenZihan",
+      "supportUrl": null
+    }
   }
 }

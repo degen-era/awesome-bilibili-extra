@@ -17,5 +17,39 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/wherewhere/hexo-tag-bilibili-card",
+    "images": [
+      "https://nodei.co/npm/hexo-tag-bilibili-card.png"
+    ],
+    "summary": "| Issues | License | NPM | |--------|---------|-------| [](https://github.com/wherewhere/hexo-tag-bilibili-card/issues)|[](https://github.com/wherewhere/hexo-tag-bilibili-card/blob/main/LICENSE)|[](https://www.npmjs.com/package/hexo-tag-bilibili-card)\n\n一个 Hexo 插件，在你的文章中插入哔哩哔哩卡片，样式模仿和借鉴自哔哩哔哩，基于 hexo-bilibili-card\n\n[](https://www.npmjs.com/package/hexo-tag-bilibili-card)\n\nsh npm i hexo-tag-bilibili-card",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "",
+      "code": "npm i hexo-tag-bilibili-card"
+    },
+    "stats": {
+      "stars": 11,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "component",
+        "hexo",
+        "tag",
+        "web"
+      ],
+      "homepage": "https://wherewhere.github.io/hexo-tag-bilibili-card/",
+      "createdAt": "2024-05-31",
+      "pushedAt": "2026-10-30",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/27689196?v=4",
+      "latestRelease": null
+    }
   }
 }

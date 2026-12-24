@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Radekyspec/BiliAuth.py",
+    "images": [],
+    "summary": "模拟B站登录，获取 accesstoken, refreshtoken 和 cookies\n\n此脚本模拟的是哔哩哔哩 安卓APP 登录步骤，不保证返回的 accesstoken 与 refreshtoken 能在其他客户端接口（如TV端，iOS端）通用\n\n有任何使用问题，改进建议等，欢迎开issue讨论！\n\n如果验证码识别一直提示余额不足，欢迎开issue提醒充值",
+    "features": [],
+    "install": {
+      "title": "使用前须知",
+      "text": "此脚本模拟的是哔哩哔哩 安卓APP 登录步骤，不保证返回的 accesstoken 与 refreshtoken 能在其他客户端接口（如TV端，iOS端）通用 有任何使用问题，改进建议等，欢迎开issue讨论！ 如果验证码识别一直提示余额不足，欢迎开issue提醒充值",
+      "code": ""
+    },
+    "stats": {
+      "stars": 8,
+      "forks": 1,
+      "openIssues": 3,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-01-31",
+      "pushedAt": "2023-06-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/93813543?v=4",
+      "latestRelease": null
+    }
   }
 }

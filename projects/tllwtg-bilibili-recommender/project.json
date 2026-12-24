@@ -17,5 +17,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/tLLWtG/bilibili-Recommender",
+    "images": [],
+    "summary": "一个基于 bilibili 用户行为数据和深度学习的个性化视频推荐系统。\n\n声明：bilibili-Recommender 仅用于学习和测试\n\n本项目调用 bilibili 网页 API 获取登录用户的观看、收藏、投币、点赞等行为数据，并利用这些数据实时训练个性化推荐模型，深入分析用户的兴趣画像。\n\n在功能上，我们实现了从热门视频榜单中，利用训练的模型个性化精选出用户感兴趣的视频。另外也可以推荐非热门视频，帮助用户发现更多可能感兴趣的潜在内容。推荐模型推荐的视频都会同时给出推荐指数（Rating）以供参考。\n\ntLLWtG（编写后端框架、设计前端页面） wegret（构建推荐模型、部分后端代码） corgiInequation（对接 bilibili 网站的相关 API、部分后端代码）",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 29,
+      "forks": 2,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-11-27",
+      "pushedAt": "2025-03-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/63890132?v=4",
+      "latestRelease": null
+    }
   }
 }

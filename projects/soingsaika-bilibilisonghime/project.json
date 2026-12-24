@@ -17,5 +17,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/SoingSaika/BiliBiliSongHime",
+    "images": [],
+    "summary": "位于./config/config.json\n\njson { \"room\": 2871481, // 要监听的房间号 \"ui\": \"CMD\", \"connecttimeout\": 10, //超时连接时间 \"downloadpath\": \"./cache/song/\", //歌曲下载路径 \"actionprefix\": null, //操作指令前缀 \"musicloginphone\": \"17665429233\", \"musicloginpassword\": \"xg524633032789\", \"action\": [ //操作指令 { \"action\": \"NEXT\", \"command\": \"下一首\", \"enabled\": false }, { \"action\": \"PERVIOUS\", \"command\": \"上一首\", \"enabled\": false }, { \"action\": \"pause\", \"command\": \"暂停\", \"enabled\": false }, { \"action\": \"SEARCH\", \"command\": \"点歌\", \"enabled\": true } ] }",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 5,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Java",
+      "license": "AGPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-03-09",
+      "pushedAt": "2022-03-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/82505139?v=4",
+      "latestRelease": null
+    }
   }
 }

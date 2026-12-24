@@ -18,5 +18,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/StreamerHelper/web-server",
+    "images": [],
+    "summary": "StreamerHelper 的后端服务，负责直播状态轮询、录制与媒体处理、任务调度、对象存储、B 站投稿和外部平台认证。\n\n本地开发 · 系统边界 · 配置 · 通知 · 命令参考 · 生产部署\n\n完整产品说明见 StreamerHelper，容器化部署由 infra 管理。\n\n| 模块 | 职责 | | --- | --- | | 平台适配 | 读取 B 站、虎牙、斗鱼和抖音的直播状态与流信息 | | 录制 | 启停 FFmpeg、分段、状态恢复和异常终止处理 | | 媒体处理 | 弹幕采集、ASS 字幕、转码与音频提取 | | 任务系统 | 使用 BullMQ 执行轮询、录制、转码、ASR 和投稿任务 | | B 站集成 | 登录授权、稿件管理、上传与投稿状态同步 | | 存储 | 管理 PostgreSQL 业务数据与 S3 兼容对象存储 | | 可观测性 | Bull Board、结构化日志、健康检查与统一通知 |\n\ntext 直播状态轮询 → 创建录制任务 → FFmpeg 录制和分段 → 字幕 / ASR / 转码 → 对象存储 → B 站投稿",
+    "features": [],
+    "install": {
+      "title": "生产部署",
+      "text": "生产环境使用 StreamerHelper Infra 构建和运行。Infra 负责： - 生成共享配置 - 启动 PostgreSQL、Redis 和 MinIO - 在应用启动前执行迁移 - 通过 Nginx 暴露 Web、API 与 Bull Board - 拉取镜像并按版本更新 Backend 不要同时维护一套独立的生产 Compose 配置，以免端口、卷和迁移顺序发生偏差。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 1157,
+      "forks": 168,
+      "openIssues": 16,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2019-08-20",
+      "pushedAt": "2026-12-05",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/266530463?v=4",
+      "latestRelease": {
+        "tag": "v20261203013300",
+        "publishedAt": "2026-12-02",
+        "url": "https://github.com/StreamerHelper/web-server/releases/tag/v20261203013300"
+      }
+    }
   }
 }

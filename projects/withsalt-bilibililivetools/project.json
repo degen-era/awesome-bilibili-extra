@@ -18,5 +18,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/withsalt/BilibiliLiveTools",
+    "images": [
+      "https://raw.githubusercontent.com/withsalt/BilibiliLiveTools/master/docs/images/demo_qrcode_login.jpg",
+      "https://raw.githubusercontent.com/withsalt/BilibiliLiveTools/master/docs/images/demo.jpg",
+      "https://raw.githubusercontent.com/withsalt/BilibiliLiveTools/master/docs/images/use_qrcode_login.jpg",
+      "https://raw.githubusercontent.com/withsalt/BilibiliLiveTools/master/docs/images/push_setting.jpg",
+      "https://raw.githubusercontent.com/withsalt/BilibiliLiveTools/master/docs/images/ffmpeg_chatgpt_desc.jpg",
+      "https://raw.githubusercontent.com/withsalt/BilibiliLiveTools/master/docs/images/5.png"
+    ],
+    "summary": "Bilibili（B站）无人值守直播工具。自动登录，自动获取直播推流地址，自动推流（使用ffmpeg），可以用于电脑、树莓派等设备无人值守直播。\n\n在Bilibili中通过实名认证，并开通了直播间。点击连接开通直播间（很简单的，实名认证通过后直接就可以开通了） 推流默认使用FFmpeg，树莓派官方系统默认安装了的，我就不再赘述，其它系统请自行安装（Windows版本已经打包ffmpeg，就不用自己装了）。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 418,
+      "forks": 59,
+      "openIssues": 10,
+      "language": "C#",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2019-09-27",
+      "pushedAt": "2026-04-18",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/48346114?v=4",
+      "latestRelease": {
+        "tag": "4.2.3",
+        "publishedAt": "2025-07-29",
+        "url": "https://github.com/withsalt/BilibiliLiveTools/releases/tag/4.2.3"
+      }
+    }
   }
 }

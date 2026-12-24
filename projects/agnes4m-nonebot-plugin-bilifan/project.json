@@ -17,5 +17,30 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Agnes4m/nonebot_plugin_bilifan",
+    "images": [
+      "https://raw.githubusercontent.com/Agnes4m/nonebot_plugin_l4d2_server/main/image/logo.png",
+      "https://s2.loli.net/2022/06/16/xsVUGRrkbn1ljTD.png"
+    ],
+    "summary": "2026.03.15 本次更新配置文件有变更，需要使用【更新插件配置】指令同步最新配置 由于 b 站修改规则，每日粉丝牌亲密度上限为 30，牌子默认停止打卡等级调整为 120 级 登录后支持自动写入/更新 refreshtoken，过期时将自动刷新 accesskey，刷新失败才标记为过期 支持同一 B 站账号重复登录时自动更新 accesskey，不同账号则自动新增 新增观看直播间顺序优先级配置（WATCHLIVEORDER） 新增活动签到功能（ACTIVITYSIGNIN） 新增定时任务随机延时功能（RANDOMDELAY） 新增 LIKECHECKLIGHT 配置，可仅对未点亮粉丝牌进行点赞 新增 LIKENUM / DANMAKUNUM 配置，可自定义点赞/弹幕发送数量 支持 更新插件配置 指令，一键批量更新所有用户配置文件至最新模板（保留原有配置值） alconna 支持替换 saa 支持",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 24,
+      "forks": 3,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-04-10",
+      "pushedAt": "2026-12-07",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/70925546?v=4",
+      "latestRelease": null
+    }
   }
 }

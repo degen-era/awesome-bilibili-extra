@@ -18,5 +18,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Stubborn-one/bilibili-live-processor",
+    "images": [],
+    "summary": "自动监控直播状态并处理录播文件的服务系统。支持自动监控模式和手动处理模式。\n\n录播工具：本项目配合 BililiveRecorder 使用。BililiveRecorder 负责直播录制，本项目负责录播文件的后处理分析。\n\n🔴 自动监控：实时监控直播间状态，检测开播/关播事件 📁 智能分组：自动识别同一场直播的多个分段文件 📊 弹幕解析：支持新版 bililive-recorder XML 格式弹幕 🎵 音频处理：自动提取并合并多段音频文件 🤖 AI分析：支持 Gemini 多配置批量分析 + OpenAI 结果聚合 📄 飞书集成：自动上传分析报告到飞书文档 🧠 智能缓存：文件上传缓存和分析结果复用 🌐 Web UI：友好的管理界面，支持手动触发处理 🐳 容器化：完整的 Docker 支持，便于部署",
+    "features": [
+      "🔴 自动监控：实时监控直播间状态，检测开播/关播事件",
+      "📁 智能分组：自动识别同一场直播的多个分段文件",
+      "📊 弹幕解析：支持新版 bililive-recorder XML 格式弹幕",
+      "🎵 音频处理：自动提取并合并多段音频文件",
+      "🤖 AI分析：支持 Gemini 多配置批量分析 + OpenAI 结果聚合",
+      "📄 飞书集成：自动上传分析报告到飞书文档",
+      "🧠 智能缓存：文件上传缓存和分析结果复用",
+      "🌐 Web UI：友好的管理界面，支持手动触发处理",
+      "🐳 容器化：完整的 Docker 支持，便于部署"
+    ],
+    "install": {
+      "title": "快速开始",
+      "text": "1. 一键安装 bash",
+      "code": ""
+    },
+    "stats": {
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-08-21",
+      "pushedAt": "2025-08-21",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/53205376?v=4",
+      "latestRelease": null
+    }
   }
 }

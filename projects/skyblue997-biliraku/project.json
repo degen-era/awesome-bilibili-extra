@@ -17,5 +17,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/SkyBlue997/BiliRaku",
+    "images": [],
+    "summary": "基于B站API和DeepSeek的硬核会员自动答题工具。",
+    "features": [],
+    "install": {
+      "title": "🚀 使用说明",
+      "text": "环境要求 - Python 3.9及以上版本 - 必要的Python库：requests, qrcode, pillow等 安装步骤 1. 克隆本仓库到本地 2. 安装依赖包 3. 运行程序 首次使用配置 1. DeepSeek API配置 - 首次使用时，需要输入DeepSeek API密钥 - 可在DeepSeek官网申请API密钥 - API密钥将安全保存在用户目录下，不会上传到网络 2. 云码API配置（可选） - 如需使用自动识别验证码功能，可配置云码API - 提供云码API Token后，系统将自动识别B站验证码 - 不配置则使用浏览器打开验证码，手动输入 3. 分类选择 - 程序选择文史类(ID: 6)进行答题 - 文史类题目通常通过率更高 - 答题入口可在B站硬核会员答题页面找到",
+      "code": "git clone https://github.com/SkyBlue997/BiliRaku\ncd biliraku"
+    },
+    "stats": {
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "bilibili"
+      ],
+      "homepage": null,
+      "createdAt": "2025-04-27",
+      "pushedAt": "2025-04-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/74125386?v=4",
+      "latestRelease": null
+    }
   }
 }

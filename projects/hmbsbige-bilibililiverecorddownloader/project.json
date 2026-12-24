@@ -18,5 +18,64 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/HMBSbige/BilibiliLiveRecordDownLoader",
+    "images": [],
+    "summary": "[](https://github.com/HMBSbige/BilibiliLiveRecordDownLoader/actions/workflows/CI.yml)\n\n跨平台 B 站直播录制工具，支持 Windows、Linux 和 macOS\n\n[x] 同时监控和录制多个直播间 [x] 通过弹幕连接实时感知开播、下播和标题变化，并定时轮询兜底 [x] 录制 HTTP-FLV、HLS-TS、HLS-fMP4 流，可按画质、编码和格式优先级选择 [x] 开播提醒 [x] 扫码登录，登录后可录制付费直播 [x] 录制完成后自动转 MP4 [x] fMP4 录像原地转为混合 MP4 [x] 录制弹幕（XML），可生成 ASS 字幕，字幕里可显示 SC、上舰和礼物 [x] 实时弹幕面板、弹幕文件查看和偏移调整，转 MP4 时可按标题变化和高能片段写入章节 [x] 转封装、修复 FLV、剪辑片段 [x] 托盘常驻、开机自启",
+    "features": [
+      "同时监控和录制多个直播间",
+      "通过弹幕连接实时感知开播、下播和标题变化，并定时轮询兜底",
+      "录制 HTTP-FLV、HLS-TS、HLS-fMP4 流，可按画质、编码和格式优先级选择",
+      "开播提醒",
+      "扫码登录，登录后可录制付费直播",
+      "录制完成后自动转 MP4",
+      "fMP4 录像原地转为混合 MP4",
+      "录制弹幕（XML），可生成 ASS 字幕，字幕里可显示 SC、上舰和礼物",
+      "实时弹幕面板、弹幕文件查看和偏移调整，转 MP4 时可按标题变化和高能片段写入章节",
+      "转封装、修复 FLV、剪辑片段"
+    ],
+    "install": {
+      "title": "BilibiliLiveRecordDownLoader",
+      "text": "[](https://github.com/HMBSbige/BilibiliLiveRecordDownLoader/actions/workflows/CI.yml) 跨平台 B 站直播录制工具，支持 Windows、Linux 和 macOS 主要功能 - [x] 同时监控和录制多个直播间 - [x] 通过弹幕连接实时感知开播、下播和标题变化，并定时轮询兜底 - [x] 录制 HTTP-FLV、HLS-TS、HLS-fMP4 流，可按画质、编码和格式优先级选择 - [x] 开播提醒 - [x] 扫码登录，登录后可录制付费直播 - [x] 录制完成后自动转 MP4 - [x] fMP4 录像原地转为混合 MP4 - [x] 录制弹幕（XML），可生成 ASS 字幕，字幕里可显示 SC、上舰和礼物 - [x] 实时弹幕面板、弹幕文件查看和偏移调整，转 MP4 时可按标题变化和高能片段写入章节 - [x] 转封装、修复 FLV、剪辑片段 - [x] 托盘常驻、开机自启 下载 正式版 测试版 架构 - Domain.Shared：各层共用的枚举、常量和本地化文本 - Domain：配置、",
+      "code": "flowchart TD\n    Desktop[\"Desktop\"] --> Views[\"Views\"]\n\n    Views --> Application[\"Application\"]\n    Views --> Infrastructure[\"Infrastructure\"]\n    Views --> ViewModels[\"ViewModels\"]\n\n    Application --> ApplicationContracts[\"Application.Contracts\"]\n    Application --> Domain[\"Domain\"]\n    Infrastructure --> Domain\n    Infrastructure --> BilibiliLive[\"BilibiliLive\"]\n    Infrastructure --> MediaToolkit[\"MediaToolkit\"]\n    ViewModels --> ApplicationContracts\n\n    ApplicationContracts --> DomainShared[\"Domain.Shared\"]\n    Domain --> DomainShared"
+    },
+    "stats": {
+      "stars": 837,
+      "forks": 61,
+      "openIssues": 1,
+      "language": "C#",
+      "license": "GPL-3.0",
+      "topics": [
+        "avalonia",
+        "bilibili",
+        "bilibili-live",
+        "cross-platform",
+        "csharp",
+        "danmaku",
+        "danmu",
+        "desktop-app",
+        "dotnet",
+        "ffmpeg",
+        "flv",
+        "hls",
+        "live-recorder",
+        "live-streaming",
+        "livestream",
+        "recorder",
+        "stream-recorder"
+      ],
+      "homepage": null,
+      "createdAt": "2020-08-15",
+      "pushedAt": "2026-12-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/19153265?v=4",
+      "latestRelease": {
+        "tag": "5.0.1",
+        "publishedAt": "2026-12-05",
+        "url": "https://github.com/HMBSbige/BilibiliLiveRecordDownLoader/releases/tag/5.0.1"
+      }
+    }
   }
 }

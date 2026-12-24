@@ -18,5 +18,49 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Silentely/bili-calendar",
+    "images": [
+      "https://raw.githubusercontent.com/Silentely/bili-calendar/main/assets/light-mode.jpg",
+      "https://raw.githubusercontent.com/Silentely/bili-calendar/main/assets/dark-mode.jpg",
+      "https://raw.githubusercontent.com/Silentely/bili-calendar/main/assets/preview.jpg",
+      "https://raw.githubusercontent.com/Silentely/bili-calendar/main/assets/mobile-view.jpg",
+      "https://raw.githubusercontent.com/Silentely/bili-calendar/main/assets/calendar-view.jpg",
+      "https://raw.githubusercontent.com/Silentely/bili-calendar/main/assets/event-detail.jpg"
+    ],
+    "summary": "Bili-Calendar (B站追番日历)\n\n🎉 将B站追番列表一键转换为日历订阅，支持 Apple/Google/Outlook 等主流日历应用！\n\n📅 自动同步：B站追番列表一键生成日历订阅 🕒 准确时间：精确解析番剧更新时间，支持时区自动转换 🔁 智能重复：连载中番剧自动每周重复，完结番剧仅保留首播 📱 多平台支持：兼容 Apple/Google/Outlook 等所有支持 ICS 的日历应用 🚀 简单易用：只需提供 B站 UID 即可生成订阅链接 🔒 隐私保护：服务端不存储任何用户数据，支持自部署",
+    "features": [
+      "📅 自动同步：B站追番列表一键生成日历订阅",
+      "🕒 准确时间：精确解析番剧更新时间，支持时区自动转换",
+      "🔁 智能重复：连载中番剧自动每周重复，完结番剧仅保留首播",
+      "📱 多平台支持：兼容 Apple/Google/Outlook 等所有支持 ICS 的日历应用",
+      "🚀 简单易用：只需提供 B站 UID 即可生成订阅链接",
+      "🔒 隐私保护：服务端不存储任何用户数据，支持自部署",
+      "🌙 暗黑模式：自动跟随系统主题，支持手动切换，保护眼睛",
+      "👁️ 番剧预览：订阅前预览所有追番内容，了解更新时间和状态",
+      "💾 本地缓存：智能缓存数据，减少API调用，提升响应速度",
+      "📝 历史记录：自动保存最近使用的10个UID，快速切换账号"
+    ],
+    "install": {
+      "title": "🚀 快速开始",
+      "text": "公共服务（推荐） 1. 访问 https://calendar.cosr.eu.org 2. 输入您的 B站 UID（在 B站个人空间网址中找到，例如：https://space.bilibili.com/614500 中的 614500） 3. 点击\"生成订阅\"按钮（或按 Enter 键） 4. （可选）点击\"预览番剧\"查看追番列表 5. 将生成的订阅链接添加到您的日历应用中 PS: 也可直接通过 https://calendar.cosr.eu.org/uid 形式复制到日历新增订阅里填入链接 🌍 多语言切换 网站目前支持： - 中文（默认） - English（英文界面） 切换方式： 1. 在页面右上角找到语言切换器 2. 点击“中文”或“English”按钮 3. 页面内容会自动更新为对应语言 系统会自动保存您的语言偏好，下次访问时将自动恢复。 📲 PWA 安装指南 桌面端（Chrome/Edge） 1. 访问网站后，地址栏右侧会出现安装图标 2. 点击安装图标，确认安装 3. 应用将作为独立窗口运行 移动端（iOS） 1. 在 Safari 中打开网站 2. 点击分享按钮",
+      "code": ""
+    },
+    "stats": {
+      "stars": 3,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": "https://calendar.cosr.eu.org",
+      "createdAt": "2025-07-24",
+      "pushedAt": "2026-12-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/22141172?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -18,5 +18,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/uyoungco/puppeteer-bilibili-up-dynamic",
+    "images": [],
+    "summary": "shell $ git clone https://github.com/uyoungco/puppeteer-bilibili-up-dynamic.git $ cd puppeteer-bilibili-up-dynamic $ yarn install $ yarn dev\n\n返回数据： json { \"code\": 200, \"message\": \"成功\", \"data\": \"data:image/jpg;base64,xxxxxxxxxxx\", }",
+    "features": [],
+    "install": {
+      "title": "部署",
+      "text": "推荐使用docker部署我都封装好了",
+      "code": ""
+    },
+    "stats": {
+      "stars": 8,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-07-29",
+      "pushedAt": "2022-06-15",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/12602986?v=4",
+      "latestRelease": {
+        "tag": "0.0.1",
+        "publishedAt": "2021-09-28",
+        "url": "https://github.com/uyoungco/puppeteer-bilibili-up-dynamic/releases/tag/0.0.1"
+      }
+    }
   }
 }

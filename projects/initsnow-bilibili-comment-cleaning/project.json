@@ -19,5 +19,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Initsnow/bilibili-comment-cleaning",
+    "images": [],
+    "summary": "随便进一个b站的 api 网页获取 Cookie 再输入",
+    "features": [],
+    "install": {
+      "title": "使用",
+      "text": "登录 - 通过二维码 - 通过 Cookie 随便进一个b站的 api 网页获取 Cookie 再输入",
+      "code": ""
+    },
+    "stats": {
+      "stars": 245,
+      "forks": 14,
+      "openIssues": 8,
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili"
+      ],
+      "homepage": null,
+      "createdAt": "2024-08-03",
+      "pushedAt": "2025-06-11",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/79002121?v=4",
+      "latestRelease": {
+        "tag": "v0.7.2",
+        "publishedAt": "2025-06-11",
+        "url": "https://github.com/Initsnow/bilibili-comment-cleaning/releases/tag/v0.7.2"
+      }
+    }
   }
 }

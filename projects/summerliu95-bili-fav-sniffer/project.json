@@ -19,5 +19,52 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/SummerLiu95/bili-fav-sniffer",
+    "images": [],
+    "summary": "相信大家都会有一个困惑（特别是作为一名住在 B 站的程序员来说🤣）：收藏好的 B 站视频失效无法观看，觉得可太可惜了。此时这个工具就是为解决这种情况而诞生的。它会定期检测某个特定收藏夹是否有新收藏但未下载的视频，如果有即下载新收藏的视频。\n\n建议该服务运行在有科学冲浪环境的软路由、VPS 或 NAS 等一些能够不停机的“服务器”，因为 RSSHub 服务直连有较大概率失败（当然 RSSHub 服务也可以自己本地部署来解决这个问题）",
+    "features": [
+      "嗅探新收藏视频（第一次运行会将收藏夹第一页的所有视频下载，后续运行只会下载新收藏视频）",
+      "某次运行下载未成功视频会在下次运行中重新尝试直到成功下载为止",
+      "可以随时控制任务的停止开启以及运行时间",
+      "下载结果通知推送",
+      "最高可以下载视频的最高分辨率视频（需扫码登录）",
+      "下载收藏的视频时可以下载封面和弹幕、字幕",
+      "支持收藏的视频合集下载",
+      "配置文件的导入导出，避免每次手写填入的麻烦",
+      "容器重启自动运行已运行的嗅探服务"
+    ],
+    "install": {
+      "title": "使用演示",
+      "text": "https://github.com/SummerLiu95/bili-fav-sniffer/assets/20590350/522cb8b5-13a3-425d-89d2-41e3b7e74b47",
+      "code": ""
+    },
+    "stats": {
+      "stars": 135,
+      "forks": 10,
+      "openIssues": 1,
+      "language": "TypeScript",
+      "license": "MPL-2.0",
+      "topics": [
+        "bilibili",
+        "bot",
+        "docker",
+        "ffmpeg",
+        "nextjs",
+        "node-schedule"
+      ],
+      "homepage": null,
+      "createdAt": "2022-06-29",
+      "pushedAt": "2024-02-13",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/20590350?v=4",
+      "latestRelease": {
+        "tag": "v1.5.0",
+        "publishedAt": "2024-02-13",
+        "url": "https://github.com/SummerLiu95/bili-fav-sniffer/releases/tag/v1.5.0"
+      }
+    }
   }
 }

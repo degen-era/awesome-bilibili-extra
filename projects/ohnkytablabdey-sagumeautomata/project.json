@@ -17,5 +17,49 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/OhnkytaBlabdey/SagumeAutomata",
+    "images": [
+      "https://raw.githubusercontent.com/OhnkytaBlabdey/SagumeAutomata/main/ReadMe.assets/logo.jpg"
+    ],
+    "summary": "SagumeAutomata 是一个 QQ 聊天机器人，现正处于开发阶段。\n\n主要功能 在群聊中被动地提供订阅服务，及时获取最新的动态。利用历史信息预测更新，不会频繁轮询占满带宽，适合网络不太好的服务器，也降低被反爬虫的风险。 发送模板消息 可通过编写插件拓展功能\n\n[x] B站直播订阅 [x] B站视频订阅 [x] B站动态订阅（图片、文字、专栏、视频、转发，不包含直播动态） [x] 科学空间博客订阅 [x] BAIR Berkeley Artificial Intelligence Research 订阅 [x] Lolicon [ ] Saucenao 以图搜图 [x] 每日掘金文章推送 [x] 每日 Github 仓库推荐(默认不开启，开启请修改src/plugins.config.ts的github项) [x] 发送模板消息，支持向模板命令中插入图片 [x] 插件及命令懒加载，可配置指定加载的插件及命令",
+    "features": [
+      "B站直播订阅",
+      "B站视频订阅",
+      "B站动态订阅（图片、文字、专栏、视频、转发，不包含直播动态）",
+      "科学空间博客订阅",
+      "BAIR Berkeley Artificial Intelligence Research 订阅",
+      "Lolicon",
+      "Saucenao 以图搜图",
+      "每日掘金文章推送",
+      "每日 Github 仓库推荐(默认不开启，开启请修改src/plugins.config.ts的github项)",
+      "发送模板消息，支持向模板命令中插入图片"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 2,
+      "forks": 0,
+      "openIssues": 6,
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "topics": [
+        "bili",
+        "bot",
+        "qq",
+        "subscribe"
+      ],
+      "homepage": null,
+      "createdAt": "2021-05-10",
+      "pushedAt": "2023-09-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/26178665?v=4",
+      "latestRelease": {
+        "tag": "0.1.1",
+        "publishedAt": "2021-08-31",
+        "url": "https://github.com/OhnkytaBlabdey/SagumeAutomata/releases/tag/0.1.1"
+      }
+    }
   }
 }

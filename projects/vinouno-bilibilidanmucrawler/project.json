@@ -17,5 +17,36 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/vinouno/BilibiliDanmuCrawler",
+    "images": [
+      "https://raw.githubusercontent.com/vinouno/blog_image/main/danmu_BV12M4y1m7kf-%E9%A2%84%E8%A7%88.png"
+    ],
+    "summary": "Get bullet chat from bilibili.com by crawler and make word cloud\n\n这是一个从 bilibili.com 爬取弹幕并生成词云的 Python 项目\n\n1. 克隆这个项目 git clone git@github.com:vinouno/BilibiliDanmuCrawler.git cd BilibiliDanmuCrawler 2. 使用conda命令创建并激活虚拟环境：\n\nconda env create -f environment.yml conda activate wordsCloud",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "1. 克隆这个项目 2. 使用conda命令创建并激活虚拟环境：",
+      "code": "git clone git@github.com:vinouno/BilibiliDanmuCrawler.git\ncd BilibiliDanmuCrawler"
+    },
+    "stats": {
+      "stars": 5,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [
+        "crawler",
+        "python"
+      ],
+      "homepage": null,
+      "createdAt": "2023-04-02",
+      "pushedAt": "2023-04-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/25690571?v=4",
+      "latestRelease": null
+    }
   }
 }

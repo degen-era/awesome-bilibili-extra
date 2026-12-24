@@ -17,5 +17,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/HHsomeHand/BiliWallpaper",
+    "images": [],
+    "summary": "简述: 什么是B站美化脚本 + 🩷 屏蔽视频推送, 避免搜索资料时分心 + 🩷 去除搜索推荐 + 🩷 美化, 支持自定义背景\n\nQ: 如何打开设置? 如何上传壁纸? 如何管理壁纸? A: 点击浏览器右上角油猴或脚本猫图标, 点击 \" 设置(点我切换背景图片)\"\n\n2024/11/14 版本更新! + ✅ 向下滚动鼠标解除屏蔽 + ✅ 拖拽上传壁纸 (支持一次性上传多张) + ✅ 用户界面友好的壁纸管理面板(重命名, 删除, 批量删除壁纸) + ✅ 超多配置选项, 让您亲自定义出专属于您的B站浏览体验 + ✅ 超级友好的用户交互体验\n\n喜欢请给个评分或是github点个star, 谢谢!!\\(￣︶￣\\)) 您的鼓励就是我前进的最大的动力\n\npnpm run build:small: 最小化编译, 生成带一个默认壁纸的脚本\n\npnpm run build: 完全构建, 生成带全部壁纸的版本(已经弃用)\n\n最好不要通过Github Release 发布页或编译下载脚本, 最好通过 脚本猫 或 greasyfork 下载, 这样脚本作者的每一次bug修复和更新, 您都可以收到",
+    "features": [],
+    "install": {
+      "title": "如何下载",
+      "text": "+ 脚本猫 + greasyfork下载地址",
+      "code": ""
+    },
+    "stats": {
+      "stars": 5,
+      "forks": 0,
+      "openIssues": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-11-14",
+      "pushedAt": "2025-03-02",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/54211593?v=4",
+      "latestRelease": {
+        "tag": "V2.0",
+        "publishedAt": "2024-11-14",
+        "url": "https://github.com/HHsomeHand/BiliWallpaper/releases/tag/V2.0"
+      }
+    }
   }
 }

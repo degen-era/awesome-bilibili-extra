@@ -19,5 +19,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/kevinlinvk/bilifavdown",
+    "images": [],
+    "summary": "bilifavdown 是一个用于下载哔哩哔哩收藏夹内容的工具。支持自动下载、多收藏夹管理、最高画质下载等功能。\n\n支持下载哔哩哔哩收藏夹中的视频 自动选择最高画质版本 支持HDR视频下载 支持多收藏夹管理 自动跳过已下载内容 支持Docker部署 支持定时自动下载 智能文件名处理 自动重试机制 支持412错误处理",
+    "features": [
+      "支持下载哔哩哔哩收藏夹中的视频",
+      "自动选择最高画质版本",
+      "支持HDR视频下载",
+      "支持多收藏夹管理",
+      "自动跳过已下载内容",
+      "支持Docker部署",
+      "支持定时自动下载",
+      "智能文件名处理",
+      "自动重试机制",
+      "支持412错误处理"
+    ],
+    "install": {
+      "title": "安装方法",
+      "text": "1. 直接安装 1. 克隆仓库： 2. 安装依赖： 3. 安装FFmpeg： - Windows: 下载 FFmpeg 并添加到系统PATH - Linux: sudo apt install ffmpeg 或 sudo yum install ffmpeg - macOS: brew install ffmpeg 2. Docker安装 1. 构建Docker镜像： 2. 运行容器： bash",
+      "code": "git clone https://github.com/yourusername/bilifavdown.git\ncd bilifavdown"
+    },
+    "stats": {
+      "stars": 3,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-04-07",
+      "pushedAt": "2025-05-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/206567123?v=4",
+      "latestRelease": null
+    }
   }
 }

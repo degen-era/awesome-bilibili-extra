@@ -18,5 +18,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/puzzlemoondev/BililiveRecorder-webhook-docker",
+    "images": [],
+    "summary": "[](https://github.com/puzzlemoondev/BililiveRecorder-webhook-docker/actions/workflows/test.yml) [](https://github.com/puzzlemoondev/BililiveRecorder-webhook-docker/actions/workflows/publish.yml) [](https://hub.docker.com/r/puzzlemoondev/bililive-recorder-webhook) [](https://hub.docker.com/r/puzzlemoondev/bililive-recorder-webhook)\n\nDockerized BililiveRecorder with biliup, DanmakuFactory, baidupcs and aliyunpan upload webhook with caddy reverse proxy support for automated HTTPS.\n\nThe webhook server listens for FileClosed events, uploads files, and removes them after upload success.",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 23,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-live"
+      ],
+      "homepage": null,
+      "createdAt": "2023-01-21",
+      "pushedAt": "2024-12-17",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/32855965?v=4",
+      "latestRelease": {
+        "tag": "v0.4.0",
+        "publishedAt": "2024-12-17",
+        "url": "https://github.com/puzzlemoondev/BililiveRecorder-webhook-docker/releases/tag/v0.4.0"
+      }
+    }
   }
 }

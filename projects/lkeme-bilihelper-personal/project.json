@@ -17,5 +17,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lkeme/BiliHelper-personal",
+    "images": [
+      "https://user-images.githubusercontent.com/19500576/118621710-36428180-b7f9-11eb-891d-3f5697347cef.png",
+      "https://i.loli.net/2018/04/20/5ad97bd395912.jpeg",
+      "https://user-images.githubusercontent.com/19500576/118621834-55d9aa00-b7f9-11eb-9de2-6cfd5e8f20e6.png",
+      "https://user-images.githubusercontent.com/19500576/118621918-6853e380-b7f9-11eb-8c73-e041c402a56b.png"
+    ],
+    "summary": "[](https://github.com/lkeme/ ) [](https://hub.docker.com/r/lkeme/bilihelper-personal)\n\n代码开源，本地化99.9%，项目不收集或使用任何敏感信息，兴趣所致，一切只为学习。\n\nnotice ---- 免费的东西总是得不到人的珍惜。 ---- 只有花大价钱去买到的东西，才会令人信任。 ---- 本项目仅供学习交流使用，请勿用于非法用途！ 3",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 1083,
+      "forks": 225,
+      "openIssues": 3,
+      "language": "PHP",
+      "license": "MIT",
+      "topics": [
+        "bili",
+        "bili-helper",
+        "bili-live",
+        "bilibili",
+        "bilibili-helper",
+        "bilibili-live",
+        "bilihelper",
+        "bilihelper-personal",
+        "php"
+      ],
+      "homepage": null,
+      "createdAt": "2019-07-13",
+      "pushedAt": "2026-12-15",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/19500576?v=4",
+      "latestRelease": null
+    }
   }
 }

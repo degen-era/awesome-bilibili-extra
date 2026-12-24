@@ -17,5 +17,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/EZ118/BiliChromePlugin",
+    "images": [],
+    "summary": "由于“bilibili-API-collect”项目收到B站官方律师函，而 BiliScape 作为基于该项目的个人开发的第三方客户端，为防止后续风险，本人决定停止对 BiliScape 以及 BiliScapePlugin 的维护，同时浏览器扩展商店版也停止更新。 该项目原名BiliChrome，因其名称未过审而更名为 BiliScape ，目的是让老旧上网本也能流畅观看B站视频。BiliScape自首个发行版发布至今一年零一月。\n\n官方发布的适用于 BiliScape (BiliChrome) 的JS插件",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 9,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": "https://ez118.github.io/biliweb/",
+      "createdAt": "2025-02-20",
+      "pushedAt": "2026-02-02",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/79049368?v=4",
+      "latestRelease": null
+    }
   }
 }

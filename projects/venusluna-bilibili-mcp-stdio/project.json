@@ -17,5 +17,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/VenusLuna/bilibili_MCP_Stdio",
+    "images": [
+      "https://raw.githubusercontent.com/aqiuX17/bilibili_MCP_Stdio/main/B%E7%AB%99%E7%94%A8%E6%88%B7%E6%8A%80%E6%9C%AF%E7%88%AC%E7%88%AC%E8%99%BE%E4%BF%A1%E6%81%AF%E6%9F%A5%E8%AF%A2.png"
+    ],
+    "summary": "⚠️ 重要声明：本项目仅供学习交流使用，严禁商业用途。详细声明请查看 应用介绍与声明.md\n\n🔒 隐私保护：本项目已对所有敏感信息进行脱敏处理，请在使用前配置您自己的Cookie信息\n\n这是一个基于 FastMCP 的 B站信息获取服务器，支持通过 stdio 协议与 MCP 客户端通信，可以获取B站的各种信息，包括视频信息、用户信息、搜索功能等。",
+    "features": [
+      "支持设置B站cookie，避免反爬限制",
+      "自动管理cookie状态",
+      "安全的cookie信息显示（隐藏敏感部分）",
+      "获取视频详细信息（标题、简介、播放量、点赞数等）",
+      "支持BV号查询",
+      "从B站URL自动提取BV号",
+      "获取视频评论信息",
+      "获取用户基本信息",
+      "支持UID查询",
+      "视频搜索（当前使用热门视频替代，确保稳定性）"
+    ],
+    "install": {
+      "title": "安装依赖",
+      "text": "bash",
+      "code": ""
+    },
+    "stats": {
+      "stars": 2,
+      "forks": 0,
+      "openIssues": 1,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-08-18",
+      "pushedAt": "2025-08-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/92378955?v=4",
+      "latestRelease": null
+    }
   }
 }

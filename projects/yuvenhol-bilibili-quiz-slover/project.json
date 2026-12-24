@@ -18,5 +18,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/yuvenhol/bilibili-quiz-slover",
+    "images": [],
+    "summary": "AI驱动的bilibili自动化答题助手，使用Qwen+Langchain+pyautogui 实现多模态识别、答案生成、自动答题。 我这里使用的iphone镜像,如果无法使用这个功能可以安装虚拟机操作。",
+    "features": [],
+    "install": {
+      "title": "使用方法",
+      "text": "1. 安装依赖 最好使用虚拟环境 2. 配置环境变量 3. 修改截图区域 screenshotregion 变量 4. 修改选项位置 getchoiceposition 函数 5. 运行程序",
+      "code": "pip install -r requirements.txt"
+    },
+    "stats": {
+      "stars": 19,
+      "forks": 0,
+      "openIssues": 1,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-10-05",
+      "pushedAt": "2024-10-05",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/48517852?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -17,5 +17,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/HaruhiYunona/BiliVido-For-Typecho",
+    "images": [
+      "https://mdzz.pro/usr/uploads/2022/06/4054526885.png",
+      "https://tva2.sinaimg.cn/large/0088jPZqly1gyisnxp0i6j30sp0ny7if.jpg",
+      "https://tva2.sinaimg.cn/large/0088jPZqly1gyeagtfhlgj30rk03sabw.jpg",
+      "https://tva2.sinaimg.cn/large/0088jPZqly1gyitr1dds4j30ub05vwfp.jpg",
+      "https://tva2.sinaimg.cn/large/0088jPZqly1gyitrdsf7nj30u805375a.jpg",
+      "https://tva2.sinaimg.cn/large/0088jPZqly1gyitsl7f6nj30uj05q0u7.jpg"
+    ],
+    "summary": "BiliVido插件是为Typecho开发专门用于Bilibili视频解析的插件,可以解决bilibili自有分享视频的组件,播放不清晰,无法调整和自适应大小的问题，可以完美融入文章之中。目前更新了批量转换以及弹幕解析功能（尚在测试） 该插件内部引用了 Bilibili解析API(https://github.com/injahow/bilibili-parse)和Dplayer等开源库。\n\n作者博客:https://mdzz.pro 作者Github:https://github.com/HaruhiYunona\n\n可以看出清晰度差距那是一个天上一个地下。这是因为B站限制了站外分享视频只有320P,而BiliVido采用直接解析B站视频接口的方法来播放，清晰度高达1080P!和站内播放是一致的! 唯一可惜的是,由于B站对动漫资源做了保护,该插件暂时只支持分析B站UP上传的视频。\n\n1.将本插件下载下来。检查文件夹文件是否完整(请注意文件夹层次,有的解压软件可能会在插件文件夹外再新建一个同名文件夹,这样是读取不到插件的)\n\n2.插件文件夹改名为 BiliVido 。最好是这样,这次更新已经自动适应了文件夹位置。",
+    "features": [],
+    "install": {
+      "title": "欢迎使用BiliVido插件!(现已更新1.1.3版本)",
+      "text": "BiliVido插件是为Typecho开发专门用于Bilibili视频解析的插件,可以解决bilibili自有分享视频的组件,播放不清晰,无法调整和自适应大小的问题，可以完美融入文章之中。目前更新了批量转换以及弹幕解析功能（尚在测试） 该插件内部引用了 Bilibili解析API(https://github.com/injahow/bilibili-parse)和Dplayer等开源库。 作者博客:https://mdzz.pro 作者Github:https://github.com/HaruhiYunona 这个插件我就单刀直入了！对比图奉上! Bilibili自有分享组件画面 BiliVido插件解析后的组件画面 可以看出清晰度差距那是一个天上一个地下。这是因为B站限制了站外分享视频只有320P,而BiliVido采用直接解析B站视频接口的方法来播放，清晰度高达1080P!和站内播放是一致的! 唯一可惜的是,由于B站对动漫资源做了保护,该插件暂时只支持分析B站UP上传的视频。 一、安装方法 1.将本插件下载下来。检查文件夹文件是否完整(请注意文件夹层次,有的解压软件可能会在插件",
+      "code": ""
+    },
+    "stats": {
+      "stars": 32,
+      "forks": 2,
+      "openIssues": 7,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-01-19",
+      "pushedAt": "2023-03-17",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/85744569?v=4",
+      "latestRelease": null
+    }
   }
 }

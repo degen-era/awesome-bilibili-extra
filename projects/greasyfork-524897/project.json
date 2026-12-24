@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "在B站个人空间的投稿 - 图文界面，提供右键直接下载动态中的图片，并记录已下载的动态ID，改变背景颜色来区别。（新支持新旧动态页面 + 专栏）",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 86,
+      "dailyInstalls": 0,
+      "rating": 5,
+      "goodRatings": 0,
+      "version": "1.6.1",
+      "createdAt": "2025-01-26",
+      "pushedAt": "2026-09-04",
+      "author": "kaixinol",
+      "supportUrl": null
+    }
   }
 }

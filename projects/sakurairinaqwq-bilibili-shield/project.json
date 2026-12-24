@@ -17,5 +17,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Sakurairinaqwq/Bilibili-Shield",
+    "images": [],
+    "summary": "哔哩哔哩全能护盾 是一个集成了广告净化、功能解锁、界面美化与安全防护于一体的 Tampermonkey 用户脚本。\n\n本项目基于 \"Railgun\" 架构 重构，旨在提供 Level 5 级别的 B 站浏览体验。它不仅拥有以 御坂美琴（Misaka Mikoto） 为灵感的现代化 UI 设计，更在底层逻辑上实现了对页面元素的 DOM 级精准控制。",
+    "features": [
+      "常盘台风格设计：界面配色采用标志性的米色与电击蓝，致敬常盘台中学制服与电击使能力。",
+      "物理动态交互：悬浮球采用\"硬币\"设计，集成物理回弹动画与呼吸效果，交互手感 Q 弹流畅。",
+      "Shadow DOM 隔离：控制面板运行于独立的 Shadow DOM 中，与页面样式完全隔离，杜绝冲突。",
+      "智能清道夫 (Smart Cleaner)：基于 MutationObserver 的 DOM 级防护，精准识别并移除随机类名的广告占位符。",
+      "御坂网络词库 (Misaka Network)：接入云端实时更新的屏蔽规则库，支持正则表达式与白名单机制，精准过滤引战弹幕与垃圾评论。",
+      "自动裁决：可选开启\"自动拉黑\"功能，自动将被屏蔽规则命中的恶意用户移入黑名单。",
+      "弹幕力场：实时拦截并清除命中屏蔽词的弹幕节点，还你清净的观影环境。",
+      "超清画质解锁：突破登录限制，未登录状态下也可强制开启 1080P+ 高码率画质（自动清除本地缓存以防止回退）。",
+      "访客评论查看：解锁未登录状态下的评论区加载限制，允许游客自由浏览视频评论与楼中楼。",
+      "完整评论体验：支持评论翻页、最热/最新排序切换、粉丝勋章显示、图片预览等完整功能。"
+    ],
+    "install": {
+      "title": "安装指南 (Installation)",
+      "text": "1. 安装脚本管理器：Tampermonkey (推荐) 或 Violentmonkey。 2. 点击脚本安装链接（或将源码复制到新建脚本中）。 3. 打开 Bilibili 任意页面，屏幕右下角将出现一枚 旋转的硬币。 4. 点击硬币打开控制面板，根据需求勾选相应功能开关。 ---",
+      "code": ""
+    },
+    "stats": {
+      "stars": 174,
+      "forks": 15,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MPL-2.0",
+      "topics": [],
+      "homepage": "https://bilishield.resonera.cn/",
+      "createdAt": "2025-12-27",
+      "pushedAt": "2026-05-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/109549548?v=4",
+      "latestRelease": {
+        "tag": "v1.4.0a",
+        "publishedAt": "2026-04-23",
+        "url": "https://github.com/Sakurairinaqwq/Bilibili-Shield/releases/tag/v1.4.0a"
+      }
+    }
   }
 }

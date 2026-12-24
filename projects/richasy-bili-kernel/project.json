@@ -17,5 +17,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Richasy/bili-kernel",
+    "images": [],
+    "summary": "哔哩内核（Bili Kernel）是从 哔哩助理 中抽离出来的核心模块。\n\n它是一层哔哩哔哩 API 的 .NET 包装器，主要做以下事情：\n\n将常用 API 封装成 .NET 异步请求 将常见的数据结构（比如视频，用户等）抽象成统一的数据结构 处理 HTTP 请求，并进行简单的错误处理 组件开发，可以按需取用 提供接口便于自定义实现",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 32,
+      "forks": 8,
+      "openIssues": 0,
+      "language": "C#",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-07-18",
+      "pushedAt": "2025-09-28",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/27713596?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -17,5 +17,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/airingursb/bilibili-user",
+    "images": [
+      "http://airing.ursb.me/ursbbilibili-sex1.png-600.jpg",
+      "http://airing.ursb.me/ursbbilibili-sex2.png-600.jpg",
+      "http://airing.ursb.me/ursbbilibili-sex3.png-600.jpg",
+      "http://airing.ursb.me/ursbbilibili-age3.png-600.jpg",
+      "http://airing.ursb.me/ursbbilibili-age1.png-600.jpg",
+      "http://airing.ursb.me/ursbbilibili-age2.png-600.jpg"
+    ],
+    "summary": "知乎专栏地址：https://zhuanlan.zhihu.com/p/24434456\n\n本文所使用的数据可视化为 infogr.am\n\nbilibiliuser.py：爬虫文件 bilibiliuserinfo.sql：数据库文件 getface.py：用户头像下载器",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 3095,
+      "forks": 921,
+      "openIssues": 48,
+      "language": "Python",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "mysql",
+        "python3"
+      ],
+      "homepage": "http://ursb.me/bilibili-report",
+      "createdAt": "2016-03-23",
+      "pushedAt": "2021-05-02",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/10513408?v=4",
+      "latestRelease": null
+    }
   }
 }

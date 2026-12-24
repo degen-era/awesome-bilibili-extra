@@ -17,5 +17,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/gitofleonardo/BilibiliFork",
+    "images": [
+      "https://raw.githubusercontent.com/gitofleonardo/BilibiliFork/master/raw/sample1.jpg",
+      "https://raw.githubusercontent.com/gitofleonardo/BilibiliFork/master/raw/sample2.jpg",
+      "https://raw.githubusercontent.com/gitofleonardo/BilibiliFork/master/raw/sample3.jpg"
+    ],
+    "summary": "一款用于将他人的番剧列表导入自己的帐号的小工具\n\n由于我本身有两个B站帐号，在开大会员的时候（我也不想给叔叔送钱，就是用来看老番的）不小心开到另一个不常用的帐号去了，两个帐号的追番列表不一样，三百多个追番一个一个点太累了（话说写这玩意貌似更累），所以就写了一款快捷导入的工具。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 10,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Kotlin",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-04-12",
+      "pushedAt": "2022-04-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/279734840?v=4",
+      "latestRelease": {
+        "tag": "v1.0",
+        "publishedAt": "2022-04-12",
+        "url": "https://github.com/gitofleonardo/BilibiliFork/releases/tag/v1.0"
+      }
+    }
   }
 }

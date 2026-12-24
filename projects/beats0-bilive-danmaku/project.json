@@ -18,5 +18,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Beats0/bilive-danmaku",
+    "images": [
+      "https://beats0.github.io/bilive-danmaku/assets/icons/96x96.png",
+      "https://wx1.sinaimg.cn/large/006nOlwNly1gfiygt1rr4j31hc0tvqv5.jpg"
+    ],
+    "summary": "一个开源的 bilibili 直播弹幕姬，支持 win 和 mac",
+    "features": [],
+    "install": {
+      "title": "使用",
+      "text": "下载 Release 输入房间号 RoomID 后，回车提交即可连接",
+      "code": ""
+    },
+    "stats": {
+      "stars": 248,
+      "forks": 19,
+      "openIssues": 3,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-live",
+        "bilibili-live-tools",
+        "electron",
+        "typescript"
+      ],
+      "homepage": "https://github.com/Beats0/bilive-danmaku",
+      "createdAt": "2020-06-05",
+      "pushedAt": "2026-02-25",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/29087203?v=4",
+      "latestRelease": {
+        "tag": "v1.0.11",
+        "publishedAt": "2026-02-25",
+        "url": "https://github.com/Beats0/bilive-danmaku/releases/tag/v1.0.11"
+      }
+    }
   }
 }

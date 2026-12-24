@@ -17,5 +17,59 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/magicdawn/Bilibili-Gate",
+    "images": [
+      "https://user-images.githubusercontent.com/4067115/182653003-e48befbe-c69a-4ccc-9bee-b4fe97149052.png",
+      "https://raw.githubusercontent.com/magicdawn/magicdawn/master/images/afdian-magicdawn_w375_v2.jpg",
+      "https://pic1.afdiancdn.com/default/avatar/avatar-yellow.png?imageView2/1/w/120/h/120",
+      "https://pic1.afdiancdn.com/default/avatar/avatar-purple.png?imageView2/1/?imageView2/1/w/120/h/120",
+      "https://pic1.afdiancdn.com/default/avatar/avatar-blue.png?imageView2/1/w/120/h/120",
+      "https://pic1.afdiancdn.com/user/0df3ebccae1b11ee922352540025c377/avatar/79326c2a4621158f572ea96118c5a2a4_w960_h960_s69.jpeg?imageView2/1/w/120/h/120"
+    ],
+    "summary": "[][gfurl] [][gfurl] [][gfurl] [][gfurl] [](https://github.com/magicdawn/Bilibili-Gate/actions/workflows/ci.yml)\n\n[gfurl]: https://greasyfork.org/zh-CN/scripts/443530\n\n👉 [GreasyFork][gfurl] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 👉 开发版: 包含未发布的更改",
+    "features": [
+      "App 推荐: 将手机 App 推荐内容搬到桌面",
+      "App 推荐: 我不想看, 用于推荐系统反馈",
+      "视频过滤: 支持按视频属性(播放量 / 时长 / 标题) / 按 UP 过滤推荐视频",
+      "视频预览: 支持浮动预览视频; 使用画中画窗口预览 / 观看视频",
+      "动态: 分组动态; 动态搜索词过滤; 过滤「全部」动态; 支持缓存全部动态本地快速搜索等",
+      "一站式体验, 方便快捷的访问: 动态 / 稍后再看 / 收藏 / 热门等内容",
+      "随机: 稍后再看, 收藏, 每周必看等支持随机顺序",
+      "主题设置: 预设主题 + color-picker 自定义",
+      "Bilibili-Evolved 适配: 深色模式 / 自定义顶栏 / 主题色",
+      "完善的键盘支持"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "👉 [GreasyFork][gfurl] &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 👉 开发版: 包含未发布的更改",
+      "code": ""
+    },
+    "stats": {
+      "stars": 843,
+      "forks": 28,
+      "openIssues": 3,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "recommend",
+        "tampermonkey",
+        "userscript",
+        "violentmonkey"
+      ],
+      "homepage": "https://greasyfork.org/zh-CN/scripts/443530",
+      "createdAt": "2022-04-15",
+      "pushedAt": "2026-12-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/4067115?v=4",
+      "latestRelease": {
+        "tag": "v0.35.14",
+        "publishedAt": "2026-12-15",
+        "url": "https://github.com/magicdawn/Bilibili-Gate/releases/tag/v0.35.14"
+      }
+    }
   }
 }

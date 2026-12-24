@@ -17,5 +17,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/wtwang1998/bilibili-danmu-block-list",
+    "images": [
+      "https://raw.githubusercontent.com/wtwang1998/bilibili-danmu-block-list/main/res/how-to-use-step-1.png",
+      "https://raw.githubusercontent.com/wtwang1998/bilibili-danmu-block-list/main/res/how-to-use-step-2.png",
+      "https://raw.githubusercontent.com/wtwang1998/bilibili-danmu-block-list/main/res/block-list-sync-not-completed.png",
+      "https://raw.githubusercontent.com/wtwang1998/bilibili-danmu-block-list/main/res/block-list-sync-app-step-1.jpg",
+      "https://raw.githubusercontent.com/wtwang1998/bilibili-danmu-block-list/main/res/block-list-sync-app-step-2.jpg",
+      "https://raw.githubusercontent.com/wtwang1998/bilibili-danmu-block-list/main/res/block-list-sync-app-step-3.jpg"
+    ],
+    "summary": "[](https://github.com/astral-sh/uv)\n\n查看 规则清单.md | 规则清单.json",
+    "features": [],
+    "install": {
+      "title": "使用说明",
+      "text": "如何导入规则 [!NOTE] 你只能在 web 端导入规则。 1. 前往 Release 下载名为 bilibili-danmu-blocklist-output.json 的最新版规则文件。 2. 进入任意哔哩哔哩视频页面，点击 弹幕列表 右侧的 ⠇，选择 屏蔽设定： 3. 在内容空白处右键，选择 导入json文件： 4. 在弹出的窗口中，找到在步骤 1 中下载的 json 文件，点击 打开 即可。 如何清空规则 分别切换到 屏蔽文本、屏蔽正则 标签，按 F12 打开开发者工具，在 控制台 中执行以下代码： 如何同步规则 分别切换到 屏蔽文本、屏蔽正则 标签，按 F12 打开开发者工具，在 控制台 中执行以下代码： 如果出现下图中部分规则未上传的情况，请尝试重复执行上述代码，大部分规则均可以上传成功。 [!TIP] 上传成功后，可以在移动端 app 内打开任意视频，进入全屏，点击左下角 弹幕设置，进入 更多工具 - 添加屏蔽词，点击右上角 同步，即可将 web 端设置的屏蔽规则同步到 app 端，具体操作步骤如下： [!WARNING] 存在少数无法上传的规则，原因未知，这些规则只能",
+      "code": "document\n  .querySelectorAll(\"span.bpx-player-block-list-delete\")\n  .forEach((button) => {\n    button.click();\n  });"
+    },
+    "stats": {
+      "stars": 25,
+      "forks": 0,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili",
+        "block-list",
+        "danmu"
+      ],
+      "homepage": null,
+      "createdAt": "2024-12-22",
+      "pushedAt": "2026-04-11",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/45487685?v=4",
+      "latestRelease": {
+        "tag": "20250310",
+        "publishedAt": "2025-03-09",
+        "url": "https://github.com/wtwang1998/bilibili-danmu-block-list/releases/tag/20250310"
+      }
+    }
   }
 }

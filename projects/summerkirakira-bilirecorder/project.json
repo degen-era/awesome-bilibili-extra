@@ -18,5 +18,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/summerkirakira/biliRecorder",
+    "images": [],
+    "summary": "全自动监听、录制、投稿B站直播，并为录制文件添加ass弹幕。",
+    "features": [
+      "监听直播间",
+      "自动录制直播",
+      "自动投稿",
+      "自动添加ass弹幕",
+      "自动添加直播间封面",
+      "将弹幕渲染入视频"
+    ],
+    "install": {
+      "title": "使用方法",
+      "text": "1. docker安装 2. 源码安装 ⚠️弹幕转换等多项功能需要 ffmpeg 的支持，请确保安装正确⚠️",
+      "code": "docker run -d --name bili-recorder \\\n  -v /path/to/config:/usr/src/app/config \\\n  -v /path/to/logs:/usr/src/app/logs \\\n  -v /path/to/output:/app/output \n  summerkirakira/bili-recorder"
+    },
+    "stats": {
+      "stars": 17,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-09-24",
+      "pushedAt": "2022-12-16",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/56951617?v=4",
+      "latestRelease": null
+    }
   }
 }

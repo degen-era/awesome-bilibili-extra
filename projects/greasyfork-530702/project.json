@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "批量下载B站评论区中的图片（暂仅支持动态和视频评论区）",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 77,
+      "dailyInstalls": 0,
+      "rating": 20.7,
+      "goodRatings": 1,
+      "version": "1.1.0",
+      "createdAt": "2025-03-24",
+      "pushedAt": "2026-10-20",
+      "author": "kaixinol",
+      "supportUrl": null
+    }
   }
 }

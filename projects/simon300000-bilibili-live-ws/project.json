@@ -17,5 +17,39 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/simon300000/bilibili-live-ws",
+    "images": [],
+    "summary": "哔哩哔哩直播开放平台长连接客户端，支持 Node.js 与浏览器。\n\n本项目只接受哔哩哔哩直播开放平台官方接口返回的长连接参数，不获取网页端 Token，不连接网页端直播弹幕服务器，也不提供 TCP 接入。\n\n1. 在直播开放平台创建项目并完成平台要求的认证与配置。 2. 由服务端按照开放平台文档调用“开始游戏”接口。 3. 将接口响应中的 websocketinfo 直接传给本库。\n\n应用密钥和签名逻辑应只存在于服务端，不要放进浏览器代码或提交到仓库。",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "",
+      "code": "npm install bilibili-live-ws"
+    },
+    "stats": {
+      "stars": 331,
+      "forks": 33,
+      "openIssues": 14,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-api",
+        "bilibili-live",
+        "bilibili-live-ws",
+        "bilibili-websocket-api",
+        "tcp",
+        "websocket"
+      ],
+      "homepage": null,
+      "createdAt": "2019-04-19",
+      "pushedAt": "2026-08-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/12656264?v=4",
+      "latestRelease": null
+    }
   }
 }

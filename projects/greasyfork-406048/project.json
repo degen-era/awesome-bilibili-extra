@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "Enhancing the experience of watching Bilibili live streaming.",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 90416,
+      "dailyInstalls": 1,
+      "rating": 91.3,
+      "goodRatings": 394,
+      "version": "7.4.1",
+      "createdAt": "2020-06-25",
+      "pushedAt": "2026-12-15",
+      "author": "K Means",
+      "supportUrl": "https://github.com/andywang425/BLTH/issues"
+    }
   }
 }

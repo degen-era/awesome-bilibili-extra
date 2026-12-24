@@ -18,5 +18,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/hd80606b/BiliBili_Private_Msg",
+    "images": [
+      "https://raw.githubusercontent.com/hd80606b/BiliBili_Private_Msg/master/Get_cookie/readme1.png"
+    ],
+    "summary": "哔哩哔哩(B站)私信导出工具，同时支持导出已经被撤回的/无法查看的消息（不包含私信存档）\n\n环境：.NET Framework 4.0 或 python 3.10.5",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 26,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "C#",
+      "license": null,
+      "topics": [
+        "api",
+        "bilibili",
+        "bilibili-message",
+        "bilibili-private-msg"
+      ],
+      "homepage": null,
+      "createdAt": "2022-06-02",
+      "pushedAt": "2026-07-17",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/42578272?v=4",
+      "latestRelease": {
+        "tag": "v1.3.0",
+        "publishedAt": "2026-07-17",
+        "url": "https://github.com/hd80606b/BiliBili_Private_Msg/releases/tag/v1.3.0"
+      }
+    }
   }
 }

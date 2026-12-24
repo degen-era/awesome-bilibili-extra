@@ -17,5 +17,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/liuxian496/iceborne",
+    "images": [
+      "https://raw.githubusercontent.com/liuxian496/iceborne/main/assets/ice100.jpg",
+      "https://raw.githubusercontent.com/liuxian496/iceborne/main/.\\\\assets\\\\wechat.jpg",
+      "https://raw.githubusercontent.com/liuxian496/iceborne/main/.\\\\assets\\\\alipay.jpg"
+    ],
+    "summary": "Iceborne，是一个简易版的，基于 Electron开发的，支持 mac os 系统的弹幕播报应用，是一个纯前端的直播弹幕显示和播报工具。它的核心功能是「根据用户输入的网络链接」创建一个始终位于其他窗口之上的窗口。目前支持的云插件包括bilibili 在线弹幕姬和咩播云插件，B站幻星-BLC。",
+    "features": [],
+    "install": {
+      "title": "bilibili 云插件使用方式",
+      "text": "1. 选择云插件来源 （1）『云插件来源：』选择 bilibili 2. 获取房间号 （1）点击『云插件后台：』后方的链接『打开 bilibili 弹幕姬后台』 （2）如果没有登录过网页版的 bilibili弹幕姬，需要使用bilibil App扫码登录。 （3）页面上方，OBS's link后面的url就是自己账号对应的，网页版的弹幕姬。roomid后面的数字就是房间号。请复制房间号。 （4）将复制好的房间号，粘贴到『房间号：』后的文本框 PS：这个链接可以在OBS中使用，也可以用浏览器打开。如果不需要播报功能，可以用这个链接，分屏显示弹幕。 3. 打开、关闭弹幕播报 （1）可以点击『开始朗读：』后面的开关，关闭或者打开语音播报功能。关闭后，标签会变成『停止朗读：』 4. 调整播报音量 （1）可以点击、拖拽、或者使用键盘控制『音量：』后的滑动条，调整音量大小。 5. 打开弹幕播报视图 （1）输入房间号之后，『连接』按钮会变为可用。点击『连接』按钮，会在屏幕右上方弹出『弹幕播报』窗口，这个弹窗会在所有应用窗口之上 （2）去直播间发送弹幕，测试是否能正常工作",
+      "code": ""
+    },
+    "stats": {
+      "stars": 8,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "danmuku",
+        "electron",
+        "macos",
+        "react",
+        "typescript"
+      ],
+      "homepage": null,
+      "createdAt": "2023-08-20",
+      "pushedAt": "2026-07-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/20082670?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -17,5 +17,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Little-Data/bili_UP_data_card",
+    "images": [
+      "https://raw.githubusercontent.com/Little-Data/bili_UP_data_card/main/bili/UP_card_light.png",
+      "https://raw.githubusercontent.com/Little-Data/bili_UP_data_card/main/bili/UP_card_dark.png",
+      "https://raw.githubusercontent.com/Little-Data/bili_UP_data_card/main/图片路径/图片名.png"
+    ],
+    "summary": "bilibili UP主信息卡片生成，支持使用Actions自动更新\n\n[](https://github.com/Little-Data/biliUPdatacard/actions/workflows/generateupcard.yml) [](https://github.com/Little-Data/biliUPdatacard/actions/workflows/getUPdatajson.yml)",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 3,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [
+        "api",
+        "bilibili",
+        "bilibili-api"
+      ],
+      "homepage": null,
+      "createdAt": "2025-12-08",
+      "pushedAt": "2026-12-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/53138165?v=4",
+      "latestRelease": null
+    }
   }
 }

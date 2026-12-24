@@ -17,5 +17,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/ABitGinger/Bilimit",
+    "images": [],
+    "summary": "这是一个油猴脚本，旨在通过自主限制，减少在B站无用内容上浪费的时间。\n\n为了避免肌肉记忆关弹窗，插件会强制弹窗询问要观看的视频类别并统计，以便自主反思。",
+    "features": [],
+    "install": {
+      "title": "使用",
+      "text": "打开B站视频页面，将会弹窗主动询问是否有用。 无论你选择有用还是无用，脚本都会询问你观看的视频类别。 - 当你观看有用内容时，脚本将完全不会打扰你。 - 当你观看无用内容时，将启动倒计时。 - 倒计时每天都会重置，默认总共 1 小时，可以修改。 - 当剩余时间达到告警时长（默认 5 分钟）时，将强制禁用全屏。 - 当剩余时长耗尽，将强制关闭标签页，且当天不能再观看无用视频。 你填写的每一条类别都会被存储在本地，你可以在启用该脚本的情况下，点击油猴扩展的图标，然后选择查看或导出数据。 脚本还自带了图表统计工具，帮助你简单直观地了解自己的观看习惯并做出反思。 在启用该脚本的情况下，点击油猴扩展图标，选择修改配置即可修改默认限额。 注意：修改限额后不会立即生效，而是第二天才会生效，以防通过该方式重置时长！",
+      "code": ""
+    },
+    "stats": {
+      "stars": 4,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili",
+        "tampermonkey",
+        "tampermonkey-userscript",
+        "time-management",
+        "timer"
+      ],
+      "homepage": null,
+      "createdAt": "2024-11-17",
+      "pushedAt": "2025-02-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/107422544?v=4",
+      "latestRelease": {
+        "tag": "1.1",
+        "publishedAt": "2025-02-27",
+        "url": "https://github.com/ABitGinger/Bilimit/releases/tag/1.1"
+      }
+    }
   }
 }

@@ -17,5 +17,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Beats0/bilibili-live-stream",
+    "images": [
+      "https://raw.githubusercontent.com/Beats0/bilibili-live-stream/main/img1.webp",
+      "https://raw.githubusercontent.com/Beats0/bilibili-live-stream/main/img2.webp"
+    ],
+    "summary": "bilibili直播代理转发 + flv.js 拉流播放",
+    "features": [],
+    "install": {
+      "title": "安装依赖",
+      "text": "",
+      "code": "yarn install"
+    },
+    "stats": {
+      "stars": 3,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "HTML",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-03-26",
+      "pushedAt": "2023-04-04",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/29087203?v=4",
+      "latestRelease": null
+    }
   }
 }

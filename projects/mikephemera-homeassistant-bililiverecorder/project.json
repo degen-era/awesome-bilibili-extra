@@ -17,5 +17,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/mikephemera/HomeAssistant-BililiveRecorder",
+    "images": [],
+    "summary": "[]() []() [](https://crowdin.com/project/bililiverecorder)\n\nHome Assistant 加载项：让mikufans录播姬跑在 Home Assistant 里！\n\n本项目是一个 Home Assistant 加载项，允许你在 Home Assistant 中运行 BililiveRecorder（录播姬）。录播姬是一个用于录制 Bilibili 直播的开源工具，支持自动录制、多直播间录制、自动修复直播流问题等功能。\n\n通过这个加载项，你可以轻松地将录播姬集成到你的 Home Assistant 环境中，实现自动化直播录制与管理，并通过 Home Assistant 的界面进行统一管理和监控。",
+    "features": [
+      "全自动录制：支持多直播间监控，主播开播秒级触发录制",
+      "无缝集成：通过 Home Assistant Ingress 安全访问 Web UI，无需暴露端口",
+      "持久化存储：录播文件保存在 /share 目录，支持外部存储映射",
+      "健康监控：实时日志查看、运行状态通知与自动化联动",
+      "一键更新：支持 Supervisor 自动检测版本更新"
+    ],
+    "install": {
+      "title": "📥 安装指南",
+      "text": "1. 添加仓库 进入 Home Assistant Supervisor → Add-on Store → 点击右上角 ⋮ → Repositories，添加仓库 URL： https://github.com/mikephemera/HomeAssistant-BililiveRecorder 1. 安装加载项 在 Add-on Store 中找到 BililiveRecorder，点击 Install。 1. 启动与使用 安装完成后点击 Start，通过 Open Web UI 进入录播姬管理界面。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 2,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Shell",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-02-01",
+      "pushedAt": "2025-04-04",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/35578547?v=4",
+      "latestRelease": null
+    }
   }
 }

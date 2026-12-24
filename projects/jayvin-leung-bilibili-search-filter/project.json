@@ -17,5 +17,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Jayvin-Leung/Bilibili-Search-Filter",
+    "images": [],
+    "summary": "Greasyfork：https://greasyfork.org/zh-CN/scripts/545959 Greasyfork镜像：https://gfork.zh-tw.eu.org/zh-hans/scripts/545959 Github：https://github.com/Jayvin-Leung/Bilibili-Search-Filter/releases Gitee：https://gitee.com/JayvinLeung/Bilibili-Search-Filter/releases\n\n该项目是一款油猴脚本插件，需要依赖脚本管理器来运行，如Tampermonkey（篡改猴）或Violentmonkey（暴力猴）等 该脚本只在B站搜索页（search.bilibili.com）的【视频】选项下生效 使用该脚本时，搜索结果中的视频卡片将暂不支持视频实时预览",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "- Greasyfork：https://greasyfork.org/zh-CN/scripts/545959 - Greasyfork镜像：https://gfork.zh-tw.eu.org/zh-hans/scripts/545959 - Github：https://github.com/Jayvin-Leung/Bilibili-Search-Filter/releases - Gitee：https://gitee.com/JayvinLeung/Bilibili-Search-Filter/releases",
+      "code": ""
+    },
+    "stats": {
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Vue",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "channel",
+        "search",
+        "tampermonkey",
+        "violentmonkey"
+      ],
+      "homepage": null,
+      "createdAt": "2025-08-15",
+      "pushedAt": "2025-08-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/118683529?v=4",
+      "latestRelease": {
+        "tag": "v1.1.0",
+        "publishedAt": "2025-08-19",
+        "url": "https://github.com/Jayvin-Leung/Bilibili-Search-Filter/releases/tag/v1.1.0"
+      }
+    }
   }
 }

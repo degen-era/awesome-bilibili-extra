@@ -17,5 +17,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/ScottSloan/Bili23-Downloader-CLI",
+    "images": [
+      "https://s1.ax1x.com/2022/11/12/zi2yd0.png",
+      "https://s1.ax1x.com/2022/11/12/zi2bFK.png",
+      "https://s1.ax1x.com/2022/11/12/zi2hQJ.png",
+      "https://s1.ax1x.com/2022/11/12/ziRHns.png",
+      "https://s1.ax1x.com/2022/11/17/zeuc8K.png",
+      "https://s1.ax1x.com/2022/11/21/zQDwnK.png"
+    ],
+    "summary": "Bili23 Downloader CLI 命令行版本\n\n下载 Bilibili 视频/番剧/电影/纪录片 等资源",
+    "features": [],
+    "install": {
+      "title": "Bili23-Downloader-CLI",
+      "text": "Bili23 Downloader CLI 命令行版本 下载 Bilibili 视频/番剧/电影/纪录片 等资源 导航 + 使用说明 + 更新日志 + 联系方式 Bili23 Downloader 系列 GUI 桌面端版本 (主项目) CLI 命令行版本 (本项目)",
+      "code": ""
+    },
+    "stats": {
+      "stars": 58,
+      "forks": 8,
+      "openIssues": 3,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "python",
+        "video-downloader"
+      ],
+      "homepage": null,
+      "createdAt": "2022-11-11",
+      "pushedAt": "2024-10-13",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/90490067?v=4",
+      "latestRelease": {
+        "tag": "v1.11",
+        "publishedAt": "2022-12-11",
+        "url": "https://github.com/ScottSloan/Bili23-Downloader-CLI/releases/tag/v1.11"
+      }
+    }
   }
 }

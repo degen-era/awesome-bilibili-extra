@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Arisuakip/bilivedioSnap",
+    "images": [],
+    "summary": "这是一个HoshinoBot插件 实现功能：把群友发的哔哩哔哩小程序转成预览图，方便懒得看的懒狗们 （现在支持普通链接了） 视频部分引用了bilibiliapi项目，项目地址：https://github.com/Nemo2011/bilibiliapi\n\n将群聊中的哔哩哔哩小程序视频，将低于十分钟的视频生成预览图（九宫格类型），大于十分钟类型的视频生成视频快照（基于bilibili开放api）并发送至群聊",
+    "features": [],
+    "install": {
+      "title": "使用教程",
+      "text": "本模块引入了moviepy，opencv-python及bilibili-api-python模块 和其他插件一样 git后在config中增加bilivedioSnap模块，重启hoshino即可",
+      "code": "pip install moviepy\n   pip install opencv-python\n   pip install bilibili-api-python"
+    },
+    "stats": {
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-07-01",
+      "pushedAt": "2023-02-28",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/104975348?v=4",
+      "latestRelease": null
+    }
   }
 }

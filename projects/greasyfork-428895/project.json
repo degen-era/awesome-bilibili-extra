@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "快速排序和筛选你的关注列表，一键取关不再关注的UP等",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 16872,
+      "dailyInstalls": 2,
+      "rating": 88.8,
+      "goodRatings": 79,
+      "version": "0.2.27",
+      "createdAt": "2021-07-04",
+      "pushedAt": "2025-11-23",
+      "author": "CKylinMC",
+      "supportUrl": "https://github.com/CKylinMC/UserJS"
+    }
   }
 }

@@ -17,5 +17,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/luyanci/bilibili-gist-py",
+    "images": [],
+    "summary": "📺将你的b站信息和近期投稿视频更新到你的pinned Gist📺\n\n[](https://github.com/luyanci/bilibili-gist-py/actions/workflows/main.yml)\n\n📌✨ 更多像这样的 Pinned Gist 项目请访问：https://github.com/matchai/awesome-pinned-gists",
+    "features": [],
+    "install": {
+      "title": "使用",
+      "text": "准备工作 1. 创建一个公开的 GitHub Gist (https://gist.github.com/) 1. 创建一个拥有 gist 权限的 token 并复制. (https://github.com/settings/tokens/new) 1. 根据文档获取SESSDATA的值并复制(https://nemo2011.github.io/bilibili-api//get-credential) 1. 在B站个人空间的链接中找到 UID (https://space.bilibili.com/282873551) 部署 复刻使用 1. fork本仓库 2. 编辑 .github/workflows/main.yml 中的环境变量 3. 前往仓库的 Settings Secrets 4. 点击 New repository secret 并添加如下仓库秘密 (repository secrets) ： - GHTOKEN: 刚才复制的 GitHub token - BILISESSDATA: 刚才复制的B站SESSDATA值 5. 前往仓库的 Actions Update g",
+      "code": "- name: Update gist\n          uses: luyanci/bilibili-gist-py@master\n          with:\n            ghtoken: ${{ secrets.GH_TOKEN }}\n            gistid: 181a99b82ae47d3a6fccbd126f9d93ef\n            sessdata: ${{ secrets.BILI_SESSDATA }}\n            biliuid: '282873551' #不能删除引号，否则在长uid下会报错"
+    },
+    "stats": {
+      "stars": 4,
+      "forks": 1,
+      "openIssues": 5,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-05-26",
+      "pushedAt": "2026-03-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/68143180?v=4",
+      "latestRelease": {
+        "tag": "v1.1",
+        "publishedAt": "2025-02-24",
+        "url": "https://github.com/luyanci/bilibili-gist-py/releases/tag/v1.1"
+      }
+    }
   }
 }

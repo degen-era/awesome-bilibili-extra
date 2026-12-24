@@ -17,5 +17,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/jerryshell/bili-blocklist-sync",
+    "images": [],
+    "summary": "用于 bilibili 多个帐号之间的黑名单同步\n\n1. 进入 releases 页面下载 bbs-win64.zip 并解压 1. 编辑 config.json，根据帐号填充 sessdata 和 bilijct，获取方式可参考：爱发电 - bilibili 获取 sessdata 1. 双击 pull.bat 拉取所有帐号的黑名单，并将数据写入 blocklist.json 1. 双击 push.bat 将 blocklist.json 中的黑名单数据同步到所有帐号",
+    "features": [],
+    "install": {
+      "title": "使用方法",
+      "text": "1. 进入 releases 页面下载 bbs-win64.zip 并解压 1. 编辑 config.json，根据帐号填充 sessdata 和 bilijct，获取方式可参考：爱发电 - bilibili 获取 sessdata 1. 双击 pull.bat 拉取所有帐号的黑名单，并将数据写入 blocklist.json 1. 双击 push.bat 将 blocklist.json 中的黑名单数据同步到所有帐号",
+      "code": ""
+    },
+    "stats": {
+      "stars": 6,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "topics": [
+        "bilibili"
+      ],
+      "homepage": "https://account.bilibili.com/account/blacklist",
+      "createdAt": "2023-08-10",
+      "pushedAt": "2026-11-04",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/17442603?v=4",
+      "latestRelease": {
+        "tag": "v0.1.1",
+        "publishedAt": "2024-06-14",
+        "url": "https://github.com/jerryshell/bili-blocklist-sync/releases/tag/v0.1.1"
+      }
+    }
   }
 }

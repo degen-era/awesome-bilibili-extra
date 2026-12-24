@@ -18,5 +18,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/ZeroMi-Studio/BiliIns",
+    "images": [
+      "https://free.picui.cn/free/2025/05/25/6832b6db5d2a2.png"
+    ],
+    "summary": "BiliIns（Bilibili Data Insight）是一个免费开源的哔哩哔哩创作者内容数据分析平台，通过：\n\n多维度数据计算与统计 历史稿件对比分析 AI驱动的评论区情感分析 可视化数据报表\n\n为UP主提供全面、深入的内容数据分析，帮助优化创作策略。",
+    "features": [
+      "稿件基础数据统计（播放、点赞、收藏等）",
+      "观众互动率分析",
+      "多稿件横向对比",
+      "评论情感极性分析",
+      "高频关键词提取",
+      "评论风向分析"
+    ],
+    "install": {
+      "title": "🛠 安装指南",
+      "text": "环境要求 - Python 3.8+ - 会思考的脑子 - 勤劳的双手 快速开始 详细请阅读BiliIns使用文档 bash",
+      "code": ""
+    },
+    "stats": {
+      "stars": 89,
+      "forks": 2,
+      "openIssues": 0,
+      "language": "HTML",
+      "license": null,
+      "topics": [],
+      "homepage": "https://docs.zeromi.cn/BiliIns/",
+      "createdAt": "2025-05-24",
+      "pushedAt": "2025-10-15",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/213204413?v=4",
+      "latestRelease": {
+        "tag": "Ver1.2.0",
+        "publishedAt": "2025-05-31",
+        "url": "https://github.com/ZeroMi-Studio/BiliIns/releases/tag/Ver1.2.0"
+      }
+    }
   }
 }

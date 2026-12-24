@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "方便在B站内查看各种图片的原图，支持动态、专栏",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 5428,
+      "dailyInstalls": 0,
+      "rating": 90.1,
+      "goodRatings": 35,
+      "version": "3.1.1",
+      "createdAt": "2018-09-17",
+      "pushedAt": "2025-10-18",
+      "author": "神代綺凛",
+      "supportUrl": null
+    }
   }
 }

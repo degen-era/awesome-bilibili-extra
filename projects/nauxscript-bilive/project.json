@@ -17,5 +17,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Nauxscript/bilive",
+    "images": [],
+    "summary": "pnpm: pnpm i @nauxscript/bilive -g\n\nyarn: yarn add @nauxscript/bilive -g\n\nnpm: npm i @nauxscript/bilive -g",
+    "features": [],
+    "install": {
+      "title": "Install",
+      "text": "pnpm: yarn: npm: 注：安装前请确保已有 node 环境。",
+      "code": "pnpm i @nauxscript/bilive -g"
+    },
+    "stats": {
+      "stars": 11,
+      "forks": 0,
+      "openIssues": 8,
+      "language": "TypeScript",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili",
+        "bilibili-live",
+        "bilibili-live-tools"
+      ],
+      "homepage": null,
+      "createdAt": "2023-01-03",
+      "pushedAt": "2024-09-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/13010589?v=4",
+      "latestRelease": null
+    }
   }
 }

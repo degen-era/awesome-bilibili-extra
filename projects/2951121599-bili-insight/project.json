@@ -17,5 +17,39 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/2951121599/Bili-Insight",
+    "images": [
+      "https://raw.githubusercontent.com/2951121599/Bili-Insight/main/img/Bili-Insight.png",
+      "https://raw.githubusercontent.com/2951121599/Bili-Insight/main/img/Wechat_Taylor.jpeg",
+      "https://raw.githubusercontent.com/2951121599/Bili-Insight/main/img/Wechat_Group.jpeg"
+    ],
+    "summary": "Bili Insight 是一个 Chrome 插件：把鼠标悬停在 B 站任意视频卡片上，直接告诉你这视频值不值得看。不用点进去，不用拖进度条。\n\n📺 介绍视频1 📺 介绍视频2 📑 项目规划文档\n\n一句结论 + 0-100 分，三档：值得看 / 扫一眼 / 跳过 2-4 条真正的信息点，每条前面带时间戳（如 12:30），点一下直接跳到视频对应进度 四个辅助判断：密度、适合谁看、同质化风险、时间成本 点赞、投币、收藏、分享、投稿时间、时长、分区标签 可选的词云与思维导图（词云默认关闭） 视频没有字幕时，卡片会明确标注「无字幕 · 仅依据标题与简介推断」\n\n时间戳是这一版的重点：字幕每行会带上 [mm:ss] 一起交给模型，模型只在字幕里真的出现过的位置给出秒数，服务端再把超出时长的值夹回区间。如果当前就在这个视频的播放页，点时间戳是直接 seek 播放器；在列表页悬停则新标签打开 ?t= 链接。\n\n字幕来源也补全了：先看 /x/web-interface/view，不够再查 /x/player/wbi/v2（按 cid 取，分 P 跟当前 P）。候选按人工中文 CC AI 中文 其它语言排序，AI 字幕会在卡片上标「AI 字幕 · 识别可能有错字」。超长字幕改成首 70% + 尾 30% 采样，长视频的结论段不会再被砍掉。",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "1. 打开 chrome://extensions/，开启右上角「开发者模式」，点「加载已解压的扩展程序」，选择本仓库的 chrome-extension 目录 2. 点扩展图标，填三样东西： | 项 | 值 | | --- | --- | | API Key | 你的 DeepSeek Key，在 platform.deepseek.com 申请 | | 接口地址 | https://api.deepseek.com | | 模型 | deepseek-flash | 3. 点「测试连接」，看到「连接正常」就可以去 B 站了 接口地址填任何 OpenAI 兼容网关都行（自建转发、其他厂商的兼容端点都可以），这就是 issue 6 / 7 / 9 想要的自定义 API Host。Key 只存在浏览器本地 chrome.storage.sync，不经过任何第三方服务器。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 80,
+      "forks": 9,
+      "openIssues": 1,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-06-03",
+      "pushedAt": "2026-12-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/37405850?v=4",
+      "latestRelease": {
+        "tag": "V0.5.1",
+        "publishedAt": "2026-12-23",
+        "url": "https://github.com/2951121599/Bili-Insight/releases/tag/V0.5.1"
+      }
+    }
   }
 }

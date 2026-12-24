@@ -17,5 +17,49 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/KagurazakaPaimon/bilibili-comment-manage",
+    "images": [],
+    "summary": "[!NOTE] 该项目部分由AI完成,欢迎PR提出修改,或者提交Issue告诉我们如何改进,谢谢大家!\n\n[](https://www.python.org) [](https://www.python.org)\n\n[](LICENSE) [](https://github.com/PaimonAnimation/bilibili-comment-manage/releases) [](https://github.com/PaimonAnimation/bilibili-comment-manage/issues) [](https://paimonmeow.cn)\n\n这是一个用于自动管理和清理B站视频评论区的工具.\n\n现在项目已升级为基于bilibili-api的现代化版本.\n\n本工具能够自动检测含有违禁词的评论,删除这些评论,并在用户多次违规后将其拉黑.",
+    "features": [
+      "定时轮询评论区",
+      "使用异步任务实现非阻塞性查询",
+      "默认每隔5分钟检查一次评论区(可配置)",
+      "违禁词检测",
+      "支持正则表达式匹配",
+      "可自定义违禁词列表",
+      "自动删除违规评论",
+      "检测到含有违禁词的评论后自动删除",
+      "用户违规统计",
+      "记录每个用户的违规次数"
+    ],
+    "install": {
+      "title": "使用方法",
+      "text": "1. 安装Python3.9+ 推荐从使用3.12/3.13 2. 克隆或下载本项目 3. 安装依赖 4. 配置config.json文件: - sessdata, bilijct, actimevalue: B站账号凭证 - bvid: 目标视频的BV号 - violationwords: 违禁词列表 - interval: 轮询间隔(秒) - maxpages: 最大获取评论页数(默认不用动) 5. 运行程序",
+      "code": "pip install -r requirements.txt"
+    },
+    "stats": {
+      "stars": 7,
+      "forks": 2,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "python",
+        "selenium-python"
+      ],
+      "homepage": null,
+      "createdAt": "2025-02-21",
+      "pushedAt": "2025-11-04",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/176808627?v=4",
+      "latestRelease": {
+        "tag": "release",
+        "publishedAt": "2025-02-21",
+        "url": "https://github.com/KagurazakaPaimon/bilibili-comment-manage/releases/tag/release"
+      }
+    }
   }
 }

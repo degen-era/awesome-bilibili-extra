@@ -17,5 +17,43 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Posartor/bilibili_live",
+    "images": [],
+    "summary": "bilibililive 是一个使用 GPT-4 开发的 Home Assistant 自定义集成，用于显示指定 Bilibili 直播间的状态和信息。集成可以显示直播间的标题、主播名、头像、直播间地址、封面以及直播状态。通过将集成与 Home Assistant 配合使用，您可以监控您最喜欢的 Bilibili 直播间，以便及时了解直播状态并获得最新信息。\n\n显示直播间的标题、主播名、头像、直播间地址、封面以及直播状态。 在实体启动时立即获取新信息，以防出现传感器状态变为未知。 检测并避免配置重复的 UID，确保每个实体都有唯一的主播信息。 在 Home Assistant 中与其他传感器、开关、通知等组件配合使用。",
+    "features": [
+      "显示直播间的标题、主播名、头像、直播间地址、封面以及直播状态。",
+      "在实体启动时立即获取新信息，以防出现传感器状态变为未知。",
+      "检测并避免配置重复的 UID，确保每个实体都有唯一的主播信息。",
+      "在 Home Assistant 中与其他传感器、开关、通知等组件配合使用。"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "1. 访问项目的 Latest Release 页面，下载最新的 Release 版本。 2. 解压下载的压缩包，将其中的 customcomponents/bilibililive 文件夹复制到您的 Home Assistant 的 customcomponents 目录下，确保文件夹名称为 bilibililive。 如果您的 Home Assistant 配置目录中没有 customcomponents 文件夹，请先创建一个。 3. 重新启动您的 Home Assistant 以加载新的集成。",
+      "code": "path/to/your/home-assistant/config/custom_components/bilibili_live"
+    },
+    "stats": {
+      "stars": 6,
+      "forks": 1,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "bilibli-api",
+        "hassio"
+      ],
+      "homepage": null,
+      "createdAt": "2023-03-27",
+      "pushedAt": "2025-05-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/59014967?v=4",
+      "latestRelease": {
+        "tag": "v2.0.0",
+        "publishedAt": "2023-06-27",
+        "url": "https://github.com/Posartor/bilibili_live/releases/tag/v2.0.0"
+      }
+    }
   }
 }

@@ -18,5 +18,50 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/OToNaShiAKi/material-douden-tool",
+    "images": [],
+    "summary": "采用 微拟物 FUI & Material 设计的 Bilibili 同传工具\n\n任何使用问题、bug、功能需求可以提 issue。\n\n右侧 Release 中下载最新版即可，Windows 系统下载 exe 安装包，MacOS 系统下载 dmg 安装包，网络可稳定连接 GitHub 时软件支持自动更新。\n\n左侧选择同传标识符，可用 Tab 键快捷切换。\n\n右侧为同传弹幕输入框，回车即可发送，Alt + 上下键可切换已发送弹幕，存在快捷短语时按下快捷键可立即发送短语。在同传输入框中按下 Alt+P 可立即打点。\n\n当字符长度或发送频率超过 Bilibili 限制时，将自动延迟并切割弹幕，切割长度为当前直播间可发送最高字数。",
+    "features": [
+      "因界面大小原因一次只展示一个房间的弹幕捕获，联动情况可选择展示自己传的直播间",
+      "断线后自动重连",
+      "拥有房管权限时，可对捕获到的弹幕用户一键禁言",
+      "支持用户名、弹幕内容一键点击复制",
+      "搜索框自动展示关注列表正在直播的前 10 位",
+      "支持 UID、LiveID、昵称关键字搜索用户",
+      "支持添加、单选或多选房间，多选用于联动同传（弹幕发至多个直播间）",
+      "可配置直播间弹幕颜色和位置模式",
+      "可更换当前使用的粉丝牌，切换房间时支持自动换牌（联动时按选择顺序匹配第一个拥有的牌子，不持有则自动摘牌）",
+      "搜索结果为网易云共同检索并过滤掉无词无轴歌曲，支持按歌曲名、歌手、语言轴排序"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 57,
+      "forks": 4,
+      "openIssues": 0,
+      "language": "Vue",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "danmaku",
+        "danmu",
+        "douden",
+        "live",
+        "material",
+        "vtuber"
+      ],
+      "homepage": null,
+      "createdAt": "2022-02-17",
+      "pushedAt": "2026-12-04",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/33158720?v=4",
+      "latestRelease": {
+        "tag": "v1.3.1",
+        "publishedAt": "2026-12-04",
+        "url": "https://github.com/OToNaShiAKi/material-douden-tool/releases/tag/v1.3.1"
+      }
+    }
   }
 }

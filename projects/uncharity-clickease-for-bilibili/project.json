@@ -17,5 +17,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/uncharity/ClickEase-for-Bilibili",
+    "images": [],
+    "summary": "Keyboard-driven navigation for Bilibili | 为哔哩哔哩设计的键盘操作方案",
+    "features": [
+      "使用 / 键替代原生的 Alt+S 聚焦搜索框",
+      "支持 Esc 键退出搜索焦点（兼容主页/视频页/搜索页）"
+    ],
+    "install": {
+      "title": "📥 安装指南",
+      "text": "1. 必备环境 需先安装 [油猴插件][tm]（Tampermonkey） 2. 一键部署脚本 [点击安装][install] ---",
+      "code": ""
+    },
+    "stats": {
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-01-31",
+      "pushedAt": "2025-01-31",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/101495423?v=4",
+      "latestRelease": null
+    }
   }
 }

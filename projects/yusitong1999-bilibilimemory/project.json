@@ -17,5 +17,32 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/YuSitong1999/BilibiliMemory",
+    "images": [],
+    "summary": "将 哔哩哔哩（Bilibili，又称B站） 指定收藏夹中、UP主的或单独的投稿中的视频， 下载备份到本地磁盘，避免线上视频被删除。\n\n支持通过每次更新后生成的网页，查看本地投稿信息。\n\nGet videos in user created favorite folders on bilibili, and save them to the local disk to prevent the online videos from being deleted.\n\n使用 FFmpeg 合并m4s音频和视频，元数据保存到 SQLite3。\n\n详细介绍(已过时)：B站收藏备份工具设计和实现",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 30,
+      "forks": 2,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-download",
+        "python",
+        "python3"
+      ],
+      "homepage": null,
+      "createdAt": "2022-04-06",
+      "pushedAt": "2023-08-21",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/46954124?v=4",
+      "latestRelease": null
+    }
   }
 }

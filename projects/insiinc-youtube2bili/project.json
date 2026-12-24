@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/INSIinc/Youtube2Bili",
+    "images": [],
+    "summary": "你是否是每天都在等待你最喜欢的YouTuber发布新视频？你想把他们的精彩内容分享到中国最大的视频分享平台Bilibili上吗？\n\n那么就来试试YouTube2Bili 📹🚀🚀 - 一个能够从任何你想要的YouTuber那里下载视频并上传到Bilibili的Python脚本！😍\n\n在使用 YouTube2Bili 之前，需要安装以下依赖库：\n\nwatchdog - 监控配置文件的变化 youtube\\dl - 从YouTube下载视频 asyncio 和 pyppeteer - 从指定YouTuber的频道中获取视频链接 bilibili\\toolman - 上传视频到Bilibili Pillow - 处理视频缩略图\n\npip install watchdog youtubedl asyncio pyppeteer bilibilitoolman Pillow",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "在使用 YouTube2Bili 之前，需要安装以下依赖库： watchdog - 监控配置文件的变化 youtube\\dl - 从YouTube下载视频 asyncio 和 pyppeteer - 从指定YouTuber的频道中获取视频链接 bilibili\\toolman - 上传视频到Bilibili Pillow - 处理视频缩略图 你可以通过运行以下命令安装这些依赖库：",
+      "code": "pip install watchdog youtube_dl asyncio pyppeteer bilibili_toolman Pillow"
+    },
+    "stats": {
+      "stars": 10,
+      "forks": 5,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-04-10",
+      "pushedAt": "2023-04-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/42080694?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -17,5 +17,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Mark9804/bilibili-danmaku-regex",
+    "images": [
+      "https://github.com/Mark9804/bilibili-danmaku-regex/raw/master/images/pakku-blacklist.png",
+      "https://github.com/Mark9804/bilibili-danmaku-regex/raw/master/images/bilibili-blacklist.png"
+    ],
+    "summary": "结合pakku.js使用的自用B站弹幕屏蔽正则，以及正则测试工具",
+    "features": [],
+    "install": {
+      "title": "1. 使用pakku黑名单（推荐）",
+      "text": "1. 全选并复制Raw文件（如果网络环境特殊打不开这个链接，请自行复制txt文本中的内容） 2. 粘贴到到Pakku黑名单中（黑名单功能需要开启全部设置方可见） 3. 保存（已打开的视频需要刷新之后才能正确应用黑名单） ⚠️注意：Firefox版pakku不支持前后向查找，请尽可能使用Chrome浏览器。如果一定要使用Firefox，请使用pakku的“导入XML文件”功能。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 29,
+      "forks": 5,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2019-10-19",
+      "pushedAt": "2024-06-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/9006264?v=4",
+      "latestRelease": null
+    }
   }
 }

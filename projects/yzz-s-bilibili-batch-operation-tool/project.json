@@ -18,5 +18,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/YZz-S/Bilibili-batch-operation-tool",
+    "images": [],
+    "summary": "一个功能强大的哔哩哔哩关注列表管理工具，支持批量操作、数据可视化和智能分类。\n\n本工具旨在帮助B站用户更好地管理关注列表，提供智能分析、批量操作、数据可视化等功能，让关注列表管理变得更加高效。",
+    "features": [
+      "✅ 双模式设计: 标准模式和保守模式，满足不同需求",
+      "✅ 智能延迟: 自适应API调用频率，避免风控",
+      "✅ 断点续传: 保守模式支持跳过已处理用户",
+      "✅ 实时进度: 详细的执行进度和日志显示",
+      "✅ 全量更新: 一键完成关注列表、统计数据、等级信息、分类的全面更新",
+      "✅ 自动遍历关注列表: 完整获取所有关注用户数据",
+      "✅ 数据同步: 支持增量同步和强制刷新",
+      "✅ 本地数据存储: SQLite数据库存储，支持离线查看",
+      "✅ 搜索筛选: 支持按用户名、签名内容搜索",
+      "✅ 多种排序: 按关注时间、用户名、等级等排序"
+    ],
+    "install": {
+      "title": "安装与使用",
+      "text": "环境要求 - Python 3.8 或更高版本 - Chrome/Edge 浏览器 (推荐) 快速开始 1. 克隆项目 2. 安装依赖 3. 配置Cookie - 登录哔哩哔哩网页版 - 获取Cookie信息 - 在 config/config.json 中配置 4. 启动应用 5. 访问界面 打开浏览器访问: http://localhost:8080 💡 端口说明: 如果8080端口被占用，系统会自动尝试8081、8082等端口。请查看启动日志中的实际端口号。",
+      "code": "git clone https://github.com/your-username/Bilibili-batch-operation-tool.git\n   cd Bilibili-batch-operation-tool"
+    },
+    "stats": {
+      "stars": 10,
+      "forks": 2,
+      "openIssues": 2,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-06-23",
+      "pushedAt": "2026-10-20",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/44917477?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -18,5 +18,52 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Nya-WSL/bili_travail",
+    "images": [],
+    "summary": "基于blivedm和NiceGUI的B站直播加班姬",
+    "features": [
+      "支持身份码连接",
+      "支持自定义颜色",
+      "支持暂停倒计时",
+      "支持忽略倒计时",
+      "支持倒计时玩法",
+      "支持投喂挑战玩法",
+      "支持显示投喂记录",
+      "支持统计礼物、盲盒数据",
+      "支持 保存/读取 倒计时",
+      "支持 增加/减少 倒计时"
+    ],
+    "install": {
+      "title": "Usage",
+      "text": "- 运行加班姬 - 输入身份码 - 更新礼物数据 - 设置礼物和玩法 - OBS或哔哩哔哩直播姬添加浏览器源（url在控制面板最下方） - 开始倒计时（注：不连接弹幕服务器无法开始倒计时）",
+      "code": ""
+    },
+    "stats": {
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "bilibili-live",
+        "bilibili-live-tools",
+        "blivedm",
+        "nicegui"
+      ],
+      "homepage": "https://docs.travail.nya-wsl.com",
+      "createdAt": "2025-01-19",
+      "pushedAt": "2026-11-18",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/98897434?v=4",
+      "latestRelease": {
+        "tag": "v2.44.101205",
+        "publishedAt": "2026-10-12",
+        "url": "https://github.com/Nya-WSL/bili_travail/releases/tag/v2.44.101205"
+      }
+    }
   }
 }

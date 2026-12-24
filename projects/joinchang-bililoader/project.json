@@ -17,5 +17,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/JoinChang/BiliLoader",
+    "images": [],
+    "summary": "BiliLoader 是一款为哔哩哔哩 PC 客户端实现的插件加载器。\n\n纯个人兴趣项目，仅供学习交流使用。同时该项目处于早期开发阶段，部分接口随时可能会变更。\n\n过滤广告 / 推广视频 过滤播放器右侧广告 视频高级过滤 图片浏览增强（动态 / 视频评论） 自定义视频 / 直播 CDN 线路 隐身进入直播间 多账号切换 解锁同时下载数量 自定义客户端休眠时间 禁用客户端自动更新 精简页面功能 显示 AV 号 去除分享链接跟踪参数",
+    "features": [
+      "过滤广告 / 推广视频",
+      "过滤播放器右侧广告",
+      "视频高级过滤",
+      "图片浏览增强（动态 / 视频评论）",
+      "自定义视频 / 直播 CDN 线路",
+      "隐身进入直播间",
+      "多账号切换",
+      "解锁同时下载数量",
+      "自定义客户端休眠时间",
+      "禁用客户端自动更新"
+    ],
+    "install": {
+      "title": "安装方法",
+      "text": "将 BiliLoader 解压到固定目录并保留。完全退出哔哩哔哩后，按下表安装。安装脚本会自动查找客户端，使用客户端自带的运行环境离线安装。 | 平台 | 在 BiliLoader 目录中安装 | 安装后启动 | | --- | --- | --- | | Windows | 双击 setup.cmd，也可将客户端目录或 哔哩哔哩.exe 拖到脚本上 | 原来的哔哩哔哩快捷方式 | | Linux（msojocs/bilibili-linux 解压版） | sh setup.sh，或 sh setup.sh \"/路径/到/bilibili\" 指定含 app 和 electron 的目录 | 应用菜单中的「哔哩哔哩 (BiliLoader)」 | | macOS（实验性） | sh setup.sh，或 sh setup.sh \"/Applications/哔哩哔哩.app\" | 本地签名的副本 /Applications/哔哩哔哩 (BiliLoader).app | 启动后在设置中查看 BiliLoader 标签页。已安装 Node.js 的用户也可以运行 npm run setup",
+      "code": ""
+    },
+    "stats": {
+      "stars": 19,
+      "forks": 2,
+      "openIssues": 1,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "electron",
+        "javascript"
+      ],
+      "homepage": null,
+      "createdAt": "2025-04-18",
+      "pushedAt": "2026-12-18",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/35451392?v=4",
+      "latestRelease": null
+    }
   }
 }

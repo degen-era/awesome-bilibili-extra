@@ -17,5 +17,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/powersee/bilibili_unread",
+    "images": [],
+    "summary": "通过一个 python 脚本，查询B站未读消息，当有未读消息时，让 LED 灯亮，没有时则灯灭。脚本都是只查询一次而已，一般都是搭配 crontab 来使用的。\n\nesp8266 玩客云 香橙派 赛昉 visionfive 树莓派\n\n支持什么设备主要看我手头上有什么设备，大多数开发板应该都是可以的。\n\n将 main.py 传入 已经刷了 micropython 的 esp8266 ，开机时会自动执行这个脚本。\n\n我设置了一通电灯就亮，如果你的未读消息是 0 的话，那么等连接好 wifi 并联网查询后，灯就会灭。我通过计时器发现，从通电到灯灭的时间是 13 秒左右。\n\n经过测试发现，cookie 并不需要全部，通过排查，我发现如果只查询未读消息的话，只需要 cookie 中的 SESSDATA 和 uuid 这两个值就行。当然，用完整的 cookie 也不影响功能。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 8,
+      "forks": 2,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2020-08-13",
+      "pushedAt": "2023-04-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/38074760?v=4",
+      "latestRelease": null
+    }
   }
 }

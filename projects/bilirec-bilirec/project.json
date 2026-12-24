@@ -19,5 +19,56 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/bilirec/bilirec",
+    "images": [],
+    "summary": "专为低配设备优化的 B 站直播录制与回放一体化工具，可在手机上运行。\n\n完整文档： www.bilirec.org/zh-cn/ · 常见问题\n\n交流与反馈： BUG / 問題回報与功能建议请用 GitHub Issue 模板 提交；使用疑问先看 常见问题 或 QQ 群 834229325。\n\n功能特性 效能指标 快速开始 生态 文档 贡献与许可",
+    "features": [
+      "✅ 开箱即用 — 零配置起步，运行后直接访问 Web 界面即可管理任务",
+      "✅ 多模式录制 — 手动开始录制，或订阅直播间自动开播录制",
+      "✅ 多格式支持 — HTTP-FLV / HLS-TS / HLS-fMP4",
+      "✅ 灵活录制时长 — 指定时长上限、定时停止或无限时长",
+      "✅ 开播即时通知 — Web Push / SSE 推送开播动态",
+      "✅ 弹幕与互动记录 — 可在手动录制或房间自动录制时同时保存弹幕与礼物等互动记录",
+      "✅ AI 字幕录制 — 从视频码流提取 B 站直播 AI 字幕，按分段保存同名 .vtt，回放时可开关字幕",
+      "✅ 自动分段轮转 — PK 或分辨率变更时自动切文件，减少花屏与损坏",
+      "✅ 多路并发录制 — 低配硬件上也能稳定多路同时录",
+      "✅ 故障自动恢复 — FLV 时间戳修复与断流重连，连接波动时尽量不中断"
+    ],
+    "install": {
+      "title": "快速开始",
+      "text": "二进制 从 Releases 下载对应平台文件： bash chmod +x bilirec-linux-amd64 && ./bilirec-linux-amd64",
+      "code": ""
+    },
+    "stats": {
+      "stars": 177,
+      "forks": 8,
+      "openIssues": 7,
+      "language": "Go",
+      "license": "MIT",
+      "topics": [
+        "android",
+        "bilibili",
+        "bilibili-live",
+        "flv",
+        "hls",
+        "livestream",
+        "mobile",
+        "recorder",
+        "stream"
+      ],
+      "homepage": "https://bilirec.org",
+      "createdAt": "2025-12-30",
+      "pushedAt": "2026-12-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/286733985?v=4",
+      "latestRelease": {
+        "tag": "v0.5.0",
+        "publishedAt": "2026-12-12",
+        "url": "https://github.com/bilirec/bilirec/releases/tag/v0.5.0"
+      }
+    }
   }
 }

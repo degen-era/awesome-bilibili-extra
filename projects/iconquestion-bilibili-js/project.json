@@ -17,5 +17,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/iconquestion/bilibili-js",
+    "images": [
+      "https://user-images.githubusercontent.com/39425011/211202219-ba978730-7e8b-4136-8ae5-b87882ce563f.png"
+    ],
+    "summary": "Hello! This is my personal repository. Welcome!\n\n欢迎访问我的 BilibiliJS 代码库。这里收集了一些我自己写过的 JavaScript 脚本和相关规则，主要用于个人学习、娱乐和日常使用。\n\n本项目更新完全随机，仅供个人学习娱乐使用。脚本质量不作任何保证，也不对任何违反平台使用规定所造成的影响负责。",
+    "features": [],
+    "install": {
+      "title": "下载与使用",
+      "text": "如果只想下载文件，可以直接从 GitHub 仓库主页下载。 如果希望将脚本添加到浏览器并保持更新，推荐从我的 Greasy Fork 主页安装： https://greasyfork.org/zh-CN/users/1000124-iconquestion 也可以访问我的 GitHub Pages 主页： https://iconquestion.github.io/BilibiliJS/",
+      "code": ""
+    },
+    "stats": {
+      "stars": 8,
+      "forks": 2,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-helper",
+        "javascript",
+        "js"
+      ],
+      "homepage": "https://iconquestion.github.io/bilibili-js/",
+      "createdAt": "2022-02-11",
+      "pushedAt": "2026-05-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/39425011?v=4",
+      "latestRelease": null
+    }
   }
 }

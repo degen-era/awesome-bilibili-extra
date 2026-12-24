@@ -18,5 +18,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/maxchang3/BiliScrollReverser",
+    "images": [
+      "https://raw.githubusercontent.com/maxchang3/BiliScrollReverser/main/assets/logo.gif"
+    ],
+    "summary": "优化 B 站视频音量调节在触控板上的体验，同时保留传统鼠标滚轮原有的操作方向。安装脚本后，在 B 站视频全屏界面中，使用触控板向下滚动将降低音量（未安装时为升高），切换回鼠标时则无需改变操作习惯。",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "[Greasyfork] [Github Release] [Github Pages]",
+      "code": ""
+    },
+    "stats": {
+      "stars": 6,
+      "forks": 1,
+      "openIssues": 1,
+      "language": "Svelte",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "tampermonkey",
+        "tampermonkey-userscript",
+        "userscript"
+      ],
+      "homepage": null,
+      "createdAt": "2023-03-09",
+      "pushedAt": "2026-08-01",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/36927158?v=4",
+      "latestRelease": {
+        "tag": "v3.0.3",
+        "publishedAt": "2026-01-16",
+        "url": "https://github.com/maxchang3/BiliScrollReverser/releases/tag/v3.0.3"
+      }
+    }
   }
 }

@@ -18,5 +18,51 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/imzusheng/bilibili-download",
+    "images": [
+      "https://raw.githubusercontent.com/imzusheng/bilibili-download/master/screenshots/02.png",
+      "https://raw.githubusercontent.com/imzusheng/bilibili-download/master/screenshots/03.png",
+      "https://raw.githubusercontent.com/imzusheng/bilibili-download/master/screenshots/01.png"
+    ],
+    "summary": "Bilibili Download bilibili视频下载Web平台，免登录，支持下载720p、480p、360p\n\n不需要登录，理论上bilibili上不登陆能看的视频都能下载\n\n支持个人视频(bv)、番剧(ep)、电视剧(ss)\n\nbash git clone https://gitee.com/imzusheng/bilibili-download.git cd ./bilibili-download npm i node app\n\n浏览器中打开http://localhost:3000",
+    "features": [
+      "下载普通视频",
+      "下载番剧视频",
+      "下载剧集视频",
+      "下载切换剧集",
+      "下载电影(额外付费除外)",
+      "基本视频信息",
+      "热门评论",
+      "下载封面",
+      "下载字幕",
+      "离线下载"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "浏览器中打开http://localhost:3000",
+      "code": "git clone https://gitee.com/imzusheng/bilibili-download.git\ncd ./bilibili-download\nnpm i\nnode app"
+    },
+    "stats": {
+      "stars": 7,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "bilibili-download",
+        "javascript",
+        "nodejs",
+        "protobuf"
+      ],
+      "homepage": null,
+      "createdAt": "2022-03-24",
+      "pushedAt": "2022-03-26",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/49048059?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -18,5 +18,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/stevenjoezhang/bilibili-downloader",
+    "images": [
+      "https://raw.githubusercontent.com/stevenjoezhang/bilibili-downloader/main/screenshot/electron.png",
+      "https://raw.githubusercontent.com/stevenjoezhang/bilibili-downloader/main/screenshot/tui.png"
+    ],
+    "summary": "基于 TypeScript 开发的 Bilibili 视频、弹幕下载器。支持 Electron 图形界面和命令行 TUI 两种模式。\n\n目前实现的功能： 根据视频 URL 查询视频详细信息并获取视频下载地址 根据视频 cid 获取视频弹幕的内容并支持转换下载格式（.xml 或 .ass） 下载视频和音频文件（格式分别为 .mp4 及 .m4a），支持断点续传 下载完成后支持自动使用 ffmpeg 合并视频和音频文件\n\n目前的局限性： 由于 Bilibili 限制，在未登录情况下只能获得低清晰度视频",
+    "features": [
+      "根据视频 URL 查询视频详细信息并获取视频下载地址",
+      "根据视频 cid 获取视频弹幕的内容并支持转换下载格式（.xml 或 .ass）",
+      "下载视频和音频文件（格式分别为 .mp4 及 .m4a），支持断点续传",
+      "下载完成后支持自动使用 ffmpeg 合并视频和音频文件",
+      "由于 Bilibili 限制，在未登录情况下只能获得低清晰度视频"
+    ],
+    "install": {
+      "title": "Mimi Downloader",
+      "text": "英文/English 基于 TypeScript 开发的 Bilibili 视频、弹幕下载器。支持 Electron 图形界面和命令行 TUI 两种模式。 功能 目前实现的功能： - 根据视频 URL 查询视频详细信息并获取视频下载地址 - 根据视频 cid 获取视频弹幕的内容并支持转换下载格式（.xml 或 .ass） - 下载视频和音频文件（格式分别为 .mp4 及 .m4a），支持断点续传 - 下载完成后支持自动使用 ffmpeg 合并视频和音频文件 目前的局限性： - 由于 Bilibili 限制，在未登录情况下只能获得低清晰度视频 使用方法 你需要安装 Git 和 Node.js（以及 npm）来运行本程序。 本程序的一个重要依赖是 Electron，如果你所在的网络环境受到限制，请先设置如下环境变量，再执行后面的命令，以通过镜像安装之： 在命令行输入： bash",
+      "code": "export ELECTRON_MIRROR=\"https://npmmirror.com/mirrors/electron/\" # 一般的 *NIX 命令行\nset ELECTRON_MIRROR=https://npmmirror.com/mirrors/electron/ # 使用 Windows CMD 命令行\n$env:ELECTRON_MIRROR=\"https://npmmirror.com/mirrors/electron/\" # Windows PowerShell"
+    },
+    "stats": {
+      "stars": 599,
+      "forks": 71,
+      "openIssues": 7,
+      "language": "TypeScript",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili",
+        "danmaku",
+        "electron-app",
+        "video-downloader"
+      ],
+      "homepage": null,
+      "createdAt": "2018-05-08",
+      "pushedAt": "2026-12-02",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/16272760?v=4",
+      "latestRelease": null
+    }
   }
 }

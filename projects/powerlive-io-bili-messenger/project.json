@@ -18,5 +18,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/powerlive-io/bili-messenger",
+    "images": [
+      "https://raw.githubusercontent.com/powerlive-io/bili-messenger/main/screenshot.png"
+    ],
+    "summary": "Bilibili 舰长私信群发助手 整理大航海名单、编写私信模板、分发兑换码，让舰长福利发放更省心。\n\n下载软件 · 快速上手 · 问题反馈 · 构建与测试\n\nv2.0 原生版在 macOS 上使用本地数据的实际主界面。直播间信息与历史趋势需要联网加载，展示结果取决于数据源。\n\n前往 GitHub Releases，按操作系统和处理器架构选择对应文件，并参考该版本的发布说明安装。\n\nmacOS：下载 BiliMessenger-macOS.zip，解压后打开应用。 Windows x64（新版工作流提供两种形式）： - BiliMessenger-Windows-x64.exe：免安装单文件，下载后直接运行，无需附带 DLL 或另装 Visual C++ 运行库。 - BiliMessenger-Windows-x64-Setup.exe：安装程序，为当前用户安装，创建开始菜单快捷方式，可选桌面快捷方式，并支持卸载。 Linux：请参考构建与测试从源码编译。\n\nWindows 两种形式共用 %APPDATA%\\bilimessenger 中的用户数据；免安装不代表数据保存在 exe 旁，卸载安装版也不会删除用户数据。旧版本的下载文件以对应 Release 为准。",
+    "features": [],
+    "install": {
+      "title": "下载与安装",
+      "text": "前往 GitHub Releases，按操作系统和处理器架构选择对应文件，并参考该版本的发布说明安装。 - macOS：下载 BiliMessenger-macOS.zip，解压后打开应用。 - Windows x64（新版工作流提供两种形式）： - BiliMessenger-Windows-x64.exe：免安装单文件，下载后直接运行，无需附带 DLL 或另装 Visual C++ 运行库。 - BiliMessenger-Windows-x64-Setup.exe：安装程序，为当前用户安装，创建开始菜单快捷方式，可选桌面快捷方式，并支持卸载。 - Linux：请参考构建与测试从源码编译。 Windows 两种形式共用 %APPDATA%\\bilimessenger 中的用户数据；免安装不代表数据保存在 exe 旁，卸载安装版也不会删除用户数据。旧版本的下载文件以对应 Release 为准。 本 README 介绍当前源码中的 v2.0 原生版，基于 C99 + CUI 构建，不再依赖 Electron。已发布版本可能与截图、功能说明不同，需要体验当前源码时请自行构建。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 58,
+      "forks": 9,
+      "openIssues": 4,
+      "language": "C",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-09-04",
+      "pushedAt": "2026-12-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/249319240?v=4",
+      "latestRelease": {
+        "tag": "v2.1.1",
+        "publishedAt": "2026-12-19",
+        "url": "https://github.com/powerlive-io/bili-messenger/releases/tag/v2.1.1"
+      }
+    }
   }
 }

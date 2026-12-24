@@ -18,5 +18,48 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/MrBZBZ/Bilibili-Video-Downloader",
+    "images": [
+      "https://raw.githubusercontent.com/MrBZBZ/Bilibili-Video-Downloader/main/GUI.jpg",
+      "https://raw.githubusercontent.com/MrBZBZ/Bilibili-Video-Downloader/main/qr.jpg",
+      "https://raw.githubusercontent.com/MrBZBZ/Bilibili-Video-Downloader/main/edge1.jpg",
+      "https://raw.githubusercontent.com/MrBZBZ/Bilibili-Video-Downloader/main/edge2.jpg",
+      "https://raw.githubusercontent.com/MrBZBZ/Bilibili-Video-Downloader/main/edge3.jpg",
+      "https://raw.githubusercontent.com/MrBZBZ/Bilibili-Video-Downloader/main/edge4.jpg"
+    ],
+    "summary": "💪解析视频地址：输入BV号以后可下载视频到本地 💪Cookie登录：可以使用B站Cookie发送请求从而下载到高清视频 💪支持扫码登录，快捷获取账号Cookie 💪清晰度选择：Cookie登录以后可以下载任意清晰度视频(4K等需要大会员的画质需要鉴权，使用大会员账号即可) 💪配置保存：可以保存Cookie，不用每次打开软件都输一遍",
+    "features": [
+      "💪解析视频地址：输入BV号以后可下载视频到本地",
+      "💪Cookie登录：可以使用B站Cookie发送请求从而下载到高清视频",
+      "💪支持扫码登录，快捷获取账号Cookie",
+      "💪清晰度选择：Cookie登录以后可以下载任意清晰度视频(4K等需要大会员的画质需要鉴权，使用大会员账号即可)",
+      "💪配置保存：可以保存Cookie，不用每次打开软件都输一遍"
+    ],
+    "install": {
+      "title": "Bilibili-Video-Downloader",
+      "text": "可以解析下载B站高清视频",
+      "code": ""
+    },
+    "stats": {
+      "stars": 3,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-02-15",
+      "pushedAt": "2024-08-10",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/121741548?v=4",
+      "latestRelease": {
+        "tag": "2.0",
+        "publishedAt": "2024-08-10",
+        "url": "https://github.com/MrBZBZ/Bilibili-Video-Downloader/releases/tag/2.0"
+      }
+    }
   }
 }

@@ -17,5 +17,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/kkkunny/blt",
+    "images": [
+      "https://github.com/kkkunny/blt/raw/refs/heads/master/doc/screenshot.webp"
+    ],
+    "summary": "一款由flutter实现的第三方哔哩哔哩客户端 for Android TV\n\n优先完善基础功能，暂无稳定性和性能保障！\n\nbilibili-API-collect",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 546,
+      "forks": 18,
+      "openIssues": 9,
+      "language": "Dart",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-10-25",
+      "pushedAt": "2026-09-30",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/51853085?v=4",
+      "latestRelease": {
+        "tag": "v0.12.1",
+        "publishedAt": "2026-09-28",
+        "url": "https://github.com/kkkunny/blt/releases/tag/v0.12.1"
+      }
+    }
   }
 }

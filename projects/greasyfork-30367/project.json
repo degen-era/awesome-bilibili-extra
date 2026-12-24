@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "B站H5播放器全屏模式下实时显示当前系统时间和播放进度",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 2746,
+      "dailyInstalls": 0,
+      "rating": 73.1,
+      "goodRatings": 27,
+      "version": "3.4.4",
+      "createdAt": "2017-06-06",
+      "pushedAt": "2022-08-03",
+      "author": "AnnAngela",
+      "supportUrl": null
+    }
   }
 }

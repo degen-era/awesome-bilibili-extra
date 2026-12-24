@@ -17,5 +17,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Ikaros-521/bilibili_gift_screenshot",
+    "images": [],
+    "summary": "程序名：B站送礼截图 主旨：记录B站观众送礼时的屏幕情况（如：操作截图、礼物特效、礼物弹幕等） 功能：用于哔哩哔哩直播时，用户送礼物时触发截图，可自定义截图区域\n\npython：3.10.10 操作系统：win11",
+    "features": [],
+    "install": {
+      "title": "使用",
+      "text": "安装依赖 pip install requirements.txt 运行webui python webui.py，启动后自动打开浏览器访问webui页面，完成配置后点击保存配置，再一键运行即可。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 17,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-02-15",
+      "pushedAt": "2024-04-08",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/40910637?v=4",
+      "latestRelease": {
+        "tag": "v0.0.2",
+        "publishedAt": "2024-04-08",
+        "url": "https://github.com/Ikaros-521/bilibili_gift_screenshot/releases/tag/v0.0.2"
+      }
+    }
   }
 }

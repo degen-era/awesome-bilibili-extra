@@ -18,5 +18,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/YeZC/bilibili",
+    "images": [],
+    "summary": "高仿Bilibili",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 2,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Kotlin",
+      "license": "Apache-2.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-05-20",
+      "pushedAt": "2022-07-06",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/36982380?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -17,5 +17,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/MehverSynRGB/BiliBili-EasyCopy",
+    "images": [
+      "https://github.com/MehverSynRGB/BiliBili-EasyCopy/raw/main/docs/icon/256.png"
+    ],
+    "summary": "BiliBili-去文本复制水印 v1.3\n\n本脚本方便复制 B 站图文中权利人明确允许复制的部分，例如获得许可的教程代码、网址等字段，避免复制时附加额外信息。\n\n代码、网址仅为示例，并不表示默认获得授权；使用前请核实权利人的明确许可，并遵守许可条款及署名、标明来源等要求。 禁止未经授权转载、冒名发布或进行其他侵权行为。 本脚本不赋予第三方内容的使用权，也不判断内容是否获得授权；移除复制时的附加信息不免除你的相关义务。 本软件的许可证不授权使用第三方内容。",
+    "features": [],
+    "install": {
+      "title": "使用范围与注意事项",
+      "text": "- 代码、网址仅为示例，并不表示默认获得授权；使用前请核实权利人的明确许可，并遵守许可条款及署名、标明来源等要求。 - 禁止未经授权转载、冒名发布或进行其他侵权行为。 - 本脚本不赋予第三方内容的使用权，也不判断内容是否获得授权；移除复制时的附加信息不免除你的相关义务。 - 本软件的许可证不授权使用第三方内容。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 20,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "BSD-3-Clause",
+      "topics": [
+        "bilibili",
+        "greasyfork",
+        "mitnc",
+        "mitnc-1-0",
+        "no-claude",
+        "synrgb",
+        "tampermonkey",
+        "userscript"
+      ],
+      "homepage": "https://greasyfork.org/scripts/464155",
+      "createdAt": "2023-04-16",
+      "pushedAt": "2026-12-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/89120427?v=4",
+      "latestRelease": {
+        "tag": "v1.3",
+        "publishedAt": "2026-12-22",
+        "url": "https://github.com/MehverSynRGB/BiliBili-EasyCopy/releases/tag/v1.3"
+      }
+    }
   }
 }

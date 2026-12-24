@@ -17,5 +17,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Raven-tu/bili_live_bitrate_ug",
+    "images": [],
+    "summary": "这是一个猴油脚本，用于在哔哩哔哩直播页面上显示直播流的平均码率。通过计算一段时间内的平均码率，帮助用户了解当前直播的清晰度和稳定性。",
+    "features": [
+      "在哔哩哔哩直播间显示实时平均码率。",
+      "帮助用户判断当前网络环境下最佳的观看画质。"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "- 确保你的浏览器安装了用户脚本管理器，例如 Tampermonkey (Chrome) 或 Greasemonkey (Firefox)。 - 安装地址： - greasyfork (推荐) - GitHub",
+      "code": ""
+    },
+    "stats": {
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 5,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili-live",
+        "tampermonkey"
+      ],
+      "homepage": null,
+      "createdAt": "2025-05-24",
+      "pushedAt": "2026-01-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/23189615?v=4",
+      "latestRelease": null
+    }
   }
 }

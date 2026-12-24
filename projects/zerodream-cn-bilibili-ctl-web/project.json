@@ -18,5 +18,47 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/ZeroDream-CN/bilibili-ctl-web",
+    "images": [
+      "https://user-images.githubusercontent.com/34357771/137756642-19f9a28e-0e5c-4820-9327-b6577e128d51.png",
+      "https://user-images.githubusercontent.com/34357771/137757549-273a9b9b-8859-4581-a34f-b8372e9f859a.png"
+    ],
+    "summary": "Bilibili 评论管理工具，帮助你自动清理不想要的评论内容，支持关键字、黑名单以及正则表达式匹配。\n\n如果你遇到过 B 站的黑名单数量不够用，屏蔽功能不够智能，或者你想屏蔽某些评论但是又不想屏蔽某个人，那么这个工具将可以很方便的帮助你完成这个工作。它通过不断读取评论列表，当发现有评论符合你设定的规则时，就会自动删除该评论，对于拥有大量粉丝的 UP 主来说将是一个非常方便的功能，你不再需要手动去清理那些让人血压飙升的评论，一切都交由这个工具来完成。",
+    "features": [
+      "接入 DeepSeek 智能删除评论（新功能）",
+      "按指定用户名或 UID 屏蔽评论",
+      "根据关键字屏蔽评论",
+      "使用正则表达式匹配评论",
+      "忽略指定用户评论（白名单）",
+      "一键从 Bilibili 导入黑名单",
+      "仅监控/不监控指定视频",
+      "可配置的监控时间"
+    ],
+    "install": {
+      "title": "如何使用",
+      "text": "一键懒人包（Windows） 首先你需要下载 Bilibili-Ctl-Windows 并解压到你的电脑上，然后运行 启动.cmd 即可。 如果出现 VCRUNTIME1401.dll 丢失的情况，请下载 Visual C++ 运行时 并安装。 手动搭建 首先你需要准备以下环境： PHP 7 或更高版本 PDO MySQL 或 PDO SQLite 扩展 Swoole 扩展或 Swoole Cli 工具 PHP Redis 扩展（可选） Redis（可选） MySQL（可选） 然后，将本项目克隆到你的网站根目录并设置权限： 修改 Nginx 或 Apache 配置文件，将网站根目录指向到 public 目录，然后重启 Nginx 或 Apache 服务。 Nginx 配置示例 以下是配置文件示例（以 your-domain.com 域名为例）： 接着，访问你的网站，按照页面上的提示，输入数据库、缓存以及管理员信息，然后进行安装。 安装完成后，使用 systemd 或 screen 等其他方式在后台运行 php daemon.php 即可。 Systemd 示例 以下是 Systemd ",
+      "code": "cd /data/wwwroot/your-web-site.com/\ngit clone https://github.com/ZeroDream-CN/bilibili-ctl-web.git .\nchown -R www:www *"
+    },
+    "stats": {
+      "stars": 15,
+      "forks": 0,
+      "openIssues": 1,
+      "language": "PHP",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-09-03",
+      "pushedAt": "2025-04-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/44369348?v=4",
+      "latestRelease": {
+        "tag": "1.0.3",
+        "publishedAt": "2025-04-03",
+        "url": "https://github.com/ZeroDream-CN/bilibili-ctl-web/releases/tag/1.0.3"
+      }
+    }
   }
 }

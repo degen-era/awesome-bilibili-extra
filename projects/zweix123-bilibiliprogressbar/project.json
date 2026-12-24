@@ -17,5 +17,30 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/zweix123/BilibiliProgressBar",
+    "images": [
+      "https://cdn.jsdelivr.net/gh/zweix123/BilibiliProgressBar/resource/image/result_csapp.png",
+      "https://cdn.jsdelivr.net/gh/zweix123/BilibiliProgressBar/resource/image/result_jyy.png"
+    ],
+    "summary": "众所周知，哔哩哔哩是一个学习的地方，这个脚本能为哔哩哔哩合集类、订阅类视频提供一个总进度条，让你的学习不再迷茫",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 1,
+      "forks": 1,
+      "openIssues": 1,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-08-22",
+      "pushedAt": "2023-10-29",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/74446314?v=4",
+      "latestRelease": null
+    }
   }
 }

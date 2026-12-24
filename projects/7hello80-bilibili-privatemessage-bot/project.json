@@ -18,5 +18,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/7Hello80/Bilibili_PrivateMessage_Bot",
+    "images": [
+      "https://raw.githubusercontent.com/7Hello80/Bilibili_PrivateMessage_Bot/main/image/vx.png",
+      "https://raw.githubusercontent.com/7Hello80/Bilibili_PrivateMessage_Bot/main/image/alipay.jpg"
+    ],
+    "summary": "[](https://www.python.org/downloads/) [](LICENSE) [](https://github.com/7Hello80/BilibiliPrivateMessageBot/stargazers) [](https://github.com/7Hello80/BilibiliPrivateMessageBot/network/members)\n\n一款功能强大的 Bilibili 私信自动回复机器人，支持关键词自动回复、多账号管理、插件系统等功能\n\n功能特性 • 快速开始 • 配置说明 • 插件开发 • 常见问题",
+    "features": [
+      "📲 移动端管理机器人账号",
+      "🔄 实时查看私信回复记录",
+      "⚙️ 配置关键词回复规则",
+      "📊 监控机器人运行状态",
+      "🔔 接收消息通知"
+    ],
+    "install": {
+      "title": "🚀 快速开始",
+      "text": "环境要求 - Python 3.12 或更高版本 - pip (Python 包管理器) - 现代浏览器 (Chrome/Firefox/Edge 等) 安装步骤 1. 克隆项目 2. 安装依赖 3. 启动服务 bash",
+      "code": "git clone https://github.com/7Hello80/Bilibili_PrivateMessage_Bot\ncd Bilibili_PrivateMessage_Bot"
+    },
+    "stats": {
+      "stars": 35,
+      "forks": 4,
+      "openIssues": 4,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-09-07",
+      "pushedAt": "2026-11-07",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/221005642?v=4",
+      "latestRelease": {
+        "tag": "V1.1.4",
+        "publishedAt": "2026-11-01",
+        "url": "https://github.com/7Hello80/Bilibili_PrivateMessage_Bot/releases/tag/V1.1.4"
+      }
+    }
   }
 }

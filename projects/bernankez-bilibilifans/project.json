@@ -17,5 +17,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Bernankez/BilibiliFans",
+    "images": [],
+    "summary": "点击 bilibili-fans.keke.cc 开始制作🎉",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 14,
+      "forks": 2,
+      "openIssues": 2,
+      "language": "Vue",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "fans-card"
+      ],
+      "homepage": "https://bilibili-fans.keke.cc",
+      "createdAt": "2022-08-31",
+      "pushedAt": "2024-10-18",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/23058788?v=4",
+      "latestRelease": {
+        "tag": "v1.1.1",
+        "publishedAt": "2024-10-18",
+        "url": "https://github.com/Bernankez/BilibiliFans/releases/tag/v1.1.1"
+      }
+    }
   }
 }

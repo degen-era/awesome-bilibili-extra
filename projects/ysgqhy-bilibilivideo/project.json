@@ -17,5 +17,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/YsGqHY/BilibiliVideo",
+    "images": [
+      "https://raw.githubusercontent.com/YsGqHY/BilibiliVideo/master/images/b55448b2819aee143bb2b9cd5aa4dd98.jpg",
+      "https://raw.githubusercontent.com/YsGqHY/BilibiliVideo/master/images/weixin.png",
+      "https://raw.githubusercontent.com/YsGqHY/BilibiliVideo/master/images/zhifubao.png"
+    ],
+    "summary": "一个让 Minecraft 与哔哩哔哩无缝对接的全功能插件\n\n[](LICENSE) [](https://kotlinlang.org) [](https://taboolib.org) [](https://github.com/BingZi-233/BilibiliVideo)\n\n让玩家在游戏内直接完成 B 站账号绑定、三连检测、奖励领取等操作\n\n功能特性 • 快速开始 • 命令系统 • 配置指南 • 开发文档\n\nBilibiliVideo 是一个基于 TabooLib 6.3.0-afd75a7 框架开发的 Minecraft 服务器插件，为服务器提供完整的哔哩哔哩平台集成能力。每个玩家可以独立登录自己的 B 站账号，在游戏内完成视频三连检测、领取奖励等互动功能。\n\n🗺️ 游戏内二维码登录 - 创新性地使用地图物品展示 B 站登录二维码 👥 多账户隔离系统 - 每位玩家使用独立的 B 站账号，数据完全隔离 ⚡ 异步架构 - 所有网络请求异步执行，不影响服务器性能 🎁 灵活奖励系统 - 基于 Kether 脚本引擎，支持自定义奖励逻辑 🛡️ 风控规避机制 - 内置 buvid3 参数管理，保证请求稳定性 🗄️ 双数据库支持 - SQLite 开箱即用，可切换至 MySQL",
+    "features": [
+      "🗺️ 游戏内二维码登录 - 创新性地使用地图物品展示 B 站登录二维码",
+      "👥 多账户隔离系统 - 每位玩家使用独立的 B 站账号，数据完全隔离",
+      "⚡ 异步架构 - 所有网络请求异步执行，不影响服务器性能",
+      "🎁 灵活奖励系统 - 基于 Kether 脚本引擎，支持自定义奖励逻辑",
+      "🛡️ 风控规避机制 - 内置 buvid3 参数管理，保证请求稳定性",
+      "🗄️ 双数据库支持 - SQLite 开箱即用，可切换至 MySQL"
+    ],
+    "install": {
+      "title": "🚀 快速开始",
+      "text": "📋 环境要求 | 组件 | 版本要求 | |------|----------| | Minecraft 服务端 | Bukkit/Spigot/Paper (推荐 1.12+) | | Java | JRE 8 或更高版本 | | TabooLib | 6.3.0-afd75a7 (自动加载) | | 数据库 | SQLite (默认) 或 MySQL 5.7+ | 📥 安装步骤 1. 下载插件 2. 放置插件文件 3. 启动服务器 插件会自动创建配置文件和数据库： 4. 验证安装 在控制台或游戏内执行： ---",
+      "code": "# 从 Releases 页面下载最新版本\n   wget https://github.com/BingZi-233/BilibiliVideo/releases/download/v2.0.0-beta/BilibiliVideo-2.0.0-beta.jar"
+    },
+    "stats": {
+      "stars": 10,
+      "forks": 7,
+      "openIssues": 0,
+      "language": "Kotlin",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-08-31",
+      "pushedAt": "2026-10-08",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/67975790?v=4",
+      "latestRelease": {
+        "tag": "v2.0.7-beta7-25a5b54",
+        "publishedAt": "2026-10-08",
+        "url": "https://github.com/YsGqHY/BilibiliVideo/releases/tag/v2.0.7-beta7-25a5b54"
+      }
+    }
   }
 }

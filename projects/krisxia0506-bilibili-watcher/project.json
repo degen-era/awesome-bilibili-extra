@@ -20,5 +20,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/krisxia0506/bilibili-watcher",
+    "images": [],
+    "summary": "Bilibili Watcher 是一个开源的 Bilibili 视频观看时长追踪与分析工具。它能够自动记录你在 Bilibili 上观看某个视频的时长数据，并通过直观的图表和数据分析，帮助你了解自己的观看习惯和偏好。\n\n📊 数据可视化：提供直观的观看时长统计图表 🔄 自动同步：定时自动同步 Bilibili 观看进度 🌙 深色模式：支持浅色/深色主题切换 📱 响应式设计：完美适配桌面和移动设备 🔒 数据安全：本地部署，数据完全掌握在自己手中",
+    "features": [
+      "📊 数据可视化：提供直观的观看时长统计图表",
+      "🔄 自动同步：定时自动同步 Bilibili 观看进度",
+      "🌙 深色模式：支持浅色/深色主题切换",
+      "📱 响应式设计：完美适配桌面和移动设备",
+      "🔒 数据安全：本地部署，数据完全掌握在自己手中"
+    ],
+    "install": {
+      "title": "使用场景",
+      "text": "1. 个人时间管理 - 追踪每日/每周/每月的视频观看时长 - 分析观看习惯，优化时间分配 - 了解自己最常观看的内容类型 2. 学习进度追踪 - 记录学习类视频的观看时长 - 分析学习效率和专注度 - 制定合理的学习计划",
+      "code": ""
+    },
+    "stats": {
+      "stars": 77,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Go",
+      "license": "Apache-2.0",
+      "topics": [
+        "bilibili",
+        "go",
+        "remix"
+      ],
+      "homepage": "https://krisxia0506.github.io/bilibili-watcher",
+      "createdAt": "2025-05-05",
+      "pushedAt": "2025-05-13",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/81072038?v=4",
+      "latestRelease": null
+    }
   }
 }

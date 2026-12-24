@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "为什么要单独写个脚本呢？因为自动连播就是个傻逼……",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 1997,
+      "dailyInstalls": 0,
+      "rating": 78.5,
+      "goodRatings": 14,
+      "version": "1.0.6",
+      "createdAt": "2021-09-12",
+      "pushedAt": "2022-07-25",
+      "author": "神代綺凛",
+      "supportUrl": null
+    }
   }
 }

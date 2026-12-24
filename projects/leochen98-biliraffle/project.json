@@ -18,5 +18,40 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/LeoChen98/BiliRaffle",
+    "images": [],
+    "summary": "[](https://github.com/LeoChen98/BiliRaffle/releases) [](https://github.com/LeoChen98/BiliRaffle/issues) [](https://github.com/LeoChen98/BiliRaffle/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) []() []() []() [](https://github.com/LeoChen98/BiliRaffle/blob/master/LICENSE)\n\n框架|版本|依赖|备注 ---|---|---|--- .net framework|≥4.8|Newtonsoft.Json (≥ 13.0.2)QRCoder (≥ 1.4.3)|（无）",
+    "features": [],
+    "install": {
+      "title": "获取与使用",
+      "text": "从下载地址下载压缩包，全部解压后运行BiliRaffle.exe即可。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 143,
+      "forks": 14,
+      "openIssues": 10,
+      "language": "C#",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-api",
+        "bilibili-raffle",
+        "bilibili-tool"
+      ],
+      "homepage": "https://www.zhangbudademao.com",
+      "createdAt": "2019-08-25",
+      "pushedAt": "2024-07-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/26154152?v=4",
+      "latestRelease": {
+        "tag": "1.0.22.24",
+        "publishedAt": "2024-04-16",
+        "url": "https://github.com/LeoChen98/BiliRaffle/releases/tag/1.0.22.24"
+      }
+    }
   }
 }

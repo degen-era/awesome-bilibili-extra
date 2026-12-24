@@ -17,5 +17,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lrzjbyx/Bilibili_video_convert_pdf",
+    "images": [
+      "https://raw.githubusercontent.com/lrzjbyx/Bilibili_video_convert_pdf/main/resource/cookie.png",
+      "https://raw.githubusercontent.com/lrzjbyx/Bilibili_video_convert_pdf/main/resource/video.jpg",
+      "https://raw.githubusercontent.com/lrzjbyx/Bilibili_video_convert_pdf/main/resource/pdf.jpg"
+    ],
+    "summary": "下载哔哩哔哩视频 视频转成关键帧PDF 默认下载支持格式中清晰度最高的",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "Python 3.9.6",
+      "code": "conda create -n venv python==3.9.6\n    conda activate venv\n    git clone https://github.com/lrzjbyx/Bilibili_video_convert_pdf.git\n    cd Bilibili_video_convert_pdf\n    pip install -r requirements.txt"
+    },
+    "stats": {
+      "stars": 15,
+      "forks": 2,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "bilibili-api",
+        "bilibili-download",
+        "pdf-converter",
+        "video-downloader"
+      ],
+      "homepage": null,
+      "createdAt": "2022-09-02",
+      "pushedAt": "2023-02-26",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/48800951?v=4",
+      "latestRelease": null
+    }
   }
 }

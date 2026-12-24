@@ -17,5 +17,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/jiran214/chatBilibili",
+    "images": [
+      "https://raw.githubusercontent.com/jiran214/chatBilibili/master/public/image-20230409211417238.png",
+      "https://raw.githubusercontent.com/jiran214/chatBilibili/master/public/image-20230409211640365.png",
+      "https://raw.githubusercontent.com/jiran214/chatBilibili/master/public/image-20230409212218735.png",
+      "https://raw.githubusercontent.com/jiran214/chatBilibili/master/public/image-20230409213138401.png",
+      "https://raw.githubusercontent.com/jiran214/chatBilibili/master/public/Snipaste_2023-04-17_16-41-23.png"
+    ],
+    "summary": "基于embedding和ChatGPT3.5，实时生成B站视频概要，同时支持和视频内容聊天",
+    "features": [],
+    "install": {
+      "title": "安装配置",
+      "text": "在backend目录下创建配置文件config.int模板(该项目所有配置信息都在这)",
+      "code": "git clone https://github.com/jiran214/chatBilibili.git\ncd backend\npip install -r .\\requirements.txt\npython ./main\n\n访问 host:port/docs 接口调试文档"
+    },
+    "stats": {
+      "stars": 32,
+      "forks": 8,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "chatgpt",
+        "embedding",
+        "fastapi",
+        "gpt",
+        "gpt-3",
+        "openai"
+      ],
+      "homepage": null,
+      "createdAt": "2023-04-08",
+      "pushedAt": "2023-04-18",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/68210837?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -17,5 +17,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Ninzore/bilibili-captain",
+    "images": [],
+    "summary": "用来操作B站的一些功能。基本来自于web端接口。 提供接口的返回值类型（还是比较可靠的\n\ntypescript import {BiliCapt} from \"bilicaptain\"; // 导入全部 BiliCapt.Live ...\n\n// 按需导入 import {Live, User, Login, Video, Comment, Dynamic, Message, BiliCredential} from \"bilicaptain\";",
+    "features": [],
+    "install": {
+      "title": "Usage",
+      "text": "",
+      "code": "import {BiliCapt} from \"bilicaptain\";  // 导入全部\nBiliCapt.Live ...\n\nor\n\n// 按需导入\nimport {Live, User, Login, Video, \nComment, Dynamic, Message, BiliCredential} from \"bilicaptain\";"
+    },
+    "stats": {
+      "stars": 19,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "topics": [
+        "bilibili",
+        "bilibili-api"
+      ],
+      "homepage": null,
+      "createdAt": "2021-08-19",
+      "pushedAt": "2026-08-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/33434617?v=4",
+      "latestRelease": {
+        "tag": "0.6.5",
+        "publishedAt": "2023-12-24",
+        "url": "https://github.com/Ninzore/bilibili-captain/releases/tag/0.6.5"
+      }
+    }
   }
 }

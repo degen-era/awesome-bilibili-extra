@@ -18,5 +18,60 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/locez/bilihud",
+    "images": [
+      "https://raw.githubusercontent.com/locez/bilihud/main/screenshots/normal.png",
+      "https://raw.githubusercontent.com/locez/bilihud/main/screenshots/passthrough.png",
+      "https://raw.githubusercontent.com/locez/bilihud/main/screenshots/live-control.png"
+    ],
+    "summary": "[](https://pypi.org/project/bilihud/) [](https://github.com/locez/bilihud/actions/workflows/test.yml) [](https://github.com/locez/bilihud/releases/latest) [](https://pypi.org/project/bilihud/) [](https://www.python.org/) [](https://github.com/locez/bilihud) [](https://opensource.org/licenses/MIT)\n\nBiliHUD 是一个基于 PyQt6 和 blivedm 的跨平台 B 站直播弹幕阅读器。它可以在 Linux KDE 全屏游戏上方显示弹幕，也可以在 Windows 和 macOS 上使用通用 Qt 窗口；所有平台都支持将弹幕同步到 OBS 浏览器源。\n\n[!NOTE] 项目仍在快速迭代，目前只在有限环境下测试。如果遇到问题，欢迎提交 Issue。\n\n| 一般模式 | 游戏穿透模式 | 直播控制与 OBS | | --- | --- | --- | | | | |",
+    "features": [
+      "实时显示 B 站直播间弹幕，展示用户名、粉丝牌等级、财富/荣耀等级和大航海标识。",
+      "支持连接和断开直播间。",
+      "支持发送普通弹幕和直播间表情。",
+      "读取并显示 B 站弹幕表情，支持纯表情和行内表情。",
+      "提供半透明 overlay、全屏穿透和普通窗口模式。",
+      "支持按用户等级显示不同颜色。",
+      "支持扫码登录，并将会话凭证保存到系统 keyring。",
+      "读取历史标题和当前分区，更新标题与分区。",
+      "开始/停止直播，并展示 RTMP/SRT 推流地址和密钥。",
+      "通过 OBS WebSocket 检查或启动 OBS，自动填入推流信息并开始推流。"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "发行版安装 Arch Linux 稳定版 bilihud 和开发版 bilihud-git 已发布到 AUR，推荐使用 paru 或其他 AUR helper： bash paru -S bilihud",
+      "code": ""
+    },
+    "stats": {
+      "stars": 72,
+      "forks": 6,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "danmaku",
+        "danmu",
+        "danmuji",
+        "danmuplayer",
+        "linux",
+        "livestreaming",
+        "macos",
+        "windows"
+      ],
+      "homepage": null,
+      "createdAt": "2025-12-20",
+      "pushedAt": "2026-11-28",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/9402092?v=4",
+      "latestRelease": {
+        "tag": "v0.7.2",
+        "publishedAt": "2026-11-10",
+        "url": "https://github.com/locez/bilihud/releases/tag/v0.7.2"
+      }
+    }
   }
 }

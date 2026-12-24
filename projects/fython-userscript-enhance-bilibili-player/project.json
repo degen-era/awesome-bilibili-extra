@@ -17,5 +17,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/fython/userscript-enhance-bilibili-player",
+    "images": [
+      "https://raw.githubusercontent.com/fython/userscript-enhance-bilibili-player/master/.github/screenshot.png"
+    ],
+    "summary": "[](https://github.com/fython/userscript-enhance-bilibili-player/blob/master/LICENSE)\n\n这是一个用于增强哔哩哔哩网页播放器使用体验的 Tampermonkey 插件。\n\n目前哔哩哔哩播放器增强插件实现的功能如下：\n\n按需隐藏原播放器菜单不常用的选项 复制当前播放位置的视频链接，可选 ?t=12h34m56s（时分秒）或 ?t=1234（秒数）不同的参数风格 以视频实际分辨率、不带弹幕，复制当前播放位置的视频截图 对当前播放内容进行录制 插件设置页面",
+    "features": [
+      "按需隐藏原播放器菜单不常用的选项",
+      "复制当前播放位置的视频链接，可选 ?t=12h34m56s（时分秒）或 ?t=1234（秒数）不同的参数风格",
+      "以视频实际分辨率、不带弹幕，复制当前播放位置的视频截图",
+      "对当前播放内容进行录制",
+      "插件设置页面"
+    ],
+    "install": {
+      "title": "使用场景",
+      "text": "其一：在播放器点击鼠标右键打开菜单，即可复制当前播放位置的视频链接发给你的朋友，对方打开这个链接时会直接跳转到指定位置，和 YouTube 的使用体验相同。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 35,
+      "forks": 2,
+      "openIssues": 5,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "tampermonkey",
+        "userscript",
+        "vue",
+        "webpack-userscript"
+      ],
+      "homepage": null,
+      "createdAt": "2020-03-14",
+      "pushedAt": "2023-03-04",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/3166782?v=4",
+      "latestRelease": null
+    }
   }
 }

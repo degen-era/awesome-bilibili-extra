@@ -17,5 +17,32 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/DarrenIce/bilibili-recording-go",
+    "images": [],
+    "summary": "定时录制，录制完成自动上传(自动上传功能后面再维护吧，目前不考虑了) 配合BaiduPCS-GO，可以定时上传到百度云并导出秒链方便分享 (请提前手动登录BaiduPCS-GO) 尽可能的开箱即用 支持哔哩哔哩、抖音、虎牙、BIGO直播",
+    "features": [
+      "定时录制，录制完成自动上传(自动上传功能后面再维护吧，目前不考虑了)",
+      "配合BaiduPCS-GO，可以定时上传到百度云并导出秒链方便分享 (请提前手动登录BaiduPCS-GO)",
+      "尽可能的开箱即用",
+      "支持哔哩哔哩、抖音、虎牙、BIGO直播"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 2,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Go",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2020-12-29",
+      "pushedAt": "2023-09-25",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/34674240?v=4",
+      "latestRelease": null
+    }
   }
 }

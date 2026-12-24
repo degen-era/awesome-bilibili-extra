@@ -18,5 +18,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/catlair/BiliOutils",
+    "images": [
+      "https://tva1.sinaimg.cn/large/008eGmZEly1gov9g3tzrnj30u00wj0tn.jpg"
+    ],
+    "summary": "[](https://github.com/catlair/BiliTools/blob/main/LICENSE) [](https://github.com/catlair/BiliTools/releases) [](https://github.com/catlair/BiliTools/pulls) [](https://github.com/catlair/BiliTools/issues) [](https://github.com/catlair/BiliTools/releases/latest) [](https://www.npmjs.com/package/bilioutils) [](https://npmmirror.com/package/bilioutils) [](https://packagephobia.com/result?p=bilioutils) [](https://hub.docker.com/repository/docker/catlair/bilioutils) [](https://hub.docker.com/repository/docker/catlair/bilioutils)",
+    "features": [],
+    "install": {
+      "title": "使用方法",
+      "text": "[!NOTE] 支持功能和使用方法请查看文档： 可能需要科技- https://bo.js.cool github page 镜像 - https://bilioutils.js.org",
+      "code": ""
+    },
+    "stats": {
+      "stars": 16,
+      "forks": 5,
+      "openIssues": 2,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-04-21",
+      "pushedAt": "2024-04-21",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/44313800?v=4",
+      "latestRelease": null
+    }
   }
 }

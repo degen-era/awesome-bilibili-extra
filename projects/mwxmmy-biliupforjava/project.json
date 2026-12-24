@@ -18,5 +18,40 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/mwxmmy/biliupforjava",
+    "images": [
+      "https://s1.ax1x.com/2022/12/23/zjCFN6.md.png",
+      "https://s1.ax1x.com/2022/12/23/zjCiAx.md.png",
+      "https://s1.ax1x.com/2022/12/23/zjCk4K.md.png",
+      "https://raw.githubusercontent.com/mwxmmy/biliupforjava/web_local//pub.idqqimg.com/wpa/images/group.png"
+    ],
+    "summary": "用于b站录播姬，mikufans录播姬，blrec的， 基于WebHook的全自动上传投稿工具\n\n本程序只负责录播文件上传投稿，不支持录制\n\n支持录制一个文件上传一个文件，减少硬盘使用空间\n\n支持直播弹幕转移到录播视频里（非压制进视频）(可能有风险)\n\n支持上传到b站云剪辑平台素材库进行剪辑投稿\n\n支持文件处理完后移动，可配合rclone,webdav上传到云盘\n\n适用于：NAS、服务器直播监控、录制及自动投稿，适配Windows 和 linux\n\n首先说明，本方法支持docker镜像方式部署。 本地化部署方式需要安装java17环境，具体方法为安装配置java17环境，下载运行包。进入运行包执行运行命令。\n\n运行文件下载地址持续更新： https://www.aliyundrive.com/s/8n4waHuh5sA\n\njava -Dserver.port=端口号 -Drecord.work-path=录播姬工作目录 -Drecord.userName=登录用户名 -Drecord.password=登录密码 -Duser.timezone=Asia/Shanghai -jar 程序文件名\n\n示例 java -Dserver.port=12380 -Drecord.work-path=E:\\rec -Drecord.userName=root -Drecord.password=123 -Duser.timezone=Asia/Shanghai -Dfile.encoding=UTF-8 -jar biliupfojava.war",
+    "features": [],
+    "install": {
+      "title": "录播投稿使用流程",
+      "text": "群号：697605055 首先说明，本方法支持docker镜像方式部署。 本地化部署方式需要安装java17环境，具体方法为安装配置java17环境，下载运行包。进入运行包执行运行命令。 安装录播姬 录播姬使用教程参考官网https://rec.danmuji.org/ 安装blrec 录播姬使用教程参考官网https://github.com/acgnhiki/blrec 安装上传插件 注意，此处的宿主机路径和录播姬的应一致。 如为blrec,此处的宿主机路径需要添加blrec文件存放目录，默认为/rec,则 宿主机路径/rec 对应 blrec 容器内存放路径 /rec 宿主机路径/xxxx/zzz 对应 blrec容器内存放路径 /xxxx/zzz 端口随意，注意默认无安全设置，可自定义账密登录，最好不要暴露公网，通过ssh隧道访问比较好 关于内存配置，插件最低内存需求为400M,若内存充足尽量配置512M以上或不配置限制 配置网络 录播姬配置webhookv2 上传插件配置 关联项目 - BililiveRecorder/BililiveRecorder mikufans录播姬",
+      "code": "运行文件下载地址持续更新：\nhttps://www.aliyundrive.com/s/8n4waHuh5sA\n\njava -Dserver.port=端口号 -Drecord.work-path=录播姬工作目录 -Drecord.userName=登录用户名 -Drecord.password=登录密码  -Duser.timezone=Asia/Shanghai -jar 程序文件名\n\n示例\njava -Dserver.port=12380  -Drecord.work-path=E:\\rec -Drecord.userName=root -Drecord.password=123  -Duser.timezone=Asia/Shanghai -Dfile.encoding=UTF-8 -jar biliupfojava.war\n\n录播姬配置webhookv2\nhttp://127.0.0.1:端口号/recordWebHook\nblrec配置webhook\nhttp://127.0.0.1:端口号/recordWebHook"
+    },
+    "stats": {
+      "stars": 56,
+      "forks": 10,
+      "openIssues": 3,
+      "language": "Java",
+      "license": "Apache-2.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-10-15",
+      "pushedAt": "2025-09-15",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/38792505?v=4",
+      "latestRelease": {
+        "tag": "1.4.1",
+        "publishedAt": "2025-09-15",
+        "url": "https://github.com/mwxmmy/biliupforjava/releases/tag/1.4.1"
+      }
+    }
   }
 }

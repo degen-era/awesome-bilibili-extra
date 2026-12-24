@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "修正Bilibili 账户已注销的主页链接，修改为 https://www.bilibili.com/list/$UID",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 448,
+      "dailyInstalls": 0,
+      "rating": 39.6,
+      "goodRatings": 3,
+      "version": "3.2.1",
+      "createdAt": "2025-03-04",
+      "pushedAt": "2026-10-27",
+      "author": "kaixinol",
+      "supportUrl": null
+    }
   }
 }

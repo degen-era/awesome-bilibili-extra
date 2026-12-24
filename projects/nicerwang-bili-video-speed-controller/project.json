@@ -17,5 +17,30 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/NicerWang/Bili_Video_Speed_Controller",
+    "images": [],
+    "summary": "2023/08-支持番剧速度调节 2023/07-由于B站限制，目前仅能支持0.25x至4x的速度调节 2022/09-已适配最新播放器\n\n适用于Bilibili新版网页播放器的速度控制插件，支持番剧与普通视频\n\n安装方法：（需要脚本管理软件，如tampermonkey等） 1. （推荐）从Greasyfork直接下载安装 2. 或从当前位置下载源代码\n\n默认为2倍速，再次点击2x(自定)即可设置自定义速度。\n\n即：每次选中自定义速度选项后，再次点击该选项即可修改速度。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 4,
+      "forks": 0,
+      "openIssues": 1,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "userscript"
+      ],
+      "homepage": null,
+      "createdAt": "2022-03-11",
+      "pushedAt": "2023-08-26",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/55972411?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -17,5 +17,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/xiaokexiang/bilibili_api",
+    "images": [],
+    "summary": "此脚本只用于学习、测试使用，请勿将此项目的任何内容用于商业或非法目的！本人概不负责！",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 6,
+      "forks": 5,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-04-20",
+      "pushedAt": "2022-04-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/34306228?v=4",
+      "latestRelease": null
+    }
   }
 }

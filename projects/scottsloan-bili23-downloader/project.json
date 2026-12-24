@@ -18,5 +18,51 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/ScottSloan/Bili23-Downloader",
+    "images": [
+      "https://bili23.scott-sloan.cn/logo.png",
+      "https://bili23.scott-sloan.cn/main_interface_cn.png",
+      "https://bili23.scott-sloan.cn/assets/sponsor_weixin.Bqpdl-if.png"
+    ],
+    "summary": "🌐&nbsp;&nbsp;简体中文&nbsp;&nbsp;English\n\n开源、免费、跨平台的 B 站视频下载工具\n\n| 特性 | 详细说明 | | :--- | :--- | | 🖥️ 跨平台支持 | 完美兼容 Windows（含 Win 7）、Linux 和 macOS 三大桌面操作系统。 | | 🎨 现代 UI 设计 | 基于 Fluent Design 设计语言，支持浅色 / 深色主题无缝切换，原生适配高分屏，并会记住窗口位置与大小，下次启动自动恢复。 | | 🚀 多线程与加速| 原生集成多线程并行下载、断点续传及网络异常自动重试机制，提供极致的下载速率，同时支持全局下载限速。因网络错误失败的任务会自动重新排队重试，间隔逐次延长并显示重试倒计时，可在设置中关闭或调整次数。 | | 🔗 多类型解析 | 全面支持：投稿视频、番剧、电影、课程、会员购课程、互动视频、音乐（au/am）、UP主空间、收藏夹、每周必看、订阅合集、追番追剧、稍后再看、历史记录等。 | | 🔍 批量与检索 | 支持一次粘贴多条投稿视频链接批量解析；个人空间、收藏夹、历史记录与稍后再看支持关键词搜索（可选择只筛选当前页或搜索全部内容）；解析完成后还可按预设条件自动勾选下载项；解析记录支持按标题、链接搜索，并可按内容类型筛选。 | | ⚙️ 音视频自定义| 画质：8K、4K、4K SDR 增强、HDR、杜比视界等 音质：Hi-Res 无损、杜比全景声等 编码：AVC、HEVC、AV1下载前可实时预览本次将要下载的媒体内容，所选编码不存在时会醒目提示实际下载的编码；这些选项也可直接在设置界面中调整并随配置保存。 | | 💬 弹幕与字幕 | 弹幕：xml、ass、json字幕：srt、lrc、txt、ass、json支持自定义弹幕与字幕样式、指定字幕语言，并可将 ass 格式的弹幕和字幕嵌",
+    "features": [],
+    "install": {
+      "title": "📥 下载地址",
+      "text": "当前提供两种下载方式，可按使用场景选择： - GitHub Releases - 适合访问 GitHub 较稳定的用户，获取最新发布版本。 - 官网下载（国内用户推荐） - 适合国内用户，通常访问更快、更稳定。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 10249,
+      "forks": 736,
+      "openIssues": 17,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [
+        "bili23",
+        "bilibili",
+        "bilibili-downloader",
+        "downloader",
+        "gui",
+        "linux",
+        "macos",
+        "pyside6",
+        "python",
+        "windows",
+        "wxpython"
+      ],
+      "homepage": "https://bili23.scott-sloan.cn/",
+      "createdAt": "2022-03-05",
+      "pushedAt": "2026-12-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/90490067?v=4",
+      "latestRelease": {
+        "tag": "v2.22.1",
+        "publishedAt": "2026-12-05",
+        "url": "https://github.com/ScottSloan/Bili23-Downloader/releases/tag/v2.22.1"
+      }
+    }
   }
 }

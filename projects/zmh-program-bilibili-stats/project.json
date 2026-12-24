@@ -17,5 +17,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/zmh-program/bilibili-stats",
+    "images": [
+      "https://raw.githubusercontent.com/zmh-program/bilibili-stats/main/screenshot/he.png",
+      "https://raw.githubusercontent.com/zmh-program/bilibili-stats/main/screenshot/linwin.png",
+      "https://raw.githubusercontent.com/zmh-program/bilibili-stats/main/screenshot/zmh.png",
+      "https://raw.githubusercontent.com/zmh-program/bilibili-stats/main/public/favicon.png"
+    ],
+    "summary": "🍇 Dynamic Gen Bilibili Cards",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 14,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "EJS",
+      "license": "MIT",
+      "topics": [
+        "bilibili-api",
+        "ejs",
+        "express",
+        "node",
+        "proxy",
+        "statistics",
+        "typescript"
+      ],
+      "homepage": "https://b.deeptrain.net",
+      "createdAt": "2023-03-27",
+      "pushedAt": "2023-04-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/112773885?v=4",
+      "latestRelease": {
+        "tag": "1.5",
+        "publishedAt": "2023-04-03",
+        "url": "https://github.com/zmh-program/bilibili-stats/releases/tag/1.5"
+      }
+    }
   }
 }

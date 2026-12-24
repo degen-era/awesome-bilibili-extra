@@ -19,5 +19,51 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/mghanw/Bilibili-Downloader-py",
+    "images": [],
+    "summary": "[x] 下载普通视频 [x] 下载多P视频 [x] 下载番剧 [ ] 下载音频 [x] 下载电影(需要额外付费电影除外) [x] 下载电视剧 [x] 下载xml实时弹幕 [x] 切换画质 [x] 扫码登录/手动输入cookies [x] 支持BV号/EP号下载 注: 鉴于b站音频区在app新版已经不可见,音频下载不再作为目标功能,但你依然可以通过分离下载视频的音频部分实现音频下载\n\n2023.10.09 重构全部代码,优化交互逻辑",
+    "features": [
+      "下载普通视频",
+      "下载多P视频",
+      "下载番剧",
+      "下载音频",
+      "下载电影(需要额外付费电影除外)",
+      "下载电视剧",
+      "下载xml实时弹幕",
+      "切换画质",
+      "扫码登录/手动输入cookies",
+      "支持BV号/EP号下载"
+    ],
+    "install": {
+      "title": "安装&使用",
+      "text": "二进制版本 你可以到releases页面下载安装二进制版本 python版本",
+      "code": "git clone https://github.com/open17/Bilibili_Downloader_Cli.git\ncd Bilibili_Downloader_Cli\npip install -r requirements.txt\npython cli.py"
+    },
+    "stats": {
+      "stars": 31,
+      "forks": 5,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-api",
+        "bilibili-download",
+        "bilibili-downloader"
+      ],
+      "homepage": null,
+      "createdAt": "2023-09-02",
+      "pushedAt": "2025-08-11",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/125687556?v=4",
+      "latestRelease": {
+        "tag": "v1.0.7",
+        "publishedAt": "2023-10-17",
+        "url": "https://github.com/mghanw/Bilibili-Downloader-py/releases/tag/v1.0.7"
+      }
+    }
   }
 }

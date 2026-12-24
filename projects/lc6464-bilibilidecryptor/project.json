@@ -18,5 +18,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lc6464/BiliBiliDecryptor",
+    "images": [],
+    "summary": "众所周知，自 2.14.72 版本开始，Microsoft Store 中“哔哩哔哩动画”应用下载的视频会被“加密”。\n\n所谓“加密”，不过就是在文件最开头加入了三个字节，均为 0xFF.\n\n此工具可用于快速解密这样的视频，在原视频目录下创建解密后的视频文件。\n\n如 C:\\Users\\LC\\Downloads\\BiliBili\\abcd.mp4 - C:\\Users\\LC\\Downloads\\BiliBili\\abcd - Decrypted.mp4\n\n1. 在发行版中下载。 2. 克隆项目到本地，自行使用 Visual Studio 发布或 dotnet publish 命令发布。",
+    "features": [],
+    "install": {
+      "title": "下载",
+      "text": "1. 在发行版中下载。 2. 克隆项目到本地，自行使用 Visual Studio 发布或 dotnet publish 命令发布。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 8,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "C#",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-05-01",
+      "pushedAt": "2022-05-01",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/64722907?v=4",
+      "latestRelease": {
+        "tag": "v1.0.0",
+        "publishedAt": "2022-05-01",
+        "url": "https://github.com/lc6464/BiliBiliDecryptor/releases/tag/v1.0.0"
+      }
+    }
   }
 }

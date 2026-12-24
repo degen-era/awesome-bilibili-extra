@@ -18,5 +18,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/wojiangkuanglong/bilibili-lucky",
+    "images": [],
+    "summary": "1. 本地按照.env.exmaple 的格式创建.env 文件 - ACCOUNT 是 bilibili 的账号 - PASSWORD 是 bilibili 的密码 - TUJIANACCOUNT 是图鉴的账号 - TUJIANPASSWORD 是图鉴的密码 2. npm start 3. enjoy it",
+    "features": [
+      "自动登录 B 站，绕过验证码，无需手动更新 cookies",
+      "完全免费，不需要服务器，与云函数",
+      "可迁移至 GitHub Actions 或者青龙面板"
+    ],
+    "install": {
+      "title": "使用",
+      "text": "1. 本地按照.env.exmaple 的格式创建.env 文件 - ACCOUNT 是 bilibili 的账号 - PASSWORD 是 bilibili 的密码 - TUJIANACCOUNT 是图鉴的账号 - TUJIANPASSWORD 是图鉴的密码 2. npm start 3. enjoy it",
+      "code": ""
+    },
+    "stats": {
+      "stars": 18,
+      "forks": 1,
+      "openIssues": 1,
+      "language": "TypeScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-04-04",
+      "pushedAt": "2024-10-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/12841025?v=4",
+      "latestRelease": null
+    }
   }
 }

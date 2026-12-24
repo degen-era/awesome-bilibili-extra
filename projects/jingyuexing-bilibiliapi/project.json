@@ -17,5 +17,30 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/jingyuexing/bilibiliAPI",
+    "images": [],
+    "summary": "详细API可参见API BiliBili.py 则是具体发起请求方法\n\n多数的BilibiliAPI项目由于年久失修,所以有了写这个项目想法",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 70,
+      "forks": 6,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-api"
+      ],
+      "homepage": "https://jingyuexing.github.io/bilibiliAPI/",
+      "createdAt": "2020-04-20",
+      "pushedAt": "2023-04-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/19589872?v=4",
+      "latestRelease": null
+    }
   }
 }

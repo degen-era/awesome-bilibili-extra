@@ -18,5 +18,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/yaocccc/bilibili_live_tui",
+    "images": [
+      "https://raw.githubusercontent.com/yaocccc/bilibili_live_tui/master/theme1.png",
+      "https://raw.githubusercontent.com/yaocccc/bilibili_live_tui/master/theme2.png",
+      "https://raw.githubusercontent.com/yaocccc/bilibili_live_tui/master/theme3.png",
+      "https://raw.githubusercontent.com/yaocccc/bilibili_live_tui/master/theme4.png",
+      "https://github.com/yaocccc/yaocccc/raw/master/qr.png"
+    ],
+    "summary": "使用方法 直接下载 releases 中的 bin文件即可\n\n风格4: info (感谢@soft98-top添加的theme4)\n\nplaintext sender 发送弹幕的实现 getter 获取弹幕的实现 ui TUI的实现\n\n也可以从 参数定义 roomId, theme 优先级高于config(-r roomId, -t theme)\n\ngo run main.go -c config.toml -r 9527 -t 1\n\n默认配置文件: /.config/bili/config.toml\n\n参数说明: 1. -c string:configfile 2. -r string:roomId 3. -t int:theme 4. -l int:singleline 5. -s int:showtime\n\n快捷键: 1. \\ 退出 2. 退出 3. 清空输入内容 4. 上一个输入记录 5. 下一个输入记录\n\nzaiic/bili-live-chat: A bilibili streaming chat tool using TUI written in Rust.",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 88,
+      "forks": 10,
+      "openIssues": 2,
+      "language": "Go",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "danmu",
+        "danmu-classroom"
+      ],
+      "homepage": null,
+      "createdAt": "2022-06-27",
+      "pushedAt": "2024-12-02",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/53512609?v=4",
+      "latestRelease": {
+        "tag": "v20230111",
+        "publishedAt": "2023-01-10",
+        "url": "https://github.com/yaocccc/bilibili_live_tui/releases/tag/v20230111"
+      }
+    }
   }
 }

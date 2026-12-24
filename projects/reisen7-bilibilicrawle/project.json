@@ -18,5 +18,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/reisen7/bilibiliCrawle",
+    "images": [],
+    "summary": "一个爬虫应用，旨在从B站提取弹幕数据，评论数据\n\n参考项目如下： 哔哩哔哩-API收集整理：主要接口参考了它的思路。 Bilibili/B站视频/动态评论爬虫：参考其中的爬虫思路。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 9,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-12-17",
+      "pushedAt": "2026-11-17",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/89134690?v=4",
+      "latestRelease": null
+    }
   }
 }

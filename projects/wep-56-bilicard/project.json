@@ -18,5 +18,51 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/WEP-56/BIliCard",
+    "images": [
+      "https://raw.githubusercontent.com/WEP-56/BIliCard/main/exampleimg/img1.png",
+      "https://raw.githubusercontent.com/WEP-56/BIliCard/main/exampleimg/img2.png",
+      "https://raw.githubusercontent.com/WEP-56/BIliCard/main/exampleimg/img3.png",
+      "https://raw.githubusercontent.com/WEP-56/BIliCard/main/exampleimg/icon.png"
+    ],
+    "summary": "BiliCard 是一个基于 Electron + React 的 Bilibili 桌面挂件应用，旨在提供轻量级、无干扰的 Bilibili 浏览体验。\n\n它采用独特的“便签小组件”设计，支持桌面吸附、悬浮窗播放、直播弹幕等功能。\n\n✨ 常驻桌面的小菜单 ✨ 视频搜索与播放 ✨ 直播搜索与播放\n\n卡片式交互：Feed 流、搜索、直播、视频详情均以卡片形式展示，可自由拖拽、排列。 无缝播放： - 集成 MPV 播放器，支持高性能视频解码。 - 点击视频卡片直接调用 MPV 播放，支持无边框、置顶模式。 - 详情页内嵌 MPV 控制，支持自动播放、相关视频跳转。 直播增强： - 支持观看直播（调用 MPV）。 - 实时弹幕：通过 WebSocket 连接 B 站直播间，支持弹幕悬浮显示。 沉浸式体验： - 支持登录（扫码登录），同步推荐流。 - 评论区浏览、点赞、收藏等基础互动。 - 极简 UI 设计，专注于内容消费。",
+    "features": [
+      "卡片式交互：Feed 流、搜索、直播、视频详情均以卡片形式展示，可自由拖拽、排列。",
+      "无缝播放：",
+      "集成 MPV 播放器，支持高性能视频解码。",
+      "点击视频卡片直接调用 MPV 播放，支持无边框、置顶模式。",
+      "详情页内嵌 MPV 控制，支持自动播放、相关视频跳转。",
+      "直播增强：",
+      "支持观看直播（调用 MPV）。",
+      "实时弹幕：通过 WebSocket 连接 B 站直播间，支持弹幕悬浮显示。",
+      "沉浸式体验：",
+      "支持登录（扫码登录），同步推荐流。"
+    ],
+    "install": {
+      "title": "安装依赖",
+      "text": "",
+      "code": "cd DesktopCanvas\nnpm install"
+    },
+    "stats": {
+      "stars": 20,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2026-01-26",
+      "pushedAt": "2026-01-28",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/198519633?v=4",
+      "latestRelease": {
+        "tag": "v0.2.0",
+        "publishedAt": "2026-01-28",
+        "url": "https://github.com/WEP-56/BIliCard/releases/tag/v0.2.0"
+      }
+    }
   }
 }

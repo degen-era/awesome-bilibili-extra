@@ -17,5 +17,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/etnAtker/koishi-plugin-bili-link-previewer",
+    "images": [
+      "https://raw.githubusercontent.com/etnAtker/koishi-plugin-bili-link-previewer/master/doc-assets/screenshot.png"
+    ],
+    "summary": "[](https://www.npmjs.com/package/koishi-plugin-bili-link-previewer)\n\nB 站视频信息预览插件：渲染预览图，不用点开也能知道视频内容。",
+    "features": [
+      "自动识别消息中的 Bilibili 视频 BV 号",
+      "使用 Puppeteer 渲染精美的视频信息卡片",
+      "包含视频封面、标题、时长、UP 主、播放/弹幕/点赞/收藏数据、简介等信息"
+    ],
+    "install": {
+      "title": "使用",
+      "text": "只需在聊天中发送包含 BV 号的消息（如 BV1xx...），机器人将自动回复生成的图片。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-12-26",
+      "pushedAt": "2026-04-09",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/20952240?v=4",
+      "latestRelease": null
+    }
   }
 }

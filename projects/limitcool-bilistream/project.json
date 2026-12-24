@@ -18,5 +18,66 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/limitcool/bilistream",
+    "images": [
+      "https://raw.githubusercontent.com/limitcool/bilistream/main/docs/images/web-console.png"
+    ],
+    "summary": "bilistream 是一个面向 self-host 场景的 B 站自动转播工具，用于无人值守地监控 Twitch、YouTube、YouTube 预告直播，并在源站开播时自动推流到 B 站。\n\n自动监控 Twitch、YouTube、YouTubePreviewLive 源站开播后自动启动 FFmpeg 推流到 B 站 源站下播后自动结束 B 站直播 支持 Gotify、ntfy、both 三种通知策略 支持通知总开关、Gotify 单独开关、ntfy 单独开关 内置 Web 控制台，支持远程访问、配置编辑、状态查看、日志查看 所有配置统一写入 config.yaml，不依赖环境变量",
+    "features": [
+      "自动监控 Twitch、YouTube、YouTubePreviewLive",
+      "源站开播后自动启动 FFmpeg 推流到 B 站",
+      "源站下播后自动结束 B 站直播",
+      "支持 Gotify、ntfy、both 三种通知策略",
+      "支持通知总开关、Gotify 单独开关、ntfy 单独开关",
+      "内置 Web 控制台，支持远程访问、配置编辑、状态查看、日志查看",
+      "所有配置统一写入 config.yaml，不依赖环境变量"
+    ],
+    "install": {
+      "title": "Docker 部署",
+      "text": "推荐直接使用 Docker： 启动： 查看日志： 说明： - Web 控制台默认监听 0.0.0.0:9090 - 程序会直接读写 /app/config.yaml，因此 config.yaml 不要挂成只读 - cookies.txt 可选，仅在需要登录态拉流时挂载",
+      "code": "services:\n  bilistream:\n    image: ghcr.io/limitcool/bilistream:v0.2.0\n    container_name: bilistream\n    restart: unless-stopped\n    ports:\n      - \"9090:9090\"\n    volumes:\n      - ./config.yaml:/app/config.yaml\n      - ./cookies.txt:/app/cookies.txt:ro"
+    },
+    "stats": {
+      "stars": 177,
+      "forks": 20,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "bilibili-live",
+        "docker",
+        "docker-compose",
+        "ffmpeg",
+        "live-relay",
+        "live-streaming",
+        "livestreaming",
+        "restream",
+        "restreamer",
+        "rtmp",
+        "self-hosted",
+        "stream-automation",
+        "stream-relay",
+        "streaming",
+        "twitch",
+        "web-console",
+        "youtube",
+        "youtube-live",
+        "yt-dlp"
+      ],
+      "homepage": "https://deepwiki.com/limitcool/bilistream",
+      "createdAt": "2022-07-01",
+      "pushedAt": "2026-05-05",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/88604249?v=4",
+      "latestRelease": {
+        "tag": "v0.2.0",
+        "publishedAt": "2026-05-05",
+        "url": "https://github.com/limitcool/bilistream/releases/tag/v0.2.0"
+      }
+    }
   }
 }

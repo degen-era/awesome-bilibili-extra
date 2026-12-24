@@ -18,5 +18,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/zhimingshenjun/DD_Monitor",
+    "images": [],
+    "summary": "确保安装VLC, HELP.html内有更多解释。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 1179,
+      "forks": 100,
+      "openIssues": 69,
+      "language": "Python",
+      "license": "LGPL-2.1",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-01-10",
+      "pushedAt": "2021-10-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/12859892?v=4",
+      "latestRelease": {
+        "tag": "DD_Monitor2.9",
+        "publishedAt": "2021-11-21",
+        "url": "https://github.com/zhimingshenjun/DD_Monitor/releases/tag/DD_Monitor2.9"
+      }
+    }
   }
 }

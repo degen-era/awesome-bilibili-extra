@@ -17,5 +17,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/linzhelan/BiliCompose",
+    "images": [],
+    "summary": "当前进度,更多内容可在您自行构建运行后查看,等待将来完成常用功能后会发布release,这或许不会很久\n\n在这之前 你可以通过Action中的自动构建来查阅每夜版本(Android)\n\n[x] Android [x] Win [x] Linux(测试中) [x] Mac(测试中) [ ] Ios [ ] Web",
+    "features": [
+      "登录功能",
+      "主页功能",
+      "主页推荐视频",
+      "主页热门视频",
+      "手机号登录",
+      "扫码登录",
+      "视频播放,点赞投币等",
+      "关注操作(关注,取关)分组添加设置删除等",
+      "搜索功能",
+      "视频收藏"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 47,
+      "forks": 7,
+      "openIssues": 2,
+      "language": "Kotlin",
+      "license": "Apache-2.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-04-02",
+      "pushedAt": "2026-12-02",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/126686601?v=4",
+      "latestRelease": null
+    }
   }
 }

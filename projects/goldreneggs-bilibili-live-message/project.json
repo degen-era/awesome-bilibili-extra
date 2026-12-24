@@ -17,5 +17,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/GoldrenEggs/Bilibili-Live-Message",
+    "images": [],
+    "summary": "使用方法请参考 main.py，或者看下文\n\n消息的json格式请参考 PackJson，如果你知道了某个json中的内容代表了什么，麻烦告诉我一声\n\nhandlemsg 函数中有一行注释掉的代码，把他取消注释可以将未知的包保存在文件中，如果发现新的CMD也麻烦告诉我一声\n\n目前 log.py 有问题，不能用，我还没办法安全结束进程\n\napi.py 目前只能发包，不能收包，之后再写\n\n1. 导入Message类 from bilibililivemessage import Message 2. 创建Message类对象，并填入房间号 message = Message(123) 3. 定义消息处理方法，必须传入一个\\参数，例： def danmumsg(msg: dict): print(f'{msg[\"info\"][2][1]}: {msg[\"info\"][1]}') 4. 使用以下随便哪种方法导入消息处理方法 - message.cmd['MESSAGECMD'] = function - message.setfunction('MESSAGECMD', function) - message.setfunctiondict({'MESSAGECMD': function, ...})",
+    "features": [],
+    "install": {
+      "title": "!!!本库已过时，请使用Bliveir!!!",
+      "text": "使用方法请参考 main.py，或者看下文 消息的json格式请参考 PackJson，如果你知道了某个json中的内容代表了什么，麻烦告诉我一声 handlemsg 函数中有一行注释掉的代码，把他取消注释可以将未知的包保存在文件中，如果发现新的CMD也麻烦告诉我一声 目前 log.py 有问题，不能用，我还没办法安全结束进程 api.py 目前只能发包，不能收包，之后再写 --- 使用方法 1. 导入Message类 from bilibililivemessage import Message 2. 创建Message类对象，并填入房间号 message = Message(123) 3. 定义消息处理方法，必须传入一个\\参数，例： 4. 使用以下随便哪种方法导入消息处理方法 - message.cmd['MESSAGECMD'] = function - message.setfunction('MESSAGECMD', function) - message.setfunctiondict({'MESSAGECMD': function, ...}) 当然，function也可",
+      "code": "def danmu_msg(msg: dict):\n        print(f'{msg[\"info\"][2][1]}: {msg[\"info\"][1]}')"
+    },
+    "stats": {
+      "stars": 3,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [
+        "api",
+        "bilibili",
+        "bilibili-api",
+        "bilibili-live",
+        "json",
+        "python"
+      ],
+      "homepage": null,
+      "createdAt": "2022-06-01",
+      "pushedAt": "2022-12-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/75299429?v=4",
+      "latestRelease": null
+    }
   }
 }

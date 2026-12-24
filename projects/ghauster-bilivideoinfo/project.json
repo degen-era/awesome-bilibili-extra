@@ -17,5 +17,36 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Ghauster/Bilivideoinfo",
+    "images": [
+      "https://raw.githubusercontent.com/Ghauster/Bilivideoinfo/main/output-sample.png"
+    ],
+    "summary": "Bilibili 视频数据爬虫，能批量爬取指定视频的信息。",
+    "features": [
+      "爬取的数据全面：包括：标题、链接、up主、up主id、精确播放数、历史累计弹幕数、点赞数、投硬币枚数、收藏人数、转发人数、发布时间、视频时长(秒)、视频简介、作者简介、标签（分区、参与的创作活动等等内容也都会成为视频的标签）和视频aid",
+      "爬取的是精确数据：例如，播放数是精确的数值（如 123456，而非 12.3 万）"
+    ],
+    "install": {
+      "title": "使用方法",
+      "text": "1. 将需要爬取的视频链接（http或https开头）或视频 ID（bid） 列表存储在名为 idlist.txt 的文件中，每行一个 2. 运行 python scraper.py 3. 爬取的数据将保存到名为 output.xlsx 的 Excel 文件中 4. 如果有出错，出错的记录会保存到videoerrorlist.txt中",
+      "code": ""
+    },
+    "stats": {
+      "stars": 143,
+      "forks": 8,
+      "openIssues": 11,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-04-25",
+      "pushedAt": "2023-05-08",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/75056601?v=4",
+      "latestRelease": null
+    }
   }
 }

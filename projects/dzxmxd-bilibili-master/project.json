@@ -17,5 +17,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/dzxmxd/bilibili_master",
+    "images": [
+      "https://raw.githubusercontent.com/dzxmxd/bilibili_master/master/image/final.png",
+      "https://raw.githubusercontent.com/dzxmxd/bilibili_master/master/media/851820462fb9aeacb4734cd02033af92.jpg",
+      "https://raw.githubusercontent.com/dzxmxd/bilibili_master/master/media/b222b3af589c1693e438dd741076563b.jpg",
+      "https://raw.githubusercontent.com/dzxmxd/bilibili_master/master/media/2821ae72424b5b33032756654bb10a8a.jpg",
+      "https://raw.githubusercontent.com/dzxmxd/bilibili_master/master/media/fd1b33532d51425acee40f3e463ba1af.jpg",
+      "https://raw.githubusercontent.com/dzxmxd/bilibili_master/master/media/169a747ba9c4fbc8fe96a7b8981740f1.png"
+    ],
+    "summary": "哔哩哔哩排行榜数据分析与可视化",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 26,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-05-13",
+      "pushedAt": "2022-03-28",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/48378407?v=4",
+      "latestRelease": null
+    }
   }
 }

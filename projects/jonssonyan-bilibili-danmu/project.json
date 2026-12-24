@@ -18,5 +18,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/jonssonyan/bilibili-danmu",
+    "images": [
+      "https://user-images.githubusercontent.com/46235235/186716199-f3ee40ea-4188-4c87-8994-095a25fd46f1.png"
+    ],
+    "summary": "Real time display tool for live streaming barrage on Bilibili",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 29,
+      "forks": 9,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [
+        "python"
+      ],
+      "homepage": null,
+      "createdAt": "2021-02-03",
+      "pushedAt": "2024-06-20",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/46235235?v=4",
+      "latestRelease": {
+        "tag": "v1.0.1",
+        "publishedAt": "2021-10-01",
+        "url": "https://github.com/jonssonyan/bilibili-danmu/releases/tag/v1.0.1"
+      }
+    }
   }
 }

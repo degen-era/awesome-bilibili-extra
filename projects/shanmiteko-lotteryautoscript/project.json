@@ -20,5 +20,39 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/shanmiteko/LotteryAutoScript",
+    "images": [
+      "https://raw.githubusercontent.com/shanmiteko/LotteryAutoScript/main/doc/pic/getCookies2.png",
+      "https://raw.githubusercontent.com/shanmiteko/LotteryAutoScript/main/doc/pic/getCookies.png",
+      "https://raw.githubusercontent.com/shanmiteko/LotteryAutoScript/main/doc/pic/lottery_start.png"
+    ],
+    "summary": "AutoScript - 操作步骤 - 获取COOKIE - 扫码登陆 - 手动获取 - 本地运行 - 可执行文件 - 以源码方式运行 - Docker - 青龙面板 - 检测中奖 - 检测未读信息, 已读未读信息 - 中奖推送 - 设置说明 - 评论验证码识别 - 其他 - 接口兼容性与离线测试 - Awesome\n\n[](https://github.com/shanmiteko/LotteryAutoScript/actions/workflows/pkg.yml)\n\n[](https://github.com/shanmiteko/LotteryAutoScript/actions/workflows/docker.yml)\n\n[](https://github.com/shanmiteko/LotteryAutoScript/actions/workflows/mirror.yml)\n\n监控用户转发 监控话题页面 监控专栏合集 自动点赞、AI评论、乱序转发、@好友、带话题、可选随机动态 直播预约抽奖 检测是否中奖 - 已读@ - 已读私信 清理动态关注 检查更新 更多功能设置请参考配置文件",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 1151,
+      "forks": 205,
+      "openIssues": 2,
+      "language": "JavaScript",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili",
+        "bilibili-lottery",
+        "nodejs"
+      ],
+      "homepage": null,
+      "createdAt": "2021-07-10",
+      "pushedAt": "2026-11-04",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/87006121?v=4",
+      "latestRelease": {
+        "tag": "v2.11.3",
+        "publishedAt": "2026-11-04",
+        "url": "https://github.com/shanmiteko/LotteryAutoScript/releases/tag/v2.11.3"
+      }
+    }
   }
 }

@@ -17,5 +17,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/x-dr/bilive24h",
+    "images": [
+      "https://s1.img.ink/2023/05/28/c60b9eb81f023.png"
+    ],
+    "summary": "我搭建7 24小时的测试直播间：http://live.bilibili.com/2504721\n\nshell wget https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz tar -xJf ffmpeg-release-amd64-static.tar.xz cp -r ffmpeg-6.0-amd64-static /usr/local/ffmpeg\n\n在/.bashrc文件添加一行 shell export PATH=$PATH:/usr/local/ffmpeg 然后运行使其生效\n\nshell source .bashrc",
+    "features": [],
+    "install": {
+      "title": "安装ffmpeg",
+      "text": "在/.bashrc文件添加一行 然后运行使其生效",
+      "code": "wget https://johnvansickle.com/ffmpeg/releases/ffmpeg-release-amd64-static.tar.xz\ntar -xJf ffmpeg-release-amd64-static.tar.xz\ncp -r ffmpeg-6.0-amd64-static /usr/local/ffmpeg"
+    },
+    "stats": {
+      "stars": 51,
+      "forks": 24,
+      "openIssues": 0,
+      "language": "Shell",
+      "license": null,
+      "topics": [],
+      "homepage": "http://live.bilibili.com/2504721",
+      "createdAt": "2023-05-28",
+      "pushedAt": "2023-05-29",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/79109673?v=4",
+      "latestRelease": null
+    }
   }
 }

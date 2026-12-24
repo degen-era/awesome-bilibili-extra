@@ -18,5 +18,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/huanli233/BiliClient",
+    "images": [],
+    "summary": "轻量的第三方B站Android客户端 安装包下载点这里\n\n官方 Gitee 仓库 | Github 仓库 (由huanli233 fork) | Action Build (Github)\n\n这是一个极其轻量级的B站客户端，名字来源于原神中的“虚空终端”。使用远古技术 java + xml开发，最低支持安卓4.0.4。（部分4.0.4设备无法运行，但也无法解决）这么古老的设备解码视频都费劲，要不还是留作收藏吧（\n\n本项目借鉴了 WearBili 和 腕上哔哩 的部分开源代码和它们收集的部分 API 。 界面曾使用 WearBili 的布局（现已重做）。 除此之外本项目与 其他第三方B站浏览软件 无任何关系。 谢绝在无关评论区提及终端，谢谢喵。\n\n播放视频可选择使用内置播放器、小电视播放器或凉腕播放器，内置播放器会优先支持部分功能。\n\n1. 我们会尽量保证软件的轻量，不在其中塞入太多东西，优先保证可用性与流畅性，字体之类的怎么说也不会放进去40M的（ 2. 我们尽量把代码写得好看了现在的代码已经是一个庞大的屎山了 3. 项目的API解析逻辑十分甚至九分清晰（指直接一层一层拆json） 4. 依赖库少，可以快速嫁接到其他工程里（大嘘",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 171,
+      "forks": 31,
+      "openIssues": 1,
+      "language": "Java",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": "https://biliterminal.cn",
+      "createdAt": "2024-05-25",
+      "pushedAt": "2026-02-09",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/76041494?v=4",
+      "latestRelease": null
+    }
   }
 }

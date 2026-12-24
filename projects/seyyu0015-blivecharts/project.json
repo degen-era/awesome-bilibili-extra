@@ -17,5 +17,39 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Seyyu0015/BliveCharts",
+    "images": [
+      "https://user-images.githubusercontent.com/103107612/169229142-e69fda12-539b-42a4-9fc0-c818ea056d6a.png",
+      "https://user-images.githubusercontent.com/103107612/169229650-0c69052f-e3e6-430b-b12e-c15329780c04.png"
+    ],
+    "summary": "这是一款在OBS内使用的直播插件，目前包含以下功能 观众互动排行 弹幕高频字分析",
+    "features": [],
+    "install": {
+      "title": "使用效果展示",
+      "text": "下方的“物品栏”中会显示贡献值前9的观众的头像和贡献值 视频展示:《Minecraft》风格的“直播贡献榜”使用效果展示",
+      "code": ""
+    },
+    "stats": {
+      "stars": 9,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "css",
+        "html",
+        "python"
+      ],
+      "homepage": null,
+      "createdAt": "2022-04-26",
+      "pushedAt": "2022-07-06",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/103107612?v=4",
+      "latestRelease": null
+    }
   }
 }

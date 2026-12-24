@@ -17,5 +17,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/xmcp/pakku.js",
+    "images": [
+      "https://cloud.githubusercontent.com/assets/6646473/17503651/20b41376-5e24-11e6-8829-6b8a0ccd47a9.png",
+      "https://s.xmcp.ltd/pakkujs/comm/1.png",
+      "https://s.xmcp.ltd/pakkujs/comm/2.png",
+      "https://s.xmcp.ltd/pakkujs/comm/3.png",
+      "https://s.xmcp.ltd/pakkujs/comm/4.png",
+      "https://s.xmcp.ltd/pakkujs/comm/5.png"
+    ],
+    "summary": "[](https://chromewebstore.google.com/detail/pakku%EF%BC%9A%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E5%BC%B9%E5%B9%95%E8%BF%87%E6%BB%A4%E5%99%A8/jklfcpboamajpiikgkbjcnnnnooefbhh) [](https://chromewebstore.google.com/detail/pakku%EF%BC%9A%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E5%BC%B9%E5%B9%95%E8%BF%87%E6%BB%A4%E5%99%A8/jklfcpboamajpiikgkbjcnnnnooefbhh) / [](https://microsoftedge.microsoft.com/addons/detail/pakku%EF%BC%9A%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E5%BC%B9%E5%B9%95%E8%BF%87%E6%BB%A4%E5%99%A8/lnfcfeidnipnphibahlkdhalpkpmccoc) [](https://microsoftedge.microsoft.com/addons/detail/pakku%EF%BC%9A%E5%93%94%E5%93%A9%E5%93%94%E5%93%A9%E5%BC%B9%E5%B9%95%E8%BF%87%E6%BB%A4%E5%99%A8/lnfcfeidnipnphibahlkdhalpkpmccoc) / [](https://addons.mozilla.org/zh-CN/firefox/addon/pakkujs?src=external-shield) [](",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 2716,
+      "forks": 93,
+      "openIssues": 5,
+      "language": "TypeScript",
+      "license": "GPL-3.0",
+      "topics": [
+        "anime",
+        "bilibili",
+        "chrome-extension",
+        "danmaku",
+        "javascript",
+        "webextension"
+      ],
+      "homepage": "http://s.xmcp.ltd/pakkujs/?src=g",
+      "createdAt": "2017-02-28",
+      "pushedAt": "2026-05-02",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/6646473?v=4",
+      "latestRelease": {
+        "tag": "2026.5.1",
+        "publishedAt": "2026-04-29",
+        "url": "https://github.com/xmcp/pakku.js/releases/tag/2026.5.1"
+      }
+    }
   }
 }

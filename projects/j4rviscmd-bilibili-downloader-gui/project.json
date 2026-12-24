@@ -19,5 +19,70 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/j4rviscmd/bilibili-downloader-gui",
+    "images": [
+      "https://raw.githubusercontent.com/j4rviscmd/bilibili-downloader-gui/main/public/app-image(searched)_en_light.png",
+      "https://raw.githubusercontent.com/j4rviscmd/bilibili-downloader-gui/main/public/app-image(url)_en_light.png",
+      "https://raw.githubusercontent.com/j4rviscmd/bilibili-downloader-gui/main/public/app-image(themes)_en.webp",
+      "https://raw.githubusercontent.com/j4rviscmd/bilibili-downloader-gui/main/public/app-demo_en.webp"
+    ],
+    "summary": "English | 日本語 | 简体中文 | 한국어 | Español | Français\n\n[](https://github.com/j4rviscmd/bilibili-downloader-gui/releases/latest/download/bilibili-downloader-guiWindowsx64-setup.exe) [](https://github.com/j4rviscmd/bilibili-downloader-gui/releases/latest/download/bilibili-downloader-guimacOSarm64.dmg) [](https://github.com/j4rviscmd/bilibili-downloader-gui/releases/latest/download/bilibili-downloader-guiLinuxx64.deb) [](https://github.com/j4rviscmd/bilibili-downloader-gui/releases) [](https://github.com/j4rviscmd/bilibili-downloader-gui/releases/latest) [](https://github.com/j4rviscmd/bilibili-downloader-gui/commits/main) [](https://github.com/j4rviscmd/bilibili-downloader-gui/actions/workflows/ci.yml) [](https://github.com/j4rviscmd/bilibili-downloader-gui/actions/workflows/codeql.yml) [](https:/",
+    "features": [
+      "High-quality video download - Choose any quality from 8K/4K/1080p/720p/HDR10/Dolby Vision",
+      "Bangumi (anime & series) support - Download anime and series episodes alongside regular videos",
+      "Multi-part video batch save - Automatically download all parts of courses, series, etc.",
+      "Fast & stable downloads - Auto CDN switching with automatic retry on network errors",
+      "Download queue - Keep searching and queueing while downloads run;",
+      "Speed limit - Cap the download transfer rate; changes apply to",
+      "Embedded metadata - Title, uploader, and cover art written into downloaded MP4 files so media players can show them, with per-item switches",
+      "Hi-Res Audio - Dolby Atmos and Hi-Res Lossless audio quality support",
+      "Trim - Cut local MP4 files by start/end time (lossless stream copy or re-encode)",
+      "Concat - Merge multiple MP4 files into one (auto re-encode fallback on codec mismatch)"
+    ],
+    "install": {
+      "title": "Bilibili Downloader GUI",
+      "text": "[](https://github.com/j4rviscmd/bilibili-downloader-gui/releases/latest/download/bilibili-downloader-guiWindowsx64-setup.exe) [](https://github.com/j4rviscmd/bilibili-downloader-gui/releases/latest/download/bilibili-downloader-guimacOSarm64.dmg) [](https://github.com/j4rviscmd/bilibili-downloader-gui/releases/latest/download/bilibili-downloader-guiLinuxx64.deb) [](https://github.com/j4rviscmd/bilibili-downloader-gui/releases) [](https://github.com/j4rviscmd/bilibili-downloader-gui/releases/lates",
+      "code": "> xattr -dr com.apple.quarantine \"/Applications/bilibili-downloader-gui.app\"\n>"
+    },
+    "stats": {
+      "stars": 110,
+      "forks": 17,
+      "openIssues": 7,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-downloader",
+        "cross-platform",
+        "desktop-app",
+        "electron-alternative",
+        "ffmpeg",
+        "gui",
+        "linux",
+        "media-downloader",
+        "react",
+        "rust",
+        "streaming-video",
+        "tauri",
+        "typescript",
+        "video",
+        "video-downloader",
+        "video-processing",
+        "vite"
+      ],
+      "homepage": "https://j4rviscmd.github.io/bilibili-downloader-gui/",
+      "createdAt": "2025-08-01",
+      "pushedAt": "2026-12-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/127029311?v=4",
+      "latestRelease": {
+        "tag": "v1.83.0",
+        "publishedAt": "2026-12-20",
+        "url": "https://github.com/j4rviscmd/bilibili-downloader-gui/releases/tag/v1.83.0"
+      }
+    }
   }
 }

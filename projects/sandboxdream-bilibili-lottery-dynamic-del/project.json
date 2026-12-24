@@ -17,5 +17,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/sandboxdream/bilibili_lottery_dynamic_del",
+    "images": [],
+    "summary": "失效原因：b站更换api接口，暂时无法理解新接口验证措施\n\n自动识别是否已经开奖 只删除已经开奖的动态 详细的提示 遍历所有动态\n\n从github克隆本仓库 git git clone https://github.com/sandboxdream/bilibililotterydynamicdel.git\n\n将configtemplate.json重命名为config.json\n\nbilijct和SESSDATA为cookie内容，打开b站网页，切换到network选项卡，点开第一个www.bilibili.com，在request headers中的cookie中找到SESSDATA和bilijct 将这两段复制进双引号中(注意只复制等号后面到分号前面）\n\n如果bilijct或SESSDATA任意一个没有填写，则将自动进入登录选项\n\ndelall配置表示是否执行全部动态删除模式。0表示关闭，1表示开启。 如果开启全部删除模式，将不进行判断直接删除所有的动态",
+    "features": [],
+    "install": {
+      "title": "使用方法",
+      "text": "下载python 从github克隆本仓库 将configtemplate.json重命名为config.json 在config.json中修改配置: uid填写为b站uid(纯数字) bilijct和SESSDATA为cookie内容，打开b站网页，切换到network选项卡，点开第一个www.bilibili.com，在request headers中的cookie中找到SESSDATA和bilijct 将这两段复制进双引号中(注意只复制等号后面到分号前面） 如果bilijct或SESSDATA任意一个没有填写，则将自动进入登录选项 delall配置表示是否执行全部动态删除模式。0表示关闭，1表示开启。 如果开启全部删除模式，将不进行判断直接删除所有的动态 运行main.py",
+      "code": "git clone https://github.com/sandboxdream/bilibili_lottery_dynamic_del.git"
+    },
+    "stats": {
+      "stars": 19,
+      "forks": 2,
+      "openIssues": 3,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili",
+        "bilibili-account"
+      ],
+      "homepage": null,
+      "createdAt": "2021-10-03",
+      "pushedAt": "2022-11-05",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/53388675?v=4",
+      "latestRelease": null
+    }
   }
 }

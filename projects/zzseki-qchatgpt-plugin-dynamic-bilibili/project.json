@@ -17,5 +17,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/zzseki/QChatGPT_Plugin_Dynamic_Bilibili",
+    "images": [
+      "https://s2.loli.net/2024/10/02/o7r2bQNBeLkTzmv.png"
+    ],
+    "summary": "配置完成 QChatGPT 主程序后使用管理员账号向机器人发送命令即可安装：\n\n!plugin get 或查看详细的插件安装说明\n\n前往图床 https://sm.ms/ 进行注册并获取token\n\n在本插件文件夹下main.py文件中找到这行(大概在19行左右)，并替换成你获取到的token（不要弄丢引号） apitoken = 'YOURTOKEN' 请将这里的'YOURTOKEN'替换为你实际获取的token",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "配置完成 QChatGPT 主程序后使用管理员账号向机器人发送命令即可安装： 或查看详细的插件安装说明",
+      "code": "!plugin get <插件发布仓库地址>"
+    },
+    "stats": {
+      "stars": 5,
+      "forks": 1,
+      "openIssues": 1,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-10-02",
+      "pushedAt": "2025-02-11",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/142310716?v=4",
+      "latestRelease": null
+    }
   }
 }

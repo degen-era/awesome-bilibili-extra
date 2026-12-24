@@ -15,5 +15,43 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/xiaofeiTM233/bilibili-newsfeed-theme",
+    "images": [
+      "https://raw.githubusercontent.com/xiaofeiTM233/bilibili-newsfeed-theme/main/preview/1.png?raw=true",
+      "https://raw.githubusercontent.com/xiaofeiTM233/bilibili-newsfeed-theme/main/preview/2.png?raw=true",
+      "https://raw.githubusercontent.com/xiaofeiTM233/bilibili-newsfeed-theme/main/preview/3.png?raw=true",
+      "https://raw.githubusercontent.com/xiaofeiTM233/bilibili-newsfeed-theme/main/preview/4.png?raw=true",
+      "https://raw.githubusercontent.com/xiaofeiTM233/bilibili-newsfeed-theme/main/preview/5.png?raw=true",
+      "https://raw.githubusercontent.com/xiaofeiTM233/bilibili-newsfeed-theme/main/preview/6.png?raw=true"
+    ],
+    "summary": "发布在此网站上的一个用于 Stylus 插件的CSS样式。\n\n请先在浏览器安装 Stylus 插件，如步骤一\n\n1. 安装方式 Chrome&Edge 极简插件(荐), 谷歌商店(被墙) Firefox 火狐商店 其他 www.baidu.com/s?wd=stylus\n\n2. 点击此处安装或更新 前往UserStyles.world 安装",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "请先在浏览器安装 Stylus 插件，如步骤一 1. 安装方式 - Chrome&Edge 极简插件(荐), 谷歌商店(被墙) - Firefox 火狐商店 - 其他 www.baidu.com/s?wd=stylus 2. 点击此处安装或更新 前往UserStyles.world 安装",
+      "code": ""
+    },
+    "stats": {
+      "stars": 27,
+      "forks": 1,
+      "openIssues": 1,
+      "language": "CSS",
+      "license": "MIT",
+      "topics": [
+        "style",
+        "stylus",
+        "stylus-css",
+        "stylus-theme"
+      ],
+      "homepage": "https://userstyles.world/style/5471/bilibili",
+      "createdAt": "2022-07-07",
+      "pushedAt": "2026-09-21",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/55832499?v=4",
+      "latestRelease": null
+    }
   }
 }

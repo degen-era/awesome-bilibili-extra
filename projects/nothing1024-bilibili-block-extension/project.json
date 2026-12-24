@@ -17,5 +17,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Nothing1024/bilibili-block-extension",
+    "images": [
+      "https://raw.githubusercontent.com/Nothing1024/bilibili-block-extension/main/assets/index.png"
+    ],
+    "summary": "一款用于批量用户拉黑 Bilibili 助手扩展，为了批量拉黑神人号、擦边号、广告号、站内盗视频号等等",
+    "features": [],
+    "install": {
+      "title": "📦 安装方法",
+      "text": "1. 下载源码/克隆源码 2. 打开 Chrome 浏览器,访问 chrome://extensions/ 3. 右上角开启 开发者模式 4. 点击 加载已解压的扩展程序 5. 选择本项目文件夹 6. 扩展安装完成,工具栏会出现 🍪 图标",
+      "code": ""
+    },
+    "stats": {
+      "stars": 136,
+      "forks": 9,
+      "openIssues": 1,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-11-03",
+      "pushedAt": "2025-11-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/78358913?v=4",
+      "latestRelease": null
+    }
   }
 }

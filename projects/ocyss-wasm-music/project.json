@@ -18,5 +18,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Ocyss/wasm-music",
+    "images": [
+      "https://s21.ax1x.com/2024/12/21/pAXi28S.jpg",
+      "https://s21.ax1x.com/2024/12/21/pAXiDHI.png",
+      "https://s21.ax1x.com/2024/06/23/pkrWLb8.md.png",
+      "https://s21.ax1x.com/2024/12/27/pAvDzPH.md.png",
+      "https://s21.ax1x.com/2024/12/27/pAvDvIe.md.png"
+    ],
+    "summary": "Bilibili🎶 音乐姬 是一个油猴脚本，旨在帮助用户从哔哩哔哩（Bilibili）视频网站下载音频。此脚本支持下载音频封面、标签（Tags）、歌词和字幕并写入音频文件。用户可以选择使用视频封面或 UP 主的头像作为音频封面。",
+    "features": [
+      "音频下载: 直接从哔哩哔哩视频中提取并下载音频。",
+      "封面选择: 可以选择使用视频封面或 UP 主的头像作为音频封面。",
+      "标签和元数据: 自动添加标签（Tags）和元数据到下载的音频文件。",
+      "歌词嵌入: 支持将 AI 字幕当作歌词嵌入到音频文件中。",
+      "歌词工作台: 支持编辑歌词，联网修正歌词，歌词样式, AI 修正",
+      "音频工作台: 简易的片段选择，去除不需要的片段",
+      "音频拖拽: 支持拖拽音频文件到 B 站任意位置即可打开对应的视频"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 184,
+      "forks": 6,
+      "openIssues": 2,
+      "language": "TypeScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-06-11",
+      "pushedAt": "2026-08-13",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/68412205?v=4",
+      "latestRelease": {
+        "tag": "0.3.3",
+        "publishedAt": "2026-08-13",
+        "url": "https://github.com/Ocyss/wasm-music/releases/tag/0.3.3"
+      }
+    }
   }
 }

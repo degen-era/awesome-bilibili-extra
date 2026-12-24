@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "哔哩哔哩（bilibili）移除主站广告、移除播放页广告、自动宽屏、自动全屏、自动播放、逐帧播放",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 10493,
+      "dailyInstalls": 0,
+      "rating": 72.2,
+      "goodRatings": 19,
+      "version": "1.4.4",
+      "createdAt": "2021-04-29",
+      "pushedAt": "2021-11-08",
+      "author": "sheep-realms",
+      "supportUrl": null
+    }
   }
 }

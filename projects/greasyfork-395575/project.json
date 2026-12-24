@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "获取B站各播放页及直播间封面，支持手动及实时预览等多种模式，支持点击下载、封面预览、快速复制，可高度自定义",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 6942,
+      "dailyInstalls": 1,
+      "rating": 90.9,
+      "goodRatings": 48,
+      "version": "5.11.0.20260726",
+      "createdAt": "2020-01-23",
+      "pushedAt": "2026-07-26",
+      "author": "Laster2800 Liang",
+      "supportUrl": null
+    }
   }
 }

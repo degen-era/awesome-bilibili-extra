@@ -18,5 +18,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/JmPotato/bilibili-live-danmu-rs",
+    "images": [
+      "https://user-images.githubusercontent.com/1446531/188175857-5d2f7067-2c9e-4a3a-98ce-2e314a6c0a65.png"
+    ],
+    "summary": "shell bilibili-live-danmu-ctl 0.1.0 JmPotato A simple bilibili live danmu ctl tool\n\nUSAGE: bilibili-live-danmu-ctl --room\n\nOPTIONS: -h, --help Print help information -r, --room -V, --version Print version information",
+    "features": [],
+    "install": {
+      "title": "Usage",
+      "text": "",
+      "code": "bilibili-live-danmu-ctl 0.1.0\nJmPotato <ghzpotato@gmail.com>\nA simple bilibili live danmu ctl tool\n\nUSAGE:\n    bilibili-live-danmu-ctl --room <ROOM_ID>\n\nOPTIONS:\n    -h, --help              Print help information\n    -r, --room <ROOM_ID>\n    -V, --version           Print version information"
+    },
+    "stats": {
+      "stars": 14,
+      "forks": 0,
+      "openIssues": 1,
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-08-31",
+      "pushedAt": "2022-09-02",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/1446531?v=4",
+      "latestRelease": null
+    }
   }
 }

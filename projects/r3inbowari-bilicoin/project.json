@@ -19,5 +19,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/r3inbowari/bilicoin",
+    "images": [
+      "https://user-images.githubusercontent.com/30739857/148712500-16285b3e-7f92-4e46-932f-ebca281e3e12.png",
+      "https://user-images.githubusercontent.com/30739857/112732835-5717f480-8f77-11eb-9ba1-148b308ed9d3.png"
+    ],
+    "summary": "1. 自动完成B站50经验每日任务，帮助快速升级 2. 随机选取视频投币 3. 每天23点50分（默认）左右，假设已投2个币，那么程序会再投3个 4. 支持方糖进行微信通知 5. 支持 QRCode 登录，无需手动粘贴 Cookie 6. 支持多用户处理 7. demo 查看 QR demo https QR demo http 8. 银瓜子转硬币（需要手动在用户的 Tasks 数组中添加 silver-2-coin） 9. 有空就更新\n\n项目从 Release 中下载或自行编译\n\n1. 编译方法 git clone https://github.com/r3inbowari/bilicoin.git cd bilicoin ./build.bat or ./build.sh",
+    "features": [],
+    "install": {
+      "title": "使用方法",
+      "text": "1. 命令行输入下面内容，开始服务运行 2. 基本请求 详细的请求和响应格式可以看这里",
+      "code": "./bilicoin_linux_amd64 -a"
+    },
+    "stats": {
+      "stars": 14,
+      "forks": 5,
+      "openIssues": 0,
+      "language": "Go",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilicoin",
+        "docker",
+        "golang",
+        "javascript"
+      ],
+      "homepage": "https://bili.atuk.top/",
+      "createdAt": "2020-08-10",
+      "pushedAt": "2022-03-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/30739857?v=4",
+      "latestRelease": {
+        "tag": "v1.1.2",
+        "publishedAt": "2022-01-16",
+        "url": "https://github.com/r3inbowari/bilicoin/releases/tag/v1.1.2"
+      }
+    }
   }
 }

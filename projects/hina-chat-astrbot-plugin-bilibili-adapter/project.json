@@ -17,5 +17,40 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Hina-Chat/astrbot_plugin_bilibili_adapter",
+    "images": [],
+    "summary": "为 AstrBot 设计的 Bilibili 私信适配器。\n\n接入 Bilibili 私信系统，实现消息的接收和发送。\n\nFrom Gemini 2.5 Pro & Claude Opus 4 & ChatGPT 5.\n\n接收消息: 透过 HTTP 轮询方式获取新的私信。 收发消息: 支援收发 纯文本 和 图片 消息。 智能轮询: 自动调整轮询频率，以平衡实时性和资源消耗。 网路优化: 内置连接池、超时管理和指数退避重试机制，提升稳定性。",
+    "features": [
+      "接收消息: 透过 HTTP 轮询方式获取新的私信。",
+      "收发消息: 支援收发 纯文本 和 图片 消息。",
+      "智能轮询: 自动调整轮询频率，以平衡实时性和资源消耗。",
+      "网路优化: 内置连接池、超时管理和指数退避重试机制，提升稳定性。"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "1. 下载 Code 为 ZIP； 2. 插件管理 - 安装插件，选择下载的 ZIP； 3. 配置平台适配器的 SESSDATA 和 bilijct，其他参数酌情配置。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 13,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-10-12",
+      "pushedAt": "2026-07-30",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/218701821?v=4",
+      "latestRelease": {
+        "tag": "0.2.0",
+        "publishedAt": "2026-06-12",
+        "url": "https://github.com/Hina-Chat/astrbot_plugin_bilibili_adapter/releases/tag/0.2.0"
+      }
+    }
   }
 }

@@ -19,5 +19,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/df7x/BiliBiliVideoMerge",
+    "images": [],
+    "summary": "温馨提示！ 由于Win10起，微软商店安装的B站官方客户端，其视频缓存结构原理与移动端发生了改变，此程序暂不支持Win10版客户端的缓存，如需使用本程序，请查阅如何访问Android/data目录，并将缓存文件夹导出到电脑上\n\nWindows 64位操作系统 Java 8\n\n将B站缓存番剧中的音频与视频文件合并 提供 英伟达、英特尔 GPU 加速功能 支持合并up主发布的视频缓存，并兼容分P的标题\n\nB站移动端缓存的视频文件结构如下(文件夹名称以实际视频为准)\n\ns45570 └── 765277 ├── 80 │ ├── audio.m4s │ ├── index.json │ └── video.m4s │ ├── danmaku.xml └── entry.json\n\n1. 点击 GitHub Releases 下载最新版本 2. 第一次安装建议下载完整压缩包版，下载完成后解压至任意方便的位置，可创建主程序的快捷方式以方便使用 3. 确保缓存文件的完整性，将缓存目录 例如 s45570 文件夹拖拽至 VideoMerge.exe 图标上即可，确保文件夹结构如上图完整，合并后视频文件将输出至源文件夹同级目录，文件夹名称为当前番剧名称或up主的视频标题",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 8,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Java",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-10-04",
+      "pushedAt": "2025-05-11",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/63087161?v=4",
+      "latestRelease": {
+        "tag": "test-v0.5.6.1-hotfix",
+        "publishedAt": "2025-05-11",
+        "url": "https://github.com/df7x/BiliBiliVideoMerge/releases/tag/test-v0.5.6.1-hotfix"
+      }
+    }
   }
 }

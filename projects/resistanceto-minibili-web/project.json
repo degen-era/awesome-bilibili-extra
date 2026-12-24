@@ -17,5 +17,36 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/ResistanceTo/MiniBili-WEB",
+    "images": [
+      "https://raw.githubusercontent.com/ResistanceTo/MiniBili-WEB/main/public/MiniBili.png"
+    ],
+    "summary": "免费、无广告、无跟踪器的全苹果平台第三方哔哩哔哩客户端\n\nMiniBili 是一个专为苹果生态设计的第三方哔哩哔哩客户端，支持 iOS、iPadOS、watchOS、macOS (tvOS、visionOS) ，使用 SwiftUI 编写。\n\n官网: minibili.zhaohe.org （请前往官网获取 TestFlight 链接）\n\n| 平台 | 状态 | 系统要求 | | :--------------- | :------------ | :------- | | iOS / iPadOS | ✅ 已发布 | 26.0+ | | watchOS | ✅ 已发布 | 26.0+ | | macOS | ✅ 已发布 | 26.0+ | | tvOS | 开发中 | 26.0+ | | visionOS | 规划中 | 1.0+ |\n\n如果这个项目对你有帮助，欢迎通过以下方式支持：\n\n⭐ 给项目点个 Star 💰 爱发电赞助",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 484,
+      "forks": 14,
+      "openIssues": 13,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "astro",
+        "bilibili",
+        "bilibili-client",
+        "ios-app",
+        "swiftui",
+        "testflight"
+      ],
+      "homepage": "https://minibili.zhaohe.org",
+      "createdAt": "2025-10-11",
+      "pushedAt": "2026-12-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/48614752?v=4",
+      "latestRelease": null
+    }
   }
 }

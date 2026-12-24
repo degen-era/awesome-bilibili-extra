@@ -17,5 +17,40 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/LiangYuxuan/bilibili-live-helper",
+    "images": [
+      "https://raw.githubusercontent.com/LiangYuxuan/bilibili-live-helper/master/HOWTO-Cookies.jpg"
+    ],
+    "summary": "Bilibili直播相关自动化脚本",
+    "features": [
+      "每日登录",
+      "每日观看视频",
+      "每日分享视频（并不会实际分享）",
+      "自动领取年度大会员B币卷",
+      "自动使用年度大会员B币卷为自己充电或者兑换为直播电池",
+      "每日签到",
+      "应援团签到",
+      "粉丝勋章弹幕打卡",
+      "自动赠送背包礼物",
+      "自动点赞直播间3次"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 31,
+      "forks": 4,
+      "openIssues": 2,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-12-29",
+      "pushedAt": "2026-12-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/3353011?v=4",
+      "latestRelease": null
+    }
   }
 }

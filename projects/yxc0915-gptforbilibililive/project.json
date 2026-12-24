@@ -17,5 +17,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/yxc0915/GPTForBiliBiliLive",
+    "images": [],
+    "summary": "GPTForBiliBiliLive是一个由ChatGPT驱动的虚拟主播，可以在Bilibili直播中与观众实时互动。它使用自然语言处理和文本转语音技术生成对观众问题的回答。\n\nPython 3.6+ Windows操作系统",
+    "features": [],
+    "install": {
+      "title": "安装依赖",
+      "text": "在命令行中使用以下命令安装所需库： 此外，还需要下载并安装mpv。在Windows操作系统上，也需要将 mpv.exe 添加到环境变量中。对于其他操作系统，请将其路径添加到系统 PATH 环境变量中。",
+      "code": "pip install  bilibili-api-python edge-tts"
+    },
+    "stats": {
+      "stars": 12,
+      "forks": 2,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-07-29",
+      "pushedAt": "2023-10-09",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/62410385?v=4",
+      "latestRelease": {
+        "tag": "1.0.0",
+        "publishedAt": "2023-07-29",
+        "url": "https://github.com/yxc0915/GPTForBiliBiliLive/releases/tag/1.0.0"
+      }
+    }
   }
 }

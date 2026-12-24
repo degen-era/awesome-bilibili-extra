@@ -18,5 +18,36 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Kurris/BilibiliDanMu",
+    "images": [
+      "https://raw.githubusercontent.com/Kurris/resources/main/live-stream-proj/effect.gif"
+    ],
+    "summary": "忙了一短时间想更新新功能,发现叔叔已经做了B站直播开放平台,现在代码被严重限流; 发送 platform = ios的包又拿不到头像,醉了\n\n好消息是已经拿到了开放平台开发者资格,坏消息是应用未上架前只能用自己的直播间测试(直播间早被封禁了 T.T )\n\n如果有人能提供开发者资格的appid和appsecret一起开发就好了...有兴趣的邮件联系我,希望你会c或者js或者提供密钥测试",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 37,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "C#",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "dan-mu",
+        "dotnetcore",
+        "electron",
+        "signalr-core",
+        "typescript"
+      ],
+      "homepage": null,
+      "createdAt": "2020-09-07",
+      "pushedAt": "2023-10-17",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/42861557?v=4",
+      "latestRelease": null
+    }
   }
 }

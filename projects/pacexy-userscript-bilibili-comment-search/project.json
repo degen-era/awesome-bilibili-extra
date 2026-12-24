@@ -17,5 +17,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/pacexy/userscript-bilibili-comment-search",
+    "images": [
+      "https://raw.githubusercontent.com/pacexy/userscript-bilibili-comment-search/main/screenshot.webp"
+    ],
+    "summary": "脚本会在 Bilibili 视频页的评论区添加“搜索评论”按钮，用户点击时，将打开对话框并获取所有评论。在对话框中，用户可以输入关键词并按下 Enter 来搜索特定评论。评论获取完成后，包含关键字的评论会显示在对话框中。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 35,
+      "forks": 2,
+      "openIssues": 1,
+      "language": "TypeScript",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "tampermonkey",
+        "userscript"
+      ],
+      "homepage": "https://greasyfork.org/zh-CN/scripts/467863-bilibili-comment-search",
+      "createdAt": "2023-06-04",
+      "pushedAt": "2025-07-09",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/32255488?v=4",
+      "latestRelease": {
+        "tag": "v0.2.1",
+        "publishedAt": "2025-07-09",
+        "url": "https://github.com/pacexy/userscript-bilibili-comment-search/releases/tag/v0.2.1"
+      }
+    }
   }
 }

@@ -17,5 +17,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/HuxiaoRoar/TS3AudioBot-bilibili",
+    "images": [
+      "https://raw.githubusercontent.com/HuxiaoRoar/TS3AudioBot-bilibili/main/assets/1.png",
+      "https://raw.githubusercontent.com/HuxiaoRoar/TS3AudioBot-bilibili/main/assets/2.png"
+    ],
+    "summary": "基于xxmod的 TS3AudioBot-BiliBiliPlugin 开发，重构并添加了新功能，例如批量添加视频合集、视频分P、队列管理等实用功能。\n\n[](https://github.com/HuxiaoRoar/TS3AudioBot-bilibili/actions/workflows/dotnet-release.yml) [](https://github.com/xxmod/TS3AudioBot-BiliBiliPlugin) [](LICENSE) [](https://dotnet.microsoft.com/download/dotnet/3.1)\n\n无损优先：播放时，优先尝试 Hi-Res 音质。\n\n状态同步：播放时，自动修改 Bot 的头像昵称，适配当前播放歌曲的封面与标题。\n\n批量添加：一键添加视频的全部分P或所在合集到播放列表。\n\n队列管理：完整列表管理(!b ls)及播放控制（下一首、跳转、移除等）。\n\n播放模式：顺序播放、列表循环和单曲循环自由切换。\n\n独立用户：支持Cookie登录/二维码，每位用户的登录信息都独立保存。\n\n历史点播：支持通过历史记录，点播已看过的视频。",
+    "features": [
+      "无损优先：播放时，优先尝试 Hi-Res 音质。",
+      "状态同步：播放时，自动修改 Bot 的头像昵称，适配当前播放歌曲的封面与标题。",
+      "批量添加：一键添加视频的全部分P或所在合集到播放列表。",
+      "队列管理：完整列表管理(!b ls)及播放控制（下一首、跳转、移除等）。",
+      "播放模式：顺序播放、列表循环和单曲循环自由切换。",
+      "独立用户：支持Cookie登录/二维码，每位用户的登录信息都独立保存。",
+      "历史点播：支持通过历史记录，点播已看过的视频。"
+    ],
+    "install": {
+      "title": "📦 安装方法",
+      "text": "方法一：docker快速安装（推荐） 详见视频 1. 安装 Docker - 请参考 Docker 官方文档 安装 Docker。 2. 拉取ts3audiobot镜像 - TS3AudioBotdocker 3. 下载插件和代理镜像 - 下载 BilibiliPlugin.dll - 下载 Bilibili-Referer-Proxy-R 4. 复制和安装 - 部署Bilibili-Referer-Proxy-R容器。 - 将 BilibiliPlugin.dll 复制到 TS3AudioBot/Plugins/ 目录下。 5. 部署ts3audiobot容器 - 启动 TS3AudioBot 容器，初始化配置。 6. 权限配置 打开根目录下的rights.toml 修改权限 - 本插件可用全部命令如下 - 管理员权限配置部分： 在useruid一项，填写管理员的UID。UID在频道-客户端列表-自己昵称旁下拉查看。 - 普通用户权限配置部分： useruid 填写想赋予权限的用户UID，并将允许使用的指令复制进去。 - 如果是私人频道，可以直接删除groupid和useruid ，",
+      "code": "\"cmd.b\",\n         \"cmd.b.qr\",\n         \"cmd.b.status\",\n         \"cmd.b.login\",\n         \"cmd.b.history\",\n         \"cmd.b.h\",   \n         \"cmd.b.addh\", \n         \"cmd.b.v\", \n         \"cmd.b.vp\", \n         \"cmd.b.vall\",\n         \"cmd.b.add\", \n         \"cmd.b.addp\",\n         \"cmd.b.addall\",\n         \"cmd.b.ls\",\n         \"cmd.b.mode\",\n         \"cmd.b.next\",\n         \"cmd.b.pre\",\n         \"cmd.b.go\",\n         \"cmd.b.remove\",\n         \"cmd.b.move\",\n         \"cmd.b.clear\",\n         \"cmd.b.autoname\","
+    },
+    "stats": {
+      "stars": 5,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "C#",
+      "license": "MPL-2.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-09-25",
+      "pushedAt": "2026-03-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/39586235?v=4",
+      "latestRelease": {
+        "tag": "v2.0.4",
+        "publishedAt": "2026-03-03",
+        "url": "https://github.com/HuxiaoRoar/TS3AudioBot-bilibili/releases/tag/v2.0.4"
+      }
+    }
   }
 }

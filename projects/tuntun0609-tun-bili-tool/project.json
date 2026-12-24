@@ -17,5 +17,47 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/tuntun0609/tun-bili-tool",
+    "images": [],
+    "summary": "由于b站网页不定时更新，部分功能可能在未来的某刻失效；如果发现插件功能异常请与开发者联系或者在本仓库发issue告知，方便尽快修复",
+    "features": [
+      "动态双列展示",
+      "正在直播列表拓展",
+      "动态首页暗黑模式",
+      "动态一键截图",
+      "首页推荐视频布局优化",
+      "关闭首页视频全屏预览",
+      "自动循环",
+      "自动宽屏",
+      "自动展开简介",
+      "视频工具"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 40,
+      "forks": 3,
+      "openIssues": 12,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "chrome-extension",
+        "plasmo",
+        "react"
+      ],
+      "homepage": "https://bili-tool-docs.tuntun.site",
+      "createdAt": "2022-08-29",
+      "pushedAt": "2023-10-07",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/56946732?v=4",
+      "latestRelease": {
+        "tag": "v0.0.1-beta.19",
+        "publishedAt": "2023-07-13",
+        "url": "https://github.com/tuntun0609/tun-bili-tool/releases/tag/v0.0.1-beta.19"
+      }
+    }
   }
 }

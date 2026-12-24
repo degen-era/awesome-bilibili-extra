@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "为动态页面增加显示哔哩哔哩番剧出差动态功能",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 10847,
+      "dailyInstalls": 0,
+      "rating": 78.1,
+      "goodRatings": 17,
+      "version": "2.4.7",
+      "createdAt": "2021-07-11",
+      "pushedAt": "2024-04-28",
+      "author": "hayatesa",
+      "supportUrl": null
+    }
   }
 }

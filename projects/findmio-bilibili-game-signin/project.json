@@ -19,5 +19,36 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/findmio/bilibili-game-signin",
+    "images": [
+      "https://raw.githubusercontent.com/findmio/bilibili-game-signin/main/assets/screenshot_1.png"
+    ],
+    "summary": "bilibili 游戏中心签到",
+    "features": [
+      "自动签到",
+      "自动领取每日任务"
+    ],
+    "install": {
+      "title": "使用方法",
+      "text": "cloudflare worker 使用步骤",
+      "code": ""
+    },
+    "stats": {
+      "stars": 2,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-05-03",
+      "pushedAt": "2025-05-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/24765095?v=4",
+      "latestRelease": null
+    }
   }
 }

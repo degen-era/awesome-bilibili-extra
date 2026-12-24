@@ -17,5 +17,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/LightQuantumArchive/bililive-rs",
+    "images": [],
+    "summary": "[](https://github.com/PhotonQuantum/bililive-rs/actions/workflows/test.yml)\n\nSimple stream-based bilibili live client libraries.",
+    "features": [
+      "Ergonomic Stream/Sink interface.",
+      "Easy establishment of connection via given live room id.",
+      "Handles heartbeat packets automatically.",
+      "Auto retry when connection fails (optional).",
+      "Decompresses Zlib payloads automatically."
+    ],
+    "install": null,
+    "stats": {
+      "stars": 19,
+      "forks": 3,
+      "openIssues": 10,
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-06-19",
+      "pushedAt": "2025-04-07",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/194857936?v=4",
+      "latestRelease": null
+    }
   }
 }

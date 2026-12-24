@@ -17,5 +17,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/powerlive-io/bili-shadowreplay",
+    "images": [
+      "https://raw.githubusercontent.com/powerlive-io/bili-shadowreplay/main/docs/public/images/header.png",
+      "https://raw.githubusercontent.com/powerlive-io/bili-shadowreplay/main/docs/public/images/summary.png",
+      "https://raw.githubusercontent.com/powerlive-io/bili-shadowreplay/main/docs/public/images/donate.png"
+    ],
+    "summary": "BiliBili ShadowReplay 可以边录制直播边剪辑投稿。选中想保留的时间段，编辑切片、填写投稿信息，整个流程可在几分钟内完成。直播结束后，也可以回放已缓存的录播，按同样的方式剪辑和投稿。\n\nB 站 抖音 斗鱼 TikTok Twitch 快手 虎牙 YouTube",
+    "features": [],
+    "install": {
+      "title": "安装和使用",
+      "text": "安装步骤和使用说明见 BiliBili ShadowReplay 文档站。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 1182,
+      "forks": 85,
+      "openIssues": 4,
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "rust",
+        "svelte",
+        "tauri"
+      ],
+      "homepage": "http://bsr.powerlive.io/",
+      "createdAt": "2023-04-08",
+      "pushedAt": "2026-12-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/249319240?v=4",
+      "latestRelease": {
+        "tag": "v2.29.1",
+        "publishedAt": "2026-12-22",
+        "url": "https://github.com/powerlive-io/bili-shadowreplay/releases/tag/v2.29.1"
+      }
+    }
   }
 }

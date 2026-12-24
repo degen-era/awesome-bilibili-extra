@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lilei2603/bilibili-follow",
+    "images": [
+      "https://raw.githubusercontent.com/lilei2603/bilibili-follow/main/example/home.jpg",
+      "https://raw.githubusercontent.com/lilei2603/bilibili-follow/main/example/favorite.jpg",
+      "https://raw.githubusercontent.com/lilei2603/bilibili-follow/main/example/live.jpg"
+    ],
+    "summary": "下载地址：https://greasyfork.org/en/scripts/447219-b%E7%AB%99-antfu",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 38,
+      "forks": 6,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-06-29",
+      "pushedAt": "2024-03-06",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/20203728?v=4",
+      "latestRelease": null
+    }
   }
 }

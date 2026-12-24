@@ -17,5 +17,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/zimoyin/BilibiliAPI",
+    "images": [],
+    "summary": "实现部分b站接口，用来为机器人提供一个可用的java实现 api。 所有的api在每个对应的接口根包下有个最为简略的文档，他指引你使用正确的对象与方法 该api功能包含以下内容但是不限于以下内容(下列api的具体内容请见每个包下的文档)\n\n视频API 用户部分API 获取登录Cookie 检查昵称是否可注册(实现) 直播API 评论区API 搜索API 私信API 收藏夹API 专栏API 合集API 歌单API 注意：一定要看源码的pojo类的字段，否则你不会用的 关于视频下载： 对于视频下载只提供了简陋的下载工具，如有需求请定制",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 12,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Java",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-08-01",
+      "pushedAt": "2023-02-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/49911488?v=4",
+      "latestRelease": null
+    }
   }
 }

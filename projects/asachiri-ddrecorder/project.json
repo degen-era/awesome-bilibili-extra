@@ -19,5 +19,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/AsaChiri/DDRecorder",
+    "images": [],
+    "summary": "Headless 全自动 B 站直播录播、切片、上传一体工具\n\n=1.1.2 版本增加了自动检查更新功能，需要连接至 Github 服务器，敬请留意。\n\nFortuneDayssss/BilibiliUploader MoyuScript/bilibili-api ForgQi/biliup-rs fastnlp/fastHan",
+    "features": [],
+    "install": {
+      "title": "安装指南（Windows）",
+      "text": "1. 在 Release 下载 zip 包解压。 2. 修改配置文件 config.json 可以选择使用自带的 DDRecorderConfigManager（源码：AsaChiri/DDRecorderConfigManager) 3. 双击运行 DDRecorder.exe（这将使用 config.json）或 DDRecorder.exe",
+      "code": ""
+    },
+    "stats": {
+      "stars": 456,
+      "forks": 68,
+      "openIssues": 22,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "bilibili",
+        "bilibili-live",
+        "ffmpeg",
+        "python",
+        "vtuber"
+      ],
+      "homepage": null,
+      "createdAt": "2021-01-01",
+      "pushedAt": "2026-10-01",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/76836928?v=4",
+      "latestRelease": {
+        "tag": "v1.3.3-hotfix2",
+        "publishedAt": "2022-07-20",
+        "url": "https://github.com/AsaChiri/DDRecorder/releases/tag/v1.3.3-hotfix2"
+      }
+    }
   }
 }

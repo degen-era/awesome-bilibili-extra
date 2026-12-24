@@ -18,5 +18,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/icyux/bili-auth",
+    "images": [],
+    "summary": "第三方实现的哔哩哔哩 OAuth 2.0 API，无需通过官方平台申请成为开发者，任何用户都可使用。应用只需通过标准的 OAuth 2.0 流程，即可快速接入哔哩哔哩帐号登录。\n\n视频展示：【开源】让你的应用快速接入哔哩哔哩帐号登录 | bili-auth\n\n基于私信鉴权，用户仅需按照指引发送一条私信即可完成鉴权。快捷简单，用户容易接受。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 77,
+      "forks": 5,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "topics": [
+        "bilibili",
+        "bilibili-api",
+        "bot",
+        "oauth",
+        "oauth2"
+      ],
+      "homepage": "https://bili-auth.icyu.me:41259",
+      "createdAt": "2021-07-18",
+      "pushedAt": "2026-10-01",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/62145553?v=4",
+      "latestRelease": null
+    }
   }
 }

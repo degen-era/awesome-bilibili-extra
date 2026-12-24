@@ -17,5 +17,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Kr328/bilibili-subtitle-tweaks",
+    "images": [
+      "https://raw.githubusercontent.com/Kr328/bilibili-subtitle-tweaks/main/imgs/transformed-subtitle.png"
+    ],
+    "summary": "增强 Bilibili 番剧的 CC 字幕，包含自动翻译及自动断行功能。\n\n1. 安装 userscript (需要 Tampermonkey 等浏览器插件)",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 28,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-02-09",
+      "pushedAt": "2023-11-07",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/39107975?v=4",
+      "latestRelease": {
+        "tag": "1.5",
+        "publishedAt": "2023-11-07",
+        "url": "https://github.com/Kr328/bilibili-subtitle-tweaks/releases/tag/1.5"
+      }
+    }
   }
 }

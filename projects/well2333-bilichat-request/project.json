@@ -18,5 +18,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Well2333/bilichat-request",
+    "images": [],
+    "summary": "一个用于获取哔哩哔哩内容的 API 服务，支持视频、动态、专栏等内容的截图渲染，以及账户管理、订阅监控等功能。\n\n[](https://www.python.org/downloads/) [](https://hub.docker.com/r/well404/bilichat-request)\n\n🖼️ 内容截图: 视频、动态、专栏内容的自动截图生成 👤 账户管理: 支持多账户管理，自动cookie同步 📡 订阅监控: 直播状态监控、用户动态获取 🔗 链接处理: B23短链接生成和解析 🛠️ RESTful API: 完整的API接口，易于集成 🐳 Docker支持: 一键部署，开箱即用",
+    "features": [
+      "🖼️ 内容截图: 视频、动态、专栏内容的自动截图生成",
+      "👤 账户管理: 支持多账户管理，自动cookie同步",
+      "📡 订阅监控: 直播状态监控、用户动态获取",
+      "🔗 链接处理: B23短链接生成和解析",
+      "🛠️ RESTful API: 完整的API接口，易于集成",
+      "🐳 Docker支持: 一键部署，开箱即用"
+    ],
+    "install": {
+      "title": "🚀 快速开始",
+      "text": "使用 Docker 运行（推荐） bash",
+      "code": ""
+    },
+    "stats": {
+      "stars": 17,
+      "forks": 6,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-11-30",
+      "pushedAt": "2026-11-17",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/40534114?v=4",
+      "latestRelease": {
+        "tag": "v0.5.13",
+        "publishedAt": "2026-11-17",
+        "url": "https://github.com/Well2333/bilichat-request/releases/tag/v0.5.13"
+      }
+    }
   }
 }

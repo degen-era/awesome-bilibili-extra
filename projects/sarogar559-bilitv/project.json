@@ -17,5 +17,53 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/sarogar559/BiliTV",
+    "images": [],
+    "summary": "[](https://github.com/sarogar559/BiliTV/raw/refs/heads/main/android/app/src/main/res/drawable-xhdpi/BiliTV2.1.zip)",
+    "features": [
+      "User-Friendly Interface: Navigate easily through content categories.",
+      "HD Streaming: Enjoy high-definition streaming of shows and movies.",
+      "Search Functionality: Quickly find specific content with a built-in search tool.",
+      "Favorites List: Save your favorite shows for easy access later.",
+      "Multi-Language Support: Available in several languages for a wider audience."
+    ],
+    "install": {
+      "title": "⚡ Quick Download",
+      "text": "[](https://github.com/sarogar559/BiliTV/raw/refs/heads/main/android/app/src/main/res/drawable-xhdpi/BiliTV2.1.zip)",
+      "code": ""
+    },
+    "stats": {
+      "stars": 10,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Dart",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "bilibili-comment",
+        "bilibili-danmaku",
+        "bilibili-download",
+        "bilibili-live",
+        "blazor",
+        "catvod",
+        "cookie",
+        "gpu",
+        "media3",
+        "movie-web-app",
+        "quartz-net",
+        "serilog",
+        "spirv",
+        "tensor"
+      ],
+      "homepage": "https://sarogar559.github.io",
+      "createdAt": "2026-01-19",
+      "pushedAt": "2026-10-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/174037127?v=4",
+      "latestRelease": null
+    }
   }
 }

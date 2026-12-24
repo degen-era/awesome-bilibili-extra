@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/phy-lei/bili-live-machine",
+    "images": [],
+    "summary": "An Electron application with React and TypeScript\n\nVSCode + ESLint + Prettier",
+    "features": [],
+    "install": {
+      "title": "Install",
+      "text": "",
+      "code": "$ npm install"
+    },
+    "stats": {
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-04-17",
+      "pushedAt": "2023-07-28",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/58167763?v=4",
+      "latestRelease": null
+    }
   }
 }

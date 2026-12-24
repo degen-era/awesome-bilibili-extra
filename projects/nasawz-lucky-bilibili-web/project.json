@@ -17,5 +17,53 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/nasawz/lucky_bilibili_web",
+    "images": [],
+    "summary": "一款帮助B站UP主恰饭视频做抽奖活动的工具。",
+    "features": [
+      "提取 Up 主的视频资料与留言数据",
+      "设置奖项与名额",
+      "设置抽奖条件",
+      "一个人多次留言是否只有一次抽奖机会",
+      "是否只有 Up 主的应援团可以参与抽奖",
+      "必须要包含的留言关键字",
+      "留言的截至日期",
+      "要排除的用户（通常是 Up 自己）",
+      "UI Fabric",
+      "flooks"
+    ],
+    "install": {
+      "title": "部署",
+      "text": "[](https://console.cloud.tencent.com/tcb/env/index?action=CreateAndDeployCloudBaseProject&appUrl=https%3A%2F%2Fgithub.com%2Fnasawz%2Fluckybilibiliweb&branch=release)",
+      "code": ""
+    },
+    "stats": {
+      "stars": 20,
+      "forks": 3,
+      "openIssues": 2,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [
+        "create-react-app",
+        "function-components",
+        "graphql",
+        "parseplatform",
+        "react",
+        "react-app-rewired",
+        "react-hooks",
+        "react-intl",
+        "typescript",
+        "ui-fabric"
+      ],
+      "homepage": "https://data-max-7gn4veyyb4a2fa4e-1256312109.tcloudbaseapp.com/catch-vlog/#/home",
+      "createdAt": "2019-08-17",
+      "pushedAt": "2023-01-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/372910?v=4",
+      "latestRelease": null
+    }
   }
 }

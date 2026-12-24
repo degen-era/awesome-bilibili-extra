@@ -17,5 +17,36 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Variante/nonebot-plugin-bilibili-notifier",
+    "images": [
+      "https://raw.githubusercontent.com/A-kirami/nonebot-plugin-template/resources/nbp_logo.png"
+    ],
+    "summary": "插件会定时拉取B站动态和开播信息，并将匹配UP主的消息推送到指定QQ群。支持：\n\n动态/视频更新推送 开播推送 自动点赞（按UP mid 或昵称） 推送目标支持按 UP mid 或昵称配置 转发动态原文控制（全文/关闭） 动态多页抓取\n\n默认使用 SAA 发送消息（理论上支持 SAA 支持的所有平台）。也可以通过 bnotifierusesaa = false 关闭 SAA 依赖，直接使用 OneBot v11 原生 API 发送，此时无需安装 SAA。",
+    "features": [],
+    "install": {
+      "title": "💿 安装",
+      "text": "使用 nb-cli 安装 在 nonebot2 项目根目录执行： 使用包管理器安装 bash pip install nonebot-plugin-bilibili-notifier",
+      "code": "nb plugin install nonebot-plugin-bilibili-notifier"
+    },
+    "stats": {
+      "stars": 9,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "nonebot"
+      ],
+      "homepage": null,
+      "createdAt": "2024-03-28",
+      "pushedAt": "2026-06-16",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/104628236?v=4",
+      "latestRelease": null
+    }
   }
 }

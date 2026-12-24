@@ -17,5 +17,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/silie666/bilibiliLottery",
+    "images": [],
+    "summary": "爬取某个用户的页面来转发动态。支持多人，获取数据跟着转发，前提条件是这个人只转发抽奖，并且重复度不高。\n\n抓取up主转发抽奖娘更新的最新抽奖列表。",
+    "features": [],
+    "install": {
+      "title": "使用方法",
+      "text": "第一步：修改config.ini配置 | 配置项 | 说明 | |------------|---------------------| | cookie | | csrf | 自己的bilijct | | sessdata | 自己的SESSDATA | | uid | 自己的uid | | data | | hostuid | ta人uid，多个uid用英文逗号隔开 | | syncdynamicinterval | 同步动态时间间隔，默认5分钟 | | forwardinterval | 转发动态时间间隔，默认43分钟 | | mysql | | host | 自己本地的mysql | | user | 账号 | | pwd | 密码 | | name | 数据库名称 | | log | | path | 日志路径，写绝对路径 | 如果是自己编译的，还需要更改env.go文件里的viper.AddConfigPath(\"/files/go/bilibiliLottery/config\")配置文件路径。 第二步：运行初始化命令 注意事项 - 转盘抽奖一天获取一次，并且根据获取到的抽",
+      "code": "go run main.go -init"
+    },
+    "stats": {
+      "stars": 137,
+      "forks": 31,
+      "openIssues": 3,
+      "language": "Go",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "go"
+      ],
+      "homepage": null,
+      "createdAt": "2021-02-04",
+      "pushedAt": "2026-12-08",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/38691833?v=4",
+      "latestRelease": null
+    }
   }
 }

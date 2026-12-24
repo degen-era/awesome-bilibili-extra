@@ -17,5 +17,39 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/yang-shuohao/bilibili-enhancer",
+    "images": [
+      "https://raw.githubusercontent.com/yang-shuohao/bilibili-enhancer/master/screenshots/1.png"
+    ],
+    "summary": "一个轻量级的 Bilibili 视频增强插件，提供播放速度调节、AB 区间循环播放、画中画、截图保存等实用功能，助你更高效地学习和娱乐！\n\n🎚 播放速度调节：支持 0.1x 4x 范围内任意调速，学习更高效。 🔁 AB 循环播放：自定义起止时间段，循环播放选中区间，便于背诵/听力训练。 📷 一键截图保存：将当前视频画面保存为本地 PNG 图片。 🖼 画中画播放（PiP）：视频悬浮播放，自由切换页面也不影响观看。 🧩 悬浮面板：面板可自由拖动，支持最小化折叠收起。",
+    "features": [
+      "🎚 播放速度调节：支持 0.1x 4x 范围内任意调速，学习更高效。",
+      "🔁 AB 循环播放：自定义起止时间段，循环播放选中区间，便于背诵/听力训练。",
+      "📷 一键截图保存：将当前视频画面保存为本地 PNG 图片。",
+      "🖼 画中画播放（PiP）：视频悬浮播放，自由切换页面也不影响观看。",
+      "🧩 悬浮面板：面板可自由拖动，支持最小化折叠收起。"
+    ],
+    "install": {
+      "title": "📦 安装方法",
+      "text": "本地加载（开发者模式） 1. 下载本插件源码，解压得到文件夹 bilibili-enhancer 2. 打开 Chrome，访问地址栏输入：chrome://extensions/ 3. 开启右上角的「开发者模式」 4. 点击「加载已解压的扩展程序」，选择插件目录 5. 完成安装，访问 https://www.bilibili.com/ 即可看到右上角悬浮面板",
+      "code": ""
+    },
+    "stats": {
+      "stars": 11,
+      "forks": 0,
+      "openIssues": 2,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-07-08",
+      "pushedAt": "2025-07-08",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/50740978?v=4",
+      "latestRelease": null
+    }
   }
 }

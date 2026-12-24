@@ -17,5 +17,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/CzJam/Bili_Realtime_Data",
+    "images": [
+      "https://raw.githubusercontent.com/CzJam/Bili_Realtime_Data/main/demo2.jpg"
+    ],
+    "summary": "[](https://github.com/CzJam/BiliRealtimeData/blob/main/demo2.jpg)",
+    "features": [
+      "实时粉丝数",
+      "每日（月）实时涨粉数",
+      "实时视频数据（最多展示前30期）",
+      "播放量",
+      "在线观看人数",
+      "三连数、三连率",
+      "是否上了热门"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 65,
+      "forks": 7,
+      "openIssues": 1,
+      "language": "PHP",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-08-04",
+      "pushedAt": "2024-08-07",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/68005843?v=4",
+      "latestRelease": null
+    }
   }
 }

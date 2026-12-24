@@ -18,5 +18,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lanyeeee/bilibili-video-downloader",
+    "images": [],
+    "summary": "哔哩哔哩 bilibili B站 视频 下载器，普通视频、充电视频、番剧、电视剧、电影、课程 全都支持下载，图形界面 + nfo刮削 + 广告标记 + 字幕下载 + 弹幕下载，轻松将视频加入emby等媒体库\n\nRelease页面提供了预编译的安装包，直接下载即可使用\n\n如果本项目对你有帮助，欢迎点个 Star ⭐ 支持！你的支持是我持续更新维护的动力 🙏",
+    "features": [],
+    "install": {
+      "title": "📺哔哩哔哩视频下载器",
+      "text": "哔哩哔哩 bilibili B站 视频 下载器，普通视频、充电视频、番剧、电视剧、电影、课程 全都支持下载，图形界面 + nfo刮削 + 广告标记 + 字幕下载 + 弹幕下载，轻松将视频加入emby等媒体库 📥 快速下载 Release页面提供了预编译的安装包，直接下载即可使用 如果本项目对你有帮助，欢迎点个 Star ⭐ 支持！你的支持是我持续更新维护的动力 🙏 🖥️图形界面 ✨ 主要特性 | 特性 | 说明 | | :----------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------ | | 🖥️图形界面 | 基于 Tauri v2，跨平台、现代、轻量、简洁、易用 | | ⚡分片下载 | 最大化下载速度，轻松榨干带宽(如果你想的话)，当然也支持限速 | | 📁自定义命名 | bv号 标题 ",
+      "code": "git clone https://github.com/lanyeeee/bilibili-video-downloader.git"
+    },
+    "stats": {
+      "stars": 2508,
+      "forks": 174,
+      "openIssues": 26,
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "download",
+        "downloader",
+        "gui",
+        "naive-ui",
+        "rust",
+        "tauri",
+        "tauri-app",
+        "vue"
+      ],
+      "homepage": null,
+      "createdAt": "2025-07-08",
+      "pushedAt": "2026-08-25",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/73207840?v=4",
+      "latestRelease": {
+        "tag": "v0.2.1",
+        "publishedAt": "2026-08-01",
+        "url": "https://github.com/lanyeeee/bilibili-video-downloader/releases/tag/v0.2.1"
+      }
+    }
   }
 }

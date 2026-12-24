@@ -17,5 +17,46 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/AntiO2/Bili-Timer",
+    "images": [
+      "https://raw.githubusercontent.com/AntiO2/Bili-Timer/master/assets/nested.png",
+      "https://raw.githubusercontent.com/AntiO2/Bili-Timer/master/assets/preview.jpeg"
+    ],
+    "summary": "统计视频观看时间 - 支持单个视频、分p视频、视频合集 - 支持嵌套合集（子合集与总合集分别统计进度） - 支持番剧/影视播放页 - 支持课堂播放页 支持百分比显示 动态图表。",
+    "features": [
+      "统计视频观看时间",
+      "支持单个视频、分p视频、视频合集",
+      "支持嵌套合集（子合集与总合集分别统计进度）",
+      "支持番剧/影视播放页",
+      "支持课堂播放页",
+      "支持百分比显示",
+      "动态图表。"
+    ],
+    "install": {
+      "title": "使用方式",
+      "text": "- 使用TamperMonkey即可安装 - 将鼠标移动到右侧查看进度信息。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 8,
+      "forks": 1,
+      "openIssues": 2,
+      "language": "JavaScript",
+      "license": "Apache-2.0",
+      "topics": [],
+      "homepage": "https://greasyfork.org/zh-CN/scripts/452106-bili-timer",
+      "createdAt": "2022-09-27",
+      "pushedAt": "2026-08-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/46259425?v=4",
+      "latestRelease": {
+        "tag": "v0.1.3",
+        "publishedAt": "2026-03-21",
+        "url": "https://github.com/AntiO2/Bili-Timer/releases/tag/v0.1.3"
+      }
+    }
   }
 }

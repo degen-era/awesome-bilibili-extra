@@ -17,5 +17,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/chenty2333/bilibili-speed-controller",
+    "images": [],
+    "summary": "[](https://opensource.org/licenses/MIT) [](https://www.tampermonkey.net/) []()\n\n一款为 Bilibili 设计的高度可定制视频倍速控制脚本，提供可拖动的悬浮控件，增强原生倍速功能，让你的观看体验更加便捷。",
+    "features": [
+      "自定义倍速列表 - 完全自定义支持的播放倍速，不受原生限制",
+      "可拖动控件 - 悬浮控件可自由拖动，记忆位置",
+      "智能隐藏 - 全屏/窗口模式下智能自动隐藏，不干扰观看",
+      "原生同步 - 与 Bilibili 原生倍速菜单双向同步",
+      "位置记忆 - 控件位置自动保存，下次访问恢复",
+      "Hover 防隐藏 - 鼠标悬停时暂停自动隐藏",
+      "拖动分隔 - 专用拖动区域，避免误触按钮",
+      "快速切换 - 一键切换常用倍速",
+      "设置面板 - 直观的设置界面，实时编辑倍速列表"
+    ],
+    "install": {
+      "title": "🚀 安装使用",
+      "text": "前置要求 - 浏览器扩展：Tampermonkey 或其他支持 UserScript 的扩展 - 支持网站：Bilibili 视频页面 安装步骤 1. 安装 Tampermonkey 浏览器扩展 2. 下载 bilibili-speed-controller.user.js 文件 3. 在 Tampermonkey 管理面板中导入脚本，或直接打开 .user.js 文件安装 4. 访问任意 Bilibili 视频页面即可看到悬浮控件 支持页面 - https://www.bilibili.com/video/ - 普通视频 - https://www.bilibili.com/bangumi/ - 番剧动漫 - https://www.bilibili.com/list/ - 播放列表 - https://www.bili-s.com/video/ - 备用域名",
+      "code": ""
+    },
+    "stats": {
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-07-17",
+      "pushedAt": "2025-07-17",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/148225373?v=4",
+      "latestRelease": null
+    }
   }
 }

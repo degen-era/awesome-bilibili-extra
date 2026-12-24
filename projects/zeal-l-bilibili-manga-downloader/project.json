@@ -18,5 +18,56 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Zeal-L/BiliBili-Manga-Downloader",
+    "images": [
+      "https://user-images.githubusercontent.com/72005386/222974497-18b568e7-5b2e-416f-8d14-22ec68323570.png"
+    ],
+    "summary": "一个好用的哔哩哔哩漫画下载器，拥有图形界面，支持关键词搜索漫画和二维码登入，黑科技下载未解锁章节，多线程下载，多种保存格式，本地漫画管理，一键检查更新！",
+    "features": [
+      "Q群号：642496134",
+      "黑科技下载未解锁章节！",
+      "提供多种可选的保存格式",
+      "支持已购被下架漫画下载",
+      "已打包成单个可执行文件，双击即用！",
+      "易操作的图形界面！(不用再费劲的部署环境跑命令行)",
+      "无需漫画ID，可直接关键词搜索漫画！并附带搜索词高亮！",
+      "可配置的多线程下载，速度拉满！",
+      "实现了应对网络波动等情况的异常重试，以及应用了指数级退让来避免在短时间大量重试被拉黑名单",
+      "丰富的漫画详情信息，本地漫画管理功能，一键检查更新！"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 1232,
+      "forks": 50,
+      "openIssues": 21,
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "topics": [
+        "bilibili",
+        "bilibili-download",
+        "comic-downloader",
+        "comics",
+        "crawler",
+        "downloader",
+        "gui",
+        "manga",
+        "manga-downloader",
+        "pyside6",
+        "python3"
+      ],
+      "homepage": null,
+      "createdAt": "2023-01-15",
+      "pushedAt": "2025-07-23",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/72005386?v=4",
+      "latestRelease": {
+        "tag": "v1.5.1",
+        "publishedAt": "2024-03-31",
+        "url": "https://github.com/Zeal-L/BiliBili-Manga-Downloader/releases/tag/v1.5.1"
+      }
+    }
   }
 }

@@ -17,5 +17,47 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/jingfelix/BiliFM",
+    "images": [
+      "https://raw.githubusercontent.com/jingfelix/BiliFM/main/assets/fav.png",
+      "https://resources.jetbrains.com/storage/products/company/brand/logos/jetbrains.png"
+    ],
+    "summary": "BiliFM 📻 Best BiliBili Audio Downloader\n\nAn script to download all audios of the Bilibili uploader you love. 轻松下载指定up主全部或指定的视频音频。\n\n基于 bilibiliAudioDownloader 制作，添加了指定up主和单个音频的功能，完善了命令行参数。\n\n新版本中已对代码进行了重构，不使用原 bilibiliAudioDownloader 中的代码。保留原有功能的同时，方便适配新的API。\n\n参照 bilibili-API-Collection 的文档修复了 412 报错问题。\n\nbash pip install BiliFM --upgrade\n\nbash pip install -r requirements.txt",
+    "features": [
+      "python 版本限制未知",
+      "在函数定义时使用了类型注解，故不建议使用 3.10 以下版本",
+      "接口简洁方便调用"
+    ],
+    "install": {
+      "title": "📦 Install",
+      "text": "或在本地使用并安装依赖",
+      "code": "pip install BiliFM --upgrade"
+    },
+    "stats": {
+      "stars": 86,
+      "forks": 19,
+      "openIssues": 6,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [
+        "audio-downloader",
+        "bilibili",
+        "bilibili-download",
+        "python"
+      ],
+      "homepage": "https://git.new/bilifm",
+      "createdAt": "2021-09-25",
+      "pushedAt": "2026-07-09",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/72600955?v=4",
+      "latestRelease": {
+        "tag": "v0.2.10",
+        "publishedAt": "2026-07-09",
+        "url": "https://github.com/jingfelix/BiliFM/releases/tag/v0.2.10"
+      }
+    }
   }
 }

@@ -18,5 +18,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/LuShan123888/VideoCaptions",
+    "images": [],
+    "summary": "Multi-platform video subtitle CLI & MCP Server — API fast path with Apple Silicon mlx-whisper ASR fallback.\n\nBilibili · YouTube · Local Audio/Video · Auto Browser Cookies · OpenCC Traditional → Simplified\n\n🌐 Interactive CLI & MCP Playground · English · 简体中文\n\nMulti-Platform Routing — Automatically detects Local audio/video files, Bilibili, and YouTube (Local Bilibili YouTube). API Fast Path + Apple Silicon ASR Fallback — Grabs official/CC subtitles via API in milliseconds; seamlessly downloads audio (yt-dlp + ffmpeg) and transcribes locally on Apple Silicon with mlx-whisper when no subtitles exist. Zero-Config Browser Cookies — Automatically reads Bilibili / YouTube cookies from Arc, Chrome, Edge, Firefox, or Brave (with BILIBILISESSDATA env fallback). Automatic OpenCC Conversion — Normali",
+    "features": [
+      "Multi-Platform Routing — Automatically detects Local audio/video files, Bilibili, and YouTube (Local Bilibili YouTube).",
+      "Zero-Config Browser Cookies — Automatically reads Bilibili / YouTube cookies from Arc, Chrome, Edge, Firefox, or Brave (with BILIBILISESSDATA env fallback).",
+      "Automatic OpenCC Conversion — Normalizes Traditional Chinese subtitles and ASR outputs to Simplified Chinese cleanly.",
+      "Clean Unix Pipes — Suppresses third-party C-extension progress bars at the OS fd level so non-verbose stdout emits pure captions."
+    ],
+    "install": {
+      "title": "Installation",
+      "text": "Requirements: Python ≥ 3.10, yt-dlp, ffmpeg (local mlx-whisper ASR requires Apple Silicon Mac). bash",
+      "code": ""
+    },
+    "stats": {
+      "stars": 9,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "cli",
+        "mcp",
+        "mlx-whisper",
+        "python",
+        "subtitles",
+        "whisper",
+        "youtube"
+      ],
+      "homepage": "https://lushan.tech/VideoCaptions/",
+      "createdAt": "2026-01-10",
+      "pushedAt": "2026-12-21",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/46336983?v=4",
+      "latestRelease": null
+    }
   }
 }

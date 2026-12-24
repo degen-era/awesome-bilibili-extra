@@ -18,5 +18,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Richasy/Bili.Copilot",
+    "images": [
+      "https://raw.githubusercontent.com/Richasy/Bili.Copilot/master/assets/screenshot.png",
+      "https://raw.githubusercontent.com/Richasy/Bili.Copilot/master/assets/player.png",
+      "https://raw.githubusercontent.com/Richasy/Bili.Copilot/master/assets/ai.png",
+      "https://raw.githubusercontent.com/Richasy/Bili.Copilot/master/assets/StoreLogo.png",
+      "https://raw.githubusercontent.com/Richasy/Bili.Copilot/master/assets/qq_group.jpg"
+    ],
+    "summary": "[](https://github.com/Richasy/Bili.Copilot/releases)\n\n哔哩助理 是 哔哩哔哩 的第三方桌面应用，适用于 Windows 11.\n\n概述 &nbsp;&bull;&nbsp; 开发 &nbsp;&bull;&nbsp; 安装 &nbsp;&bull;&nbsp; 使用 &nbsp;&bull;&nbsp; 模块 &nbsp;&bull;&nbsp; 交流 &nbsp;&bull;&nbsp; 鸣谢\n\n哔哩助理在 哔哩 的基础上通过 Windows App SDK 进行了重构.\n\n哔哩助理将以更开放的态度进行开发，借助社区力量，共同构建一个有意思的 UGC 客户端。",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "商店下载（推荐） 从 Microsoft Store 中获取 侧加载 1. 打开系统设置，依次选择 系统 - 开发者选项，打开 开发人员模式。滚动到页面底部，展开 PowerShell 区块，开启 更改执行策略... 选项 2. 打开 Release 页面 3. 在最新版本的 Assets 中找到应用包下载。命名格式为：BiliCopilot{version}{platform}.zip 4. 下载应用包后解压，右键单击文件夹中的 install.ps1 脚本，选择 使用 PowerShell 运行",
+      "code": ""
+    },
+    "stats": {
+      "stars": 5220,
+      "forks": 157,
+      "openIssues": 271,
+      "language": "GLSL",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili",
+        "windows-app-sdk",
+        "winui3"
+      ],
+      "homepage": null,
+      "createdAt": "2023-07-14",
+      "pushedAt": "2026-11-29",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/27713596?v=4",
+      "latestRelease": {
+        "tag": "v2.2505.2.0",
+        "publishedAt": "2025-05-30",
+        "url": "https://github.com/Richasy/Bili.Copilot/releases/tag/v2.2505.2.0"
+      }
+    }
   }
 }

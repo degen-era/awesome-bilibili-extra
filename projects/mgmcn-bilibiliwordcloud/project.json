@@ -18,5 +18,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/MGMCN/bilibiliWordCloud",
+    "images": [
+      "https://raw.githubusercontent.com/MGMCN/bilibiliWordCloud/main/images/output.jpg",
+      "https://raw.githubusercontent.com/MGMCN/bilibiliWordCloud/main/images/page.png",
+      "https://raw.githubusercontent.com/MGMCN/bilibiliWordCloud/main/images/link.png"
+    ],
+    "summary": "[](https://hub.docker.com/r/godmountain/bilibili-wordcloud)\n\n该程序实现了利用基于scrapy框架编写的爬虫程序爬取b站番剧短评，然后利用jieba库对爬取的短评分词，最后使用wordcloud展示的功能。( ps: 多年前写的代码，最近偶然整理文件夹时看到了，跑了一下居然还能用，觉得还挺有趣，就传上来了。)\n\n先确保你电脑安装了docker，以下docker的安装教程只针对MacOS用户。 Bash $ brew install --cask docker 确保你已经安装了brew 运行docker，你也可以直接在你应用里找到Docker.app然后双击运行启动。 Bash $ open /Applications/Docker.app 如果你想直接拉取我编译好的镜像并运行，你需要确认你的操作系统架构基于以下两种。 linux/arm64 linux/amd64",
+    "features": [],
+    "install": {
+      "title": "使用指南",
+      "text": "先确保你电脑安装了docker，以下docker的安装教程只针对MacOS用户。 运行docker，你也可以直接在你应用里找到Docker.app然后双击运行启动。 如果你想直接拉取我编译好的镜像并运行，你需要确认你的操作系统架构基于以下两种。 linux/arm64 linux/amd64 拉取镜像运行 当你在本地打开output.jpg后你就能看到 mediaid的含义请参照 - 如何找到对应番剧的mediaid",
+      "code": "$ brew install --cask docker # 确保你已经安装了brew"
+    },
+    "stats": {
+      "stars": 25,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "Apache-2.0",
+      "topics": [
+        "bilibili",
+        "comments",
+        "generator",
+        "wordcloud"
+      ],
+      "homepage": null,
+      "createdAt": "2023-02-25",
+      "pushedAt": "2024-03-08",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/49364055?v=4",
+      "latestRelease": {
+        "tag": "v1.0.2",
+        "publishedAt": "2024-03-08",
+        "url": "https://github.com/MGMCN/bilibiliWordCloud/releases/tag/v1.0.2"
+      }
+    }
   }
 }

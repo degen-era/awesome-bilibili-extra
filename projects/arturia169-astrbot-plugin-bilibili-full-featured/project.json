@@ -17,5 +17,47 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Arturia169/astrbot_plugin_Bilibili-Full-Featured",
+    "images": [],
+    "summary": "[](https://github.com/Soulter/AstrBot) [](https://www.python.org/) [](./LICENSE)\n\n哔哩哔哩全能插件 全方位接入 B 站生态，集基础查询、AI 深度分析、视频对话于一体的 AstrBot 插件。\n\n功能特性 • 安装配置 • 指令列表 • 效果展示",
+    "features": [
+      "视频详情：不仅有基础数据，更有独创质量评分（硬币含金量）与互动热度评级。",
+      "用户信息：一键查询 UP 主粉丝、直播状态、签名等。",
+      "直播监控：实时查看直播间人气、封面、分区信息。",
+      "评论透视：支持按热度/时间/点赞数查看视频评论。",
+      "投稿列表：快速浏览 UP 主近期投稿。",
+      "📝 智能总结 (/bsummary)：基于视频简介与热门评论，生成精炼的“省流助手”。",
+      "📊 舆论分析 (/banalyze)：深度分析评论区情感倾向、提取核心 Hashtag、识别争议焦点、刻画目标受众。",
+      "💬 视频对话 (/bask)：对当前视频内容进行提问，让 AI 成为你的看片助手。",
+      "自动识别群聊中的 BV号、AV号、b23.tv 短链及完整链接。",
+      "自动发送富媒体卡片，支持配置是否自动开启 AI 总结。"
+    ],
+    "install": {
+      "title": "🛠 安装配置",
+      "text": "1. 安装插件 将本仓库克隆至 AstrBot 的 data/plugins 目录下，或使用 AstrBot 的插件管理功能安装。 2. 依赖安装 本插件依赖 aiohttp，通常 AstrBot 环境已包含，若报错请安装： 3. 配置文件 (confschema.json) 插件支持以下配置项： - enableparsing (bool): 是否开启群聊链接自动解析（默认 true）。 - autosummary (bool): 自动解析链接时，是否直接生成 AI 总结（默认 false，避免消耗过多 Token）。 - apibase (str): Bilibili API 代理地址（默认 https://uapis.cn/api/v1/social/bilibili）。 ---",
+      "code": "cd AstrBot/data/plugins\ngit clone https://github.com/Arturia169/astrbot_plugin_Bilibili-Full-Featured.git"
+    },
+    "stats": {
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [
+        "astrbot-plugin",
+        "bilibili",
+        "python",
+        "telegram-bot"
+      ],
+      "homepage": null,
+      "createdAt": "2026-01-25",
+      "pushedAt": "2026-01-26",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/69199123?v=4",
+      "latestRelease": null
+    }
   }
 }

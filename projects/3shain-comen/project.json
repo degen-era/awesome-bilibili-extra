@@ -17,5 +17,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/3Shain/Comen",
+    "images": [],
+    "summary": "[](https://github.com/3Shain/isomorphic-danmaku/LICENSE) [](http://makeapullrequest.com) 原项目【bilichat】请查看bilichat分支\n\nComen是一个主要用于在网络直播中向观众展示当前直播间实时评论流的工具。\n\n多平台支持：默认提供了Acfun，Bilibili的接入实现。合理的抽象低耦合设计使得新平台的接入也很容易。 高可靠性：不只是一个爱好项目。原项目已运行两年的时间，积累了各种对用户体验和异常处理的优化。 兼容Youtube评论栏样式，只需修改URL就能迁移。 高度自定义 (计划中,TBD) 作为原项目的延续，提供用户几乎无感知的兼容。",
+    "features": [
+      "多平台支持：默认提供了Acfun，Bilibili的接入实现。合理的抽象低耦合设计使得新平台的接入也很容易。",
+      "高可靠性：不只是一个爱好项目。原项目已运行两年的时间，积累了各种对用户体验和异常处理的优化。",
+      "兼容Youtube评论栏样式，只需修改URL就能迁移。",
+      "高度自定义 (计划中,TBD)",
+      "作为原项目的延续，提供用户几乎无感知的兼容。"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 898,
+      "forks": 83,
+      "openIssues": 18,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "acfun",
+        "bilibili",
+        "bilichat",
+        "livechat",
+        "obs",
+        "overlay",
+        "youtube"
+      ],
+      "homepage": "https://comen.app",
+      "createdAt": "2019-01-28",
+      "pushedAt": "2023-03-08",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/11174907?v=4",
+      "latestRelease": null
+    }
   }
 }

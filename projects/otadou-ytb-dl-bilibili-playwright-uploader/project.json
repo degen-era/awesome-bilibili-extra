@@ -20,5 +20,40 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/OtaDou/ytb-dl-bilibili-playwright-uploader",
+    "images": [
+      "https://raw.githubusercontent.com/OtaDou/ytb-dl-bilibili-playwright-uploader/main/docs/preview.gif",
+      "https://raw.githubusercontent.com/OtaDou/ytb-dl-bilibili-playwright-uploader/main/docs/cookie.jpg"
+    ],
+    "summary": "预置环境 node16.x+python3+jq 1. yarn或者npm install安装node依赖，npx playwright install安装playwright 2. 安装yt-dlp 文档 3. 提供cookies：通过 .env 提供或设置BILIBILICOOKIE环境变量 4. ./u2bili.sh \\\n\n登录后F12,Application(应用程序)面板，选择cookie进行查看。 以下方法选择一个即可：\n\n创建文件 .env，内容格式如下，填入你的变量值即可\n\nshell DedeUserID: \"xxxxxx\" DedeUserIDckMd5: \"xxxxxx\" bilijct: \"xxxxxx\" SESSDATA: \"xxxxxx\"\n\n注意：虽然 .gitignore 里已经写上了 .env，但还是要提醒一下一定不要将 .env 文件 push 到远端，否则有账号被盗的危险。\n\n设置BILIBILICOOKIE环境变量 BILIBILICOOKIE环境变量格式如下： DedeUserID=XXX;DedeUserIDckMd5=XXX;bilijct=XXX;SESSDATA=XXX",
+    "features": [],
+    "install": {
+      "title": "🍔使用",
+      "text": "预置环境 node16.x+python3+jq 1. yarn或者npm install安装node依赖，npx playwright install安装playwright 2. 安装yt-dlp 文档 3. 提供cookies：通过 .env 提供或设置BILIBILICOOKIE环境变量 4. ./u2bili.sh \\ 关于获取Cookie 登录后F12,Application(应用程序)面板，选择cookie进行查看。 以下方法选择一个即可： - 创建文件 .env，内容格式如下，填入你的变量值即可 注意：虽然 .gitignore 里已经写上了 .env，但还是要提醒一下一定不要将 .env 文件 push 到远端，否则有账号被盗的危险。 - 设置BILIBILICOOKIE环境变量",
+      "code": "DedeUserID: \"xxxxxx\"\nDedeUserID__ckMd5: \"xxxxxx\"\nbili_jct: \"xxxxxx\"\nSESSDATA: \"xxxxxx\""
+    },
+    "stats": {
+      "stars": 65,
+      "forks": 23,
+      "openIssues": 2,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "actionflow",
+        "bilibili",
+        "headless",
+        "playwright",
+        "youtube-dl"
+      ],
+      "homepage": "https://space.bilibili.com/481832177",
+      "createdAt": "2021-06-01",
+      "pushedAt": "2023-11-02",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/104518472?v=4",
+      "latestRelease": null
+    }
   }
 }

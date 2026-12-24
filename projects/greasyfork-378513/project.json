@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "可下载B站的CC字幕，旧版B站播放器可启用CC字幕",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 43740,
+      "dailyInstalls": 2,
+      "rating": 92.3,
+      "goodRatings": 95,
+      "version": "0.5.48",
+      "createdAt": "2019-02-28",
+      "pushedAt": "2026-10-18",
+      "author": "indefined",
+      "supportUrl": "https://github.com/indefined/UserScripts/issues"
+    }
   }
 }

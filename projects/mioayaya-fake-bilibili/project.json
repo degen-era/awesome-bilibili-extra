@@ -18,5 +18,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Mioayaya/fake_bilibili",
+    "images": [],
+    "summary": "android开发使用kotlin语言，完成一个仿bilibili的动漫视频播放软件",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 4,
+      "forks": 1,
+      "openIssues": 0,
+      "language": "Kotlin",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-03-03",
+      "pushedAt": "2022-04-14",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/54238854?v=4",
+      "latestRelease": null
+    }
   }
 }

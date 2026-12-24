@@ -17,5 +17,39 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/LuckyPuppy514/Bilibili-Markdown",
+    "images": [
+      "https://github.com/LuckyPuppy514/image/raw/main/2023/2023-02-25/20230225011322.webp",
+      "https://github.com/LuckyPuppy514/image/raw/main/2023/2023-02-25/20230225011348.webp",
+      "https://github.com/LuckyPuppy514/image/raw/main/2023/2023-02-25/20230225011352.webp",
+      "https://github.com/LuckyPuppy514/image/raw/main/2023/2023-02-25/20230225011356.webp"
+    ],
+    "summary": "一个让B站专栏支持 Markdown 的油猴脚本，支持 Markdown 原生语法以及B站专属语法\n\n项目地址：https://github.com/LuckyPuppy514/Bilibili-Markdown 效果展示：https://www.bilibili.com/read/cv18986894\n\n如果本项目对你有帮助，请帮忙点击 GitHub 右上角的小星星 🌟，万分感谢 🙏\n\n1. 油猴插件 - Tampermonkey: https://www.tampermonkey.net\n\n2. 油猴脚本 - BiliBili-Markdown: https://kutt.lckp.top/iMmSf0",
+    "features": [],
+    "install": {
+      "title": "🐳 安装",
+      "text": "1. 油猴插件 - Tampermonkey: https://www.tampermonkey.net 2. 油猴脚本 - BiliBili-Markdown: https://kutt.lckp.top/iMmSf0",
+      "code": ""
+    },
+    "stats": {
+      "stars": 114,
+      "forks": 5,
+      "openIssues": 2,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "markdown"
+      ],
+      "homepage": null,
+      "createdAt": "2022-10-08",
+      "pushedAt": "2025-07-15",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/53246532?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -18,5 +18,54 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Rpeng666/bili_downloader",
+    "images": [
+      "https://raw.githubusercontent.com/Rpeng666/bili_downloader/master/docs/333.png"
+    ],
+    "summary": "🚀 一个使用Rust编写的bilibili命令行下载器。极致小巧（ 来都来了，不给个star鼓励一下嘛？Thanks♪(･ω･)ﾉ\n\n🔒 多种登录方式 - [x] 二维码扫码登录（自动显示登录二维码） - [x] Cookie 文本登录（支持手动输入Cookie） - [x] 本地状态保存（自动记住登录信息） 🚄 高效下载引擎 - [x] 自动音视频合并（DASH格式） - [x] 实时进度显示（清晰的下载状态） - [x] 断点续传支持（防止下载中断） - [x] 智能重试机制（网络异常自动重试） - [x] 压缩内容自动解压（deflate/gzip） - [x] 风控检测与处理（403 Forbidden智能分析） 🎯 智能视频解析 - [x] 支持多种类型 - [x] 单个普通视频 - [x] 番剧（单集/整季） - [x] 课程视频 - [x] 弹幕、字幕下载 - [x] 支持 DASH 和 MP4 格式 - [x] 友好的清晰度选择（360p到8k） - [x] 集数范围选择（如：1-5,7,9-12） 🛠 人性化设计 - [x] 简洁的命令行界面 - [x] 详细的日志输出和错误分析 - [x] 灵活的配置选项 - [x] 友好的错误提示和解决建议 🤖 AI助手集成 - [x] MCP (Model Context Protocol) 支持(施工中)",
+    "features": [
+      "🔒 多种登录方式",
+      "二维码扫码登录（自动显示登录二维码）",
+      "Cookie 文本登录（支持手动输入Cookie）",
+      "本地状态保存（自动记住登录信息）",
+      "🚄 高效下载引擎",
+      "自动音视频合并（DASH格式）",
+      "实时进度显示（清晰的下载状态）",
+      "断点续传支持（防止下载中断）",
+      "智能重试机制（网络异常自动重试）",
+      "压缩内容自动解压（deflate/gzip）"
+    ],
+    "install": {
+      "title": "BiliDownloader",
+      "text": "🚀 一个使用Rust编写的bilibili命令行下载器。极致小巧（ 来都来了，不给个star鼓励一下嘛？Thanks♪(･ω･)ﾉ ✨ 特性 - 🔒 多种登录方式 - [x] 二维码扫码登录（自动显示登录二维码） - [x] Cookie 文本登录（支持手动输入Cookie） - [x] 本地状态保存（自动记住登录信息） - 🚄 高效下载引擎 - [x] 自动音视频合并（DASH格式） - [x] 实时进度显示（清晰的下载状态） - [x] 断点续传支持（防止下载中断） - [x] 智能重试机制（网络异常自动重试） - [x] 压缩内容自动解压（deflate/gzip） - [x] 风控检测与处理（403 Forbidden智能分析） - 🎯 智能视频解析 - [x] 支持多种类型 - [x] 单个普通视频 - [x] 番剧（单集/整季） - [x] 课程视频 - [x] 弹幕、字幕下载 - [x] 支持 DASH 和 MP4 格式 - [x] 友好的清晰度选择（360p到8k） - [x] 集数范围选择（如：1-5,7,9-12） - 🛠 人性化设计 - [x] 简洁的命",
+      "code": "用法: BiliDL [选项]\n\n选项：\n    --url <URL>             视频链接 (支持普通视频和番剧)\n    --output <DIR>          视频保存目录 [默认: .]\n    --quality <QUALITY>     视频清晰度: 360p/480p/720p/720p60/1080p/1080p+/1080p60/4k/hdr/8k [默认: 1080p]\n    --login                 登录B站账号 (需要下载高清视频时使用)\n    --user-dir <DIR>        用户配置目录，用于保存登录状态\n    --cookie <COOKIE>       手动指定Cookie (可选)\n    --parts <RANGE>         指定要下载的集数范围，如: 1-3,5,7-9 (番剧/课程适用)\n    --help                  显示帮助信息\n    --version              显示版本信息"
+    },
+    "stats": {
+      "stars": 92,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "Rust",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "downloader",
+        "rust",
+        "tokio",
+        "video"
+      ],
+      "homepage": null,
+      "createdAt": "2025-04-25",
+      "pushedAt": "2025-10-04",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/75829128?v=4",
+      "latestRelease": {
+        "tag": "v3.1.1",
+        "publishedAt": "2025-09-24",
+        "url": "https://github.com/Rpeng666/bili_downloader/releases/tag/v3.1.1"
+      }
+    }
   }
 }

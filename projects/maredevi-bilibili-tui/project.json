@@ -21,5 +21,53 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/MareDevi/bilibili-tui",
+    "images": [
+      "https://raw.githubusercontent.com/MareDevi/bilibili-tui/main/screenshots/首页.png",
+      "https://raw.githubusercontent.com/MareDevi/bilibili-tui/main/screenshots/动态.png",
+      "https://raw.githubusercontent.com/MareDevi/bilibili-tui/main/screenshots/番剧.png",
+      "https://raw.githubusercontent.com/MareDevi/bilibili-tui/main/screenshots/直播.png",
+      "https://raw.githubusercontent.com/MareDevi/bilibili-tui/main/screenshots/设置.png",
+      "https://raw.githubusercontent.com/MareDevi/bilibili-tui/main/screenshots/详情.png"
+    ],
+    "summary": "推荐、动态、直播、番剧、收藏夹、评论、弹幕与 MPV 播放，一条终端链路完成。\n\n[](https://github.com/MareDevi/bilibili-tui/releases) [](https://www.rust-lang.org/) [](LICENSE) []()\n\n界面一览 · 功能特性 · 安装 · 使用 · 配置文件 · 常见问题 · 技术架构\n\n首页推荐 · 五路内容源 · Catppuccin Macchiato\n\n| 关注动态 | 番剧排行 | | :------: | :------: | | | | | 动态：全部 / 视频 / 图文，按 UP 主筛选 | 番剧：评分、播放量与会员 / 限免 / 独家标识 |\n\n| 直播 | 设置 | | :--: | :--: | | | | | 直播：关注优先 + B 站推荐，展示分区与人气 | 设置：39 款主题、弹幕、播放、快捷键与账户 |\n\n视频详情 · 统计、分 P、评论与相关推荐 · Tab 切换焦点\n\n截图使用 Catppuccin Macchiato 主题。终端需支持真彩色；封面与二维码在支持 Kitty / Sixel / iTerm2 图形协议的终端中显示为图片，否则自动降级为半块字符。",
+    "features": [
+      "首页五路内容：首页推荐、综合热门、每周必看、排行榜、入站必刷。左侧切换内容源，右侧网格浏览，封面异步加载，不阻塞按键。",
+      "搜索：热搜词、关键词视频搜索与分页结果；首页按 / 直接聚焦搜索面板。",
+      "关注动态：全部 / 视频 / 图文 三栏，按 UP 主筛选；支持视频、图文与专栏详情，评论点赞、展开回复和发表评论。",
+      "历史记录：视频与直播观看记录；Space 多选，Ctrl+A 全选、Ctrl+R 反选，d 批量删除。",
+      "收藏夹：稍后再看、自建收藏夹与收藏的收藏夹；封面异步加载，收藏夹列表与视频网格切换。",
+      "直播：登录后关注主播优先，未登录展示 B 站推荐；卡片展示分区和人气，进入房间后可发送弹幕。",
+      "番剧：番剧排行榜，展示封面、评分、播放量及会员 / 限免 / 独家状态；详情页可浏览剧集并播放。",
+      "UP 空间：投稿与收藏夹双栏；支持最新 / 热门排序、整页连播，以及顺序 / 倒序 / 随机播放。",
+      "MPV 播放：视频和直播交给 MPV，支持画质选择、拖动进度、音量与全屏等原生操作。",
+      "多 P 视频：分 P 列表选择后连续播放；视频详情页可自动起播。"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "运行依赖 | 依赖 | 用途 | | --- | --- | | mpv | 视频与直播的实际播放器 | | yt-dlp | 流地址解析回退；建议保持最新版本 | | 终端 | 建议真彩色；图片显示需要终端支持图形协议 | bash",
+      "code": ""
+    },
+    "stats": {
+      "stars": 242,
+      "forks": 13,
+      "openIssues": 0,
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2026-01-02",
+      "pushedAt": "2026-12-21",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/110676727?v=4",
+      "latestRelease": {
+        "tag": "v1.1.2",
+        "publishedAt": "2026-12-21",
+        "url": "https://github.com/MareDevi/bilibili-tui/releases/tag/v1.1.2"
+      }
+    }
   }
 }

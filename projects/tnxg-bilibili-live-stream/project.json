@@ -18,5 +18,47 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/TNXG/bilibili_live_stream",
+    "images": [],
+    "summary": "一个使用 Rust 编写的哔哩哔哩直播推流码获取工具，提供终端交互界面（TUI），支持扫码登录、分区开播、推流信息获取与下播统计。\n\n[!WARNING] 本项目仅供学习交流使用，禁止用于任何商业用途。所有接口与类型均来源于公开网络文档，项目仅对其整理与聚合。若有侵权请联系删除。 本项目不保证功能的准确性与可靠性，使用本项目所导致的一切后果与作者无关。 本项目随时可能因为接口变动、许可协议变更等原因导致无法使用或者停止维护。\n\n终端内扫码登录，自动保存并复用 cookies.json 登录状态 双栏选择直播分区，支持按上次分区一键快捷开播 获取 RTMP、SRT、WHIP 主备线路，支持一键复制完整推流地址、服务器地址或推流码 默认隐藏敏感推流信息，避免截图或录屏时意外泄露 支持刷新推流信息、关闭直播间及查看本场直播统计数据 跨平台支持：Windows / Linux / macOS",
+    "features": [
+      "终端内扫码登录，自动保存并复用 cookies.json 登录状态",
+      "双栏选择直播分区，支持按上次分区一键快捷开播",
+      "获取 RTMP、SRT、WHIP 主备线路，支持一键复制完整推流地址、服务器地址或推流码",
+      "默认隐藏敏感推流信息，避免截图或录屏时意外泄露",
+      "支持刷新推流信息、关闭直播间及查看本场直播统计数据",
+      "跨平台支持：Windows / Linux / macOS"
+    ],
+    "install": {
+      "title": "📦 安装方式",
+      "text": "预编译版本 前往 Release 页面 下载适合自己系统和架构的安装包： | 平台 | 架构 / ABI | |---|---| | Windows | x8664、i686、ARM64（MSVC） | | macOS | Intel x8664、Apple Silicon ARM64 | | Linux GNU / musl | x8664、i686、ARM64、ARM / ARMv7（软浮点及硬浮点）、ARMv5TE（软浮点）、RISC-V 64、LoongArch64 | | Linux GNU | PowerPC、PowerPC64、PowerPC64LE、s390x、SPARC64 | | FreeBSD | x8664、i686 | - 选择安装包：Windows 使用 .zip，其他平台使用 .tar.gz；文件名包含版本和完整 Rust 目标三元组，压缩包包含程序、README 和许可证，不包含 Cookie。 - Linux 兼容性：GNU 包依赖构建工具链对应的 glibc，旧发行版或 Alpine 优先尝试 musl 包。musl 包静态链接 libc，但仍需系统",
+      "code": "curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh"
+    },
+    "stats": {
+      "stars": 66,
+      "forks": 5,
+      "openIssues": 0,
+      "language": "Rust",
+      "license": "AGPL-3.0",
+      "topics": [
+        "bilibili",
+        "bilibili-live",
+        "bilibili-live-code",
+        "bilibili-live-tools"
+      ],
+      "homepage": null,
+      "createdAt": "2025-05-16",
+      "pushedAt": "2026-11-04",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/69001561?v=4",
+      "latestRelease": {
+        "tag": "v0.2.0-rc.2",
+        "publishedAt": "2026-11-04",
+        "url": "https://github.com/TNXG/bilibili_live_stream/releases/tag/v0.2.0-rc.2"
+      }
+    }
   }
 }

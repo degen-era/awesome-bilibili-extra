@@ -20,5 +20,57 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/wood3n/biu",
+    "images": [
+      "https://raw.githubusercontent.com/wood3n/biu/master/screenshots/home.png",
+      "https://raw.githubusercontent.com/wood3n/biu/master/screenshots/main.png",
+      "https://raw.githubusercontent.com/wood3n/biu/master/screenshots/download.png",
+      "https://raw.githubusercontent.com/wood3n/biu/master/screenshots/fullscreen.jpg",
+      "https://raw.githubusercontent.com/wood3n/biu/master/screenshots/playlist.png",
+      "https://raw.githubusercontent.com/wood3n/biu/master/screenshots/mini.jpg"
+    ],
+    "summary": "Biu 音乐播放器 基于哔哩哔哩（B 站）公开接口的跨平台桌面音乐播放器 🎧🎶 非官方项目，与哔哩哔哩无任何官方关联或背书\n\n🎼 支持登录 Bilibili 并获取收藏夹、稍后再看、历史记录等信息 🎧 高品质音频播放，优先拉取更高码率音频流（如无损 Flac，192K/Hi-Res） 🔥 支持视频文件以及提取视频中的音频下载；支持收藏夹视频批量下载 🧩 轻量界面，内置浅色和深色主题，同时可自定义部分主题样式，细腻的滚动与动效体验 💿 系统托盘与最小化隐藏，便捷控制播放 🍃 支持 mini 播放器模式，占用系统资源少，同时保留主窗口功能 ♻️ 安装包支持自动检测更新，始终保持最新体验\n\n下载页面：GitHub Releases 快速选择： - 优先选安装包 win-setup；需要免安装/无管理员权限选 win-portable - 优先选 dmg；需要脚本/自动化分发可选 zip - 优先选 AppImage；偏好包管理器可选 deb/rpm；Arch Linux 用户可选 AUR 常见产物对比如下（ 为版本号， 常见为 x64/arm64）：\n\n系统 推荐下载 优点 限制 文件名示例 x64/arm64 安装包（NSIS） win-setup 一键安装/卸载、开始菜单/桌面快捷方式 通常兼容性最好、适合长期使用 自动更新支持更完整 需要安装到磁盘（非免安装） 可能触发系统权限/安全提示 Biu-&lt;version&gt;-win-setup-x64.exe Biu-&lt;version&gt;-win-setup-arm64.exe x64/arm64 免安装版（Portable） win-portable 解压/下载即用，不改系统配置 适合U盘/临时环境/无管理员权限 应用内自动更新受限，通常需要手动下载替换 Biu-&lt;version&gt;",
+    "features": [
+      "🎼 支持登录 Bilibili 并获取收藏夹、稍后再看、历史记录等信息",
+      "🎧 高品质音频播放，优先拉取更高码率音频流（如无损 Flac，192K/Hi-Res）",
+      "🔥 支持视频文件以及提取视频中的音频下载；支持收藏夹视频批量下载",
+      "🧩 轻量界面，内置浅色和深色主题，同时可自定义部分主题样式，细腻的滚动与动效体验",
+      "💿 系统托盘与最小化隐藏，便捷控制播放",
+      "🍃 支持 mini 播放器模式，占用系统资源少，同时保留主窗口功能",
+      "♻️ 安装包支持自动检测更新，始终保持最新体验"
+    ],
+    "install": {
+      "title": "下载和使用",
+      "text": "- 下载页面：GitHub Releases - 快速选择： - 优先选安装包 win-setup；需要免安装/无管理员权限选 win-portable - 优先选 dmg；需要脚本/自动化分发可选 zip - 优先选 AppImage；偏好包管理器可选 deb/rpm；Arch Linux 用户可选 AUR - 常见产物对比如下（ 为版本号， 常见为 x64/arm64）： 系统 推荐下载 优点 限制 文件名示例 x64/arm64 安装包（NSIS） win-setup 一键安装/卸载、开始菜单/桌面快捷方式 通常兼容性最好、适合长期使用 自动更新支持更完整 需要安装到磁盘（非免安装） 可能触发系统权限/安全提示 Biu-&lt;version&gt;-win-setup-x64.exe Biu-&lt;version&gt;-win-setup-arm64.exe x64/arm64 免安装版（Portable） win-portable 解压/下载即用，不改系统配置 适合U盘/临时环境/无管理员权限 应用内自动更新受限，通常需要手动下载替换 Biu-&lt;version&gt",
+      "code": ""
+    },
+    "stats": {
+      "stars": 2868,
+      "forks": 185,
+      "openIssues": 39,
+      "language": "TypeScript",
+      "license": null,
+      "topics": [
+        "bilibili",
+        "electron",
+        "music-player",
+        "react",
+        "rsbuild",
+        "typescript"
+      ],
+      "homepage": "https://github.com/wood3n/biu/releases/latest",
+      "createdAt": "2023-07-11",
+      "pushedAt": "2026-12-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/31716713?v=4",
+      "latestRelease": {
+        "tag": "v1.16.0",
+        "publishedAt": "2026-01-20",
+        "url": "https://github.com/wood3n/biu/releases/tag/v1.16.0"
+      }
+    }
   }
 }

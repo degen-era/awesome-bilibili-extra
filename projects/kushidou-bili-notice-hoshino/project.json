@@ -17,5 +17,41 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/kushidou/bili-notice-hoshino",
+    "images": [
+      "https://raw.githubusercontent.com/kushidou/bili-notice-hoshino/main/res/pic_markdown/follow_by_nick.png",
+      "https://raw.githubusercontent.com/kushidou/bili-notice-hoshino/main/res/pic_markdown/dynamic_unfollow.png",
+      "https://raw.githubusercontent.com/kushidou/bili-notice-hoshino/main/res/pic_markdown/follow_list.png",
+      "https://raw.githubusercontent.com/kushidou/bili-notice-hoshino/main/res/pic_markdown/效果图.png",
+      "https://raw.githubusercontent.com/kushidou/bili-notice-hoshino/main/res/pic_markdown/生成图.png"
+    ],
+    "summary": "[]((LICENSE)) [](https://github.com/Ice-Cirno/HoshinoBot) [](https://github.com/kushidou/bili-notice-hoshino) [](https://jq.qq.com/?wv=1027&k=CXGsKj1P)\n\n重要修复 2022年8月24日 B站更新了搜索API，需要cookies验证。请更新最新代码，否则“昵称关注”功能不可用。 2023年4月4日 视频信息卡片中的shortlink被shortlinkv2代替，虽然这个字段没有被使用，但是会造成视频转发类的动态出错 2023年6月2日 B站更新了个人信息API，使用了wbi签名认证。请更新，否则关注功能会失败。 2024年b站更新了新的动态列表的接口，旧的接口已经无法使用。已于2024.07.14适配新接口。\n\n用于视奸指定up主，并将其最新的动态信息推送到申请的群里。",
+    "features": [],
+    "install": {
+      "title": "部署",
+      "text": "详细的部署步骤，及Windows平台部署的注意事项，请访问本项目Wiki页📕 1. 进入到Hoshino的modules目录，克隆项目 git clone https://github.com/kushidou/bili-notice-hoshino.git 2. 安装依赖的包 pip install -r ./requirements.txt 3. 将'uppersexample'重命名为 uppers， 将'configexample.ini重命名为 config.ini config配置方法 config配置-wiki config配置-wiki 4. 在config/bot.py的MODULESON中，添加\"bili-notice-hoshino\"，然后重启HoshinoBot。 5. enjoy",
+      "code": ""
+    },
+    "stats": {
+      "stars": 71,
+      "forks": 11,
+      "openIssues": 8,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-05-26",
+      "pushedAt": "2024-10-03",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/26197294?v=4",
+      "latestRelease": {
+        "tag": "v0.r.5.1+1",
+        "publishedAt": "2022-08-22",
+        "url": "https://github.com/kushidou/bili-notice-hoshino/releases/tag/v0.r.5.1%2B1"
+      }
+    }
   }
 }

@@ -18,5 +18,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Executor-Cheng/BililiveNotification",
+    "images": [
+      "https://raw.githubusercontent.com/Executor-Cheng/BililiveNotification/master/docs/userInterface.png",
+      "https://raw.githubusercontent.com/Executor-Cheng/BililiveNotification/master/docs/toast.png"
+    ],
+    "summary": "以 Windows10 Toast 的形式提醒开播 支持 net7.0 / net6.0 / net5.0 / netframework4.6.1\n\n点我下载, 解压即用 net7.0 需要的运行时: 点我下载 net6.0 需要的运行时: 点我下载 net5.0 需要的运行时: 点我下载 netframework4.6.1 需要的运行时: 点我下载 操作系统版本至少为 Windows10.0.17763.0 (Windows 10 1809), 否则某些功能将无法使用 程序会在其所在目录创建 imgs 文件夹用于临时存放开播直播间的封面图和主播头像图, 用户可以自行定期清理",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 20,
+      "forks": 3,
+      "openIssues": 1,
+      "language": "C#",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-10-16",
+      "pushedAt": "2023-11-28",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/27953325?v=4",
+      "latestRelease": {
+        "tag": "v1.0.6",
+        "publishedAt": "2023-11-28",
+        "url": "https://github.com/Executor-Cheng/BililiveNotification/releases/tag/v1.0.6"
+      }
+    }
   }
 }

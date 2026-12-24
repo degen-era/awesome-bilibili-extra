@@ -19,5 +19,34 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Neutralization/BiliBiliRankingScripts",
+    "images": [],
+    "summary": "Adobe After Effects 支持版本 CS6 2026 需要在 AE 首选项中打开允许脚本写入文件和访问网络 Adobe Media Encoder / Voukoder aria2c / FFmpeg winget install aria2.aria2 Gyan.FFmpeg 其他方式需添加 aria2c ffmpeg 路径到系统 $PATH 变量 PowerShell 安装 powershell-yaml 模块 Install-Module -Name powershell-yaml Python 安装 arrow / PyYAML / requests / selenium 模块 uv sync json2.js",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 72,
+      "forks": 7,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "GPL-3.0",
+      "topics": [
+        "after-effects",
+        "bilibili",
+        "javascript",
+        "powershell",
+        "python",
+        "ranking"
+      ],
+      "homepage": "https://space.bilibili.com/398300398",
+      "createdAt": "2021-02-21",
+      "pushedAt": "2026-11-15",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/50076677?v=4",
+      "latestRelease": null
+    }
   }
 }

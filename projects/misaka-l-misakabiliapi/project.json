@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Misaka-L/MisakaBiliApi",
+    "images": [],
+    "summary": "一个提供哔哩哔哩视频流解析的 Api 项目。（后续可能会有其他功能）\n\nSwagger 文档：https://cdnapi.misakal.xyz/swagger/index.html 示例在线部署：https://cdnapi.misakal.xyz/ 小水管服务器，建议自行部署，不要滥用！！！",
+    "features": [],
+    "install": {
+      "title": "使用指南",
+      "text": "Swagger 文档：https://cdnapi.misakal.xyz/swagger/index.html 示例在线部署：https://cdnapi.misakal.xyz/ 小水管服务器，建议自行部署，不要滥用！！！ 请求视频流链接 BV 号 AV 号 示例响应 重定向到视频流反向代理链接 将通过反向代理避开反盗链，可用于嵌入式播放器（如 html video 元素）或游戏内播放器（如 VRChat） BV 号 AV 号",
+      "code": "GET /api/bilibili/video/url?bvid=BV1LP411v7Bv\nGET /api/bilibili/video/url?bvid=BV1mx411M793&page=2 (获取 P3 的视频链接)"
+    },
+    "stats": {
+      "stars": 3,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "C#",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": "https://cdnapi.misakal.xyz/swagger/index.html",
+      "createdAt": "2023-07-16",
+      "pushedAt": "2025-01-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/42287372?v=4",
+      "latestRelease": null
+    }
   }
 }

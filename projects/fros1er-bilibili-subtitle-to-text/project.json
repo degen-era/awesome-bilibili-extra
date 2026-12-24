@@ -17,5 +17,39 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Fros1er/bilibili-subtitle-to-text",
+    "images": [
+      "https://raw.githubusercontent.com/Fros1er/bilibili-subtitle-to-text/main/readme-1.png"
+    ],
+    "summary": "一个把b站的cc字幕一次性显示出来的脚本。\n\n导入到脚本管理器：https://greasyfork.org/zh-CN/scripts/460073-bilibili-subtitle-to-text\n\n脚本管理器导入后，点击播放器下面的“字幕”，选择需要的字幕即可。\n\n如果切换了分p，需要关闭字幕窗口重新选择一次。",
+    "features": [
+      "支持多个字幕选择",
+      "支持窗口拖动和缩放（调用Draggable-Resizable-Dialog）",
+      "支持点击时间跳转",
+      "支持以文本或json格式下载当前分p的字幕",
+      "支持设置字号和歌词过滤阈值（b站会给每条字幕一个0-1之间的数，越大该条字幕越可能是歌词。脚本会过滤掉设置阈值以上的字幕。）"
+    ],
+    "install": {
+      "title": "如何使用",
+      "text": "导入到脚本管理器：https://greasyfork.org/zh-CN/scripts/460073-bilibili-subtitle-to-text 你也可以直接把js复制粘贴进去。 脚本管理器导入后，点击播放器下面的“字幕”，选择需要的字幕即可。 如果切换了分p，需要关闭字幕窗口重新选择一次。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 43,
+      "forks": 3,
+      "openIssues": 2,
+      "language": "JavaScript",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-08-31",
+      "pushedAt": "2025-07-25",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/34234343?v=4",
+      "latestRelease": null
+    }
   }
 }

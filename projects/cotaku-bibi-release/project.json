@@ -17,5 +17,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/cotaku/Bibi-Release",
+    "images": [],
+    "summary": "这里是某个B开头的UWP app的appx分发中心。\n\n(This is the distribution hub for a UWP app whose name starts with a \"B\". The main app can no longer be publicly released on the Microsoft Store due to reasons beyond my control.)\n\n最低系统版本要求为16299（ARM版为15063）。",
+    "features": [],
+    "install": {
+      "title": "安装方法",
+      "text": "从商店安装 https://www.microsoft.com/store/apps/9MTXQQCC8FSS 从appx安装 1、从Releases中下载对应平台的appx。 2、下载Atelier39.cer，打开并安装证书（本地计算机-证书存储-选择“受信任人”(\"Trusted People\")）。 3、运行appx并安装。 4、如果提示缺少系统组件，可在Dependency目录下的寻找对应平台的相关组件手动安装。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 783,
+      "forks": 22,
+      "openIssues": 155,
+      "language": null,
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-08-05",
+      "pushedAt": "2026-09-06",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/2822574?v=4",
+      "latestRelease": {
+        "tag": "v3.5.0.0",
+        "publishedAt": "2026-09-06",
+        "url": "https://github.com/cotaku/Bibi-Release/releases/tag/v3.5.0.0"
+      }
+    }
   }
 }

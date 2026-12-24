@@ -17,5 +17,47 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Well2333/nonebot-plugin-bilichat",
+    "images": [
+      "https://raw.githubusercontent.com/Well2333/nonebot-plugin-bilichat/master/docs/mobile.png",
+      "https://raw.githubusercontent.com/Well2333/nonebot-plugin-bilichat/master/docs/style_blue.png",
+      "https://raw.githubusercontent.com/Well2333/nonebot-plugin-bilichat/master/docs/nbp_logo.png"
+    ],
+    "summary": "由于本人的学业压力以及来自腾讯和B站的双重风控，同时项目的使用者、社区支持度也寥寥无几，本人短时间内已无力也没有意愿进行新特性的开发，因此本项目将会进入维护状态，仅进行必要的 BUG 修复。\n\n如果您有任何问题或建议，欢迎通过 Issue 或 Pull Request 为本项目进行贡献，本人在力所能及的范围内将会提供支持。",
+    "features": [],
+    "install": {
+      "title": "💿 安装",
+      "text": "使用 nb-cli 安装 在 nonebot2 项目的根目录下打开命令行, 输入以下指令即可安装 nb plugin install nonebot-plugin-bilichat 使用包管理器安装 在 nonebot2 项目的插件目录下, 打开命令行, 根据你使用的包管理器, 输入相应的安装命令 pip pip install nonebot-plugin-bilichat pdm pdm add nonebot-plugin-bilichat poetry poetry add nonebot-plugin-bilichat conda conda install nonebot-plugin-bilichat 打开 nonebot2 项目根目录下的 pyproject.toml 文件, 在 [tool.nonebot] 部分追加写入 plugins = [\"nonebotpluginbilichat\"]",
+      "code": ""
+    },
+    "stats": {
+      "stars": 262,
+      "forks": 18,
+      "openIssues": 1,
+      "language": "Python",
+      "license": "AGPL-3.0",
+      "topics": [
+        "bilibili",
+        "chatgpt",
+        "nonebot-plugin",
+        "nonebot2",
+        "openai",
+        "summarizer",
+        "summary"
+      ],
+      "homepage": null,
+      "createdAt": "2023-04-04",
+      "pushedAt": "2026-01-02",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/40534114?v=4",
+      "latestRelease": {
+        "tag": "v6.5.0",
+        "publishedAt": "2026-01-02",
+        "url": "https://github.com/Well2333/nonebot-plugin-bilichat/releases/tag/v6.5.0"
+      }
+    }
   }
 }

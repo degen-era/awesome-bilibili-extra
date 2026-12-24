@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/littleplus/Bilibili-Album-Download",
+    "images": [],
+    "summary": "Download Bilibili album. 下载Bilibili用户相簿",
+    "features": [],
+    "install": {
+      "title": "Bilibili相簿下载(Bilibili Album Download)",
+      "text": "中文介绍 快速食用 - 下载 bilibilialbum.py 到任意一个文件夹 python bilibilialbum.py 注意事项 - 默认下载文件夹为，与脚本同级目录下，以Bilibili用户ID命名的文件夹 - 默认文件命名为，'绘画作品ID' + 'b' + '序号'.'图片格式' - 目前脚本为单线程下载方式，单个用户图片数量多的话，需要时间可能有点长 - 本脚本大概率不会再修改，如果有运行问题，可以提issues。但不保证会改 English Version Quick Start - Download bilibilialbum.py to any directory python bilibilialbum.py Attentions - The default download folder is a folder named after the Bilibili user ID at the same level as the script - The default file name is, 'Album ID' + 'b' + 'index'.'Imag",
+      "code": ""
+    },
+    "stats": {
+      "stars": 11,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2019-05-27",
+      "pushedAt": "2022-12-06",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/11694750?v=4",
+      "latestRelease": null
+    }
   }
 }

@@ -17,5 +17,24 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": null,
+    "images": [],
+    "summary": "高亮个别用户的弹幕, 有时候找一些特殊人物(其他直播主出现在直播房间)用",
+    "features": [],
+    "install": null,
+    "stats": {
+      "totalInstalls": 3692,
+      "dailyInstalls": 0,
+      "rating": 79.1,
+      "goodRatings": 18,
+      "version": "0.7.26",
+      "createdAt": "2020-12-06",
+      "pushedAt": "2025-08-31",
+      "author": "eric2788",
+      "supportUrl": null
+    }
   }
 }

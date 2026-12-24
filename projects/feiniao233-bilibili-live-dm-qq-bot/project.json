@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/FEINIAO233/bilibili-live-dm-qq-bot",
+    "images": [],
+    "summary": "哔哩哔哩直播弹幕获取（QQ频道机器人） ，实现QQ频道中获取直播间弹幕、礼物、上舰等信息，方便主播粉丝留档、查看\n\n1. 需要Python 3.10及以上版本 2. 安装依赖：pip install -r requirements.txt 3. 修改config.yml中的配置，配置对应的QQ频道机器人ID和TOKEN 4. 执行python3 main.py运行程序",
+    "features": [],
+    "install": {
+      "title": "使用说明",
+      "text": "1. 需要Python 3.10及以上版本 2. 安装依赖：pip install -r requirements.txt 3. 修改config.yml中的配置，配置对应的QQ频道机器人ID和TOKEN 4. 执行python3 main.py运行程序",
+      "code": ""
+    },
+    "stats": {
+      "stars": 8,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2023-05-11",
+      "pushedAt": "2023-05-11",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/38801933?v=4",
+      "latestRelease": null
+    }
   }
 }

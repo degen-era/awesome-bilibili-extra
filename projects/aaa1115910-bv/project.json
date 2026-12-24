@@ -18,5 +18,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/aaa1115910/bv",
+    "images": [
+      "https://raw.githubusercontent.com/aaa1115910/bv/develop/app/shared/src/main/res/drawable/ic_banner.webp"
+    ],
+    "summary": "[](https://github.com/aaa1115910/bv/releases?q=prerelease%3Afalse) [](https://github.com/aaa1115910/bv/releases?q=prerelease%3Atrue)\n\n[](https://github.com/aaa1115910/bv/actions/workflows/release.yml) [](https://github.com/aaa1115910/bv/actions/workflows/alpha.yml) [](https://developer.android.com/jetpack/androidx/versionsversion-table) [](https://github.com/aaa1115910/bv)\n\nBV 无法在中国大陆地区内的智能电视上使用，如有相关使用需求请使用 云视听小电视\n\n--- BV (Bug Video) 是一款 哔哩哔哩 的第三方应用，适配 Android 移动端 和 Android TV，使用 Jetpack Compose 开发\n\n:bug: 丰富多样的 Bug :childrencrossing: 反人类设计 :zap: 卡卡卡卡卡 :art: 异样审美 :disappointed: 巨难用",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "Release - Github Release Alpha - Github Release",
+      "code": ""
+    },
+    "stats": {
+      "stars": 3945,
+      "forks": 610,
+      "openIssues": 23,
+      "language": "Kotlin",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-11-28",
+      "pushedAt": "2025-12-08",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/34527143?v=4",
+      "latestRelease": {
+        "tag": "v0.2.9",
+        "publishedAt": "2024-12-06",
+        "url": "https://github.com/aaa1115910/bv/releases/tag/v0.2.9"
+      }
+    }
   }
 }

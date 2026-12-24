@@ -17,5 +17,54 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/festoney8/bilibili-cleaner",
+    "images": [
+      "https://raw.githubusercontent.com/festoney8/bilibili-cleaner/main/images/preview.png",
+      "https://raw.githubusercontent.com/festoney8/bilibili-cleaner/main/images/how-to-install-on-edge.png",
+      "https://raw.githubusercontent.com/festoney8/bilibili-cleaner/main/images/how-to-install-on-chrome.png",
+      "https://raw.githubusercontent.com/festoney8/bilibili-cleaner/main/images/usage.png",
+      "https://raw.githubusercontent.com/festoney8/bilibili-cleaner/main/images/screenshot-filter.webp",
+      "https://raw.githubusercontent.com/festoney8/bilibili-cleaner/main/images/screenshot-video.webp"
+    ],
+    "summary": "安装使用 / 功能介绍 / 浏览器适配 / 净化效果 / 插件兼容 / 数据备份\n\n页面净化优化：净化顶栏、视频列表、播放器、评论区等，去除无用元素，优化部分功能\n\n视频过滤：根据时长、UP 主、标题关键词、BV 号等筛选视频推荐\n\n评论过滤：根据用户名、关键词、评论类型、用户等级筛选评论\n\n动态过滤：根据用户名、视频标题等筛选动态",
+    "features": [
+      "页面净化优化：净化顶栏、视频列表、播放器、评论区等，去除无用元素，优化部分功能",
+      "视频过滤：根据时长、UP 主、标题关键词、BV 号等筛选视频推荐",
+      "评论过滤：根据用户名、关键词、评论类型、用户等级筛选评论",
+      "动态过滤：根据用户名、视频标题等筛选动态"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "前提：允许运行用户脚本 Firefox 无需操作，Edge / Chrome 操作如下： 1. 右键单击脚本管理器（暴力猴/篡改猴/脚本猫） 2. 点击 \"管理扩展程序\" 3. 若出现 \"允许运行用户脚本\" 选项，启用它 4. 启用 \"开发者模式\" 5. 重启浏览器 版本选择 浏览器和脚本管理器需满足 浏览器适配 要求 | 更新源 | 链接 | 介绍 | | ------------ | ---------------------------------------------------------------------------------------------------------------- | ---------------------- | | Greasyfork | 前往 Greasyfork 安装 | 稳定版 | | Github | 点击安装 | 测试版 | | JSDelivr CDN | 点击安装 | 测试版，解决连接性问题 |",
+      "code": ""
+    },
+    "stats": {
+      "stars": 1141,
+      "forks": 37,
+      "openIssues": 11,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "greasemonkey",
+        "greasyfork",
+        "tampermonkey",
+        "userscript",
+        "violentmonkey"
+      ],
+      "homepage": "https://greasyfork.org/zh-CN/scripts/479861",
+      "createdAt": "2023-11-10",
+      "pushedAt": "2026-12-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/36254268?v=4",
+      "latestRelease": {
+        "tag": "v4.5.18",
+        "publishedAt": "2026-12-14",
+        "url": "https://github.com/festoney8/bilibili-cleaner/releases/tag/v4.5.18"
+      }
+    }
   }
 }

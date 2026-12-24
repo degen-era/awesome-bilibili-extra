@@ -17,5 +17,45 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/gweesin/bilicon",
+    "images": [
+      "https://bilicon.netlify.app/images/logo.png"
+    ],
+    "summary": "[![npm version][npm-version-src]][npm-version-href] [![npm downloads][npm-downloads-src]][npm-downloads-href] [![bundle][bundle-src]][bundle-href] [![JSDocs][jsdocs-src]][jsdocs-href] [![License][license-src]][license-href] [](https://app.netlify.com/projects/bilicon/deploys)\n\nusing bilibili icon/emotions everywhere with iconify!!\n\nBilibili has many interesting emojis, and it's very difficult to use them in other applications. This project aims to provide a way to use Bilibili's emojis in any application that supports iconify.",
+    "features": [],
+    "install": {
+      "title": "Installation",
+      "text": "1. install dependencies 2. import and add as a collection to the iconify 3. use in HTML [!TIP] More details in the quick start",
+      "code": "pnpm i -S bilicon"
+    },
+    "stats": {
+      "stars": 5,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "douyin",
+        "emoji",
+        "emoticon",
+        "icon",
+        "rednote",
+        "zhihu"
+      ],
+      "homepage": "https://bilicon.netlify.app/",
+      "createdAt": "2025-05-16",
+      "pushedAt": "2025-07-10",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/42909374?v=4",
+      "latestRelease": {
+        "tag": "v0.8.0",
+        "publishedAt": "2025-07-10",
+        "url": "https://github.com/gweesin/bilicon/releases/tag/v0.8.0"
+      }
+    }
   }
 }

@@ -17,5 +17,29 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/qingmeng1/bilijump-ai",
+    "images": [
+      "https://raw.githubusercontent.com/qingmeng1/bilijump-ai/main/compliance-notice.jpg"
+    ],
+    "summary": "收相关合规要求，已清空仓库与下架各大商店应用。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 422,
+      "forks": 20,
+      "openIssues": 5,
+      "language": null,
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-03-26",
+      "pushedAt": "2026-12-05",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/22840948?v=4",
+      "latestRelease": null
+    }
   }
 }

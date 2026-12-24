@@ -18,5 +18,33 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/zyzsdy/biliroku",
+    "images": [],
+    "summary": "Licensed by GPLv3 详情请见LICENSE文件\n\nBiliRoku是是B站（bilibili）直播内容录制工具。 原理：直接接收直播的视频流并保存到本地。\n\n使用方法：输入房间号。 房间号就是看直播的网址：http://live.bilibili.com/xxxxx 里面xxxxx的数字。\n\n作者：Zyzsdy （主页 http://zyzsdy.com/biliroku)\n\n运行平台: .NET framework 4.0以上\n\nClone源代码后使用VS2015或者更高版本打开，直接点击编译，会通过NuGet获取依赖库。\n\n如果你使用比VS2015更高的版本，请在通过Pull Request提交代码时不要包含sln文件。",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 421,
+      "forks": 55,
+      "openIssues": 9,
+      "language": "C#",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili"
+      ],
+      "homepage": null,
+      "createdAt": "2015-06-12",
+      "pushedAt": "2022-06-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/5925733?v=4",
+      "latestRelease": {
+        "tag": "2.0.7",
+        "publishedAt": "2019-12-07",
+        "url": "https://github.com/zyzsdy/biliroku/releases/tag/2.0.7"
+      }
+    }
   }
 }

@@ -19,5 +19,44 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/chenxi-Eumenides/bilibili_live_tool",
+    "images": [],
+    "summary": "一个基于 Textual 的 B站直播终端工具，用于绕过B站直播姬，直接获取推流码。\n\n本程序仅用于声明的功能，用户使用本程序产生的账号问题，与本程序无关。请勿用于不当用途。",
+    "features": [
+      "开播/下播",
+      "获取直播间信息",
+      "获取rtmp推流地址与推流码",
+      "修改直播间标题、分区",
+      "获取直播间弹幕",
+      "发送弹幕",
+      "显示历史弹幕",
+      "获取直播间礼物、进场信息等"
+    ],
+    "install": {
+      "title": "使用方法",
+      "text": "下载软件，双击程序运行 - releases - 蓝奏云(CN) 密码:chenxi 运行源码 bash",
+      "code": ""
+    },
+    "stats": {
+      "stars": 131,
+      "forks": 6,
+      "openIssues": 0,
+      "language": "Python",
+      "license": "MPL-2.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2025-06-22",
+      "pushedAt": "2026-07-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/76398980?v=4",
+      "latestRelease": {
+        "tag": "v0.4.9",
+        "publishedAt": "2026-07-19",
+        "url": "https://github.com/chenxi-Eumenides/bilibili_live_tool/releases/tag/v0.4.9"
+      }
+    }
   }
 }

@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/79W/bilibili-bullet",
+    "images": [
+      "https://cdn.jsdelivr.net/gh/duogongneng/OneMyBlogImg@master/image-20220424125640854.png",
+      "https://cdn.jsdelivr.net/gh/duogongneng/OneMyBlogImg@master/image-20220424132518466.png",
+      "https://cdn.jsdelivr.net/gh/duogongneng/OneMyBlogImg@master/image-20220424132603712.png"
+    ],
+    "summary": "javascript https://live.bilibili.com/23423267?sessionid=6db8b01d511cae96d90825a02161af46E97F63BD-7769-40B1-8239-2CFC7294000A&launchid=1000218&hotRank=0&spmidfrom=333.1007.partitionrecommend.content.click\n\n然后我们删除 ?即以后的所有内容 就剩下这个链接了\n\njavascript https://live.bilibili.com/23423267\n\n这里可以看到一串数字 这并不是真实的 直播间ID\n\njavascript // 注意ID https://api.live.bilibili.com/room/v1/Room/roominit?id=23423267\n\n这里需要填写个ID 这就是 网页URL 上面的数字\n\njavascript async function getRoomId(id) { const res = await Axios.get(https://api.live.bilibili.com/room/v1/Room/roominit?id=${id}); return res.data; }",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 18,
+      "forks": 5,
+      "openIssues": 1,
+      "language": "Vue",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-04-24",
+      "pushedAt": "2022-04-24",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/44340340?v=4",
+      "latestRelease": null
+    }
   }
 }

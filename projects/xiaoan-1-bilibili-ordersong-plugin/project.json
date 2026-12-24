@@ -17,5 +17,37 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/xiaoan-1/bilibili-ordersong-plugin",
+    "images": [],
+    "summary": "为B站直播间提供观众弹幕点歌功能，支持网易云音乐、QQ音乐。\n\n本插件是一个基于 H5 的直播间点歌组件，可嵌入直播姬、OBS 等直播软件的浏览器源中使用。观众通过发送弹幕指令即可点歌，插件自动获取歌曲资源并播放。\n\n主要功能： 支持观众弹幕点歌、切歌、暂停、播放控制、空闲歌单自动播放 可设置用户点歌数、全局点歌数、歌曲时长限制、用户/歌曲黑名单管理 B站开放平台弹幕对接、支持网易云音乐（集成）、QQ音乐（自行部署） API服务支持集成挂载或独立部署",
+    "features": [],
+    "install": {
+      "title": "部署",
+      "text": "安装步骤 bash",
+      "code": ""
+    },
+    "stats": {
+      "stars": 51,
+      "forks": 9,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili-live",
+        "browser-plugin",
+        "live-broadcast",
+        "music-player",
+        "obs"
+      ],
+      "homepage": null,
+      "createdAt": "2022-05-15",
+      "pushedAt": "2026-08-21",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/63486752?v=4",
+      "latestRelease": null
+    }
   }
 }

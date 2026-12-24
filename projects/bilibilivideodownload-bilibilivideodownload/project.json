@@ -19,5 +19,62 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/BilibiliVideoDownload/BilibiliVideoDownload",
+    "images": [
+      "https://raw.githubusercontent.com/BilibiliVideoDownload/BilibiliVideoDownload/master/screenshots/1.png",
+      "https://raw.githubusercontent.com/BilibiliVideoDownload/BilibiliVideoDownload/master/screenshots/2.png",
+      "https://raw.githubusercontent.com/BilibiliVideoDownload/BilibiliVideoDownload/master/screenshots/3.png",
+      "https://raw.githubusercontent.com/BilibiliVideoDownload/BilibiliVideoDownload/master/screenshots/4.png",
+      "https://raw.githubusercontent.com/BilibiliVideoDownload/BilibiliVideoDownload/master/screenshots/5.png",
+      "https://raw.githubusercontent.com/BilibiliVideoDownload/BilibiliVideoDownload/master/build/icons/256x256.png"
+    ],
+    "summary": "BilibiliVideoDownload 跨平台下载bilibili视频桌面端软件，支持windows、macOS、Linux\n\n软件不支持付费视频和地区限制视频，可能会报错\n\n由于下载的音视频是分离的，项目使用ffmpeg合成导致安装包有点大(ffmpeg大约70+MB)\n\n到releases页面,下载对应平台安装包即可.下载视频时候会提示登录，登录后只会获取你的SESSDATA来用做下载，账号是普通账号最大支持下载1080P视频，大会员可以下载8K视频，不登录最大支持下载480P视频",
+    "features": [
+      "下载普通视频",
+      "下载番剧视频",
+      "下载多P视频",
+      "下载电影(额外付费除外)",
+      "下载封面",
+      "下载字幕",
+      "下载弹幕",
+      "下载进度",
+      "基本视频信息",
+      "删除下载记录"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "到releases页面,下载对应平台安装包即可.下载视频时候会提示登录，登录后只会获取你的SESSDATA来用做下载，账号是普通账号最大支持下载1080P视频，大会员可以下载8K视频，不登录最大支持下载480P视频",
+      "code": ""
+    },
+    "stats": {
+      "stars": 3553,
+      "forks": 436,
+      "openIssues": 115,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "ant-design-vue",
+        "bilibili-download",
+        "electron",
+        "electron-builder",
+        "ffmpeg-installer",
+        "node-js",
+        "typescript",
+        "vuejs"
+      ],
+      "homepage": "https://github.com/blogwy/BilibiliVideoDownload",
+      "createdAt": "2017-10-21",
+      "pushedAt": "2024-01-07",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/120323141?v=4",
+      "latestRelease": {
+        "tag": "v3.3.3",
+        "publishedAt": "2022-07-02",
+        "url": "https://github.com/BilibiliVideoDownload/BilibiliVideoDownload/releases/tag/v3.3.3"
+      }
+    }
   }
 }

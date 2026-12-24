@@ -17,5 +17,31 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/FHChen0420/bili_live_shield_words",
+    "images": [],
+    "summary": "识别并处理B站直播弹幕中的全局屏蔽字，目前主要用于提高直播时的同传/歌词弹幕的存留率。\n\n目前B站直播间弹幕的屏蔽机制主要有两类： 传统的正则表达式检测，由人工管理，有简单和复杂之分。简单的屏蔽词有匕首 咖啡因等，处理方法很简单，在中间任意加一个非空格字符（填充符）隔开就行，如匕i首 咖啡|因等都不会触发屏蔽。注意该机制会无视半角空格，匕 首 咖 啡 因均会被屏蔽。复杂的屏蔽规则会要求在两个字之间添加多个填充符（一般不超过6个），例如网恋两字之间至少需要两个填充符、倒车两字之间至少需要4个填充符，否则会被屏蔽。我在代码中会使用网2恋 倒4车这样的格式来表示这类屏蔽规则。如果遇到更复杂的情况，例如原文是删除了评论，屏蔽规则是删4评1论，则只需满足任意一处填充即可，删除了··评论 删除了评·论均是可行的处理结果。 疑似中文分词语义检测，可能由系统自动识别，识别结果不稳定，于2021年8月底开始执行。该机制对以下几类汉字十分敏感（每类仅列出几个代表汉字）：带贬义的动词/形容词（数量众多）死丑笨矮透病日、代词你您他这、语气词啊吧呢、拼音为ma的汉字妈马吗嘛、器官脸嘴眼脑、部分动物狗猪猴、个别汉字个样很没。如果上述几类汉字相互组合，则大概率会触发屏蔽。在处理方法上，之前毫无作用的空格反而成了最有效果的填充符，加到敏感词语中间（或周围）能应付80%以上的情况，其次是非敏感汉字与数字，能起到正常的填充作用，而英文字母、标点符号、日文假名等几乎无法发挥填充效果。此外，该机制会对敏感词语进行一定的边界检测（也有可能是对整条弹幕的正常字符数进行统计），如果敏感词周边有正常的汉字或数字，则有可能不触发屏蔽。",
+    "features": [],
+    "install": {
+      "title": "代码使用示例",
+      "text": "使用本项目的屏蔽词库： 输出结果： 使用自定义的屏蔽词库：",
+      "code": "from BiliLiveAntiShield import BiliLiveAntiShield # 导入反屏蔽类\nfrom BiliLiveShieldWords import rules,words # 导入屏蔽词数据\nshield=BiliLiveAntiShield(rules,words,\"·\") # 创建对象（这里使用\"·\"作为填充符便于展示）\nresult=shield.deal(\"初心 baidu 白菜比猪肉便宜\") # 执行反屏蔽处理\nprint(result) # 打印处理结果"
+    },
+    "stats": {
+      "stars": 22,
+      "forks": 5,
+      "openIssues": 0,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2021-06-01",
+      "pushedAt": "2025-06-25",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/58589700?v=4",
+      "latestRelease": null
+    }
   }
 }

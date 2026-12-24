@@ -19,5 +19,51 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/HengXin666/BiLiBiLi_DanMu_Crawling",
+    "images": [
+      "https://raw.githubusercontent.com/HengXin666/BiLiBiLi_DanMu_Crawling/main/docs/screenshots/tasks.webp",
+      "https://raw.githubusercontent.com/HengXin666/BiLiBiLi_DanMu_Crawling/main/docs/screenshots/history.webp",
+      "https://raw.githubusercontent.com/HengXin666/BiLiBiLi_DanMu_Crawling/main/docs/screenshots/newtask.webp",
+      "https://raw.githubusercontent.com/HengXin666/BiLiBiLi_DanMu_Crawling/main/docs/screenshots/export.webp",
+      "https://raw.githubusercontent.com/HengXin666/BiLiBiLi_DanMu_Crawling/main/docs/screenshots/dashboard.webp",
+      "https://raw.githubusercontent.com/HengXin666/BiLiBiLi_DanMu_Crawling/main/docs/screenshots/detail-dark.webp"
+    ],
+    "summary": "把每一条 B 站弹幕, 在被刷掉之前留下来.后向爬取拿全历史弹幕池 · 实时监听守住新弹幕 · B 站删除了, 本地还在.\n\n3.0 是一次整体重写. 在线使用工作流版: https://hengxin666.github.io/BiLiBiLiDanMuCrawling/ . 2.x (Python FastAPI + Next.js) 保留在分支 v2.x 与标签 V2.0.21, 本仓库的 legacy/ 也有一份; 旧数据可一键迁移.\n\n| | 2.x | 3.0 | |---|---|---| | 爬虫核心 | Python, 同步请求阻塞事件循环 | TypeScript, 一份代码跑在 Docker 后端 / GitHub Actions / 浏览器 | | 历史弹幕 | 后向爬取; 续爬 / 补充爬取会逐日回退 | 后向爬取 修复游标, 补充爬取 ≤ 5 次请求; 登录失效 / 风控 / 网络错误分类处理 | | 实时弹幕 | 实验代码, 未接入 | 实时监听: 自适应间隔, 多轮对账识别 B站已删除 的弹幕, 推测 系统和谐 / 用户自删 | | 请求量 | 固定间隔 | 智能间隔: 按每个视频的弹幕到达率 × 时段 × 星期学习; 全局 每小时请求预算 + 打散 | | 解析 | 视频 / 多P / 番剧 | + 合集 / 系列 / 收藏夹 (含私密) / UP 主 / 关注列表多选 / 课程 / 短链, 流式显示进度 | | 跟踪新增 | — | 订阅: UP 主新投稿、合集 / 收藏夹新视频、视频补发的 新分P, 每天扫描, 时间打散 | | 登录 | F12 复制 SESSDATA | 扫码登录, 多账号池: 独立限速、冷却、失效自动停用 | | 部署 | 多个 compose + GitHub Pages 前端 | 一体化 Docker (配置页",
+    "features": [],
+    "install": {
+      "title": "快速开始",
+      "text": "本地版 (Docker, 推荐) bash git clone https://github.com/HengXin666/BiLiBiLiDanMuCrawling.git cd BiLiBiLiDanMuCrawling docker compose up -d --build 或直接用发布的镜像: ghcr.io/hengxin666/bilibili-danmu-crawling:3",
+      "code": ""
+    },
+    "stats": {
+      "stars": 117,
+      "forks": 19,
+      "openIssues": 11,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-danmaku",
+        "crawler",
+        "danmaku",
+        "danmaku-crawler",
+        "docker",
+        "github-actions",
+        "typescript"
+      ],
+      "homepage": "https://hengxin666.github.io/BiLiBiLi_DanMu_Crawling/",
+      "createdAt": "2022-06-06",
+      "pushedAt": "2026-12-20",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/103022267?v=4",
+      "latestRelease": {
+        "tag": "v3.0.0",
+        "publishedAt": "2026-11-28",
+        "url": "https://github.com/HengXin666/BiLiBiLi_DanMu_Crawling/releases/tag/v3.0.0"
+      }
+    }
   }
 }

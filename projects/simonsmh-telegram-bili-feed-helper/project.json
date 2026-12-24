@@ -17,5 +17,27 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/simonsmh/telegram-bili-feed-helper",
+    "images": [],
+    "summary": "[](https://www.python.org/) [](https://github.com/python-telegram-bot/python-telegram-bot)\n\nTelegram bot for Bili Feed Helper.\n\n[](https://t.me/bilifeedbot)\n\n[](https://www.gnu.org/licenses/gpl-3.0)",
+    "features": [],
+    "install": null,
+    "stats": {
+      "stars": 320,
+      "forks": 32,
+      "openIssues": 3,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2020-02-26",
+      "pushedAt": "2026-12-22",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/9512067?v=4",
+      "latestRelease": null
+    }
   }
 }

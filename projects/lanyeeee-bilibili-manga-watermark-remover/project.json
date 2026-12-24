@@ -18,5 +18,48 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lanyeeee/bilibili-manga-watermark-remover",
+    "images": [],
+    "summary": "bilibili漫画 哔哩哔哩漫画 B漫 去水印工具(无痕 无损)，带图形界面，图形界面基于Tauri\n\n如果本项目对你有帮助，欢迎点个 Star⭐ 支持！你的支持是我持续更新维护的动力🙏\n\n| 原图 | 去水印 | | ------------------------------------------------------------ | ------------------------------------------------------------ | | | | | | |",
+    "features": [],
+    "install": {
+      "title": "📖使用方法",
+      "text": "🧽去水印 1. 选择漫画目录，等待自动生成背景水印图完成 2. 点击开始去水印按钮，等待去水印完成 3. 前往输出目录查看结果 🎥下面的视频是去水印的完整流程 https://github.com/user-attachments/assets/f7ad65d0-4211-4fe3-b090-419a722b2e45 🖌️生成背景水印图 一般选择漫画目录后，工具会自动为每种尺寸的图片生成黑色和白色的背景水印图 如果自动生成失败，可以尝试手动截取水印 🎥下面的视频演示了 - 所有尺寸全部重试自动生成 - 单个尺寸重试自动生成 - 单个尺寸手动截取水印 https://github.com/user-attachments/assets/52666942-27df-4e39-9dc1-dfcbe0461c44",
+      "code": ""
+    },
+    "stats": {
+      "stars": 273,
+      "forks": 15,
+      "openIssues": 1,
+      "language": "Rust",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "comic",
+        "gui",
+        "manga",
+        "naive-ui",
+        "rust",
+        "tauri",
+        "tauri-app",
+        "vue",
+        "watermark",
+        "watermark-removal",
+        "watermark-remover"
+      ],
+      "homepage": null,
+      "createdAt": "2024-06-28",
+      "pushedAt": "2025-04-21",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/73207840?v=4",
+      "latestRelease": {
+        "tag": "v0.10.0",
+        "publishedAt": "2025-03-25",
+        "url": "https://github.com/lanyeeee/bilibili-manga-watermark-remover/releases/tag/v0.10.0"
+      }
+    }
   }
 }

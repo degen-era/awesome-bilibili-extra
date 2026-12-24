@@ -17,5 +17,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/judgeou/bilibili-api-client",
+    "images": [
+      "https://raw.githubusercontent.com/judgeou/bilibili-api-client/master/images/2022-05-16-10-12-54.png",
+      "https://raw.githubusercontent.com/judgeou/bilibili-api-client/master/images/2022-05-18-10-21-08.png",
+      "https://raw.githubusercontent.com/judgeou/bilibili-api-client/master/images/2022-05-18-10-21-20.png",
+      "https://raw.githubusercontent.com/judgeou/bilibili-api-client/master/images/2022-05-18-10-21-43.png",
+      "https://raw.githubusercontent.com/judgeou/bilibili-api-client/master/images/2022-05-18-10-21-56.png",
+      "https://raw.githubusercontent.com/judgeou/bilibili-api-client/master/images/2022-05-18-10-22-15.png"
+    ],
+    "summary": "控制台会出现二维码，使用哔哩哔哩手机APP扫码登陆。\n\n随后输入BV号，即可下载视频。（已支持完整网址、多P下载、新番下载、直播下载）",
+    "features": [],
+    "install": {
+      "title": "Bilibili 视频下载工具",
+      "text": "使用 需要 node = 16 推荐使用 pnpm 代替 npm 控制台会出现二维码，使用哔哩哔哩手机APP扫码登陆。 随后输入BV号，即可下载视频。（已支持完整网址、多P下载、新番下载、直播下载） FFmpeg 默认会从 bin 文件夹查找 ffmpeg 的可执行文件，规则是 ffmpeg${platform}${arch}${binExt}，如果没有找到则直接使用命令 ffmpeg。 目前已自带 windows x64 和 macos arm64 版本。编译的参数是 ./configure --disable-encoders --disable-decoders --disable-filters --disable-devices --disable-bsfs --disable-hwaccels，因为只是用来合并视频音频，所以不需要其他功能，精简了大小 港澳台新番 在根目录下创建 .env 文件，然后写： 程序会使用这个域名请求 测试视频 普通：https://www.bilibili.com/video/BV18q4y1x7PH 番剧：https://www.bilibil",
+      "code": "npm install"
+    },
+    "stats": {
+      "stars": 8,
+      "forks": 0,
+      "openIssues": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2022-05-19",
+      "pushedAt": "2023-06-19",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/2416816?v=4",
+      "latestRelease": null
+    }
   }
 }

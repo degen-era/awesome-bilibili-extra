@@ -17,5 +17,38 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/AHCorn/Bilibili-Batch-Unsubscribe",
+    "images": [],
+    "summary": "批量管理哔哩哔哩订阅，可实现一键取消所有订阅。",
+    "features": [
+      "自动滚动获取所有订阅内容。",
+      "提供独立面板供用户管理订阅。",
+      "支持批量勾选取消订阅。",
+      "支持搜索关键字。"
+    ],
+    "install": {
+      "title": "📕 使用说明",
+      "text": "打开收藏页面后，需手动刷新一次使脚本完成加载。 随后点击您使用的油猴插件，选择脚本下方的“订阅管理”按钮即可调出面板。 如果您不存在订阅的合集或点击了取消订阅全部，则无法加载为空的列表，之后的更新会优化该提示。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 71,
+      "forks": 3,
+      "openIssues": 0,
+      "language": "JavaScript",
+      "license": null,
+      "topics": [
+        "bilibili"
+      ],
+      "homepage": null,
+      "createdAt": "2024-02-02",
+      "pushedAt": "2026-01-21",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/42889600?v=4",
+      "latestRelease": null
+    }
   }
 }

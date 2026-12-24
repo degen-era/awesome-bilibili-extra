@@ -17,5 +17,42 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/lanyangyin/OBSscripts-bilibili-live",
+    "images": [
+      "https://obsproject.com/assets/images/new_icon_small-r.png",
+      "https://www.python.org/static/img/python-logo-large.c36dccadd999.png",
+      "https://raw.githubusercontent.com/lanyangyin/OBSscripts-bilibili-live/master/doc/img/img.png"
+    ],
+    "summary": "| [](https://obsproject.com/) | OBSscriptsbilibili-live | [](https://www.python.org/) | |:--------------------------------------------------------------------------------------------:|:-----------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------:| | | [](https://live.bilibili.com/) | |\n\nobs用于B站直播的插件，只是因为不想直播时网页obs两头跑而制作出来，\n\n并分专业代码写手，随时可能停止维护，或者受到阿B影响不能使用\n\n希望能帮助到有需要的人，也希望有大佬能来优化一下orz [!CAUTION]\\ 请遵守相关法律法规 使用本插件从事违法行为后果请自行承担",
+    "features": [
+      "二维码登录账号",
+      "展示登录二维码图片",
+      "保存多个账号",
+      "删除账号",
+      "备份账号",
+      "恢复账号",
+      "登出账号",
+      "开通直播间",
+      "查看直播间封面",
+      "更改直播间封面"
+    ],
+    "install": null,
+    "stats": {
+      "stars": 152,
+      "forks": 12,
+      "openIssues": 13,
+      "language": "Python",
+      "license": "GPL-3.0",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2024-06-07",
+      "pushedAt": "2026-08-12",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/93462971?v=4",
+      "latestRelease": null
+    }
   }
 }

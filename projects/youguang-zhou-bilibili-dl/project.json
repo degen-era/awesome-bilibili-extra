@@ -18,5 +18,35 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-24",
+    "hero": "https://opengraph.githubassets.com/1/Youguang-Zhou/bilibili-dl",
+    "images": [],
+    "summary": "Bilibili-dl 是一个下载 B 站音视频的工具（目前视频下载最高只支持 720P）。",
+    "features": [],
+    "install": {
+      "title": "2. 安装",
+      "text": "",
+      "code": "pip install bilibili-dl"
+    },
+    "stats": {
+      "stars": 16,
+      "forks": 2,
+      "openIssues": 1,
+      "language": "Python",
+      "license": null,
+      "topics": [],
+      "homepage": "https://pypi.org/project/bilibili-dl",
+      "createdAt": "2022-04-07",
+      "pushedAt": "2024-08-07",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/86554156?v=4",
+      "latestRelease": {
+        "tag": "v3.2.2",
+        "publishedAt": "2024-08-07",
+        "url": "https://github.com/Youguang-Zhou/bilibili-dl/releases/tag/v3.2.2"
+      }
+    }
   }
 }
