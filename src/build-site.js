@@ -75,16 +75,24 @@ const iconChips = (p, prefix) => (p.icons || []).map((i) => {
 const CSS = `
 :root{color-scheme:light dark;--bg:#f4f5f7;--fg:#1f2328;--muted:#656d76;--card:#fff;--border:#d8dde3;--accent:#fb7299;--accent2:#00a1d6}
 @media(prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6edf3;--muted:#8b949e;--card:#161b22;--border:#30363d}}
-*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--fg)}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--fg);overflow-x:clip}
 a{color:var(--accent2);text-decoration:none}a:hover{text-decoration:underline}
-header{padding:2rem 1rem 1rem;text-align:center}h1{margin:0 0 .5rem;font-size:1.8rem}
-header p{color:var(--muted);margin:.25rem 0}
-#search{width:min(560px,92vw);padding:.65rem 1rem;font-size:1rem;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--fg)}
-nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);padding:.5rem 1rem;display:flex;gap:.75rem;overflow-x:auto;white-space:nowrap;z-index:2}
-nav a{color:var(--fg);font-size:.9rem}nav a:hover{color:var(--accent)}
+a,input{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+a:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+img{max-width:100%}
+header{padding:2rem 1rem .75rem;text-align:center}h1{margin:0 0 .5rem;font-size:1.8rem}
+header p{color:var(--muted);margin:.25rem 0;line-height:1.6}
+.toolbar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--border);padding:.55rem 1rem .35rem;padding-top:max(.55rem,env(safe-area-inset-top))}
+#search{display:block;width:min(560px,100%);min-height:48px;margin:0 auto;padding:.65rem 1rem;font-size:1rem;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--fg);appearance:none;-webkit-appearance:none}
+nav{display:flex;gap:.25rem;overflow-x:auto;white-space:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+nav::-webkit-scrollbar{display:none}
+nav a{color:var(--fg);font-size:.92rem;display:inline-flex;align-items:center;min-height:44px;padding:.4rem .55rem;scroll-snap-align:start;border-radius:8px}
+nav a:hover{color:var(--accent)}
 main{max-width:1100px;margin:0 auto;padding:0 1rem 3rem}
+section{scroll-margin-top:128px;content-visibility:auto;contain-intrinsic-size:auto 900px}
 h2{margin:2rem 0 1rem;font-size:1.3rem}h2 small{color:var(--muted);font-weight:normal}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:.75rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:.75rem}
 .card{background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
 .card .thumb{aspect-ratio:16/7;object-fit:cover;width:100%;display:block;background:linear-gradient(135deg,#fb7299,#00a1d6)}
 .card .thumb-ph{aspect-ratio:16/7;display:flex;align-items:center;justify-content:center;font-size:2.4rem;font-weight:700;color:#fff;background:linear-gradient(135deg,#fb7299,#00a1d6)}
@@ -105,8 +113,9 @@ footer{text-align:center;color:var(--muted);padding:2rem 1rem;font-size:.85rem}
 .media .ph{aspect-ratio:16/9;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;color:#fff;background:linear-gradient(135deg,#fb7299,#00a1d6);padding:1rem;text-align:center}
 .media .ph .big{font-size:3.2rem;font-weight:800;line-height:1}
 .media .ph .sub{font-size:.95rem;opacity:.92;max-width:90%}
-.thumbs{display:flex;gap:.5rem;margin-top:.5rem;overflow-x:auto;padding-bottom:.25rem}
-.thumbs img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:2px solid transparent;cursor:pointer;flex:none;background:var(--card)}
+.thumbs{display:flex;gap:.5rem;margin-top:.5rem;overflow-x:auto;padding-bottom:.25rem;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory}
+.thumbs::-webkit-scrollbar{display:none}
+.thumbs img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:2px solid transparent;cursor:pointer;flex:none;background:var(--card);scroll-snap-align:start}
 .thumbs img.on{border-color:var(--accent)}
 .info{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.1rem 1.2rem;align-self:start}
 .info h1{font-size:1.55rem;margin:0 0 .4rem;word-break:break-all}
@@ -116,7 +125,7 @@ footer{text-align:center;color:var(--muted);padding:2rem 1rem;font-size:.85rem}
 .statgrid b{display:block;font-size:1.05rem}
 .statgrid span{font-size:.75rem;color:var(--muted)}
 .btns{display:flex;flex-direction:column;gap:.55rem}
-.btn{display:block;text-align:center;padding:.7rem 1rem;border-radius:10px;font-weight:600;background:var(--bg);border:1px solid var(--border);color:var(--fg)}
+.btn{display:flex;align-items:center;justify-content:center;min-height:48px;text-align:center;padding:.75rem 1rem;border-radius:10px;font-weight:600;background:var(--bg);border:1px solid var(--border);color:var(--fg)}
 .btn:hover{text-decoration:none;border-color:var(--accent)}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
 .btn.primary:hover{filter:brightness(1.07)}
@@ -126,17 +135,49 @@ footer{text-align:center;color:var(--muted);padding:2rem 1rem;font-size:.85rem}
 .panel h2{margin:.1rem 0 .9rem;font-size:1.15rem}
 .panel p{line-height:1.8;margin:.5rem 0;word-break:break-word}
 .panel ul.feat{margin:.4rem 0;padding-left:1.2rem;line-height:1.9}
-.panel pre{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.8rem 1rem;overflow-x:auto;font-size:.85rem;line-height:1.6}
-.gallery img{max-width:100%;border:1px solid var(--border);border-radius:10px;margin:.4rem 0;display:block}
+.panel pre{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.8rem 1rem;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:.85rem;line-height:1.6;max-width:100%}
+.gallery img{max-width:100%;height:auto;border:1px solid var(--border);border-radius:10px;margin:.4rem 0;display:block}
 table.meta{border-collapse:collapse;width:100%}
-table.meta th,table.meta td{border-bottom:1px solid var(--border);padding:.5rem .4rem;text-align:left;font-size:.9rem;vertical-align:top}
+table.meta th,table.meta td{border-bottom:1px solid var(--border);padding:.55rem .4rem;text-align:left;font-size:.9rem;vertical-align:top;overflow-wrap:anywhere}
 table.meta th{width:6.5rem;color:var(--muted);font-weight:normal}
-.rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:.75rem}
+.rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:.75rem}
+.mobile-cta{display:none}
+/* ---- 移动端 ---- */
+@media(max-width:820px){
+  .mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:10;gap:.55rem;
+    padding:.6rem .8rem calc(.6rem + env(safe-area-inset-bottom));
+    background:var(--card);border-top:1px solid var(--border);
+    box-shadow:0 -4px 18px rgba(0,0,0,.12)}
+  .mobile-cta .btn{flex:1}
+  .store{padding-bottom:6.5rem}
+}
+@media(max-width:640px){
+  header{padding:1.25rem .9rem .6rem}h1{font-size:1.45rem}
+  .toolbar{padding-left:.75rem;padding-right:.75rem}
+  main{padding:0 .75rem 2.5rem}
+  section{scroll-margin-top:122px}
+  h2{margin:1.5rem 0 .8rem;font-size:1.15rem}
+  .grid{gap:.65rem}
+  .card .body{padding:.8rem .9rem}
+  .store{padding:.6rem .75rem 6.5rem}
+  .crumb{line-height:1.7}
+  .crumb a{display:inline-flex;align-items:center;min-height:44px}
+  .hero{gap:1rem}
+  .info{padding:1rem}
+  .info h1{font-size:1.35rem}
+  .panel{padding:1rem;margin-bottom:1rem}
+  .cols{gap:0;margin-top:1rem}
+  .thumbs img{width:104px}
+  table.meta th{width:5.4rem}
+  footer{padding:1.5rem .9rem calc(1.5rem + env(safe-area-inset-bottom))}
+}
 `;
 
 function head({ title, description, url, image }) {
   return `<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f5f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d1117">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <meta property="og:type" content="website">
@@ -155,7 +196,7 @@ function head({ title, description, url, image }) {
 function cardHtml(p, prefix) {
   const hero = heroOf(p);
   const thumb = hero
-    ? `<img class="thumb" src="${esc(hero.startsWith('http') ? hero : prefix + hero)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=thumb-ph>${esc(p.name.slice(0, 1).toUpperCase())}</div>'">`
+    ? `<img class="thumb" src="${esc(hero.startsWith('http') ? hero : prefix + hero)}" alt="" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=thumb-ph>${esc(p.name.slice(0, 1).toUpperCase())}</div>'">`
     : `<div class="thumb-ph">${esc(p.name.slice(0, 1).toUpperCase())}</div>`;
   const stars = p.detail?.stats?.stars;
   return `<article class="card" data-search="${esc(`${p.name} ${p.description} ${p.link} ${(p.tags || []).join(' ')}`.toLowerCase())}">
@@ -187,9 +228,11 @@ ${head({ title: 'Awesome Bilibili Extra · 在线清单', description: listDesc,
 <header>
   <h1>Awesome Bilibili Extra</h1>
   <p>${esc(listDesc)}</p>
-  <p><input id="search" type="search" placeholder="搜索项目名称或描述…" aria-label="搜索项目"></p>
 </header>
-<nav>${nav}</nav>
+<div class="toolbar">
+  <input id="search" type="search" placeholder="搜索项目名称或描述…" aria-label="搜索项目" enterkeyhint="search" autocomplete="off" autocapitalize="none" spellcheck="false">
+  <nav>${nav}</nav>
+</div>
 <main>
 ${sections}
 <p id="empty" class="hidden">没有匹配的项目。</p>
@@ -229,9 +272,9 @@ function detailHtml(p) {
     || (media[0] ? pageUrl + media[0] : `${SITE}/og.png`);
 
   const mediaHtml = media.length
-    ? `<img class="main-img" id="mainImg" src="${esc(media[0])}" alt="${esc(p.name)} 预览图" onerror="this.style.display='none'">
+    ? `<img class="main-img" id="mainImg" src="${esc(media[0])}" alt="${esc(p.name)} 预览图" fetchpriority="high" decoding="async" onerror="this.style.display='none'">
        ${media.length > 1 ? `<div class="thumbs">${media.map((m, i) =>
-         `<img src="${esc(m)}" alt="" loading="lazy" class="${i === 0 ? 'on' : ''}" onclick="document.getElementById('mainImg').src=this.src;document.querySelectorAll('.thumbs img').forEach(x=>x.classList.remove('on'));this.classList.add('on')" onerror="this.remove()">`).join('')}</div>` : ''}`
+         `<img src="${esc(m)}" alt="" loading="lazy" decoding="async" class="${i === 0 ? 'on' : ''}" onclick="document.getElementById('mainImg').src=this.src;document.querySelectorAll('.thumbs img').forEach(x=>x.classList.remove('on'));this.classList.add('on')" onerror="this.remove()">`).join('')}</div>` : ''}`
     : `<div class="ph"><div class="big">${esc(p.name.slice(0, 1).toUpperCase())}</div><div class="sub">${esc(p.description)}</div></div>`;
 
   const statItems = p.from === 'greasyfork'
@@ -268,7 +311,7 @@ function detailHtml(p) {
        <p>完整说明见<a href="${esc(p.url)}" target="_blank" rel="noopener">原项目页面</a>。</p></div>` : '';
   const gallery = media.length > 1
     ? `<div class="panel gallery"><h2>预览图</h2>${media.map((m) =>
-        `<img src="${esc(m)}" alt="${esc(p.name)} 预览图" loading="lazy" onerror="this.remove()">`).join('\n')}</div>` : '';
+        `<img src="${esc(m)}" alt="${esc(p.name)} 预览图" loading="lazy" decoding="async" onerror="this.remove()">`).join('\n')}</div>` : '';
 
   const rows = [
     ['分类', esc(p.categoryLabel)],
@@ -322,6 +365,7 @@ ${head({ title: `${p.name} · Awesome Bilibili Extra`, description: p.descriptio
 </div>
 ${related.length ? `<h2>同分类推荐</h2><div class="rel-grid">${related.map((r) => cardHtml(r, '../../')).join('\n')}</div>` : ''}
 </div>
+<div class="mobile-cta">${buttons[0] || ''}</div>
 <footer>Awesome Bilibili Extra · <a href="../../">在线清单</a> · 数据来自原项目公开信息，定期更新</footer>
 </body>
 </html>
