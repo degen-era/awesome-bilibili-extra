@@ -11,8 +11,9 @@
     "sort-format": "node src/sort-format.js",
     "push": "git add . && git commit -F CHANGELOG.md && git push",
     "validate": "node src/validate-projects.js",
-    "build-site": "node src/build-site.js",
-    "enrich": "node src/enrich-projects.js"
+    "build-site": "node scripts/prepare-public.mjs && next build && node scripts/prune-export.mjs",
+    "enrich": "node src/enrich-projects.js",
+    "dev": "node scripts/prepare-public.mjs && next dev"
   },
   "repository": {
     "type": "git",
@@ -25,9 +26,21 @@
   },
   "homepage": "https://bilibili.devs.dev/",
   "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
     "axios": "^0.36.0",
     "dayjs": "^1.10.8",
     "pangu": "^4.0.7",
+    "typescript": "^7.1.2",
     "yaml": "^2.7.1"
+  },
+  "dependencies": {
+    "@astryxdesign/core": "^0.7.35",
+    "@astryxdesign/theme-neutral": "^0.7.35",
+    "@stylexjs/stylex": "^0.19.2",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }
