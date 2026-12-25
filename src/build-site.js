@@ -1,4 +1,9 @@
-// 由 projects/<slug>/project.json 数据集生成 GitHub Pages 静态站点（无第三方依赖）。
+// 由 projects/<slug>/project.json 数据集生成 GitHub Pages 静态站点（构建无第三方依赖）。
+// 视觉令牌来自 Astryx（Meta 设计系统）theme-neutral 0.7.35：其生成的主题 CSS 以
+// MIT 许可 vendoring 在 src/site/astryx-theme.css（文件头有出处），构建时原样拷到
+// _site/；本站 CSS 只引用其令牌（颜色/圆角/阴影/字体），品牌粉保留 B 站色。
+// 不引入 React 运行时：574 个详情页全静态生成，保 SEO 与零 JS 详情页。
+// 更新令牌：装新版 @astryxdesign/theme-neutral 后覆盖 src/site/astryx-theme.css 即可。
 // 用法: node src/build-site.js  ->  _site/index.html + _site/projects/<slug>/index.html
 // 版式按 vibe-hub.org 的图鉴形式静态复刻（顶栏领域导航 + 首屏大标题/大搜索/条目统计
 // + 分类「N 个条目」分组 + 大白话描述卡片；详情页为编辑式长页：你可能需要 -> 定义
@@ -9,6 +14,7 @@
 // 下架隐藏：上游超过 STALE_DAYS 天未更新的项目不在列表页展示（搜索/计数/推荐同步），
 // 详情页保留直链并标注下架 + noindex；恢复更新后下次构建自动重新显示。
 const fs = require('fs');
+const crypto = require('crypto');
 const path = require('path');
 
 const root = process.cwd();
@@ -113,10 +119,10 @@ const iconChips = (p, prefix) => (p.icons || []).map((i) => {
 }).join('');
 
 const CSS = `
-:root{color-scheme:light dark;--bg:#fbfaf7;--fg:#171717;--muted:#6b6b66;--card:#fff;--border:#e6e2d9;--accent:#fb7299;--accent2:#171717;--ink:#171717}
-@media(prefers-color-scheme:dark){:root{--bg:#111110;--fg:#f2f0ea;--muted:#a3a099;--card:#1a1a19;--border:#2e2d2a;--accent2:#f2f0ea;--ink:#f2f0ea}}
+:root{color-scheme:light dark;--bg:var(--color-background-body,#f1f1f1);--fg:var(--color-text-primary,#171717);--muted:var(--color-text-secondary,#6b6b66);--card:var(--color-background-card,#fff);--border:var(--color-border,#e6e2d9);--border-strong:var(--color-border-emphasized,#d4d4d4);--accent:#fb7299;--accent-ink:#d6336c;--ink:var(--color-text-primary,#171717);--radius-card:var(--radius-container,12px);--radius-el:var(--radius-element,10px);--shadow-hover:var(--shadow-low,0 4px 16px rgba(0,0,0,.08))}
+@media(prefers-color-scheme:dark){:root{--accent-ink:#ff8fab}}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
-body{margin:0;font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--fg);overflow-x:clip}
+body{margin:0;font-family:var(--font-family-body,-apple-system,"Segoe UI",sans-serif),"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--fg);overflow-x:clip}
 a{color:var(--fg);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--border)}a:hover{text-decoration-color:var(--accent)}
 a,input,button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 a:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
@@ -138,7 +144,8 @@ header p.lede{color:var(--muted);margin:0;font-size:1.08rem;line-height:1.75;max
 .hero-stats div b{display:block;font-size:1.7rem;letter-spacing:-.02em}
 .hero-stats div span{font-size:.85rem;color:var(--muted)}
 .toolbar{max-width:1100px;margin:0 auto;padding:.4rem 1.25rem .2rem}
-#search{display:block;width:100%;min-height:56px;padding:.8rem 1.2rem;font-size:1.05rem;border:1.5px solid var(--ink);border-radius:14px;background:var(--card);color:var(--fg);appearance:none;-webkit-appearance:none;box-shadow:4px 4px 0 var(--border)}
+#search{display:block;width:100%;min-height:56px;padding:.8rem 1.2rem;font-size:1.05rem;border:1px solid var(--border-strong);border-radius:var(--radius-el);background:var(--card);color:var(--fg);appearance:none;-webkit-appearance:none;box-shadow:var(--shadow-hover)}
+#search:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 28%,transparent)}
 /* 分类导航：下拉级联选项器（一级分组按钮 + 二级分类菜单），单行不换行不横滚；
    ≤768px 收成「分类」按钮 + 下拉面板（分组手风琴） */
 .nav-wrap{position:relative;max-width:1100px;margin:0 auto}
@@ -171,8 +178,8 @@ section{border-top:1px solid var(--border);margin-top:2.4rem;padding-top:1.4rem}
 h2{margin:0 0 1.1rem;font-size:1.45rem;letter-spacing:-.02em;display:flex;align-items:baseline;gap:.6rem}
 h2 small{color:var(--muted);font-weight:normal;font-size:.9rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:1rem}
-.card{background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .15s,transform .15s}
-.card:hover{border-color:var(--ink);transform:translateY(-2px)}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-card);overflow:hidden;display:flex;flex-direction:column;transition:border-color .15s,transform .15s,box-shadow .15s}
+.card:hover{border-color:var(--border-strong);transform:translateY(-2px);box-shadow:var(--shadow-hover)}
 .card .thumb{aspect-ratio:16/7;object-fit:cover;width:100%;display:block;background:linear-gradient(135deg,#fb7299,#00a1d6)}
 .card .thumb-ph{aspect-ratio:16/7;display:flex;align-items:center;justify-content:center;font-size:2.4rem;font-weight:700;color:#fff;background:linear-gradient(135deg,#fb7299,#00a1d6)}
 .card .body{padding:1rem 1.1rem;flex:1;display:flex;flex-direction:column}
@@ -180,8 +187,8 @@ h2 small{color:var(--muted);font-weight:normal;font-size:.9rem}
 .card h3{margin:0 0 .35rem;font-size:.92rem;word-break:break-all}
 .card h3 a{color:var(--fg)}.card h3 a:hover{color:var(--accent)}
 .card .meta{margin-top:auto}
-.chip{display:inline-flex;align-items:center;gap:.25rem;border:1px solid var(--border);border-radius:999px;padding:.05rem .5rem;font-size:.75rem;margin:0 .3rem .3rem 0;color:var(--muted)}
-.src{font-size:.75rem;color:var(--accent)}
+.chip{display:inline-flex;align-items:center;gap:.25rem;background:var(--color-background-muted,var(--bg));border:1px solid var(--border);border-radius:999px;padding:.08rem .55rem;font-size:.75rem;margin:0 .3rem .3rem 0;color:var(--muted)}
+.src{font-size:.75rem;color:var(--accent-ink);font-weight:600}
 footer{text-align:center;color:var(--muted);padding:2rem 1rem;font-size:.85rem}
 .hidden{display:none}
 .stale-banner{background:var(--card);border:1px solid var(--accent);border-left:6px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.25rem;line-height:1.7}
@@ -190,7 +197,7 @@ footer{text-align:center;color:var(--muted);padding:2rem 1rem;font-size:.85rem}
 .crumb{font-size:.9rem;color:var(--muted);margin:.5rem 0 1rem}
 .hero{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(280px,1fr);gap:1.25rem}
 @media(max-width:820px){.hero{grid-template-columns:1fr}}
-.media .main-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:1px solid var(--border);display:block;background:var(--card)}
+.media .main-img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:var(--radius-card);border:1px solid var(--border);display:block;background:var(--card)}
 .media .ph{aspect-ratio:16/9;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5rem;color:#fff;background:linear-gradient(135deg,#fb7299,#00a1d6);padding:1rem;text-align:center}
 .media .ph .big{font-size:3.2rem;font-weight:800;line-height:1}
 .media .ph .sub{font-size:.95rem;opacity:.92;max-width:90%}
@@ -198,7 +205,7 @@ footer{text-align:center;color:var(--muted);padding:2rem 1rem;font-size:.85rem}
 .thumbs::-webkit-scrollbar{display:none}
 .thumbs img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:2px solid transparent;cursor:pointer;flex:none;background:var(--card);scroll-snap-align:start}
 .thumbs img.on{border-color:var(--accent)}
-.info{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.1rem 1.2rem;align-self:start}
+.info{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-card);padding:1.1rem 1.2rem;align-self:start}
 .info h1{font-size:1.55rem;margin:0 0 .4rem;word-break:break-all}
 .info .desc{color:var(--muted);line-height:1.65;margin:0 0 .9rem}
 .statgrid{display:grid;grid-template-columns:1fr 1fr;gap:.55rem .8rem;margin:0 0 1rem}
@@ -206,13 +213,13 @@ footer{text-align:center;color:var(--muted);padding:2rem 1rem;font-size:.85rem}
 .statgrid b{display:block;font-size:1.05rem}
 .statgrid span{font-size:.75rem;color:var(--muted)}
 .btns{display:flex;flex-direction:column;gap:.55rem}
-.btn{display:flex;align-items:center;justify-content:center;min-height:48px;text-align:center;padding:.75rem 1rem;border-radius:10px;font-weight:600;background:var(--bg);border:1px solid var(--border);color:var(--fg)}
+.btn{display:flex;align-items:center;justify-content:center;min-height:48px;text-align:center;padding:.75rem 1rem;border-radius:var(--radius-el);font-weight:600;background:var(--bg);border:1px solid var(--border);color:var(--fg)}
 .btn:hover{text-decoration:none;border-color:var(--accent)}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
 .btn.primary:hover{filter:brightness(1.07)}
 .cols{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(280px,1fr);gap:1.25rem;margin-top:1.5rem}
 @media(max-width:820px){.cols{grid-template-columns:1fr}}
-.panel{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:1.1rem 1.3rem;margin-bottom:1.25rem}
+.panel{background:var(--card);border:1px solid var(--border);border-radius:var(--radius-card);padding:1.1rem 1.3rem;margin-bottom:1.25rem}
 .panel h2{margin:.1rem 0 .9rem;font-size:1.15rem}
 .panel p{line-height:1.8;margin:.5rem 0;word-break:break-word}
 .panel ul.feat{margin:.4rem 0;padding-left:1.2rem;line-height:1.9}
@@ -313,13 +320,22 @@ figure.media-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:.55re
   table.meta th{width:5.4rem}
   footer{padding:1.5rem .9rem calc(1.5rem + env(safe-area-inset-bottom))}
 }
+.skip{position:absolute;left:-9999px;top:0;z-index:50;background:var(--card);color:var(--fg);padding:.6rem 1rem;border-radius:0 0 var(--radius-el) 0}
+.skip:focus{left:0}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}.card:hover{transform:none}}
 `;
 
-function head({ title, description, url, image, robots }) {
+// 共享样式外链（不再逐页内联，574 页共用一份浏览器缓存）；内容哈希做缓存失效。
+const THEME_CSS = fs.readFileSync(path.join(root, 'src', 'site', 'astryx-theme.css'), 'utf8');
+const cssHash = (t) => crypto.createHash('sha256').update(t).digest('hex').slice(0, 10);
+const THEME_V = cssHash(THEME_CSS);
+const SITE_V = cssHash(CSS);
+
+function head({ title, description, url, image, robots, prefix = '' }) {
   return `<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbfaf7">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#111110">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f1f1f1">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1b1b1b">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 ${robots ? `<meta name="robots" content="${esc(robots)}">` : ''}
@@ -333,7 +349,8 @@ ${robots ? `<meta name="robots" content="${esc(robots)}">` : ''}
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(description)}">
 <meta name="twitter:image" content="${esc(image)}">
-<style>${CSS}</style>`;
+<link rel="stylesheet" href="${prefix}astryx-theme.css?v=${THEME_V}">
+<link rel="stylesheet" href="${prefix}site.css?v=${SITE_V}">`;
 }
 
 function cardHtml(p, prefix) {
@@ -387,11 +404,12 @@ const nav = NAV_GROUPS.map(([group, ids]) => {
 }).join('');
 const listDesc = `哔哩哔哩的浏览器扩展、油猴脚本和第三方客户端清单。共收录 ${projects.length} 个项目，${total} 个在架${hiddenCount ? `；另有 ${hiddenCount} 个超过 ${STALE_DAYS} 天没更新，先藏起来了，恢复更新会自动回来` : ''}。`;
 const indexHtml = `<!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-astryx-theme="neutral">
 <head>
 ${head({ title: 'Awesome Bilibili Extra · 在线清单', description: listDesc, url: `${SITE}/`, image: `${SITE}/og.png` })}
 </head>
 <body>
+<a class="skip" href="#main">跳到项目列表</a>
 <div class="topbar">
   <a class="brand" href="./">Awesome <em>Bilibili</em> Extra</a>
   <div class="nav-wrap" id="navWrap">
@@ -413,7 +431,7 @@ ${head({ title: 'Awesome Bilibili Extra · 在线清单', description: listDesc,
 <div class="toolbar" id="toolbar">
   <input id="search" type="search" placeholder="搜一下：下载、去广告、直播…" aria-label="搜索项目" enterkeyhint="search" autocomplete="off" autocapitalize="none" spellcheck="false">
 </div>
-<main>
+<main id="main">
 ${sections}
 <p id="empty" class="hidden">没搜到。换个词试试，或者清掉搜索翻分类。</p>
 </main>
@@ -600,16 +618,17 @@ function detailHtml(p) {
     ? `<h2 class="chap">同分类的其他项目</h2><div class="next-list">${related.map((r, i) =>
         `<a href="../${esc(r.slug)}/"><span class="no">${i + 1}</span><span class="nm">${esc(r.name)}</span><span class="ds">${esc(r.description)}</span><span class="arr" aria-hidden="true">→</span></a>`).join('\n')}</div>` : '';
   return `<!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-astryx-theme="neutral">
 <head>
-${head({ title: `${p.name} · Awesome Bilibili Extra`, description: p.description, url: pageUrl, image: ogImage, robots: p.stale ? 'noindex' : undefined })}
+${head({ title: `${p.name} · Awesome Bilibili Extra`, description: p.description, url: pageUrl, image: ogImage, robots: p.stale ? 'noindex' : undefined, prefix: '../../' })}
 </head>
 <body>
+<a class="skip" href="#main">跳到项目详情</a>
 <div class="topbar">
   <a class="brand" href="../../">Awesome <em>Bilibili</em> Extra</a>
   <a class="gh" href="../../">← 全部项目</a>
 </div>
-<article class="article">
+<article class="article" id="main">
 <p class="crumb"><a href="../../">全部项目</a> / ${esc(p.categoryLabel)}</p>
 <p class="eyebrow">${esc(p.categoryLabel)}</p>
 <h1>${esc(p.name)}</h1>
@@ -639,6 +658,28 @@ const siteDir = path.join(root, '_site');
 fs.rmSync(siteDir, { recursive: true, force: true });
 fs.mkdirSync(siteDir, { recursive: true });
 fs.writeFileSync(path.join(siteDir, 'index.html'), indexHtml);
+fs.writeFileSync(path.join(siteDir, 'site.css'), CSS);
+fs.writeFileSync(path.join(siteDir, 'astryx-theme.css'), THEME_CSS);
+// sitemap 只收在架项目（下架页 noindex，不进 sitemap）；robots 指向它。
+const sitemapUrls = [`${SITE}/`, ...visible.map((p) => `${SITE}/projects/${p.slug}/`)];
+fs.writeFileSync(path.join(siteDir, 'sitemap.xml'),
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls.map((u) => `  <url><loc>${esc(u)}</loc></url>`).join('\n')}\n</urlset>\n`);
+fs.writeFileSync(path.join(siteDir, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
+fs.writeFileSync(path.join(siteDir, '404.html'), `<!DOCTYPE html>
+<html lang="zh-CN" data-astryx-theme="neutral">
+<head>
+${head({ title: '没找到这个页面 · Awesome Bilibili Extra', description: '这个地址没有对应的项目，可能已经删掉或改名了。', url: `${SITE}/404.html`, image: `${SITE}/og.png`, robots: 'noindex', prefix: '/' })}
+</head>
+<body>
+<header>
+  <p class="eyebrow">404</p>
+  <h1>没找到这个页面</h1>
+  <p class="lede">这个地址没有对应的项目，可能已经删掉、归档清掉，或者改名了。回清单搜一下试试。</p>
+  <p style="margin-top:1.4rem"><a class="btn primary" style="display:inline-flex;padding:.75rem 1.4rem" href="/">回清单</a></p>
+</header>
+</body>
+</html>
+`);
 fs.writeFileSync(path.join(siteDir, 'CNAME'), 'bilibili.devs.dev\n');
 const ogSrc = path.join(root, 'assets', 'og.png');
 if (fs.existsSync(ogSrc)) fs.copyFileSync(ogSrc, path.join(siteDir, 'og.png'));
