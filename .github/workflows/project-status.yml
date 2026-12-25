@@ -24,7 +24,9 @@ on:
       - 'projects/**'
       - 'schema/**'
       - 'src/validate-projects.js'
-      - 'src/build-site.js'
+      - 'app/**'
+      - 'components/**'
+      - 'lib/**'
       - 'test/**'
       - 'package-lock.json'
 

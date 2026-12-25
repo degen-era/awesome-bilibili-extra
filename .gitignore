@@ -11,3 +11,6 @@ test/
 /.status-load.*/
 
 _site/
+.next/
+out/
+public/

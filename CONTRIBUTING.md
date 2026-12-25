@@ -47,6 +47,6 @@ projects/<slug>/
 - `icons`：语言/平台徽标键，可选 `py`、`node`、`ts`、`js`、`jar`、`springboot`、`c#`、`c`、`c++`、`php`、`rust`、`dart`、`shell`、`kotlin`、`vue`、`svelte`、`swift`、`flutter`、`go`、`exe`（Windows 可执行）、`cli`、`docker`、`web`、`android`、`linux`、`mac`、`ios`。
 - `assets.icon` / `assets.screenshots` 填 `assets/` 下的文件名；详情页 OG 图优先用图标/首张截图。
 - 超过 90 天没更新的项目会先在清单里藏起来，恢复更新后自动回来；`staleExempt` 是维护者用的豁免字段，投稿时别填。
-- 提交前本地校验：`node src/validate-projects.js`；本地预览站点：`node src/build-site.js` 后打开 `_site/index.html`。
+- 提交前本地校验：`node src/validate-projects.js`；本地预览站点：`npm ci` 后 `npm run dev`；构建静态站：`npm run build-site`（产物在 `out/`）。
 
 就这些，谢谢。

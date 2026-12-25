@@ -1,0 +1,219 @@
+'use client';
+
+// 分类导航：下拉级联（一级分组按钮 + 二级分类菜单），单行不换行不横滚；
+// ≤768px 收成「分类」按钮 + 下拉面板（分组手风琴）。桌面悬停/点击展开，
+// 键盘可达，scrollspy 高亮当前分类。
+import { useEffect, useRef, useState } from 'react';
+
+export interface NavItem {
+  idx: number;
+  label: string;
+  sub: string;
+  count: number;
+}
+export interface NavGroup {
+  label: string;
+  items: NavItem[];
+}
+
+export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
+  const [panelOpen, setPanelOpen] = useState(false);
+  const [openGroup, setOpenGroup] = useState<number | null>(null);
+  const [active, setActive] = useState<number | null>(null);
+  const wrapRef = useRef<HTMLDivElement>(null);
+  const toggleRef = useRef<HTMLButtonElement>(null);
+  const btnRefs = useRef<(HTMLButtonElement | null)[]>([]);
+  const itemRefs = useRef<Map<string, HTMLAnchorElement>>(new Map());
+
+  const isMobile = () =>
+    typeof window !== 'undefined' && window.matchMedia('(max-width:768px)').matches;
+
+  // 锚点偏移跟随粘性顶栏实际高度
+  useEffect(() => {
+    const topbar = document.querySelector('.topbar');
+    if (!topbar) return;
+    const sync = () =>
+      document.documentElement.style.setProperty(
+        '--toolbar-h',
+        `${(topbar as HTMLElement).offsetHeight}px`,
+      );
+    sync();
+    window.addEventListener('resize', sync);
+    return () => window.removeEventListener('resize', sync);
+  }, []);
+
+  // scrollspy
+  useEffect(() => {
+    const spy = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((en) => {
+          if (en.isIntersecting)
+            setActive(Number(en.target.id.replace('cat-', '')));
+        });
+      },
+      { rootMargin: '-45% 0px -50% 0px' },
+    );
+    document
+      .querySelectorAll('main section[id^="cat-"]')
+      .forEach((sec) => spy.observe(sec));
+    return () => spy.disconnect();
+  }, []);
+
+  // 点击外部 / Esc 关闭；窗口变宽回桌面时收起移动面板
+  useEffect(() => {
+    const onClick = (e: MouseEvent) => {
+      if (wrapRef.current && !wrapRef.current.contains(e.target as Node)) {
+        setPanelOpen(false);
+        setOpenGroup(null);
+      }
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return;
+      setPanelOpen(false);
+      if (openGroup != null) btnRefs.current[openGroup]?.focus();
+      else if (isMobile()) toggleRef.current?.focus();
+      setOpenGroup(null);
+    };
+    const onResize = () => {
+      if (!isMobile()) setPanelOpen(false);
+    };
+    document.addEventListener('click', onClick);
+    document.addEventListener('keydown', onKey);
+    window.addEventListener('resize', onResize);
+    return () => {
+      document.removeEventListener('click', onClick);
+      document.removeEventListener('keydown', onKey);
+      window.removeEventListener('resize', onResize);
+    };
+  }, [openGroup]);
+
+  const activeLabel =
+    active == null
+      ? ''
+      : groups.flatMap((g) => g.items).find((i) => i.idx === active)?.label || '';
+
+  const focusItem = (gi: number, ii: number) => {
+    const items = groups[gi].items;
+    const item = items[(ii + items.length) % items.length];
+    itemRefs.current.get(`${gi}-${item.idx}`)?.focus();
+  };
+
+  return (
+    <div className="nav-wrap" ref={wrapRef}>
+      <button
+        type="button"
+        className="cat-toggle"
+        ref={toggleRef}
+        aria-haspopup="true"
+        aria-expanded={panelOpen}
+        aria-controls="catNav"
+        onClick={() => {
+          setPanelOpen((o) => !o);
+          if (panelOpen) setOpenGroup(null);
+        }}
+      >
+        <span>
+          分类 {activeLabel && <span className="cur">· {activeLabel}</span>}
+        </span>
+        <span className="caret" aria-hidden="true">
+          ▾
+        </span>
+      </button>
+      <nav
+        id="catNav"
+        aria-label="项目分类"
+        className={panelOpen ? 'open' : undefined}
+      >
+        {groups.map((g, gi) => {
+          const open = openGroup === gi;
+          const groupActive = g.items.some((i) => i.idx === active);
+          return (
+            <div
+              key={g.label}
+              className={`cat-group${open ? ' open' : ''}`}
+              onPointerEnter={(e) => {
+                if (e.pointerType === 'mouse' && !isMobile()) setOpenGroup(gi);
+              }}
+              onPointerLeave={(e) => {
+                if (
+                  e.pointerType === 'mouse' &&
+                  !isMobile() &&
+                  !(e.currentTarget as HTMLElement).contains(document.activeElement)
+                )
+                  setOpenGroup(null);
+              }}
+            >
+              <button
+                type="button"
+                className={`cat-btn${groupActive ? ' active' : ''}`}
+                ref={(el) => {
+                  btnRefs.current[gi] = el;
+                }}
+                aria-haspopup="true"
+                aria-expanded={open}
+                onClick={() => setOpenGroup(open ? null : gi)}
+                onKeyDown={(e) => {
+                  if (e.key === 'ArrowDown') {
+                    e.preventDefault();
+                    setOpenGroup(gi);
+                    focusItem(gi, 0);
+                  }
+                  if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+                    e.preventDefault();
+                    const d = e.key === 'ArrowRight' ? 1 : -1;
+                    btnRefs.current[(gi + d + groups.length) % groups.length]?.focus();
+                  }
+                }}
+              >
+                {g.label}
+                <span className="caret" aria-hidden="true">
+                  ▾
+                </span>
+              </button>
+              <div className="cat-menu" role="menu" aria-label={g.label}>
+                {g.items.map((item, ii) => (
+                  <a
+                    key={item.idx}
+                    role="menuitem"
+                    href={`#cat-${item.idx}`}
+                    ref={(el) => {
+                      if (el) itemRefs.current.set(`${gi}-${item.idx}`, el);
+                    }}
+                    className={active === item.idx ? 'active' : undefined}
+                    aria-current={active === item.idx ? 'true' : undefined}
+                    onClick={() => {
+                      setOpenGroup(null);
+                      setPanelOpen(false);
+                    }}
+                    onKeyDown={(e) => {
+                      if (e.key === 'ArrowDown') {
+                        e.preventDefault();
+                        focusItem(gi, ii + 1);
+                      }
+                      if (e.key === 'ArrowUp') {
+                        e.preventDefault();
+                        focusItem(gi, ii - 1);
+                      }
+                      if (e.key === 'Home') {
+                        e.preventDefault();
+                        focusItem(gi, 0);
+                      }
+                      if (e.key === 'End') {
+                        e.preventDefault();
+                        focusItem(gi, g.items.length - 1);
+                      }
+                      if (e.key === 'Tab') setOpenGroup(null);
+                    }}
+                  >
+                    {item.sub}
+                    <small>{item.count}</small>
+                  </a>
+                ))}
+              </div>
+            </div>
+          );
+        })}
+      </nav>
+    </div>
+  );
+}

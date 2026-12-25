@@ -1,0 +1,82 @@
+'use client';
+
+// 详情页预览图 + 缩略图切换；无图时占位头图。图片加载失败自动隐藏，
+// 不留裂图（外链截图可能失效）。
+import { useState } from 'react';
+
+export default function DetailGallery({
+  name,
+  description,
+  media,
+}: {
+  name: string;
+  description: string;
+  media: string[];
+}) {
+  const [current, setCurrent] = useState(0);
+  const [dead, setDead] = useState<Set<number>>(new Set());
+  const alive = media.map((m, i) => ({ m, i })).filter(({ i }) => !dead.has(i));
+  const shown = alive.find(({ i }) => i === current) || alive[0];
+
+  if (!shown)
+    return (
+      <div className="ph">
+        <div className="big">{name.slice(0, 1).toUpperCase()}</div>
+        <div className="sub">{description}</div>
+      </div>
+    );
+
+  return (
+    <>
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        className="main-img"
+        src={shown.m}
+        alt={`${name} 预览图`}
+        fetchPriority="high"
+        decoding="async"
+        onError={() => setDead((d) => new Set(d).add(shown.i))}
+      />
+      {alive.length > 1 && (
+        <div className="thumbs">
+          {alive.map(({ m, i }) => (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              key={i}
+              src={m}
+              alt=""
+              loading="lazy"
+              decoding="async"
+              className={i === shown.i ? 'on' : undefined}
+              onClick={() => setCurrent(i)}
+              onError={() => setDead((d) => new Set(d).add(i))}
+            />
+          ))}
+        </div>
+      )}
+    </>
+  );
+}
+
+// 详情页「截图」区：失效的外链图自动移除，不留裂图。
+export function GalleryImages({ name, media }: { name: string; media: string[] }) {
+  const [dead, setDead] = useState<Set<number>>(new Set());
+  return (
+    <>
+      {media.map(
+        (m, i) =>
+          !dead.has(i) && (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              key={i}
+              src={m}
+              alt={`${name} 预览图`}
+              loading="lazy"
+              decoding="async"
+              onError={() => setDead((d) => new Set(d).add(i))}
+            />
+          ),
+      )}
+    </>
+  );
+}
