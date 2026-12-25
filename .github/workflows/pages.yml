@@ -8,6 +8,7 @@ on:
       - 'schema/**'
       - 'svg/**'
       - 'src/build-site.js'
+      - 'src/site/**'
       - 'assets/**'
       - '.github/workflows/pages.yml'
   schedule:
