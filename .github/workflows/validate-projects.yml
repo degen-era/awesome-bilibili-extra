@@ -7,7 +7,13 @@ on:
       - 'projects/**'
       - 'schema/**'
       - 'src/validate-projects.js'
-      - 'src/build-site.js'
+      - 'app/**'
+      - 'components/**'
+      - 'lib/**'
+      - 'scripts/**'
+      - 'next.config.ts'
+      - 'package.json'
+      - 'package-lock.json'
       - '.github/workflows/validate-projects.yml'
   push:
     branches: [main]
@@ -15,7 +21,13 @@ on:
       - 'projects/**'
       - 'schema/**'
       - 'src/validate-projects.js'
-      - 'src/build-site.js'
+      - 'app/**'
+      - 'components/**'
+      - 'lib/**'
+      - 'scripts/**'
+      - 'next.config.ts'
+      - 'package.json'
+      - 'package-lock.json'
 
 permissions:
   contents: read
@@ -23,11 +35,12 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: npm ci --ignore-scripts --no-audit
       - run: node src/validate-projects.js
-      - run: node src/build-site.js
+      - run: npm run build-site

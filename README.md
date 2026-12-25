@@ -27,8 +27,10 @@ projects/
     assets/                # 图标、截图等资产（.gitkeep 占位）
 schema/
   project.schema.json      # project.json 的 JSON Schema
+app/                       # Next.js 静态导出站点（列表页 + 详情页，构建期读 projects/）
+components/                # 站点组件（Astryx 设计系统）
+lib/projects.ts            # 构建期数据层（90 天下架判定等）
 src/
-  build-site.js            # 由 projects/ 生成站点（列表页 + 详情页）
   validate-projects.js     # 数据校验（CI 运行）
 ```
 

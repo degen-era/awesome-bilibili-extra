@@ -1,0 +1,31 @@
+import type { Metadata } from 'next';
+import { Button } from '@astryxdesign/core/Button';
+import { Heading } from '@astryxdesign/core/Heading';
+import { SITE } from '../lib/projects';
+
+export const metadata: Metadata = {
+  title: '没找到这个页面 · Awesome Bilibili Extra',
+  description: '这个地址没有对应的项目，可能已经删掉或改名了。',
+  robots: { index: false },
+  openGraph: {
+    title: '没找到这个页面 · Awesome Bilibili Extra',
+    description: '这个地址没有对应的项目，可能已经删掉或改名了。',
+    url: `${SITE}/404.html`,
+    images: [`${SITE}/og.png`],
+  },
+};
+
+export default function NotFound() {
+  return (
+    <header>
+      <p className="eyebrow">404</p>
+      <Heading level={1}>没找到这个页面</Heading>
+      <p className="lede">
+        这个地址没有对应的项目，可能已经删掉、归档清掉，或者改名了。回清单搜一下试试。
+      </p>
+      <p style={{ marginTop: '1.4rem' }}>
+        <Button label="回清单" href="/" variant="primary" size="lg" />
+      </p>
+    </header>
+  );
+}

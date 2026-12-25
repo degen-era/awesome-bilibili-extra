@@ -7,8 +7,13 @@ on:
       - 'projects/**'
       - 'schema/**'
       - 'svg/**'
-      - 'src/build-site.js'
-      - 'src/site/**'
+      - 'app/**'
+      - 'components/**'
+      - 'lib/**'
+      - 'scripts/**'
+      - 'next.config.ts'
+      - 'package.json'
+      - 'package-lock.json'
       - 'assets/**'
       - '.github/workflows/pages.yml'
   schedule:
@@ -29,17 +34,18 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node src/build-site.js
+      - run: npm ci --ignore-scripts --no-audit
+      - run: npm run build-site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: _site
+          path: out
   deploy:
     needs: build
     runs-on: ubuntu-latest
