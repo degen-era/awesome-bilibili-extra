@@ -3,17 +3,36 @@
 [![Awesome](https://awesome.re/badge.svg)](https://github.com/degen-era/awesome-bilibili-extra)
 [![项目状态巡检](https://github.com/degen-era/awesome-bilibili-extra/actions/workflows/project-status.yml/badge.svg)](https://github.com/degen-era/awesome-bilibili-extra/actions/workflows/project-status.yml)
 [![License: Unlicense](https://img.shields.io/badge/license-Unlicense-blue.svg)](LICENSE)
-[![在线清单](https://img.shields.io/badge/在线清单-bilibili.devs.dev-2ea44f.svg)](https://bilibili.devs.dev/)
+[![在线清单](https://img.shields.io/badge/在线清单-bilibili.devs.dev-fb7299.svg)](https://bilibili.devs.dev/)
 
-> B 站的浏览器扩展、油猴脚本和第三方客户端，收在这里。去广告、下载视频、刷直播、换个客户端看，按用途翻就行。
->
-> Browser extensions, userscripts and third-party clients for Bilibili, grouped by what they do.
+B 站的浏览器扩展、油猴脚本和第三方客户端，收在这里。去广告、下载视频、刷直播、换个客户端看，按用途翻就行。
+
+Browser extensions, userscripts and third-party clients for Bilibili, grouped by what they do.
+
+![Awesome Bilibili Extra 介绍动画：按用途分类、每个项目有详情页、定期巡检下架死链，站点 bilibili.devs.dev](assets/promo.gif)
 
 ## 看清单
 
 **<https://bilibili.devs.dev/>**
 
-项目只列在站点上，README 里不放。超过 90 天没更新的项目会先藏起来，恢复更新后自动回来；每个项目都有自己的详情页。
+项目只列在站点上，README 里不放。在站点上可以：
+
+- 按用途分类翻，也可以直接搜；
+- 点进详情页看介绍和截图，再决定装不装；
+- 只看到还在维护的项目——超过 90 天没更新的会先藏起来，恢复更新后自动回来。
+
+## 什么项目能收
+
+- 跟 B 站有关：扩展、脚本、客户端、下载和直播工具、开发库都行；
+- 还在维护：没归档、没停更，说明文档能看；
+- 开源，有明确的许可证；
+- 没收过。描述一句话说清是干什么的。
+
+## 怎么维护
+
+- 定期把全部条目查一遍：删库、归档的直接删，不留历史；改名、迁移的改链接和名称；
+- 上游超过 90 天没更新的先在清单里藏起来（详情页还在，会标注），恢复更新后自动回来；
+- 新项目核验过再合并，合并后站点自动更新。
 
 ## 数据怎么放
 
@@ -32,24 +51,14 @@ components/                # 站点组件（Astryx 设计系统）
 lib/projects.ts            # 构建期数据层（90 天下架判定等）
 src/
   validate-projects.js     # 数据校验（CI 运行）
+assets/
+  og.png                   # 仓库社交预览图
+  promo.gif                # README 介绍动画
 ```
 
 `slug` 全局唯一，和目录名一致。项目改名或换仓库时只改 `project.json` 里的 `link`/`name`，slug 不动，详情页链接就不会变。
 
-## 什么项目能收
-
-- 跟 B 站有关：扩展、脚本、客户端、下载和直播工具、开发库都行；
-- 还在维护：没归档、没停更，说明文档能看；
-- 开源，有明确的许可证；
-- 没收过。描述一句话说清是干什么的。
-
-## 怎么维护
-
-- 数据在 `projects/<slug>/project.json`，站点由 GitHub Actions 生成；
-- 定期把全部条目查一遍：删库、归档的直接删，不留历史；改名、迁移的改链接和名称；
-- 上游超过 90 天没更新的先在清单里藏起来（详情页还在，会标注），恢复更新后自动回来；
-- 新项目核验过再合并，合并后站点自动更新；
-- 这份 README 由 `README_RAW.md` 生成，别直接改 README。
+这份 README 和 `README_RAW.md` 保持一致，改的时候两边一起改。
 
 ## 想加一个项目
 
