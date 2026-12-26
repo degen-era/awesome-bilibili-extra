@@ -1,0 +1,20 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "abing1111-bilidesk",
+  "name": "BiliDesk",
+  "link": "ABING1111/BiliDesk",
+  "from": "github",
+  "description": "Windows 上的第三方 B 站桌面客户端，有便携版，解压就能用",
+  "category": "third-party-clients",
+  "icons": [
+    "exe"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": "2026-12-26",
+  "updatedAt": null,
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}
