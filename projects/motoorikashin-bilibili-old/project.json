@@ -15,7 +15,7 @@
   "updatedAt": null,
   "migratedAt": "2026-12-24",
   "assets": {
-    "icon": null,
+    "icon": "icon.png",
     "screenshots": []
   },
   "detail": {
