@@ -18,8 +18,10 @@
   "updatedAt": null,
   "migratedAt": "2026-12-24",
   "assets": {
-    "icon": null,
-    "screenshots": []
+    "icon": "icon.png",
+    "screenshots": [
+      "screenshot-1.png"
+    ]
   },
   "detail": {
     "fetchedAt": "2026-12-24",
