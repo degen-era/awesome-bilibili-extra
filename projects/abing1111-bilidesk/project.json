@@ -16,5 +16,56 @@
   "assets": {
     "icon": null,
     "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-28",
+    "hero": "https://opengraph.githubassets.com/1/ABING1111/BiliDesk",
+    "images": [
+      "https://raw.githubusercontent.com/ABING1111/BiliDesk/main/docs/logo_rounded.png",
+      "https://raw.githubusercontent.com/ABING1111/BiliDesk/main/docs/preview-home.png",
+      "https://raw.githubusercontent.com/ABING1111/BiliDesk/main/docs/preview-dark.png",
+      "https://raw.githubusercontent.com/ABING1111/BiliDesk/main/docs/preview-player.png",
+      "https://raw.githubusercontent.com/ABING1111/BiliDesk/main/docs/preview-live.png"
+    ],
+    "summary": "干净、流畅的哔哩哔哩第三方 Windows 桌面客户端\n\nWPF · .NET 10 · libmpv\n\n[](https://github.com/ABING1111/BiliDesk/releases/latest) [](-下载安装) [](-从源码构建) [](LICENSE) [](https://github.com/ABING1111/BiliDesk/stargazers)\n\n下载 · 功能特性 · 软件预览 · 快捷键 · 从源码构建\n\n[!IMPORTANT] 本项目为非官方、非商业的开源软件，与哔哩哔哩官方无任何关联；视频内容与版权归哔哩哔哩及各 UP 主所有。\n\nlibmpv 内核，DASH 双流，最高 4K（HEVC 优先选流），免登录 1080P 画质预选（不可用时自动降级），线路跟随服务端或手动指定 倍速 0.25x–4.0x 预设，也可自定义任意倍速 铺满窗口 / 全屏 / 窗口置顶 / 小窗播放（16:9 置顶浮窗） 长按 → 倍速：↑ ↓ 或滚轮在 1.5x / 2x / 3x 间切换，松手恢复 上一个 / 下一个视频（Alt+← / →） 听视频模式，把 B 站当播客用 短视频（≤ 1 分钟）自动下载合流为 MP4 缓存播放 视频下载：最高 8K，DASH 双流无损合流，下载前可选保存位置 SponsorBlock 跳过赞助片段（默认关闭，手动开启） 进度条画面预览（雪碧图缩略图）、信息栏实时观看人数 播完页：相关推荐网格、UP 主与关注、一键三连、自动连播倒计时",
+    "features": [
+      "libmpv 内核，DASH 双流，最高 4K（HEVC 优先选流），免登录 1080P",
+      "画质预选（不可用时自动降级），线路跟随服务端或手动指定",
+      "倍速 0.25x–4.0x 预设，也可自定义任意倍速",
+      "铺满窗口 / 全屏 / 窗口置顶 / 小窗播放（16:9 置顶浮窗）",
+      "长按 → 倍速：↑ ↓ 或滚轮在 1.5x / 2x / 3x 间切换，松手恢复",
+      "上一个 / 下一个视频（Alt+← / →）",
+      "听视频模式，把 B 站当播客用",
+      "短视频（≤ 1 分钟）自动下载合流为 MP4 缓存播放",
+      "视频下载：最高 8K，DASH 双流无损合流，下载前可选保存位置",
+      "SponsorBlock 跳过赞助片段（默认关闭，手动开启）"
+    ],
+    "install": {
+      "title": "📥 下载安装",
+      "text": "从 Releases 获取最新版本： | 发行包 | 说明 | | :--- | :--- | | 便携版 7z（portable.7z） | 自包含 + 内置界面字体（抖音美好体 / HarmonyOS Sans SC），解压即用，无需安装 .NET 运行时 | | 精简便携版 7z（portable-lite.7z） | 同便携版但不嵌内置字体，默认使用系统字体（微软雅黑），体积小约 12MB | | 安装器（setup.exe） | 需 .NET 10+ 桌面运行时（自动检测并引导下载），带内置字体 | 便携包采用 7z（LZMA2）格式，比 zip 每包小约 19MB：Windows 11 资源管理器可直接解压；Windows 10 请用 7-Zip / WinRAR 等解压。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 876,
+      "forks": 26,
+      "openIssues": 12,
+      "language": "C#",
+      "license": "GPL-3.0",
+      "topics": [
+        "bilibili",
+        "net",
+        "wpf"
+      ],
+      "homepage": null,
+      "createdAt": "2026-10-01",
+      "pushedAt": "2026-12-27",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/164507264?v=4",
+      "latestRelease": {
+        "tag": "v2.0.7",
+        "publishedAt": "2026-12-23",
+        "url": "https://github.com/ABING1111/BiliDesk/releases/tag/v2.0.7"
+      }
+    }
   }
 }
