@@ -4,12 +4,13 @@
   "name": "BiliMusic-Desktop",
   "link": "licpp/BiliMusic-Desktop",
   "from": "github",
-  "description": "B 站音乐播放器，能整理自己的歌单，macOS、Windows、Android、iOS 和鸿蒙都能用",
+  "description": "开源跨平台 B 站音乐播放器，视频、合集、收藏夹都能当歌单，带逐字歌词、AI 字幕、桌面歌词、离线下载、本地音乐、多端同步与插件市场，支持 Windows、macOS、Linux、Android、iOS、鸿蒙，适配平板、车机、电视",
   "category": "third-party-clients",
   "icons": [
     "ts",
     "exe",
     "mac",
+    "linux",
     "android",
     "ios"
   ],
@@ -22,5 +23,48 @@
     "screenshots": [
       "screenshot-1.png"
     ]
+  },
+  "detail": {
+    "fetchedAt": "2026-12-30",
+    "hero": "https://opengraph.githubassets.com/1/licpp/BiliMusic-Desktop",
+    "images": [
+      "https://raw.githubusercontent.com/licpp/BiliMusic-Desktop/main/docs/screenshots/bilimusic-desktop.png",
+      "https://raw.githubusercontent.com/licpp/BiliMusic-Desktop/main/public/app-icon.png"
+    ],
+    "summary": "让 B 站成为你的音乐库。 音乐、有声书与长音频，在电脑、手机和大屏之间延续。\n\n下载安装 · 功能介绍 · 插件市场 · 意见反馈 · 更新日志\n\n官网下载 · GitHub Releases · CNB 国内镜像\n\n| 平台 | 安装包 | 系统与架构 | | --- | --- | --- | | macOS | DMG | macOS 12+ · Apple Silicon / Intel | | Windows | 安装程序 | Windows 10 / 11 · x64 / ARM64 | | Android 手机 / 平板 | APK | Android 8+ · ARM64 · 系统 WebView 91+ | | iOS / iPadOS | 自签 IPA | iOS / iPadOS 15+ · ARM64 | | HarmonyOS NEXT | 未签名 HAP 测试包 | HarmonyOS 6.0+ · ARM64 | | 车机 / TV | 通用大屏 APK | Android 8+ · ARM64 / ARMv7（32 位）· 系统 WebView 66+ | | Linux（测试版） | AppImage / DEB | x64 / ARM64 · 尚未经过完整实机测试 |",
+    "features": [
+      "整理自己的音乐库 用关键词、BV 号或 B 站链接搜索视频，按歌单、收藏和文件夹整理。歌单支持自定义排序、批量匹配和查重。",
+      "带上已有歌单 导入 B 站收藏夹或已订阅合集，或从网易云、QQ 音乐、酷狗、酷我、咪咕的歌单链接、歌曲列表和 Spotify 导出文件匹配 B 站音源。桌面端支持扫描本地音乐文件夹，按歌曲信息匹配。",
+      "补全歌曲资料与歌词 批量匹配封面与歌词，查看逐字歌词、翻译、音译和 B 站字幕。使用 AI 字幕辅助校准歌词偏移。",
+      "长内容按章节听 优先显示 B 站原生章节，也可从带时间点的评论导入并编辑章节。合集支持展开分 P、隐藏条目和继续播放。",
+      "按自己的习惯播放 拖动队列顺序，切换音质、倍速和随机播放，下载后可离线听。支持响度均衡、断点续播、视频、弹幕和全屏播放。",
+      "在设备之间延续 配置坚果云 WebDAV 后，按需同步歌单、收藏、歌曲修改、歌词设置和播放记录。也可汇总同一账号的听歌时长、常听歌曲与热力日历。云同步默认关闭。",
+      "适合不同的屏幕 电脑提供桌面歌词、迷你播放器和自定义快捷键。手机和平板支持后台播放和系统媒体控制。车机 / TV 使用适合触控和遥控器的大屏界面。",
+      "按需扩展玩法 通过跨端插件按需添加主题、自定义页面、榜单、歌词源与音频工具，保持主程序纯粹轻盈。",
+      "在应用内更新 macOS、Windows 和安卓版本可在应用内检查更新，查看更新说明后确认下载。iOS 和鸿蒙提供对应安装包的下载入口。"
+    ],
+    "install": {
+      "title": "下载",
+      "text": "官网下载 · GitHub Releases · CNB 国内镜像 | 平台 | 安装包 | 系统与架构 | | --- | --- | --- | | macOS | DMG | macOS 12+ · Apple Silicon / Intel | | Windows | 安装程序 | Windows 10 / 11 · x64 / ARM64 | | Android 手机 / 平板 | APK | Android 8+ · ARM64 · 系统 WebView 91+ | | iOS / iPadOS | 自签 IPA | iOS / iPadOS 15+ · ARM64 | | HarmonyOS NEXT | 未签名 HAP 测试包 | HarmonyOS 6.0+ · ARM64 | | 车机 / TV | 通用大屏 APK | Android 8+ · ARM64 / ARMv7（32 位）· 系统 WebView 66+ | | Linux（测试版） | AppImage / DEB | x64 / ARM64 · 尚未经过完整实机测试 | iOS 自签安装 · 鸿蒙签",
+      "code": ""
+    },
+    "stats": {
+      "stars": 399,
+      "forks": 35,
+      "openIssues": 29,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [],
+      "homepage": "https://bilimusic.cn",
+      "createdAt": "2026-10-26",
+      "pushedAt": "2026-12-30",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/92636997?v=4",
+      "latestRelease": {
+        "tag": "v0.6.6",
+        "publishedAt": "2026-12-29",
+        "url": "https://github.com/licpp/BiliMusic-Desktop/releases/tag/v0.6.6"
+      }
+    }
   }
 }
