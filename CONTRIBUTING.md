@@ -46,6 +46,7 @@ projects/<slug>/
 - `category`：`projects/categories.json` 里定义的分类 id 之一。
 - `icons`：语言/平台徽标键，可选 `py`、`node`、`ts`、`js`、`jar`、`springboot`、`c#`、`c`、`c++`、`php`、`rust`、`dart`、`shell`、`kotlin`、`vue`、`svelte`、`swift`、`flutter`、`go`、`exe`（Windows 可执行）、`cli`、`docker`、`web`、`android`、`linux`、`mac`、`ios`。
 - `assets.icon` / `assets.screenshots` 填 `assets/` 下的文件名；详情页 OG 图优先用图标/首张截图。
+- 如需手动整理详情，可参考 [BiliMusic](projects/licpp-bilimusic-desktop/project.json) 填写可选的 `showcase`。填写 `features`（短句数组）和 `install`（纯文本）后，不再展示自动提取的 README 摘要、功能和安装说明。可另填 `intro` 替代详情页简介，列表仍用 `description`。图集仅使用 `assets.screenshots`，首张为主图，`captions` 逐张填写图注。GitHub 项目可填稳定的官网 `downloadUrl`（HTTPS），用它替代带版本号的下载按钮和版本标签。每周仍自动更新 `detail`。
 - 超过 90 天没更新的项目会先在清单里藏起来，恢复更新后自动回来；`staleExempt` 是维护者用的豁免字段，投稿时别填。
 - 提交前本地校验：`node src/validate-projects.js`；本地预览站点：`npm ci` 后 `npm run dev`；构建静态站：`npm run build-site`（产物在 `out/`）。
 

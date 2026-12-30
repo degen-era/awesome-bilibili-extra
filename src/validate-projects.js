@@ -75,6 +75,20 @@ for (const entry of fs.readdirSync(path.join(root, 'projects'), { withFileTypes:
   const assetsDir = path.join(root, 'projects', slug, 'assets');
   if (!fs.existsSync(assetsDir)) err(`${slug}: 缺少 assets/ 目录`);
   const a = p.assets || {};
+  if ('showcase' in p) {
+    const s = p.showcase;
+    const text = (v) => typeof v === 'string' && v.trim().length > 0;
+    const texts = (v) => Array.isArray(v) && v.length > 0 && v.every(text);
+    if (s?.intro !== undefined && !text(s.intro)) err(`${slug}: showcase.intro 应为非空字符串`);
+    if (s?.downloadUrl !== undefined && (p.from !== 'github' || !text(s.downloadUrl) ||
+        !s.downloadUrl.startsWith('https://') || !URL.canParse(s.downloadUrl)))
+      err(`${slug}: showcase.downloadUrl 仅限 GitHub 项目填写有效的 HTTPS 官网下载地址`);
+    if (!texts(s?.features) || !text(s?.install))
+      err(`${slug}: showcase 需填写功能列表和安装说明`);
+    if (!texts(a.screenshots) || !texts(s?.captions) ||
+        s.captions.length !== a.screenshots.length)
+      err(`${slug}: showcase.captions 要与本地截图一一对应`);
+  }
   const refs = [a.icon, ...(Array.isArray(a.screenshots) ? a.screenshots : [])].filter(Boolean);
   for (const ref of refs)
     if (!fs.existsSync(path.join(assetsDir, ref))) err(`${slug}: assets 引用不存在的文件 ${ref}`);
