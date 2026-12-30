@@ -1,0 +1,26 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "licpp-bilimusic-desktop",
+  "name": "BiliMusic-Desktop",
+  "link": "licpp/BiliMusic-Desktop",
+  "from": "github",
+  "description": "B 站音乐播放器，能整理自己的歌单，macOS、Windows、Android、iOS 和鸿蒙都能用",
+  "category": "third-party-clients",
+  "icons": [
+    "ts",
+    "exe",
+    "mac",
+    "android",
+    "ios"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": "2026-12-30",
+  "updatedAt": null,
+  "assets": {
+    "icon": "icon.png",
+    "screenshots": [
+      "screenshot-1.png"
+    ]
+  }
+}
