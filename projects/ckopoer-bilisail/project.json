@@ -1,0 +1,21 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "ckopoer-bilisail",
+  "name": "BiliSail（哔帆）",
+  "link": "CKopoer/BiliSail",
+  "from": "github",
+  "description": "Flutter 跨平台第三方 B 站客户端，支持多标签、弹幕、离线下载与投屏",
+  "category": "third-party-clients",
+  "icons": [
+    "flutter",
+    "dart"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": "2026-12-30",
+  "updatedAt": null,
+  "assets": {
+    "icon": null,
+    "screenshots": []
+  }
+}
