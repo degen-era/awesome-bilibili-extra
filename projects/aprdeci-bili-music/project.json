@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "addedAt": "2026-12-30",
+  "assets": {
+    "icon": "icon.png",
+    "screenshots": [
+      "screenshot-1.jpg",
+      "screenshot-2.jpg"
+    ]
+  },
+  "category": "third-party-clients",
+  "description": "Flutter 写的全平台 B 站音乐客户端，能搜歌播放、同步收藏夹、导入外部歌单，Windows、macOS、Linux、Android、iOS 都能用",
+  "from": "github",
+  "icons": [
+    "flutter",
+    "dart",
+    "exe",
+    "mac",
+    "linux",
+    "android",
+    "ios"
+  ],
+  "link": "AprDeci/bili-music",
+  "name": "bili-music",
+  "slug": "aprdeci-bili-music",
+  "status": "active",
+  "tags": [],
+  "updatedAt": null
+}
