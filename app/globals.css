@@ -154,6 +154,47 @@ figure.media-fig img.main-img{width:100%;aspect-ratio:16/9;object-fit:cover;bord
 figure.media-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:.55rem;line-height:1.6}
 .article h2.chap{font-size:1.35rem;margin:2.2rem 0 .9rem;padding-top:1.4rem;border-top:1px solid var(--border)}
 .article p{line-height:1.85}
+/* ---- 详情页 README（GitHub 渲染 HTML 的站内版式） ---- */
+.readme-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.article h2.chap.readme-title{margin-bottom:.4rem}
+.readme-src{font-size:.9rem;white-space:nowrap}
+.readme-toggle{display:inline-flex;align-items:center;min-height:44px;padding:.55rem 1rem;
+  border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--fg);
+  font:inherit;font-weight:600;cursor:pointer}
+.readme-toggle:hover{border-color:var(--accent);color:var(--accent)}
+.readme-retry{font:inherit;color:var(--accent-ink);background:none;border:none;padding:0;cursor:pointer;text-decoration:underline}
+.readme-note{color:var(--muted);font-size:.9rem;line-height:1.7}
+.readme-body{margin-top:1rem;border:1px solid var(--border);border-radius:12px;background:var(--card);
+  padding:1.1rem 1.25rem;line-height:1.8;overflow-wrap:break-word;min-width:0}
+.readme-body>*:first-child{margin-top:0}
+.readme-body>*:last-child{margin-bottom:0}
+.readme-body h1{font-size:1.6rem;line-height:1.3;margin:1.4rem 0 .7rem;padding-bottom:.4rem;border-bottom:1px solid var(--border);word-break:break-word}
+.readme-body h2{font-size:1.3rem;line-height:1.35;margin:1.5rem 0 .6rem;padding-bottom:.35rem;border-bottom:1px solid var(--border)}
+.readme-body h3{font-size:1.12rem;margin:1.3rem 0 .5rem}
+.readme-body h4,.readme-body h5,.readme-body h6{font-size:1rem;margin:1.1rem 0 .45rem}
+.readme-body p{margin:.65rem 0}
+.readme-body a{color:var(--accent-ink)}
+.readme-body img{max-width:100%;height:auto;vertical-align:middle}
+.readme-body ul,.readme-body ol{padding-left:1.4rem;margin:.6rem 0}
+.readme-body li{margin:.25rem 0}
+.readme-body li>ul,.readme-body li>ol{margin:.25rem 0}
+.readme-body blockquote{margin:.8rem 0;padding:.2rem 1rem;border-left:4px solid var(--border-strong);color:var(--muted)}
+.readme-body hr{border:none;border-top:1px solid var(--border);margin:1.4rem 0}
+.readme-body code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
+  background:var(--color-background-muted,var(--bg));border:1px solid var(--border);
+  border-radius:6px;padding:.08em .35em;overflow-wrap:break-word}
+.readme-body pre{background:var(--bg);border:1px solid var(--border);border-radius:10px;
+  padding:.85rem 1rem;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:.85rem;line-height:1.6;max-width:100%}
+.readme-body pre code{background:none;border:none;padding:0;font-size:inherit;overflow-wrap:normal}
+.readme-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:.8rem 0;max-width:100%}
+.readme-body table{border-collapse:collapse;font-size:.92rem;line-height:1.6}
+.readme-body th,.readme-body td{border:1px solid var(--border);padding:.45rem .7rem;text-align:left;vertical-align:top}
+.readme-body th{background:var(--color-background-muted,var(--bg))}
+.readme-body details{margin:.7rem 0}
+.readme-body summary{cursor:pointer;font-weight:600}
+.readme-body video{max-width:100%;height:auto}
+.readme-body .markdown-heading{margin:0}
+@media(max-width:640px){.readme-body{padding:.9rem .95rem}}
 .next-list{border-top:1px solid var(--border)}
 .next-list a{display:flex;align-items:baseline;gap:1rem;padding:.95rem .2rem;border-bottom:1px solid var(--border);text-decoration:none}
 .next-list a:hover .nm{color:var(--accent)}
