@@ -1,0 +1,68 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "addedAt": "2026-12-30",
+  "assets": {
+    "icon": "icon.png",
+    "screenshots": [
+      "screenshot-1.jpg",
+      "screenshot-2.jpg",
+      "screenshot-3.jpg"
+    ]
+  },
+  "category": "browser-extension-main",
+  "description": "重新设计 B 站首页、搜索与播放页界面，保留原生播放、弹幕和评论，支持 Chrome、Edge、Firefox",
+  "from": "github",
+  "icons": [
+    "ts"
+  ],
+  "link": "jiuyang5354/bilibili-margin",
+  "name": "映间 MARGIN",
+  "slug": "jiuyang5354-bilibili-margin",
+  "status": "active",
+  "tags": [],
+  "updatedAt": null,
+  "detail": {
+    "fetchedAt": "2026-12-30",
+    "hero": "https://opengraph.githubassets.com/1/jiuyang5354/bilibili-margin",
+    "images": [
+      "https://raw.githubusercontent.com/jiuyang5354/bilibili-margin/main/store/edge/screenshots/1.png",
+      "https://raw.githubusercontent.com/jiuyang5354/bilibili-margin/main/store/edge/screenshots/2.png",
+      "https://raw.githubusercontent.com/jiuyang5354/bilibili-margin/main/store/edge/screenshots/3.png",
+      "https://raw.githubusercontent.com/jiuyang5354/bilibili-margin/main/store/edge/screenshots/4.png",
+      "https://raw.githubusercontent.com/jiuyang5354/bilibili-margin/main/store/edge/screenshots/5.png",
+      "https://raw.githubusercontent.com/jiuyang5354/bilibili-margin/main/store/edge/screenshots/6.png"
+    ],
+    "summary": "给 B 站换一个更清晰的界面。 编辑式排版、液态玻璃控件、动态背景，保留熟悉的原生播放体验。 A quieter interface for Bilibili, with clean layouts, liquid glass controls and animated backgrounds.\n\n下载扩展 · Gitee 镜像 · 快速开始 · 功能 · 常见问题 · 更新日志 · 反馈问题\n\n简体中文 | English | 日本語\n\nEnglish summary MARGIN is an open-source Edge / Chrome / Firefox extension that redesigns Bilibili's homepage, search, video and reading pages. It keeps the native player, danmaku and comments, while adding themes, recommendation filters, favorites shortcuts and a local activity heatmap. Settings and activity records stay on your device; weather uses third-party location and forecast services. Read the full English README.",
+    "features": [],
+    "install": {
+      "title": "快速开始",
+      "text": "1. 从 最新版本 下载 margin.zip（国内可从 Gitee 发行版 下载），解压到固定文件夹。 2. 打开 edge://extensions 或 chrome://extensions，开启开发者模式。 3. 点击加载已解压的扩展程序，选择包含 manifest.json 的文件夹。 4. 打开或刷新 B 站。 更新手动安装版时，将新版解压到原来的文件夹，在扩展管理页点击重新加载，再刷新 B 站。详细变化见更新日志。 Windows 文件夹版自动更新（可选）。把 Update-MarginUnpacked.ps1 单独保存到扩展目录之外，在 Windows PowerShell 5.1 中运行，将示例路径换成已加载的扩展文件夹。 加 -InstallTask 可为当前用户创建每三天中午检查一次的计划任务。请保留脚本路径，可在任务计划程序中删除对应的 MARGIN update 任务。脚本核对官方 Release 的 SHA-256，遇到新增权限会暂停，原因记录在扩展目录旁的 margin-update-.log。成功后在浏览器中重新加载扩展。原文件保存在同级的 margin",
+      "code": ".\\Update-MarginUnpacked.ps1 -ExtensionDir 'D:\\Extensions\\margin' -CheckOnly\n.\\Update-MarginUnpacked.ps1 -ExtensionDir 'D:\\Extensions\\margin'"
+    },
+    "stats": {
+      "stars": 1359,
+      "forks": 87,
+      "openIssues": 12,
+      "language": "TypeScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "browser-extension",
+        "chrome-extension",
+        "manifest-v3",
+        "typescript",
+        "userscript"
+      ],
+      "homepage": null,
+      "createdAt": "2026-10-27",
+      "pushedAt": "2026-12-28",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/339384343?v=4",
+      "latestRelease": {
+        "tag": "v0.70.60",
+        "publishedAt": "2026-12-20",
+        "url": "https://github.com/jiuyang5354/bilibili-margin/releases/tag/v0.70.60"
+      }
+    }
+  }
+}
