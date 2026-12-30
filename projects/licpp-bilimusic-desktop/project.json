@@ -8,6 +8,7 @@
   "category": "third-party-clients",
   "icons": [
     "ts",
+    "rust",
     "exe",
     "mac",
     "linux",
@@ -21,8 +22,29 @@
   "assets": {
     "icon": "icon.png",
     "screenshots": [
-      "screenshot-1.png"
+      "screenshot-1.png",
+      "material-lens-home-light.png",
+      "cover-glass-light.png",
+      "cover-glass-queue.png"
     ]
+  },
+  "showcase": {
+    "intro": "把 B 站视频、合集和收藏夹变成歌单，也能播放本地音乐。听歌、追有声书，换台设备还能接着听。",
+    "captions": [
+      "桌面端 · 从上次听到的地方继续",
+      "手机首页",
+      "音乐库",
+      "播放队列"
+    ],
+    "features": [
+      "用关键词、BV 号或链接找歌，也可以导入网易云、QQ 音乐等平台的歌单，匹配 B 站音源。",
+      "自动匹配封面和逐字歌词，支持翻译、音译、桌面歌词和 B 站 AI 字幕。",
+      "通勤时可以后台播放或离线收听。长音频支持按章节跳转、倍速播放和断点续播。",
+      "配置 WebDAV 后，可在不同设备间同步歌单、收藏和播放记录。",
+      "在插件市场更换主题和播放界面，添加音乐榜单、歌词源和音频工具。"
+    ],
+    "install": "支持 Windows、macOS、Linux、Android、iOS 和鸿蒙，适配平板、车机和电视。Linux 和鸿蒙提供测试包，iOS 和鸿蒙的签名安装步骤见官网。",
+    "downloadUrl": "https://bilimusic.cn/#download"
   },
   "detail": {
     "fetchedAt": "2026-12-30",
