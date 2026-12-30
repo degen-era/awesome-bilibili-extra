@@ -1,0 +1,29 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "yuelioi-bdl",
+  "name": "bdl",
+  "link": "Yuelioi/bdl",
+  "from": "github",
+  "description": "Rust 写的 B 站下载器，视频、音频、字幕和弹幕都能存，支持批量与 8K，Windows、macOS、Linux、Android 都能用",
+  "category": "download",
+  "icons": [
+    "rust",
+    "vue",
+    "exe",
+    "mac",
+    "linux",
+    "android",
+    "cli"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": "2026-12-30",
+  "updatedAt": null,
+  "assets": {
+    "icon": "icon.png",
+    "screenshots": [
+      "screenshot-1.jpg",
+      "screenshot-2.jpg"
+    ]
+  }
+}
