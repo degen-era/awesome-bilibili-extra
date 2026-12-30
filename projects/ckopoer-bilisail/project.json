@@ -4,18 +4,91 @@
   "name": "BiliSail（哔帆）",
   "link": "CKopoer/BiliSail",
   "from": "github",
-  "description": "Flutter 跨平台第三方 B 站客户端，支持多标签、弹幕、离线下载与投屏",
+  "description": "Flutter 跨平台第三方 B 站客户端，支持 Windows、macOS、Linux、Android、Android TV 与 iOS，带多标签、弹幕、离线下载与投屏",
   "category": "third-party-clients",
   "icons": [
     "flutter",
-    "dart"
+    "dart",
+    "exe",
+    "mac",
+    "linux",
+    "android",
+    "ios"
   ],
   "tags": [],
   "status": "active",
   "addedAt": "2026-12-30",
   "updatedAt": null,
   "assets": {
-    "icon": null,
-    "screenshots": []
+    "icon": "icon.png",
+    "screenshots": [
+      "screenshot-1.jpg",
+      "screenshot-2.jpg",
+      "screenshot-3.jpg"
+    ]
+  },
+  "detail": {
+    "fetchedAt": "2026-12-30",
+    "hero": "https://opengraph.githubassets.com/1/CKopoer/BiliSail",
+    "images": [
+      "https://raw.githubusercontent.com/CKopoer/BiliSail/master/assets/branding/app_icon.png",
+      "https://raw.githubusercontent.com/CKopoer/BiliSail/master/docs/screenshots/desktop-home.jpg",
+      "https://raw.githubusercontent.com/CKopoer/BiliSail/master/docs/screenshots/desktop-playback.jpg",
+      "https://raw.githubusercontent.com/CKopoer/BiliSail/master/docs/screenshots/android-playback.jpg"
+    ],
+    "summary": "专注观看体验的跨平台 Bilibili 第三方客户端 基于 Flutter 与 Dart，面向 Windows、Android、macOS、iOS 和 Linux\n\n项目主页 · 下载与安装 · 项目文档 · 问题反馈 · 参与贡献\n\nBiliSail（哔帆）支持视频、影视、直播和课程播放，提供原生播放器、弹幕、云端观看历史、本地续播和离线下载。你可以选择单标签、双标签或多标签浏览。晴湾界面支持侧栏和底部导航，视频网格与播放详情布局会随窗口宽度调整。\n\n发现内容 浏览推荐、热门、分区和关注动态，在精选中滑动切换视频，也可以搜索视频、番剧、直播和 UP 主。 播放与连播 调整画质、倍速、字幕和弹幕样式。稍后再看、收藏夹和 UP 主投稿列表支持顺序、倒序或随机连播。 投屏与遥控 将视频、影视和直播投到同一局域网内的 DLNA 设备。点播时可在哔帆里拖动进度条、切换画质和选集，具体功能取决于接收设备。iOS 暂不支持投屏。 下载与离线 批量下载视频、分 P 或剧集，支持断点续传，可保存为 MP4、MKV 或音视频分轨。下载的视频按合集归类，番剧按季归类，离线时也能看已保存的字幕和弹幕。 账号与互动 可用扫码、密码或短信登录，查看云端历史、收藏、稍后再看和私信，也能发表评论、点赞和投币。普通视频和精选页支持长按点赞按钮或点赞快捷键（默认 Q）一键三连，进度环走满前松开即可取消。 桌面操作 鼠标悬停预览视频，自定义播放快捷键。Windows 和 macOS 的双标签页模式提供独立播放窗口，可以边看边逛。多标签页模式可自定义播放标签数量上限。 Android TV 用电视遥控器浏览推荐、搜索视频、切换剧集和调整弹幕。手机、平板和电视共用 Android 安装包。",
+    "features": [
+      "发现内容 浏览推荐、热门、分区和关注动态，在精选中滑动切换视频，也可以搜索视频、番剧、直播和 UP 主。",
+      "播放与连播 调整画质、倍速、字幕和弹幕样式。稍后再看、收藏夹和 UP 主投稿列表支持顺序、倒序或随机连播。",
+      "投屏与遥控 将视频、影视和直播投到同一局域网内的 DLNA 设备。点播时可在哔帆里拖动进度条、切换画质和选集，具体功能取决于接收设备。iOS 暂不支持投屏。",
+      "下载与离线 批量下载视频、分 P 或剧集，支持断点续传，可保存为 MP4、MKV 或音视频分轨。下载的视频按合集归类，番剧按季归类，离线时也能看已保存的字幕和弹幕。",
+      "账号与互动 可用扫码、密码或短信登录，查看云端历史、收藏、稍后再看和私信，也能发表评论、点赞和投币。普通视频和精选页支持长按点赞按钮或点赞快捷键（默认 Q）一键三连，进度环走满前松开即可取消。",
+      "桌面操作 鼠标悬停预览视频，自定义播放快捷键。Windows 和 macOS 的双标签页模式提供独立播放窗口，可以边看边逛。多标签页模式可自定义播放标签数量上限。",
+      "Android TV 用电视遥控器浏览推荐、搜索视频、切换剧集和调整弹幕。手机、平板和电视共用 Android 安装包。"
+    ],
+    "install": {
+      "title": "下载与安装",
+      "text": "按设备选择安装包 · 最新正式版 · 全部版本（含预发布） 下载版本：v1.3.4+7。 | 平台 | 最新正式版下载 | | --- | --- | | Windows x64 | EXE / MSI / MSIX / 证书 CER | | Windows ARM64 | EXE / MSI / MSIX / 证书 CER | | Android arm64 | APK | | Android ARMv7 | APK | | macOS arm64 / Intel x64 | Apple Silicon DMG / Intel x64 DMG | | iOS arm64 | 未签名 IPA | | Linux x64 | Flatpak / AppImage / DEB | - Android 手机、平板和电视共用 APK。系统支持 arm64-v8a 时优先选 arm64，仅支持 armeabi-v7a 时选 ARMv7。 - Android TV 电视适配仍在验证中。建议使用 Android 9 或更高版本，部分旧系统可能缺少播放器所需的 Vulkan 符号。可在「设置 → 外观",
+      "code": "https://ckopoer.github.io/BiliSail/apps.json"
+    },
+    "stats": {
+      "stars": 1444,
+      "forks": 70,
+      "openIssues": 3,
+      "language": "Dart",
+      "license": "GPL-3.0",
+      "topics": [
+        "android",
+        "android-tv",
+        "bilibili",
+        "bilibili-app",
+        "bilibili-client",
+        "bilibili-desktop",
+        "bilibili-tv",
+        "cross-platform",
+        "danmaku",
+        "dart",
+        "desktop-app",
+        "flutter",
+        "flutter-app",
+        "ios",
+        "linux",
+        "macos",
+        "mpv",
+        "third-party-client",
+        "video-player",
+        "windows"
+      ],
+      "homepage": "https://ckopoer.github.io/BiliSail/",
+      "createdAt": "2026-10-06",
+      "pushedAt": "2026-12-29",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/52709412?v=4",
+      "latestRelease": {
+        "tag": "v1.3.4+7",
+        "publishedAt": "2026-12-27",
+        "url": "https://github.com/CKopoer/BiliSail/releases/tag/v1.3.4%2B7"
+      }
+    }
   }
 }
