@@ -299,7 +299,10 @@ export default async function ProjectPage({
         </div>
       )}
       <footer>
-        <a href="/">← 回清单</a> · 这里的数据抓自原项目，定期刷新
+        <a href="/">← 回清单</a> · 这里的数据抓自原项目，定期刷新 · 使用前请看{' '}
+        <a href="https://github.com/degen-era/awesome-bilibili-extra/blob/main/USAGE.md">
+          负责任使用条款
+        </a>
       </footer>
     </>
   );

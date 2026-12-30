@@ -119,7 +119,11 @@ export default function HomePage() {
         数据在{' '}
         <a href="https://github.com/degen-era/awesome-bilibili-extra">GitHub 仓库</a>{' '}
         里，站点随仓库更新重新生成。删库、归档的项目会清掉；超过 {STALE_DAYS}{' '}
-        天没更新的先藏起来，恢复更新再放出来。
+        天没更新的先藏起来，恢复更新再放出来。本站与哔哩哔哩官方无关联，使用收录项目请先看{' '}
+        <a href="https://github.com/degen-era/awesome-bilibili-extra/blob/main/USAGE.md">
+          负责任使用条款
+        </a>
+        。
       </footer>
     </>
   );
