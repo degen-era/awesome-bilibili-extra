@@ -1,0 +1,68 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "addedAt": "2026-12-30",
+  "assets": {
+    "icon": "icon.png",
+    "screenshots": [
+      "screenshot-1.jpg",
+      "screenshot-2.jpg",
+      "screenshot-3.jpg"
+    ]
+  },
+  "category": "third-party-clients",
+  "description": "Kotlin + Jetpack Compose 写的第三方 B 站 Android 客户端，HyperOS 风格界面，主打轻快流畅，要求 Android 13+",
+  "from": "github",
+  "icons": [
+    "kotlin",
+    "android"
+  ],
+  "link": "QxTeak/bdFun",
+  "name": "bdFun",
+  "slug": "qxteak-bdfun",
+  "status": "active",
+  "tags": [],
+  "updatedAt": null,
+  "detail": {
+    "fetchedAt": "2026-12-30",
+    "hero": "https://opengraph.githubassets.com/1/QxTeak/bdFun",
+    "images": [
+      "https://raw.githubusercontent.com/QxTeak/bdFun/main/docs/brand/bdFun-16x9.png?v=2",
+      "https://raw.githubusercontent.com/QxTeak/bdFun/main/docs/preview/shot-1.png",
+      "https://raw.githubusercontent.com/QxTeak/bdFun/main/docs/preview/shot-2.png",
+      "https://raw.githubusercontent.com/QxTeak/bdFun/main/docs/preview/shot-3.png",
+      "https://raw.githubusercontent.com/QxTeak/bdFun/main/docs/preview/shot-4.png",
+      "https://raw.githubusercontent.com/QxTeak/bdFun/main/docs/preview/shot-5.png"
+    ],
+    "summary": "bdFun 是一个第三方哔哩哔哩 Android 客户端，使用 Kotlin + Jetpack Compose 编写，致力于轻快、流畅、简洁、美观的使用体验。\n\n本项目为第三方非官方客户端，与哔哩哔哩（上海宽娱数码科技有限公司）及其关联方无任何隶属、授权或合作关系。项目仅用于学习、研究与技术交流，不提供、不包含、不传播任何破解内容、付费内容绕过机制或会员权益破解功能。\n\n整体采用 HyperOS 4 的设计风格。",
+    "features": [],
+    "install": {
+      "title": "安装",
+      "text": "系统要求：Android 13+",
+      "code": ""
+    },
+    "stats": {
+      "stars": 476,
+      "forks": 18,
+      "openIssues": 26,
+      "language": "Kotlin",
+      "license": "GPL-3.0",
+      "topics": [
+        "android",
+        "bilibili",
+        "jetpack-compose",
+        "kotlin",
+        "third-party-client"
+      ],
+      "homepage": null,
+      "createdAt": "2026-11-03",
+      "pushedAt": "2026-12-30",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/351827445?v=4",
+      "latestRelease": {
+        "tag": "v1.3.6",
+        "publishedAt": "2026-12-28",
+        "url": "https://github.com/QxTeak/bdFun/releases/tag/v1.3.6"
+      }
+    }
+  }
+}
