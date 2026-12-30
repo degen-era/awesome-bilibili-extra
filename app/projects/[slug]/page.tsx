@@ -4,6 +4,7 @@ import { Button } from '@astryxdesign/core/Button';
 import { Heading } from '@astryxdesign/core/Heading';
 import DetailGallery, { GalleryImages } from '../../../components/DetailGallery';
 import IconChips from '../../../components/IconChips';
+import ProjectReadme from '../../../components/ProjectReadme';
 import {
   SITE,
   STALE_DAYS,
@@ -232,6 +233,9 @@ export default async function ProjectPage({
             </Heading>
             <GalleryImages name={p.name} media={media} />
           </div>
+        )}
+        {p.from !== 'greasyfork' && p.link.includes('/') && (
+          <ProjectReadme repo={p.link} url={p.url} />
         )}
         <Heading level={2} className="chap">
           项目信息
