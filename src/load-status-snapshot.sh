@@ -153,5 +153,5 @@ load_previous_snapshot() {
 
 if [[ "${BASH_SOURCE[0]}" == "$0" ]]; then
   case "${1-}" in ''|--require-existing) ;; *) exit 2 ;; esac
-  load_previous_snapshot b8b6d593ade30a068db9f30c4e21c074c3015389 "${1-}"
+  load_previous_snapshot 1419706860a2ad51610cd7d2f2c62156c7a20427 "${1-}"
 fi
