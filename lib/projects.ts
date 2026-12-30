@@ -57,6 +57,13 @@ export interface Project {
   addedAt?: string | null;
   staleExempt?: boolean;
   assets?: { icon?: string | null; screenshots?: string[] };
+  showcase?: {
+    intro?: string;
+    captions: string[];
+    features: string[];
+    install: string;
+    downloadUrl?: string;
+  };
   detail?: ProjectDetail;
   url: string;
   stale: boolean;
@@ -154,6 +161,8 @@ export function mediaOf(p: Project): string[] {
   const localShots = (p.assets?.screenshots || []).map(
     (s) => `/projects/${p.slug}/assets/${s}`,
   );
+  // 人工图集只展示项目提供的截图，避免 README 图标、分享卡与本地截图混排。
+  if (p.showcase) return localShots;
   return [
     ...new Set([
       ...(p.detail?.images || []),

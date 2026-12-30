@@ -15,6 +15,7 @@ import {
   relatedProjects,
   relDate,
   type Project,
+  type ProjectDetail,
 } from '../../../lib/projects';
 
 export function generateStaticParams() {
@@ -57,6 +58,9 @@ function extButtons(p: Project): ExtButton[] {
   if (p.from === 'greasyfork') {
     buttons.push({ label: '在 GreasyFork 安装', href: p.url, primary: true });
     if (st.supportUrl) buttons.push({ label: '支持 / 反馈', href: st.supportUrl });
+  } else if (p.showcase?.downloadUrl) {
+    buttons.push({ label: '前往官网下载', href: p.showcase.downloadUrl, primary: true });
+    buttons.push({ label: 'GitHub 仓库', href: p.url });
   } else {
     if (st.latestRelease?.url)
       buttons.push({
@@ -82,8 +86,15 @@ export default async function ProjectPage({
   const { slug } = await params;
   const p = getProject(slug);
   if (!p) notFound();
+  const { showcase } = p;
   const d = p.detail || {};
+  const features = showcase?.features ?? d.features ?? [];
+  const install: ProjectDetail['install'] = showcase
+    ? { title: '下载与安装', text: showcase.install }
+    : d.install;
   const st = d.stats || {};
+  // 静态快照可能落后于实际发布，提供固定下载入口时不展示版本号。
+  const release = showcase?.downloadUrl ? undefined : st.latestRelease;
   const media = mediaOf(p);
 
   const statItems: [string, string][] =
@@ -100,13 +111,27 @@ export default async function ProjectPage({
           ['主要语言', st.language || '—'],
           ['许可证', st.license || '—'],
           ['最近更新', st.pushedAt || '—'],
-          ['最新版本', st.latestRelease?.tag || '—'],
+          ['最新版本', release?.tag || '—'],
         ];
-  const hasStats = statItems.some(([, v]) => v !== '—');
   const topics = [...(st.topics || []), ...(p.tags || [])];
   const buttons = extButtons(p);
-  const summaryParas = (d.summary || '').split(/\n{2,}/).filter(Boolean);
+  const summaryParas = showcase ? [] : (d.summary || '').split(/\n{2,}/).filter(Boolean);
   const related = relatedProjects(p);
+  const links = (
+    <div className="ext-links">
+      {buttons.map((b) => (
+        <Button
+          key={b.href + b.label}
+          label={b.label}
+          href={b.href}
+          target="_blank"
+          rel="noopener"
+          variant={b.primary ? 'primary' : 'secondary'}
+          size="lg"
+        />
+      ))}
+    </div>
+  );
 
   const rows: [string, React.ReactNode][] = [
     ['分类', p.categoryLabel],
@@ -123,11 +148,11 @@ export default async function ProjectPage({
     ...(st.pushedAt
       ? [['最近更新', relDate(st.pushedAt)] as [string, React.ReactNode]]
       : []),
-    ...(st.latestRelease
+    ...(release
       ? [
           [
             '最新版本',
-            `${st.latestRelease.tag}${st.latestRelease.publishedAt ? `（${st.latestRelease.publishedAt}）` : ''}`,
+            `${release.tag}${release.publishedAt ? `（${release.publishedAt}）` : ''}`,
           ] as [string, React.ReactNode],
         ]
       : []),
@@ -137,6 +162,23 @@ export default async function ProjectPage({
     ...(p.addedAt ? [['收录日期', p.addedAt] as [string, React.ReactNode]] : []),
     ...(d.fetchedAt ? [['数据更新', d.fetchedAt] as [string, React.ReactNode]] : []),
   ];
+
+  const facts = (
+    <div className="know">
+      {!showcase && <p className="lbl">基本情况</p>}
+      <div>
+        {!showcase && <IconChips icons={p.icons} />}
+        {topics.slice(0, 8).map((topic) => (
+          <span key={topic} className="chip">{topic}</span>
+        ))}
+        {statItems
+          .filter(([key, value]) => value !== '—' && !(showcase && rows.some(([label]) => label === key)))
+          .map(([key, value]) => (
+            <span key={key} className="chip">{key} {value}</span>
+          ))}
+      </div>
+    </div>
+  );
 
   return (
     <>
@@ -155,7 +197,16 @@ export default async function ProjectPage({
         <p className="crumb">
           <a href="/">全部项目</a> / {p.categoryLabel}
         </p>
-        <p className="eyebrow">{p.categoryLabel}</p>
+        {!showcase && <p className="eyebrow">{p.categoryLabel}</p>}
+        {showcase && p.assets?.icon && (
+          <img
+            className="project-icon"
+            src={`/projects/${p.slug}/assets/${p.assets.icon}`}
+            width="64"
+            height="64"
+            alt=""
+          />
+        )}
         <Heading level={1}>{p.name}</Heading>
         <p className="slug">{p.link}</p>
         {p.stale && (
@@ -166,7 +217,7 @@ export default async function ProjectPage({
         )}
         <div className="say-box">
           <p className="lbl">干什么的</p>
-          <p>{p.description}</p>
+          <p>{showcase?.intro ?? p.description}</p>
         </div>
         {summaryParas.length > 0 && (
           <div className="lede-def">
@@ -175,58 +226,49 @@ export default async function ProjectPage({
             ))}
           </div>
         )}
-        <div className="know">
-          <p className="lbl">基本情况</p>
-          <div>
-            <IconChips icons={p.icons} />
-            {topics.slice(0, 8).map((t) => (
-              <span key={t} className="chip">
-                {t}
-              </span>
-            ))}
-            {hasStats &&
-              statItems
-                .filter(([, v]) => v !== '—')
-                .map(([k, v]) => (
-                  <span key={k} className="chip">
-                    {k} {v}
-                  </span>
-                ))}
-          </div>
-        </div>
-        <figure className="media-fig">
-          <DetailGallery name={p.name} description={p.description} media={media} />
-          <figcaption>{p.name} 的截图</figcaption>
-        </figure>
-        {(d.features || []).length > 0 && (
+        {!showcase && facts}
+        {showcase ? (
+          <Screenshot src={media[0]} caption={showcase.captions[0]} primary />
+        ) : (
+          <figure className="media-fig">
+            <DetailGallery name={p.name} description={p.description} media={media} />
+            <figcaption>{p.name} 的截图</figcaption>
+          </figure>
+        )}
+        {features.length > 0 && (
           <div className="chap-block">
             <Heading level={2} className="chap">
               能做什么
             </Heading>
-            <ul className="feat">
-              {d.features!.map((f, i) => (
+            <ul className={showcase ? 'showcase-features' : 'feat'}>
+              {features.map((f, i) => (
                 <li key={i}>{f}</li>
               ))}
             </ul>
           </div>
         )}
-        {d.install && (
-          <div className="chap-block">
-            <Heading level={2} className="chap">
-              {d.install.title || '怎么装'}
-            </Heading>
-            {d.install.text && <p>{d.install.text}</p>}
-            {d.install.code && <pre>{d.install.code}</pre>}
-            <p>
-              细节看
-              <a href={p.url} target="_blank" rel="noopener">
-                原项目的说明
-              </a>
-              。
-            </p>
+        {showcase && media.length > 1 && (
+          <div className="showcase-shots">
+            {media.slice(1).map((src, i) => (
+              <Screenshot key={src} src={src} caption={showcase.captions[i + 1]} />
+            ))}
           </div>
         )}
-        {media.length > 1 && (
+        {install && (
+          <div className="chap-block">
+            <Heading level={2} className="chap">
+              {install.title || '怎么装'}
+            </Heading>
+            {install.text && <p>{install.text}</p>}
+            {install.code && <pre>{install.code}</pre>}
+            {showcase ? links : (
+              <p>
+                细节看 <a href={p.url} target="_blank" rel="noopener">原项目的说明</a>。
+              </p>
+            )}
+          </div>
+        )}
+        {!showcase && media.length > 1 && (
           <div className="chap-block gallery">
             <Heading level={2} className="chap">
               截图
@@ -240,6 +282,7 @@ export default async function ProjectPage({
         <Heading level={2} className="chap">
           项目信息
         </Heading>
+        {showcase && facts}
         <table className="meta">
           <tbody>
             {rows.map(([k, v]) => (
@@ -269,22 +312,12 @@ export default async function ProjectPage({
             </div>
           </>
         )}
-        <Heading level={2} className="chap">
-          去原项目看看
-        </Heading>
-        <div className="ext-links">
-          {buttons.map((b) => (
-            <Button
-              key={b.href + b.label}
-              label={b.label}
-              href={b.href}
-              target="_blank"
-              rel="noopener"
-              variant={b.primary ? 'primary' : 'secondary'}
-              size="lg"
-            />
-          ))}
-        </div>
+        {!showcase && (
+          <>
+            <Heading level={2} className="chap">去原项目看看</Heading>
+            {links}
+          </>
+        )}
       </article>
       {buttons[0] && (
         <div className="mobile-cta">
@@ -305,5 +338,24 @@ export default async function ProjectPage({
         </a>
       </footer>
     </>
+  );
+}
+
+function Screenshot({
+  src,
+  caption,
+  primary = false,
+}: {
+  src: string;
+  caption: string;
+  primary?: boolean;
+}) {
+  return (
+    <figure className="showcase-shot">
+      <a href={src} target="_blank" rel="noopener" aria-label={`查看原图 · ${caption}`}>
+        <img src={src} alt={caption} loading={primary ? 'eager' : 'lazy'} />
+      </a>
+      <figcaption>{caption}</figcaption>
+    </figure>
   );
 }
