@@ -6,7 +6,7 @@
     "screenshots": []
   },
   "category": "third-party-clients",
-  "description": "原生 macOS / iOS B 站客户端，SwiftUI + Liquid Glass 界面，弹幕、直播、追番、离线下载、画中画都有",
+  "description": "基于 SwiftUI 与 AVPlayer 的非官方原生哔哩哔哩客户端，支持 macOS、iOS 和 iPadOS，提供弹幕、直播、追番、离线下载及画中画等功能，支持 Liquid Glass 界面。",
   "from": "github",
   "icons": [
     "swift",
