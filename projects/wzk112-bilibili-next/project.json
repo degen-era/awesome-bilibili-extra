@@ -1,0 +1,52 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "addedAt": "2026-12-31",
+  "assets": {
+    "icon": "icon.png",
+    "screenshots": []
+  },
+  "category": "third-party-clients",
+  "description": "基于 SwiftUI 与 AVPlayer 的非官方原生哔哩哔哩客户端，支持 macOS、iOS 和 iPadOS，提供弹幕、直播、追番、离线下载及画中画等功能，支持 Liquid Glass 界面。",
+  "from": "github",
+  "icons": [
+    "swift",
+    "mac",
+    "ios"
+  ],
+  "link": "wzk112/Bilibili-NEXT",
+  "name": "Bilibili NEXT",
+  "slug": "wzk112-bilibili-next",
+  "status": "active",
+  "tags": [],
+  "updatedAt": null,
+  "detail": {
+    "fetchedAt": "2026-12-30",
+    "hero": "https://opengraph.githubassets.com/1/wzk112/Bilibili-NEXT",
+    "images": [],
+    "summary": "本项目面向个人学习与研究，与哔哩哔哩官方无任何关联，未获得官方授权或背书。源码采用 MIT 协议，用途说明不限制 MIT 的授权范围；第三方组件与参考项目见 THIRDPARTY.md。\n\nmacOS 新手指南和更新说明可从“帮助”菜单或“设置 → 关于”打开；首次安装或相应版本首次启动会自动展示一次。完整记录见 CHANGELOG.md。\n\n源码支持 macOS 15+、iOS / iPadOS 26+（macOS 26 使用 Liquid Glass） 的非官方哔哩哔哩客户端，主要使用 SwiftUI、Liquid Glass 和 AVPlayer。本次双端版本为 macOS 1.1.17（build 29，Apple silicon）与 iOS / iPadOS 0.1.14 开发预览（build 20，需要自签的 IPA）。安装文件以 v1.1.17 发布页 的 Assets 为准。\n\nMac 首次安装可从 GitHub Releases 下载 arm64 DMG，打开后将 Bilibili NEXT.app 拖入“应用程序”。已安装的用户可在“设置 → 关于”检查更新或开启自动更新。扫码登录后，登录信息保存在 macOS 钥匙串。从早期临时签名版本迁移到 Apple Development 签名版本时，系统可能要求重新授权一次。",
+    "features": [],
+    "install": {
+      "title": "使用",
+      "text": "macOS 功能：31 个视频主分区；播放页相关推荐、标签、合集与列表队列、自动下一集、循环、字幕、章节和进度缩略图；视频与用户搜索、排序、时长与日期筛选、搜索历史和联想；收藏夹编辑与批量管理、稍后再看移除与已看完清理；动态点赞、转发与图文发布；评论图片、表情选择；私信表情、图片发送和两分钟内撤回；弹幕列表、历史与云端屏蔽规则、可选的本机人物防挡；推荐反馈、举报与黑名单。实际可用内容取决于视频、登录权限和官方接口。点击播放页的「画中画」可直接打开 macOS 系统画中画。 私信使用每个会话独立的滚动位置，加载历史时保持当前阅读位置；会话分页使用服务端最后一条记录的时间戳，重复分页或网络失败会显示提示。人物防挡默认关闭，使用本机 Vision 分割，开启时会增加播放处理开销；与网页端算法不完全相同。表情图片目前显示静态帧。分区沿用当前网页公开的主分区，未启用的子分类不显示。 - 搜索关键词、BV 号或视频链接；支持推荐、热门、关注视频动态。 - 播放页可切换分集、清晰度和速度。移动指针可显示画面上的播放控件；窄窗口将弹幕开关、弹幕设置、清晰度和速度移至“稍后再看”旁，保留足够宽的进度条。",
+      "code": ""
+    },
+    "stats": {
+      "stars": 171,
+      "forks": 20,
+      "openIssues": 14,
+      "language": "Swift",
+      "license": "MIT",
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2026-10-19",
+      "pushedAt": "2026-12-26",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/97800298?v=4",
+      "latestRelease": {
+        "tag": "v1.1.17",
+        "publishedAt": "2026-12-26",
+        "url": "https://github.com/wzk112/Bilibili-NEXT/releases/tag/v1.1.17"
+      }
+    }
+  }
+}
