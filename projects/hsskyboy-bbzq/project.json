@@ -1,0 +1,62 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "hsskyboy-bbzq",
+  "name": "BBZQ",
+  "link": "HSSkyBoy/BBZQ",
+  "from": "github",
+  "description": "Kotlin 全量编写的哔哩哔哩增强 Xposed 模组，适配 Modern API（LSPosed / NPatch，支持免 Root），主打去广告净化与播放增强，要求 Android 9+、哔哩哔哩 9.0.0+",
+  "category": "other",
+  "icons": [
+    "kotlin",
+    "android"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": "2026-12-31",
+  "updatedAt": null,
+  "assets": {
+    "icon": "icon.png",
+    "screenshots": []
+  },
+  "detail": {
+    "fetchedAt": "2026-12-31",
+    "hero": "https://opengraph.githubassets.com/1/HSSkyBoy/BBZQ",
+    "images": [],
+    "summary": "使用 Modern API、由 Kotlin 全量编写的哔哩哔哩增强 Xposed 模组\n\nBBZQ 是一款适配 Modern API 的哔哩哔哩功能增强模组，采用 Kotlin 完整实作，旨在去除不必要内容、优化核心体验，同时提供各类实用功能。 模组通过 META-INF/xposed/javainit.list 完成入口注册，核心逻辑入口为 io.github.bbzq.BbzqModule；配套设置页面内嵌于哔哩哔哩宿主应用外，方便快捷开关各项功能、调整个性化参数，整体架构便于后续迭代维护与功能扩展。",
+    "features": [
+      "净化分享链接 - 将 b23.tv / bili2233.cn 短链还原为普通链接，并保留 p、t 等定位参数。",
+      "普通链接分享 - 关闭小程序式分享（QQ / 微信），复制分享链接时尽量转换为 av 号形式。",
+      "去除长按复制 - 禁用应用内各场景里长按后直接复制到剪贴板的行为，减少误触。",
+      "长按自由复制 - 需先开启「去除长按复制」；拦截到复制动作时弹出可自由选择文本的窗口。",
+      "自定义下载线程 - 在下载设置里显示「自定义下载线程」，并可单独调整同时缓存数。",
+      "自定义同时缓存数 - 支持自定义同时缓存的数量。",
+      "跳过开屏广告 - 清理启动时的开屏广告响应，减少进入目标应用时的等待。",
+      "关闭青少年模式弹窗 - 检测到青少年模式提醒弹窗时自动关闭。",
+      "禁止 App 检查更新 - 拦截应用内更新检查，避免弹出版本更新提示。",
+      "风控采集良民伪装 - 伪造 com.bilibili.gripper.riskcontrol.RiskCollect 的 36 项设备风险检测与风险应用扫描结果，并保留合法 BUVID 校验码上报为正常设备。"
+    ],
+    "install": {
+      "title": "使用方式",
+      "text": "1. 安装模组 APK 2. 在支持 Modern API 的 Xposed 框架中启用該模组（比如 NPatch，LSPosed） 3. 将哔哩哔哩加入作用域 4. 重启目标应用 5. 进入模组设置（支持两种方式）： - 方式一：进入 我的 → 设置 → 关于哔哩哔哩 → BBZQ 设置 - 方式二：在首页长按头像，直接调整打开 BBZQ 设置 6. 启用需要的功能 [!WARNING] 避坑提示： 请勿使用 Hide My Applist (HMA) 等应用隐藏模组去对「哔哩哔哩」或「BBZQ」启用隐藏列表，否则会导致功能失效或应用崩溃。 參考 https://github.com/HSSkyBoy/BBZQ/issues/5 和 https://github.com/HSSkyBoy/BBZQ/issues/17 桌面图标是模组自身介绍页，不是独立的调试工具。 双击 版本 有隐藏的秘密。 ---",
+      "code": ""
+    },
+    "stats": {
+      "stars": 756,
+      "forks": 49,
+      "openIssues": 15,
+      "language": "Kotlin",
+      "license": null,
+      "topics": [],
+      "homepage": null,
+      "createdAt": "2026-06-09",
+      "pushedAt": "2026-12-31",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/122550437?v=4",
+      "latestRelease": {
+        "tag": "v1.6.0",
+        "publishedAt": "2026-11-21",
+        "url": "https://github.com/HSSkyBoy/BBZQ/releases/tag/v1.6.0"
+      }
+    }
+  }
+}
