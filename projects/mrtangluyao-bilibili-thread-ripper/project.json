@@ -1,0 +1,70 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "slug": "mrtangluyao-bilibili-thread-ripper",
+  "name": "Bilibili 线程撕裂者",
+  "link": "MrTangLuyao/Bilibili-thread-ripper",
+  "from": "github",
+  "description": "海外 B 站卡顿优化油猴脚本，把视频拆成小块多线程从多个 CDN 节点并行下载，支持剧集、番剧与直播加速",
+  "category": "userscript-main",
+  "icons": [
+    "js"
+  ],
+  "tags": [],
+  "status": "active",
+  "addedAt": "2027-01-01",
+  "updatedAt": null,
+  "assets": {
+    "icon": "icon.png",
+    "screenshots": [
+      "screenshot-1.jpg"
+    ]
+  },
+  "detail": {
+    "fetchedAt": "2027-01-01",
+    "hero": "https://opengraph.githubassets.com/1/MrTangLuyao/Bilibili-thread-ripper",
+    "images": [
+      "https://raw.githubusercontent.com/MrTangLuyao/Bilibili-thread-ripper/main/icons/icon-128.png",
+      "https://raw.githubusercontent.com/MrTangLuyao/Bilibili-thread-ripper/main/pics/readme-stats.jpg",
+      "https://raw.githubusercontent.com/MrTangLuyao/Bilibili-thread-ripper/main/pics/speed-comparison.png",
+      "https://raw.githubusercontent.com/MrTangLuyao/Bilibili-thread-ripper/main/pics/install-demo.gif",
+      "https://raw.githubusercontent.com/MrTangLuyao/Bilibili-thread-ripper/main/pics/readme-panels.png",
+      "https://raw.githubusercontent.com/MrTangLuyao/Bilibili-thread-ripper/main/pics/bilibili-official-cdn-architecture.png"
+    ],
+    "summary": "Bilibili Thread Ripper脚本，简称 BTR。把视频拆成小块，多线程从多个 CDN 节点同时下载，不只是换个 CDN。在海外也能流畅播放 4K、8K 和杜比视界。\n\nBilibili Thread Ripper (BTR): a userscript that fixes Bilibili buffering outside mainland China by downloading each video in parallel from multiple CDN nodes.\n\n\n\n在播放器上右键打开的 BTR 统计信息：一个 4K60 视频正由 8 条线程从多个 CDN 节点同时下载",
+    "features": [
+      "多线程与多节点下载：智能多线程和多节点并行下载，并合理分配各个节点的下载资源。",
+      "自动线程数：按网络情况调整最佳选项。",
+      "两种接管方式：支持替换播放器核心的全接管模式，以及让BTR适应播放节奏的兼容模式 使其兼容第三方插件。",
+      "剧集和直播：支持剧集，番剧，直播加速。",
+      "调整缓冲策略：支持调整缓冲的时长，绕过浏览器视频缓冲限制。",
+      "阻止使用国际版：支持阻止海外自动跳转国际版网页",
+      "没有遥测：不上传任何数据。"
+    ],
+    "install": {
+      "title": "安装",
+      "text": "1. 安装脚本管理器：暴力猴 Violentmonkey（推荐）或 Tampermonkey。部分用户反馈 Tampermonkey 正式版有时接管不稳定，换 beta 版可以解决。 2. Chrome、Edge 等 Chromium 内核浏览器必做：扩展管理 → 暴力猴（或 Tampermonkey）→ 详情 → 打开 允许运行用户脚本（老版本是打开 开发者模式）。 找不到？看动图 3. 安装脚本： 4. 打开任意 B 站视频，页面右下角出现 BTR 悬浮球就装好了。你可以在脚本管理器内更新脚本。 | 浏览器 | 支持 | 建议 | 说明 | | --- | :---: | --- | --- | | Chrome、Edge 等 Chromium 内核 | ✅ | 暴力猴插件 | 一定要打开“允许运行用户脚本” | | Firefox | ✅ | 暴力猴插件 | | | Safari | ✅ | Tampermonkey | 建议在设置里选择兼容模式 | [!WARNING] 如果你是早期通过视频了解到这个插件的：针对 Chrome 的独立插件版已经停止更新。请先在扩展管理里移除插件",
+      "code": ""
+    },
+    "stats": {
+      "stars": 1825,
+      "forks": 47,
+      "openIssues": 5,
+      "language": "JavaScript",
+      "license": "MIT",
+      "topics": [
+        "bilibili",
+        "bilibili-api"
+      ],
+      "homepage": null,
+      "createdAt": "2026-08-27",
+      "pushedAt": "2027-01-01",
+      "archived": false,
+      "ownerAvatar": "https://avatars.githubusercontent.com/u/65329281?v=4",
+      "latestRelease": {
+        "tag": "2026.12.9.1",
+        "publishedAt": "2026-12-08",
+        "url": "https://github.com/MrTangLuyao/Bilibili-thread-ripper/releases/tag/2026.12.9.1"
+      }
+    }
+  }
+}
