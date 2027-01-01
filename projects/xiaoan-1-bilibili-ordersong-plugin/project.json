@@ -2,7 +2,7 @@
   "$schema": "../../schema/project.schema.json",
   "slug": "xiaoan-1-bilibili-ordersong-plugin",
   "name": "bilibili-ordersong-plugin",
-  "link": "xiaoan-1/bilibili-ordersong-plugin",
+  "link": "git-xiaoan/bilibili-ordersong-plugin",
   "from": "github",
   "description": "观众发弹幕点歌，直播间自动找歌来放",
   "category": "live-tools",
