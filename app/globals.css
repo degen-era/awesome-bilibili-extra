@@ -369,6 +369,7 @@ figure.media-fig img.main-img.contain{object-fit:contain;padding:1.5rem;backgrou
   .mobile-cta .astryx-button{min-height:44px}
   .kw,.sort-btn{min-height:44px}
   .clear-q,.readme-retry{display:inline-flex;align-items:center;min-height:44px}
+  .readme-src{display:inline-flex;align-items:center;min-height:44px;padding-top:0;padding-bottom:0}
   footer a{display:inline-flex;align-items:center;min-height:44px;padding-top:0;padding-bottom:0}
 }
 @media(max-width:420px){
