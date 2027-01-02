@@ -138,7 +138,6 @@ figure.media-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:.55re
 .article h2.chap{font-size:1.35rem;margin:2.2rem 0 .9rem;padding-top:1.4rem;border-top:1px solid var(--border)}
 .article p{line-height:1.85}
 .article ul.feat{margin:.4rem 0;padding-left:1.2rem;line-height:1.9}
-.article .gallery img{max-width:100%;height:auto;border:1px solid var(--border);border-radius:10px;margin:.4rem 0;display:block}
 /* ---- 详情页 README（GitHub 渲染 HTML 的站内版式） ---- */
 .readme-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 .article h2.chap.readme-title{margin-bottom:.4rem}

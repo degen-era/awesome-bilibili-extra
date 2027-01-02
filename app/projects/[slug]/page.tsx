@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Button } from '@astryxdesign/core/Button';
 import { Heading } from '@astryxdesign/core/Heading';
-import DetailGallery, { GalleryImages } from '../../../components/DetailGallery';
+import DetailGallery from '../../../components/DetailGallery';
 import IconChips from '../../../components/IconChips';
 import ProjectReadme from '../../../components/ProjectReadme';
 import { renderMarkdown } from '../../../lib/markdown.mjs';
@@ -309,14 +309,6 @@ export default async function ProjectPage({
                 细节看 <a href={p.url} target="_blank" rel="noopener">原项目的说明</a>。
               </p>
             )}
-          </div>
-        )}
-        {!showcase && media.length > 0 && (
-          <div className="chap-block gallery">
-            <Heading level={2} className="chap">
-              截图
-            </Heading>
-            <GalleryImages name={p.name} media={media} />
           </div>
         )}
         {p.from !== 'greasyfork' && p.link.includes('/') && (
