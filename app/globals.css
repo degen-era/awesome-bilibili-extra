@@ -362,6 +362,15 @@ figure.media-fig img.main-img.contain{object-fit:contain;padding:1.5rem;backgrou
   .clear-q{display:inline-flex;align-items:center;min-height:44px;padding:0 .45rem;margin:0 -.45rem}
   .readme-retry{display:inline-flex;align-items:center;min-height:44px;padding:0 .35rem;margin:0 -.35rem}
 }
+/* 769–860px 仍是移动版式（顶栏分类按钮、底部固定按钮条），触摸目标同样放大到 44px，
+   不再只照顾 768px 以下。 */
+@media(max-width:860px){
+  .topbar:not(:has(#catNav)) .gh{display:inline-flex;align-items:center;min-height:44px}
+  .mobile-cta .astryx-button{min-height:44px}
+  .kw,.sort-btn{min-height:44px}
+  .clear-q,.readme-retry{display:inline-flex;align-items:center;min-height:44px}
+  footer a{display:inline-flex;align-items:center;min-height:44px;padding-top:0;padding-bottom:0}
+}
 @media(max-width:420px){
   .topbar{gap:.5rem}
   .cat-toggle{font-size:.92rem;padding:.5rem .75rem;gap:.35rem}
