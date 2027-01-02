@@ -293,7 +293,7 @@ export default async function ProjectPage({
                 dangerouslySetInnerHTML={{ __html: installHtml }}
               />
             )}
-            {install.code && <pre>{install.code}</pre>}
+            {install.code && <pre className="install-code">{install.code}</pre>}
             {showcase ? links : (
               <p>
                 细节看 <a href={p.url} target="_blank" rel="noopener">原项目的说明</a>。
@@ -320,7 +320,7 @@ export default async function ProjectPage({
           <tbody>
             {rows.map(([k, v]) => (
               <tr key={k}>
-                <th>{k}</th>
+                <th scope="row">{k}</th>
                 <td>{v}</td>
               </tr>
             ))}

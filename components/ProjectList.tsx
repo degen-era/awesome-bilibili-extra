@@ -227,8 +227,8 @@ export default function ProjectList({
               <button
                 key={k}
                 type="button"
-                className={`kw${query === k ? ' on' : ''}`}
-                aria-pressed={query === k}
+                className={`kw${q === k.toLowerCase() ? ' on' : ''}`}
+                aria-pressed={q === k.toLowerCase()}
                 onClick={() => setQuery((cur) => (cur === k ? '' : k))}
               >
                 {k}
