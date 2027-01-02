@@ -88,6 +88,9 @@ function adaptReadmeHtml(html: string, repo: string, knownPath?: string): string
     table.replaceWith(wrap);
     wrap.appendChild(table);
   });
+  // 横向可滚动的代码块和表格容器要能用键盘聚焦滚动。
+  root.querySelectorAll('pre').forEach((pre) => pre.setAttribute('tabindex', '0'));
+  root.querySelectorAll('.readme-table-wrap').forEach((wrap) => wrap.setAttribute('tabindex', '0'));
 
   return root.innerHTML;
 }
@@ -101,7 +104,7 @@ const RAW_CANDIDATES = [
   '.github/README.md',
   'docs/README.md',
 ];
-const CACHE_PREFIX = 'readme:v2:';
+const CACHE_PREFIX = 'readme:v3:';
 const CACHE_TTL = 7 * 86400e3;
 
 function readCache(repo: string): string | null {

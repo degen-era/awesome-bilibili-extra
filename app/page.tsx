@@ -93,7 +93,7 @@ export default function HomePage() {
       <a className="skip" href="#main">
         跳到项目列表
       </a>
-      <div className="topbar">
+      <div className="topbar" role="navigation" aria-label="站点导航">
         <a className="brand" href="/">
           Awesome <em>Bilibili</em> Extra
         </a>

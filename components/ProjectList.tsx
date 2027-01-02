@@ -205,7 +205,7 @@ export default function ProjectList({
 
   return (
     <>
-      <div className="toolbar">
+      <div className="toolbar" role="search" aria-label="搜索与筛选">
         <div className="search-row">
           <input
             id="search"

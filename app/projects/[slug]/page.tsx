@@ -208,7 +208,7 @@ export default async function ProjectPage({
       <a className="skip" href="#main">
         跳到项目详情
       </a>
-      <div className="topbar">
+      <div className="topbar" role="banner">
         <a className="brand" href="/">
           Awesome <em>Bilibili</em> Extra
         </a>
@@ -221,7 +221,7 @@ export default async function ProjectPage({
         // 构建期由项目数据生成的结构化数据
         dangerouslySetInnerHTML={{ __html: ldJson }}
       />
-      <article className="article" id="main">
+      <article className="article" id="main" role="main">
         <p className="crumb">
           <a href="/">全部项目</a> / {p.categoryLabel}
         </p>
@@ -293,7 +293,11 @@ export default async function ProjectPage({
                 dangerouslySetInnerHTML={{ __html: installHtml }}
               />
             )}
-            {install.code && <pre className="install-code">{install.code}</pre>}
+            {install.code && (
+              <pre className="install-code" tabIndex={0}>
+                {install.code}
+              </pre>
+            )}
             {showcase ? links : (
               <p>
                 细节看 <a href={p.url} target="_blank" rel="noopener">原项目的说明</a>。
@@ -353,7 +357,7 @@ export default async function ProjectPage({
         )}
       </article>
       {buttons.length > 0 && (
-        <div className="mobile-cta">
+        <div className="mobile-cta" role="complementary" aria-label="快捷操作">
           {buttons.slice(0, 2).map((b, i) => (
             <Button
               key={b.href + b.label}
