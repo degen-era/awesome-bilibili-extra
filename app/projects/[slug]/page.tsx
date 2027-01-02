@@ -222,7 +222,7 @@ export default async function ProjectPage({
         // 构建期由项目数据生成的结构化数据
         dangerouslySetInnerHTML={{ __html: ldJson }}
       />
-      <article className="article" id="main" role="main">
+      <article className="article" id="main" role="main" tabIndex={-1}>
         <p className="crumb">
           <a href="/">全部项目</a> / {p.categoryLabel}
         </p>

@@ -142,6 +142,36 @@ function adaptReadmeHtml(html: string, repo: string, knownPath?: string): string
     td.innerHTML = th.innerHTML;
     th.replaceWith(td);
   });
+  // 空链接（没有文字、图片、控件，也没写名称）既点不到也念不出，直接去掉。
+  root.querySelectorAll('a').forEach((a) => {
+    if (a.getAttribute('aria-label') || a.getAttribute('title')) return;
+    if ((a.textContent || '').trim()) return;
+    if (a.querySelector('img, svg, picture, video, input, button')) return;
+    a.remove();
+  });
+  // 列表里直接夹着非 li 子元素（常见于没闭合的原始 HTML）不合规，包进 li。
+  root.querySelectorAll('ol, ul').forEach((list) => {
+    let wrap: Element | null = null;
+    for (const child of Array.from(list.childNodes)) {
+      const tag = child.nodeType === 1 ? (child as Element).tagName : '';
+      if (tag === 'LI' || tag === 'SCRIPT' || tag === 'TEMPLATE') {
+        wrap = null;
+        continue;
+      }
+      if (child.nodeType === 3 && !(child.textContent || '').trim()) continue;
+      if (!wrap) {
+        wrap = doc.createElement('li');
+        list.insertBefore(wrap, child);
+      }
+      wrap.appendChild(child);
+    }
+  });
+  // README 里的内联文字颜色在深色模式或浅底上经常对比度不够，统一交给站点链接色。
+  root.querySelectorAll('a[style]').forEach((a) => {
+    const el = a as HTMLElement;
+    if (el.style.color) el.style.removeProperty('color');
+    if (!el.getAttribute('style')?.trim()) a.removeAttribute('style');
+  });
   root.querySelectorAll('source').forEach((s) => s.removeAttribute('srcset'));
   root.querySelectorAll('video[src]').forEach((v) => {
     const src = v.getAttribute('src') || '';
@@ -189,7 +219,7 @@ const RAW_CANDIDATES = [
   '.github/README.md',
   'docs/README.md',
 ];
-const CACHE_PREFIX = 'readme:v7:';
+const CACHE_PREFIX = 'readme:v8:';
 const CACHE_TTL = 7 * 86400e3;
 
 function readCache(repo: string): string | null {

@@ -28,7 +28,7 @@ export default function NotFound() {
           ← 全部项目
         </a>
       </div>
-      <main id="main" className="nf-main">
+      <main id="main" className="nf-main" tabIndex={-1}>
         <header>
         <p className="eyebrow">404</p>
         <Heading level={1}>没找到这个页面</Heading>

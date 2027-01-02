@@ -261,7 +261,7 @@ export default function ProjectList({
           </p>
         )}
       </div>
-      <main id="main">
+      <main id="main" tabIndex={-1}>
         {sections.map(
           ({ cat, idx, entries }) =>
             entries.length > 0 && (
