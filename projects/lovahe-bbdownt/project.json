@@ -1,0 +1,24 @@
+{
+  "$schema": "../../schema/project.schema.json",
+  "addedAt": "2027-01-02",
+  "assets": {
+    "icon": "icon.png",
+    "screenshots": []
+  },
+  "category": "download",
+  "description": "接手自 BBDown 的终端哔哩哔哩下载器，C# 编写，有交互界面也能用命令行，番剧、课程、合集、收藏夹都能下，支持 8K/HDR、字幕和空降助手",
+  "from": "github",
+  "icons": [
+    "c#",
+    "cli",
+    "exe",
+    "mac",
+    "linux"
+  ],
+  "link": "LOVAHE/BBDownT",
+  "name": "BBDownT",
+  "slug": "lovahe-bbdownt",
+  "status": "active",
+  "tags": [],
+  "updatedAt": null
+}
