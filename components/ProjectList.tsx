@@ -49,7 +49,15 @@ function sortEntries(entries: ListItem[], sort: SortKey) {
   );
 }
 
-function Thumb({ item, onFail }: { item: ListItem; onFail: () => void }) {
+function Thumb({
+  item,
+  onFail,
+  eager = false,
+}: {
+  item: ListItem;
+  onFail: () => void;
+  eager?: boolean;
+}) {
   return (
     // 外链截图域名各异，静态导出不走图片优化
     // eslint-disable-next-line @next/next/no-img-element
@@ -57,14 +65,15 @@ function Thumb({ item, onFail }: { item: ListItem; onFail: () => void }) {
       className={`thumb${isLogoLike(item.hero) ? ' contain' : ''}`}
       src={item.hero || ''}
       alt=""
-      loading="lazy"
+      loading={eager ? 'eager' : 'lazy'}
+      fetchPriority={eager ? 'high' : undefined}
       decoding="async"
       onError={onFail}
     />
   );
 }
 
-function ProjectCard({ item }: { item: ListItem }) {
+function ProjectCard({ item, eager = false }: { item: ListItem; eager?: boolean }) {
   const [failed, setFailed] = useState(false);
   const hasHero = !!item.hero && !failed;
   const href = `/projects/${item.slug}/`;
@@ -72,7 +81,7 @@ function ProjectCard({ item }: { item: ListItem }) {
     <Card className={`card${hasHero ? '' : ' no-hero'}`} padding={0}>
       {hasHero ? (
         <a href={href} tabIndex={-1} aria-hidden="true">
-          <Thumb item={item} onFail={() => setFailed(true)} />
+          <Thumb item={item} onFail={() => setFailed(true)} eager={eager} />
         </a>
       ) : (
         <span className="card-av" aria-hidden="true">
@@ -99,6 +108,9 @@ function ProjectCard({ item }: { item: ListItem }) {
           })}
           <Badge label={item.from} variant="pink" />
           {item.stars != null && <span className="src">★ {fmtNum(item.stars)}</span>}
+          {item.stars == null && item.installs != null && (
+            <span className="src">↓ {fmtNum(item.installs)} 安装</span>
+          )}
         </div>
       </div>
     </Card>
@@ -155,6 +167,8 @@ export default function ProjectList({
       window.history.replaceState(null, '', next);
   }, [query, sort]);
   const q = query.trim().toLowerCase();
+  // 多词按空格拆开，每个词都要命中，顺序不限。
+  const terms = q.split(/\s+/).filter(Boolean);
 
   const indexed = useMemo(
     () => items.map((item) => ({ item, text: searchText(item) })),
@@ -165,14 +179,29 @@ export default function ProjectList({
     () =>
       cats.map((c, idx) => {
         const entries = indexed
-          .filter(({ item, text }) => item.category === c.id && (!q || text.includes(q)))
+          .filter(
+            ({ item, text }) =>
+              item.category === c.id && terms.every((t) => text.includes(t)),
+          )
           .map(({ item }) => item);
         return { cat: c, idx, entries: sortEntries(entries, sort) };
       }),
-    [cats, indexed, q, sort],
+    [cats, indexed, terms, sort],
   );
   const shown = sections.reduce((n, s) => n + s.entries.length, 0);
   const anyVisible = shown > 0;
+  // 首屏前几张封面优先加载，缩短桌面端 LCP；其余保持懒加载。
+  const eagerSlugs = useMemo(() => {
+    const set = new Set<string>();
+    let n = 0;
+    for (const s of sections)
+      for (const e of s.entries) {
+        if (n >= 3) return set;
+        set.add(e.slug);
+        n++;
+      }
+    return set;
+  }, [sections]);
 
   return (
     <>
@@ -242,7 +271,7 @@ export default function ProjectList({
                 </h2>
                 <div className="grid">
                   {entries.map((p) => (
-                    <ProjectCard key={p.slug} item={p} />
+                    <ProjectCard key={p.slug} item={p} eager={eagerSlugs.has(p.slug)} />
                   ))}
                 </div>
               </section>

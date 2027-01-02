@@ -201,6 +201,7 @@ export interface ListItem {
   categoryLabel: string;
   icons: string[];
   stars: number | null;
+  installs: number | null;
   lang: string | null;
   author: string | null;
   updated: string | null;
@@ -217,6 +218,7 @@ export const listItems: ListItem[] = visible.map((p) => ({
   categoryLabel: p.categoryLabel,
   icons: p.icons || [],
   stars: p.detail?.stats?.stars ?? null,
+  installs: p.detail?.stats?.totalInstalls ?? null,
   lang: p.detail?.stats?.language ?? null,
   author: p.detail?.stats?.author ?? null,
   updated: p.lastUpdate,
