@@ -44,6 +44,8 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
 
   // scrollspy
   useEffect(() => {
+    const main = document.querySelector('main');
+    if (!main) return;
     const spy = new IntersectionObserver(
       (entries) => {
         entries.forEach((en) => {
@@ -53,10 +55,22 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
       },
       { rootMargin: '-45% 0px -50% 0px' },
     );
-    document
-      .querySelectorAll('main section[id^="cat-"]')
-      .forEach((sec) => spy.observe(sec));
-    return () => spy.disconnect();
+    // 搜索过滤会让分类区块增删，重新挂观察；当前高亮对应区块被筛掉时清空。
+    const sync = () => {
+      const ids = new Set<number>();
+      main.querySelectorAll<HTMLElement>('section[id^="cat-"]').forEach((sec) => {
+        spy.observe(sec);
+        ids.add(Number(sec.id.replace('cat-', '')));
+      });
+      setActive((cur) => (cur != null && !ids.has(cur) ? null : cur));
+    };
+    sync();
+    const mo = new MutationObserver(sync);
+    mo.observe(main, { childList: true, subtree: true });
+    return () => {
+      spy.disconnect();
+      mo.disconnect();
+    };
   }, []);
 
   // 点击外部 / Esc 关闭；窗口变宽回桌面时收起移动面板
@@ -182,6 +196,7 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
                     className={active === item.idx ? 'active' : undefined}
                     aria-current={active === item.idx ? 'true' : undefined}
                     onClick={() => {
+                      setActive(item.idx);
                       setOpenGroup(null);
                       setPanelOpen(false);
                     }}

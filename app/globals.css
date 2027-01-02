@@ -119,8 +119,10 @@ figure.media-fig img.main-img{width:100%;aspect-ratio:16/9;object-fit:cover;bord
 figure.media-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:.55rem;line-height:1.6}
 .thumbs{display:flex;gap:.5rem;margin-top:.5rem;overflow-x:auto;padding-bottom:.25rem;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory}
 .thumbs::-webkit-scrollbar{display:none}
-.thumbs img{width:120px;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:8px;border:2px solid transparent;cursor:pointer;flex:none;background:var(--card);scroll-snap-align:start}
-.thumbs img.on{border-color:var(--accent)}
+.thumbs button{width:120px;padding:0;border:2px solid transparent;border-radius:8px;background:var(--card);cursor:pointer;flex:none;overflow:hidden;scroll-snap-align:start;display:block;line-height:0}
+.thumbs button.on{border-color:var(--accent)}
+.thumbs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.thumbs img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
 .thumbs img.contain{object-fit:contain;background:var(--color-background-muted,var(--bg))}
 .article h2.chap{font-size:1.35rem;margin:2.2rem 0 .9rem;padding-top:1.4rem;border-top:1px solid var(--border)}
 .article p{line-height:1.85}
@@ -188,11 +190,13 @@ figure.media-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:.55re
   .next-list .ds{flex-basis:100%}
 }
 /* ---- 移动端 ---- */
+.mobile-cta{display:none}
 @media(max-width:820px){
   .mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:10;gap:.55rem;
     padding:.6rem .8rem calc(.6rem + env(safe-area-inset-bottom));
     background:var(--card);border-top:1px solid var(--border);
     box-shadow:0 -4px 18px rgba(0,0,0,.12)}
+  .mobile-cta ~ footer{padding-bottom:calc(5.4rem + env(safe-area-inset-bottom))}
 }
 @media(max-width:640px){
   header{padding:1.25rem .9rem .6rem}h1{font-size:1.45rem}
@@ -309,6 +313,9 @@ figure.media-fig img.main-img.contain{object-fit:contain;padding:1.5rem;backgrou
   .mobile-cta{gap:.5rem}
   .mobile-cta .astryx-button{flex:1;min-width:0;justify-content:center}
   .mobile-cta .astryx-button:last-child:not(:first-child){flex:0 0 auto;padding-left:.9rem;padding-right:.9rem}
+  /* 触摸目标放大到 44px，清空按钮用内边距撑高、负外边距抵消占位 */
+  .kw,.sort-btn{min-height:44px;padding-left:.85rem;padding-right:.85rem}
+  .clear-q{display:inline-flex;align-items:center;min-height:44px;padding:0 .45rem;margin:0 -.45rem}
 }
 @media(max-width:420px){
   .mobile-cta .astryx-button:last-child:not(:first-child){flex:0 0 auto;max-width:38%;min-width:0;padding-left:.7rem;padding-right:.7rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}

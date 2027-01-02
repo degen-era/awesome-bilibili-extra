@@ -42,19 +42,25 @@ export default function DetailGallery({
         onError={() => setDead((d) => new Set(d).add(shown.i))}
       />
       {alive.length > 1 && (
-        <div className="thumbs">
+        <div className="thumbs" role="group" aria-label="切换截图">
           {alive.map(({ m, i }) => (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
+            <button
               key={i}
-              src={m}
-              alt=""
-              loading="lazy"
-              decoding="async"
+              type="button"
               className={i === shown.i ? 'on' : undefined}
+              aria-label={`查看第 ${i + 1} 张截图`}
+              aria-pressed={i === shown.i}
               onClick={() => setCurrent(i)}
-              onError={() => setDead((d) => new Set(d).add(i))}
-            />
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={m}
+                alt=""
+                loading="lazy"
+                decoding="async"
+                onError={() => setDead((d) => new Set(d).add(i))}
+              />
+            </button>
           ))}
         </div>
       )}

@@ -18,6 +18,9 @@ export const metadata: Metadata = {
 export default function NotFound() {
   return (
     <>
+      <a className="skip" href="#main">
+        跳到正文
+      </a>
       <div className="topbar">
         <a className="brand" href="/">
           Awesome <em>Bilibili</em> Extra
@@ -26,7 +29,7 @@ export default function NotFound() {
           ← 全部项目
         </a>
       </div>
-      <header>
+      <header id="main">
         <p className="eyebrow">404</p>
         <Heading level={1}>没找到这个页面</Heading>
         <p className="lede">
