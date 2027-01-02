@@ -20,6 +20,26 @@ function adaptReadmeHtml(html: string, repo: string, knownPath?: string): string
   root.querySelectorAll(STRIP_TAGS).forEach((el) => el.remove());
   // 标题旁的锚点图标链接在站内没意义，去掉。
   root.querySelectorAll('a.anchor').forEach((el) => el.remove());
+  // 给标题生成 GitHub 风格的锚点 id，文内目录里的 #锚点 才能跳转。
+  const slugify = (text: string) =>
+    (text || '')
+      .toLowerCase()
+      .replace(/[\p{Extended_Pictographic}\uFE0E\uFE0F]/gu, '')
+      .replace(/[^\p{L}\p{N}\p{M}\s_-]/gu, '')
+      .trim()
+      .replace(/\s+/g, '-')
+      .replace(/^-+|-+$/g, '');
+  const slugCount = new Map<string, number>();
+  const slugIds = new Map<string, string>();
+  root.querySelectorAll('h1, h2, h3, h4, h5, h6').forEach((h) => {
+    const base = slugify(h.textContent || '');
+    if (!base) return;
+    const n = slugCount.get(base) || 0;
+    slugCount.set(base, n + 1);
+    const id = `user-content-${n ? `${base}-${n}` : base}`;
+    h.id = id;
+    if (!n) slugIds.set(base, id);
+  });
 
   // README 可能不在仓库根目录（如 .github/README.md），GitHub 渲染结果
   // 的 data-path 给出了实际路径，相对链接按它解析。
@@ -39,10 +59,21 @@ function adaptReadmeHtml(html: string, repo: string, knownPath?: string): string
       return;
     }
     if (href.startsWith('#')) {
-      // GitHub 给标题 id 加了 user-content- 前缀，锚点 href 没加，对齐它。
-      const id = href.slice(1);
-      if (id && !id.startsWith('user-content-') && root.querySelector(`[id="user-content-${CSS.escape(id)}"]`))
-        a.setAttribute('href', `#user-content-${id}`);
+      // 标题 id 带 user-content- 前缀，锚点 href 没加（还可能被百分号编码），对齐它。
+      let id = href.slice(1);
+      try {
+        id = decodeURIComponent(id);
+      } catch {
+        /* 保留原样 */
+      }
+      if (!id) return;
+      const plain = id.startsWith('user-content-') ? id.slice('user-content-'.length) : id;
+      const direct = root.querySelector(`[id="user-content-${CSS.escape(plain)}"]`);
+      if (direct && !id.startsWith('user-content-')) a.setAttribute('href', `#user-content-${plain}`);
+      else if (!direct) {
+        const hit = slugIds.get(slugify(plain));
+        if (hit) a.setAttribute('href', `#${hit}`);
+      }
       return;
     }
     if (!isAbsolute(href)) {
@@ -100,6 +131,7 @@ function adaptReadmeHtml(html: string, repo: string, knownPath?: string): string
     const next = doc.createElement(`h${level}`);
     next.innerHTML = h.innerHTML;
     if (h.className) next.className = h.className;
+    if (h.id) next.id = h.id;
     h.replaceWith(next);
     prev = level;
   });
@@ -115,7 +147,7 @@ const RAW_CANDIDATES = [
   '.github/README.md',
   'docs/README.md',
 ];
-const CACHE_PREFIX = 'readme:v4:';
+const CACHE_PREFIX = 'readme:v5:';
 const CACHE_TTL = 7 * 86400e3;
 
 function readCache(repo: string): string | null {
