@@ -20,6 +20,8 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
   const [panelOpen, setPanelOpen] = useState(false);
   const [openGroup, setOpenGroup] = useState<number | null>(null);
   const [active, setActive] = useState<number | null>(null);
+  // 搜索过滤后各分类的当前命中数；null 表示未过滤，用构建期数量。
+  const [live, setLive] = useState<Record<number, number> | null>(null);
   const wrapRef = useRef<HTMLDivElement>(null);
   const toggleRef = useRef<HTMLButtonElement>(null);
   const btnRefs = useRef<(HTMLButtonElement | null)[]>([]);
@@ -32,20 +34,39 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
   useEffect(() => {
     const topbar = document.querySelector('.topbar');
     if (!topbar) return;
+    const toolbar = document.querySelector('.toolbar');
     const sync = () => {
       const h = `${(topbar as HTMLElement).offsetHeight}px`;
       document.documentElement.style.setProperty('--toolbar-h', h);
       document.documentElement.style.setProperty('--topbar-h', h);
+      // 桌面端搜索工具栏也是吸顶的，锚点跳转要同时避开顶栏和工具栏。
+      const stickyToolbar =
+        toolbar && getComputedStyle(toolbar).position === 'sticky'
+          ? (toolbar as HTMLElement).offsetHeight
+          : 0;
+      document.documentElement.style.setProperty(
+        '--anchor-offset',
+        `${(topbar as HTMLElement).offsetHeight + stickyToolbar}px`,
+      );
     };
     sync();
     window.addEventListener('resize', sync);
-    return () => window.removeEventListener('resize', sync);
+    const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(sync) : null;
+    if (ro) {
+      ro.observe(topbar);
+      if (toolbar) ro.observe(toolbar);
+    }
+    return () => {
+      window.removeEventListener('resize', sync);
+      ro?.disconnect();
+    };
   }, []);
 
   // scrollspy
   useEffect(() => {
     const main = document.querySelector('main');
     if (!main) return;
+    const total = groups.reduce((n, g) => n + g.items.reduce((m, i) => m + i.count, 0), 0);
     const spy = new IntersectionObserver(
       (entries) => {
         entries.forEach((en) => {
@@ -58,11 +79,18 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
     // 搜索过滤会让分类区块增删，重新挂观察；当前高亮对应区块被筛掉时清空。
     const sync = () => {
       const ids = new Set<number>();
+      const counts: Record<number, number> = {};
+      let cards = 0;
       main.querySelectorAll<HTMLElement>('section[id^="cat-"]').forEach((sec) => {
         spy.observe(sec);
-        ids.add(Number(sec.id.replace('cat-', '')));
+        const idx = Number(sec.id.replace('cat-', ''));
+        ids.add(idx);
+        const n = sec.querySelectorAll('.card').length;
+        counts[idx] = n;
+        cards += n;
       });
       setActive((cur) => (cur != null && !ids.has(cur) ? null : cur));
+      setLive(cards === total ? null : counts);
     };
     sync();
     const mo = new MutationObserver(sync);
@@ -71,7 +99,7 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
       spy.disconnect();
       mo.disconnect();
     };
-  }, []);
+  }, [groups]);
 
   // 点击外部 / Esc 关闭；窗口变宽回桌面时收起移动面板
   useEffect(() => {
@@ -106,8 +134,11 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
       ? ''
       : groups.flatMap((g) => g.items).find((i) => i.idx === active)?.label || '';
 
+  const countOf = (item: NavItem) => (live ? (live[item.idx] ?? 0) : item.count);
+  const enabledItems = (gi: number) => groups[gi].items.filter((i) => countOf(i) > 0);
   const focusItem = (gi: number, ii: number) => {
-    const items = groups[gi].items;
+    const items = enabledItems(gi);
+    if (!items.length) return;
     const item = items[(ii + items.length) % items.length];
     itemRefs.current.get(`${gi}-${item.idx}`)?.focus();
   };
@@ -141,6 +172,8 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
         {groups.map((g, gi) => {
           const open = openGroup === gi;
           const groupActive = g.items.some((i) => i.idx === active);
+          const items = enabledItems(gi);
+          const groupOff = items.length === 0;
           return (
             <div
               key={g.label}
@@ -159,7 +192,7 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
             >
               <button
                 type="button"
-                className={`cat-btn${groupActive ? ' active' : ''}`}
+                className={`cat-btn${groupActive ? ' active' : ''}${groupOff ? ' off' : ''}`}
                 ref={(el) => {
                   btnRefs.current[gi] = el;
                 }}
@@ -185,45 +218,56 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
                 </span>
               </button>
               <div className="cat-menu" role="menu" aria-label={g.label}>
-                {g.items.map((item, ii) => (
-                  <a
-                    key={item.idx}
-                    role="menuitem"
-                    href={`#cat-${item.idx}`}
-                    ref={(el) => {
-                      if (el) itemRefs.current.set(`${gi}-${item.idx}`, el);
-                    }}
-                    className={active === item.idx ? 'active' : undefined}
-                    aria-current={active === item.idx ? 'true' : undefined}
-                    onClick={() => {
-                      setActive(item.idx);
-                      setOpenGroup(null);
-                      setPanelOpen(false);
-                    }}
-                    onKeyDown={(e) => {
-                      if (e.key === 'ArrowDown') {
-                        e.preventDefault();
-                        focusItem(gi, ii + 1);
-                      }
-                      if (e.key === 'ArrowUp') {
-                        e.preventDefault();
-                        focusItem(gi, ii - 1);
-                      }
-                      if (e.key === 'Home') {
-                        e.preventDefault();
-                        focusItem(gi, 0);
-                      }
-                      if (e.key === 'End') {
-                        e.preventDefault();
-                        focusItem(gi, g.items.length - 1);
-                      }
-                      if (e.key === 'Tab') setOpenGroup(null);
-                    }}
-                  >
-                    {item.sub}
-                    <small>{item.count}</small>
-                  </a>
-                ))}
+                {g.items.map((item) => {
+                  const n = countOf(item);
+                  if (n === 0)
+                    return (
+                      <span key={item.idx} className="cat-off" aria-disabled="true">
+                        {item.sub}
+                        <small>0</small>
+                      </span>
+                    );
+                  const ii = items.indexOf(item);
+                  return (
+                    <a
+                      key={item.idx}
+                      role="menuitem"
+                      href={`#cat-${item.idx}`}
+                      ref={(el) => {
+                        if (el) itemRefs.current.set(`${gi}-${item.idx}`, el);
+                      }}
+                      className={active === item.idx ? 'active' : undefined}
+                      aria-current={active === item.idx ? 'true' : undefined}
+                      onClick={() => {
+                        setActive(item.idx);
+                        setOpenGroup(null);
+                        setPanelOpen(false);
+                      }}
+                      onKeyDown={(e) => {
+                        if (e.key === 'ArrowDown') {
+                          e.preventDefault();
+                          focusItem(gi, ii + 1);
+                        }
+                        if (e.key === 'ArrowUp') {
+                          e.preventDefault();
+                          focusItem(gi, ii - 1);
+                        }
+                        if (e.key === 'Home') {
+                          e.preventDefault();
+                          focusItem(gi, 0);
+                        }
+                        if (e.key === 'End') {
+                          e.preventDefault();
+                          focusItem(gi, items.length - 1);
+                        }
+                        if (e.key === 'Tab') setOpenGroup(null);
+                      }}
+                    >
+                      {item.sub}
+                      <small>{n}</small>
+                    </a>
+                  );
+                })}
               </div>
             </div>
           );

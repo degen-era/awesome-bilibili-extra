@@ -115,6 +115,23 @@ export default function ProjectList({
   const [query, setQuery] = useState('');
   const [sort, setSort] = useState<SortKey>('default');
   const restored = useRef(false);
+  const searchRef = useRef<HTMLInputElement>(null);
+  // 按 / 直接聚焦搜索框；正在输入或按住修饰键时不拦截。
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+      const t = e.target as HTMLElement | null;
+      if (
+        t &&
+        (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)
+      )
+        return;
+      e.preventDefault();
+      searchRef.current?.focus();
+    };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, []);
   // 首屏从 ?q= 与 ?sort= 恢复筛选，刷新、分享链接、后退都能回到同一结果。
   useEffect(() => {
     const sp = new URLSearchParams(window.location.search);
@@ -163,6 +180,7 @@ export default function ProjectList({
         <div className="search-row">
           <input
             id="search"
+            ref={searchRef}
             type="search"
             placeholder="搜项目名、用途、语言或作者，如：下载、直播、Rust…"
             aria-label="搜索项目"
