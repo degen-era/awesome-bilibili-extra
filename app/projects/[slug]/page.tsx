@@ -285,6 +285,21 @@ export default async function ProjectPage({
             dangerouslySetInnerHTML={{ __html: summaryHtml }}
           />
         )}
+        {buttons.length > 0 && (
+          <div className="ext-links head-actions">
+            {buttons.map((b) => (
+              <Button
+                key={`head-${b.href}${b.label}`}
+                label={b.label}
+                href={b.href}
+                target="_blank"
+                rel="noopener"
+                variant={b.primary ? 'primary' : 'secondary'}
+                size="lg"
+              />
+            ))}
+          </div>
+        )}
         {!showcase && facts}
         {showcase ? (
           media[0] && <Screenshot src={media[0]} caption={showcase.captions[0]} primary />
@@ -393,7 +408,11 @@ export default async function ProjectPage({
       )}
       <footer>
         <a href="/">← 回清单</a> · 这里的数据抓自原项目，定期刷新 · 使用前请看{' '}
-        <a href="https://github.com/degen-era/awesome-bilibili-extra/blob/main/USAGE.md">
+        <a
+          href="https://github.com/degen-era/awesome-bilibili-extra/blob/main/USAGE.md"
+          target="_blank"
+          rel="noopener"
+        >
           负责任使用条款
         </a>
       </footer>

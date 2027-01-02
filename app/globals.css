@@ -215,6 +215,12 @@ figure.media-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:.55re
     box-shadow:0 -4px 18px rgba(0,0,0,.12)}
   .mobile-cta ~ footer{padding-bottom:calc(5.4rem + env(safe-area-inset-bottom))}
 }
+/* 桌面端没有底部固定按钮条，把下载/仓库入口提到标题下方；窄屏交给固定按钮条。 */
+.ext-links.head-actions{display:none}
+@media(min-width:821px){
+  .ext-links.head-actions{display:flex;margin:.15rem 0 1.15rem}
+  .head-actions a{margin:0}
+}
 @media(max-width:640px){
   header{padding:1.25rem .9rem .6rem}h1{font-size:1.45rem}
   .toolbar{padding-left:.75rem;padding-right:.75rem}
@@ -226,6 +232,7 @@ figure.media-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:.55re
   .crumb a{display:inline-flex;align-items:center;min-height:44px}
   .thumbs button{width:104px}
   footer{padding:1.5rem .9rem calc(1.5rem + env(safe-area-inset-bottom))}
+  footer a{display:inline-flex;align-items:center;min-height:44px;padding-top:0;padding-bottom:0}
 }
 .skip{position:absolute;left:-9999px;top:0;z-index:50;background:var(--card);color:var(--fg);padding:.6rem 1rem;border-radius:0 0 var(--radius-el) 0}
 .skip:focus{left:0}
@@ -358,7 +365,7 @@ figure.media-fig img.main-img.contain{object-fit:contain;padding:1.5rem;backgrou
 
 /* ---- 打印：去掉界面外壳，只留正文与卡片 ---- */
 @media print{
-  .topbar,.toolbar,.mobile-cta,.skip,.readme-toggle,.clear-q,.next-list .arr,.copy-btn{display:none!important}
+  .topbar,.toolbar,.mobile-cta,.head-actions,.skip,.readme-toggle,.clear-q,.next-list .arr,.copy-btn{display:none!important}
   .code-bar{display:none}
   .topbar,.toolbar{position:static}
   body{background:#fff}
