@@ -19,6 +19,10 @@ export interface NavGroup {
 export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
   const [panelOpen, setPanelOpen] = useState(false);
   const [openGroup, setOpenGroup] = useState<number | null>(null);
+  // 桌面端悬停展开后紧接着点击时，点击应保持展开而不是立刻收起。
+  const hoverOpened = useRef<number | null>(null);
+  // 用键盘打开分组后要聚焦第一项；等菜单真正展开（可见）后再聚焦。
+  const pendingFocus = useRef<number | null>(null);
   const [active, setActive] = useState<number | null>(null);
   // 搜索过滤后各分类的当前命中数；null 表示未过滤，用构建期数量。
   const [live, setLive] = useState<Record<number, number> | null>(null);
@@ -111,6 +115,7 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
     };
     const onKey = (e: KeyboardEvent) => {
       if (e.key !== 'Escape') return;
+      hoverOpened.current = null;
       setPanelOpen(false);
       if (openGroup != null) btnRefs.current[openGroup]?.focus();
       else if (isMobile()) toggleRef.current?.focus();
@@ -126,6 +131,21 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
       document.removeEventListener('click', onClick);
       document.removeEventListener('keydown', onKey);
       window.removeEventListener('resize', onResize);
+    };
+  }, [openGroup]);
+
+  useEffect(() => {
+    if (openGroup == null || pendingFocus.current !== openGroup) return;
+    pendingFocus.current = null;
+    const gi = openGroup;
+    // 等菜单从 visibility:hidden 切到可见（样式生效）后再聚焦。
+    let raf2 = 0;
+    const raf = requestAnimationFrame(() => {
+      raf2 = requestAnimationFrame(() => focusItem(gi, 0));
+    });
+    return () => {
+      cancelAnimationFrame(raf);
+      cancelAnimationFrame(raf2);
     };
   }, [openGroup]);
 
@@ -179,15 +199,20 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
               key={g.label}
               className={`cat-group${open ? ' open' : ''}`}
               onPointerEnter={(e) => {
-                if (e.pointerType === 'mouse' && !isMobile()) setOpenGroup(gi);
+                if (e.pointerType === 'mouse' && !isMobile()) {
+                  hoverOpened.current = gi;
+                  setOpenGroup(gi);
+                }
               }}
               onPointerLeave={(e) => {
                 if (
                   e.pointerType === 'mouse' &&
                   !isMobile() &&
                   !(e.currentTarget as HTMLElement).contains(document.activeElement)
-                )
+                ) {
+                  hoverOpened.current = null;
                   setOpenGroup(null);
+                }
               }}
             >
               <button
@@ -198,12 +223,20 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
                 }}
                 aria-haspopup="true"
                 aria-expanded={open}
-                onClick={() => setOpenGroup(open ? null : gi)}
+                onClick={() => {
+                  if (hoverOpened.current === gi) {
+                    hoverOpened.current = null;
+                    setOpenGroup(gi);
+                    return;
+                  }
+                  setOpenGroup(open ? null : gi);
+                }}
                 onKeyDown={(e) => {
                   if (e.key === 'ArrowDown') {
                     e.preventDefault();
+                    hoverOpened.current = null;
+                    pendingFocus.current = gi;
                     setOpenGroup(gi);
-                    focusItem(gi, 0);
                   }
                   if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
                     e.preventDefault();

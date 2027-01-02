@@ -73,12 +73,12 @@ h2 small{color:var(--muted);font-weight:normal;font-size:.9rem}
 .card .body{padding:1rem 1.1rem;flex:1;display:flex;flex-direction:column}
 .card .say{margin:0 0 .7rem;font-size:1.02rem;line-height:1.65;color:var(--fg);flex:1}
 .card h3{margin:0 0 .35rem;font-size:.92rem;word-break:break-all}
-.card h3 a{color:var(--fg);display:inline-block;padding:.5rem 0;margin:-.5rem 0}.card h3 a:hover{color:var(--accent-ink)}
+.card h3 a{color:var(--fg);display:block;padding:.4rem 0;margin:0}.card h3 a:hover{color:var(--accent-ink)}
 .card .meta{margin-top:auto}
 .chip{display:inline-flex;align-items:center;gap:.25rem;background:var(--color-background-muted,var(--bg));border:1px solid var(--border);border-radius:999px;padding:.08rem .55rem;font-size:.75rem;margin:0 .3rem .3rem 0;color:var(--muted)}
 .src{font-size:.75rem;color:var(--accent-ink);font-weight:600}
 footer{text-align:center;color:var(--muted);padding:2rem 1rem;font-size:.85rem}
-footer a{display:inline-block;padding:.55rem .3rem;margin:-.55rem 0}
+footer a{display:inline-block;padding:.4rem .35rem;margin:0}
 .stale-banner{background:var(--card);border:1px solid var(--accent);border-left:6px solid var(--accent);border-radius:10px;padding:.9rem 1.1rem;margin:0 0 1.25rem;line-height:1.7}
 /* ≤860px（窄窗口/平板/移动）：「分类」按钮展开下拉面板，分组手风琴，触摸目标 ≥44px。
    面板改相对顶栏定位，避免被只有按钮宽的 .nav-wrap 裁成一条缝。 */
@@ -141,7 +141,7 @@ figure.media-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:.55re
 /* ---- 详情页 README（GitHub 渲染 HTML 的站内版式） ---- */
 .readme-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 .article h2.chap.readme-title{margin-bottom:.4rem}
-.readme-src{font-size:.9rem;white-space:nowrap}
+.readme-src{font-size:.9rem;white-space:nowrap;display:inline-block;padding:.4rem 0}
 .readme-toggle{display:inline-flex;align-items:center;min-height:44px;padding:.55rem 1rem;
   border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--fg);
   font:inherit;font-weight:600;cursor:pointer}
@@ -164,6 +164,7 @@ figure.media-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:.55re
 .readme-body li>ul,.readme-body li>ol{margin:.25rem 0}
 .readme-body blockquote{margin:.8rem 0;padding:.2rem 1rem;border-left:4px solid var(--border-strong);color:var(--muted)}
 .readme-body hr{border:none;border-top:1px solid var(--border);margin:1.4rem 0}
+.readme-body a:has(> img:only-child){display:inline-block;padding:.2rem 0}
 .readme-body code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;
   background:var(--color-background-muted,var(--bg));border:1px solid var(--border);
   border-radius:6px;padding:.08em .35em;overflow-wrap:break-word}
