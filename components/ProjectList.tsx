@@ -1,41 +1,89 @@
 'use client';
 
 // 列表页搜索 + 分类分组卡片。数据只含在架项目的精简字段（构建期传入），
-// 首屏由静态导出预渲染全部卡片，hydration 后搜索即时过滤。
+// 首屏由静态导出预渲染全部卡片，hydration 后搜索即时过滤、分类内可切换排序。
 import { useMemo, useState } from 'react';
 import { Card } from '@astryxdesign/core/Card';
 import { Badge } from '@astryxdesign/core/Badge';
 import type { Category, ListItem } from '../lib/projects';
-import { fmtNum, iconSvg } from '../lib/format';
+import { fmtNum, iconSvg, isLogoLike } from '../lib/format';
 
-function Thumb({ item }: { item: ListItem }) {
-  const [failed, setFailed] = useState(false);
-  if (!item.hero || failed)
-    return <div className="thumb-ph">{item.name.slice(0, 1).toUpperCase()}</div>;
+type SortKey = 'default' | 'stars' | 'updated' | 'name';
+
+const SORTS: [SortKey, string][] = [
+  ['default', '默认'],
+  ['stars', 'Star 最多'],
+  ['updated', '最近更新'],
+  ['name', '名称'],
+];
+
+// 搜索框下的快捷词：点一下等于把词填进搜索框，再点一次取消。
+const KEYWORDS = ['下载', '直播', '客户端', 'AI', '弹幕', '广告'];
+
+function searchText(item: ListItem) {
+  return [
+    item.name,
+    item.description,
+    item.link,
+    item.categoryLabel,
+    item.lang,
+    item.author,
+    ...(item.tags || []),
+    ...(item.icons || []),
+  ]
+    .filter(Boolean)
+    .join(' ')
+    .toLowerCase();
+}
+
+function sortEntries(entries: ListItem[], sort: SortKey) {
+  if (sort === 'default') return entries;
+  const list = [...entries];
+  if (sort === 'name') return list.sort((a, b) => a.name.localeCompare(b.name, 'zh-Hans-CN'));
+  if (sort === 'stars')
+    return list.sort(
+      (a, b) => (b.stars ?? -1) - (a.stars ?? -1) || a.name.localeCompare(b.name, 'zh-Hans-CN'),
+    );
+  return list.sort(
+    (a, b) =>
+      (b.updated || '').localeCompare(a.updated || '') || a.name.localeCompare(b.name, 'zh-Hans-CN'),
+  );
+}
+
+function Thumb({ item, onFail }: { item: ListItem; onFail: () => void }) {
   return (
     // 外链截图域名各异，静态导出不走图片优化
     // eslint-disable-next-line @next/next/no-img-element
     <img
-      className="thumb"
-      src={item.hero}
+      className={`thumb${isLogoLike(item.hero) ? ' contain' : ''}`}
+      src={item.hero || ''}
       alt=""
       loading="lazy"
       decoding="async"
-      onError={() => setFailed(true)}
+      onError={onFail}
     />
   );
 }
 
 function ProjectCard({ item }: { item: ListItem }) {
+  const [failed, setFailed] = useState(false);
+  const hasHero = !!item.hero && !failed;
+  const href = `/projects/${item.slug}/`;
   return (
-    <Card className="card" padding={0}>
-      <a href={`/projects/${item.slug}/`}>
-        <Thumb item={item} />
-      </a>
+    <Card className={`card${hasHero ? '' : ' no-hero'}`} padding={0}>
+      {hasHero ? (
+        <a href={href} tabIndex={-1} aria-hidden="true">
+          <Thumb item={item} onFail={() => setFailed(true)} />
+        </a>
+      ) : (
+        <span className="card-av" aria-hidden="true">
+          {item.name.slice(0, 1).toUpperCase()}
+        </span>
+      )}
       <div className="body">
         <p className="say">{item.description}</p>
         <h3>
-          <a href={`/projects/${item.slug}/`}>{item.name}</a>
+          <a href={href}>{item.name}</a>
         </h3>
         <div className="meta">
           {item.icons.map((icon) => {
@@ -51,9 +99,7 @@ function ProjectCard({ item }: { item: ListItem }) {
             );
           })}
           <Badge label={item.from} variant="pink" />
-          {item.stars != null && (
-            <span className="src">★ {fmtNum(item.stars)}</span>
-          )}
+          {item.stars != null && <span className="src">★ {fmtNum(item.stars)}</span>}
         </div>
       </div>
     </Card>
@@ -68,40 +114,80 @@ export default function ProjectList({
   items: ListItem[];
 }) {
   const [query, setQuery] = useState('');
+  const [sort, setSort] = useState<SortKey>('default');
   const q = query.trim().toLowerCase();
+
+  const indexed = useMemo(
+    () => items.map((item) => ({ item, text: searchText(item) })),
+    [items],
+  );
+
   const sections = useMemo(
     () =>
-      cats.map((c, idx) => ({
-        cat: c,
-        idx,
-        entries: items.filter(
-          (p) =>
-            p.category === c.id &&
-            (!q ||
-              `${p.name} ${p.description} ${p.link} ${p.tags.join(' ')}`
-                .toLowerCase()
-                .includes(q)),
-        ),
-      })),
-    [cats, items, q],
+      cats.map((c, idx) => {
+        const entries = indexed
+          .filter(({ item, text }) => item.category === c.id && (!q || text.includes(q)))
+          .map(({ item }) => item);
+        return { cat: c, idx, entries: sortEntries(entries, sort) };
+      }),
+    [cats, indexed, q, sort],
   );
-  const anyVisible = sections.some((s) => s.entries.length);
+  const shown = sections.reduce((n, s) => n + s.entries.length, 0);
+  const anyVisible = shown > 0;
 
   return (
     <>
       <div className="toolbar">
-        <input
-          id="search"
-          type="search"
-          placeholder="搜一下：下载、去广告、直播…"
-          aria-label="搜索项目"
-          enterKeyHint="search"
-          autoComplete="off"
-          autoCapitalize="none"
-          spellCheck={false}
-          value={query}
-          onChange={(e) => setQuery(e.target.value)}
-        />
+        <div className="search-row">
+          <input
+            id="search"
+            type="search"
+            placeholder="搜项目名、用途、语言或作者，如：下载、直播、Rust…"
+            aria-label="搜索项目"
+            enterKeyHint="search"
+            autoComplete="off"
+            autoCapitalize="none"
+            spellCheck={false}
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+          />
+        </div>
+        <div className="filter-row">
+          <div className="keywords" aria-label="快捷搜索">
+            {KEYWORDS.map((k) => (
+              <button
+                key={k}
+                type="button"
+                className={`kw${query === k ? ' on' : ''}`}
+                aria-pressed={query === k}
+                onClick={() => setQuery((cur) => (cur === k ? '' : k))}
+              >
+                {k}
+              </button>
+            ))}
+          </div>
+          <div className="sort" role="group" aria-label="排序方式">
+            {SORTS.map(([key, label]) => (
+              <button
+                key={key}
+                type="button"
+                className={`sort-btn${sort === key ? ' on' : ''}`}
+                aria-pressed={sort === key}
+                onClick={() => setSort(key)}
+              >
+                {label}
+              </button>
+            ))}
+          </div>
+        </div>
+        {q && (
+          <p className="search-stat" role="status">
+            找到 {shown} 个和「{query.trim()}」相关的项目
+            <button type="button" className="clear-q" onClick={() => setQuery('')}>
+              清空
+            </button>
+          </p>
+        )}
       </div>
       <main id="main">
         {sections.map(
@@ -119,7 +205,9 @@ export default function ProjectList({
               </section>
             ),
         )}
-        {!anyVisible && <p>没搜到。换个词试试，或者清掉搜索翻分类。</p>}
+        {!anyVisible && (
+          <p className="empty-hint">没搜到「{query.trim()}」。换个词试试，或者点「清空」翻分类。</p>
+        )}
       </main>
     </>
   );

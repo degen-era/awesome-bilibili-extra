@@ -32,11 +32,11 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
   useEffect(() => {
     const topbar = document.querySelector('.topbar');
     if (!topbar) return;
-    const sync = () =>
-      document.documentElement.style.setProperty(
-        '--toolbar-h',
-        `${(topbar as HTMLElement).offsetHeight}px`,
-      );
+    const sync = () => {
+      const h = `${(topbar as HTMLElement).offsetHeight}px`;
+      document.documentElement.style.setProperty('--toolbar-h', h);
+      document.documentElement.style.setProperty('--topbar-h', h);
+    };
     sync();
     window.addEventListener('resize', sync);
     return () => window.removeEventListener('resize', sync);

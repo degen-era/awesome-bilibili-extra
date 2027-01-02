@@ -9,6 +9,7 @@ on:
       - 'src/validate-projects.js'
       - 'src/release-changelog.js'
       - 'test/release-changelog.test.js'
+      - 'test/markdown.test.mjs'
       - 'app/**'
       - 'components/**'
       - 'lib/**'
@@ -26,6 +27,7 @@ on:
       - 'src/validate-projects.js'
       - 'src/release-changelog.js'
       - 'test/release-changelog.test.js'
+      - 'test/markdown.test.mjs'
       - 'app/**'
       - 'components/**'
       - 'lib/**'
@@ -47,6 +49,6 @@ jobs:
         with:
           node-version: '22'
       - run: npm ci --ignore-scripts --no-audit
-      - run: node --test test/release-changelog.test.js
+      - run: node --test test/release-changelog.test.js test/markdown.test.mjs
       - run: node src/validate-projects.js
       - run: npm run build-site

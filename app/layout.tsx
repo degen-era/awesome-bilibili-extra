@@ -8,6 +8,8 @@ import { SITE } from '../lib/projects';
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: 'Awesome Bilibili Extra · 在线清单',
+  manifest: '/manifest.webmanifest',
+  appleWebApp: { title: 'Awesome Bilibili Extra', capable: true },
   openGraph: { type: 'website', siteName: 'Awesome Bilibili Extra' },
   twitter: { card: 'summary_large_image' },
 };
