@@ -171,6 +171,8 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
         aria-haspopup="true"
         aria-expanded={panelOpen}
         aria-controls="catNav"
+        // 窄屏上按钮只显示分类名（如「开发」），给读屏和语音控制补回「分类」上下文。
+        aria-label={activeLabel ? `分类：${activeLabel}` : '分类'}
         onClick={() => {
           setPanelOpen((o) => !o);
           if (panelOpen) setOpenGroup(null);
