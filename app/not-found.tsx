@@ -44,9 +44,15 @@ export default function NotFound() {
       </main>
       <footer>
         <a href="/">← 回清单</a> · 数据在{' '}
-        <a href="https://github.com/degen-era/awesome-bilibili-extra">GitHub 仓库</a>{' '}
+        <a href="https://github.com/degen-era/awesome-bilibili-extra" target="_blank" rel="noopener">
+          GitHub 仓库
+        </a>{' '}
         里 · 使用前请看{' '}
-        <a href="https://github.com/degen-era/awesome-bilibili-extra/blob/main/USAGE.md">
+        <a
+          href="https://github.com/degen-era/awesome-bilibili-extra/blob/main/USAGE.md"
+          target="_blank"
+          rel="noopener"
+        >
           负责任使用条款
         </a>
       </footer>
