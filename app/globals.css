@@ -305,6 +305,7 @@ header h1{color:var(--fg)}
 .md table{border-collapse:collapse;font-size:.92rem;line-height:1.6;min-width:60%}
 .md th,.md td{border:1px solid var(--border);padding:.45rem .7rem;text-align:left;vertical-align:top}
 .md th{background:var(--color-background-muted,var(--bg));font-weight:600;white-space:nowrap}
+.md th:first-child,.md td:first-child{min-width:6.2em}
 .md-alert{display:flex;gap:.6rem;align-items:flex-start;margin:.85rem 0;padding:.7rem .95rem;border-radius:10px;
   border:1px solid var(--border);border-left:4px solid var(--muted);background:var(--card);line-height:1.7}
 .md-alert-title{flex:none;font-size:.85rem;padding:.05rem .5rem;border-radius:6px;background:var(--color-background-muted,var(--bg));white-space:nowrap}

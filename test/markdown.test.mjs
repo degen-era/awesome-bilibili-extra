@@ -116,6 +116,12 @@ test('不保留任何事件属性或 style 属性', async () => {
   assert.ok(!/\sstyle=/i.test(html));
 });
 
+test('空表头改成普通单元格，避免屏幕阅读器念出空白列名', async () => {
+  const html = await renderMarkdown('| | 2.x | 3.0 | | --- | --- | --- | | 核心 | 旧 | 新 |');
+  assert.ok(html.includes('<td></td>'));
+  assert.ok(!/<th>\s*<\/th>/.test(html));
+  assert.ok(html.includes('<th>2.x</th>'));
+});
 test('代码块与表格滚动容器可用键盘聚焦', async () => {
   const html = await renderMarkdown('```bash\ndocker run --restart=always -v ~/config.yml:/etc/bililive-go/config.yml ghcr.io/chigusa/bililive-go\n```');
   assert.ok(html.includes('<pre tabindex="0"><code>'));
