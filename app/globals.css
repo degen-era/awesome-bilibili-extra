@@ -185,7 +185,8 @@ figure.media-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:.55re
 .ext-links a:not(.astryx-button):hover{border-color:var(--ink)}
 @media(max-width:768px){
   .topbar{padding-left:.9rem;padding-right:.9rem}
-  .topbar .gh{display:none}
+  .topbar:has(#catNav) .gh{display:none}
+  .topbar:not(:has(#catNav)) .gh{display:inline-flex;align-items:center;min-height:44px}
   header{padding:2rem 1rem 1.2rem}
   .toolbar{padding-left:1rem;padding-right:1rem}
   main{padding:0 1rem 2.5rem}
@@ -211,7 +212,7 @@ figure.media-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:.55re
   .card .body{padding:.8rem .9rem}
   .crumb{line-height:1.7}
   .crumb a{display:inline-flex;align-items:center;min-height:44px}
-  .thumbs img{width:104px}
+  .thumbs button{width:104px}
   table.meta th{width:5.4rem}
   footer{padding:1.5rem .9rem calc(1.5rem + env(safe-area-inset-bottom))}
 }
@@ -323,4 +324,16 @@ figure.media-fig img.main-img.contain{object-fit:contain;padding:1.5rem;backgrou
 }
 @media(max-width:420px){
   .mobile-cta .astryx-button:last-child:not(:first-child){flex:0 0 auto;max-width:38%;min-width:0;padding-left:.7rem;padding-right:.7rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}
+
+/* ---- 打印：去掉界面外壳，只留正文与卡片 ---- */
+@media print{
+  .topbar,.toolbar,.mobile-cta,.skip,.readme-toggle,.clear-q,.next-list .arr{display:none!important}
+  .topbar,.toolbar{position:static}
+  body{background:#fff}
+  section{content-visibility:visible;contain-intrinsic-size:auto;scroll-margin-top:0}
+  .card,.article,.next-list a{break-inside:avoid}
+  .card:hover{transform:none;box-shadow:none}
+  .article{padding-bottom:0}
+  footer{padding:1rem 0}
 }
