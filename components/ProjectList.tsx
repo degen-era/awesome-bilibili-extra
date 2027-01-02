@@ -255,7 +255,14 @@ export default function ProjectList({
         {q && (
           <p className="search-stat">
             找到 {shown} 个和「{query.trim()}」相关的项目
-            <button type="button" className="clear-q" onClick={() => setQuery('')}>
+            <button
+              type="button"
+              className="clear-q"
+              onClick={() => {
+                setQuery('');
+                searchRef.current?.focus();
+              }}
+            >
               清空
             </button>
           </p>
@@ -265,7 +272,7 @@ export default function ProjectList({
         {sections.map(
           ({ cat, idx, entries }) =>
             entries.length > 0 && (
-              <section key={cat.id} id={`cat-${idx}`}>
+              <section key={cat.id} id={`cat-${idx}`} tabIndex={-1}>
                 <h2>
                   {cat.label} <small>{entries.length} 个</small>
                 </h2>

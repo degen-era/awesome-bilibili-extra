@@ -45,6 +45,8 @@ export async function generateMetadata({
     alternates: { canonical: pageUrl },
     robots: p.stale ? { index: false } : undefined,
     openGraph: {
+      type: 'website',
+      siteName: 'Awesome Bilibili Extra',
       title,
       description: p.description,
       url: pageUrl,
@@ -53,6 +55,12 @@ export async function generateMetadata({
     twitter: { title, description: p.description, images: [{ url: ogImage, alt: `${p.name} 预览图` }] },
   };
 }
+
+const STATUS_LABEL: Record<string, string> = {
+  active: '活跃',
+  archived: '已归档',
+  deprecated: '已弃用',
+};
 
 interface ExtButton {
   label: string;
@@ -187,7 +195,7 @@ export default async function ProjectPage({
         ]
       : []),
     ...(st.author ? [['作者', st.author] as [string, React.ReactNode]] : []),
-    ['状态', p.status],
+    ['项目状态', STATUS_LABEL[p.status] || p.status],
     ['在清单里', p.stale ? `已隐藏（超过 ${STALE_DAYS} 天没更新）` : '显示中'],
     ...(p.addedAt ? [['收录日期', p.addedAt] as [string, React.ReactNode]] : []),
     ...(d.fetchedAt ? [['数据更新', d.fetchedAt] as [string, React.ReactNode]] : []),

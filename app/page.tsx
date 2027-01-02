@@ -22,6 +22,8 @@ export const metadata: Metadata = {
   description: listDesc,
   alternates: { canonical: `${SITE}/` },
   openGraph: {
+    type: 'website',
+    siteName: 'Awesome Bilibili Extra',
     title: 'Awesome Bilibili Extra · 在线清单',
     description: listDesc,
     url: `${SITE}/`,
