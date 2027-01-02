@@ -335,6 +335,8 @@ figure.media-fig img.main-img.contain{object-fit:contain;padding:1.5rem;backgrou
   .mobile-cta .astryx-button:last-child:not(:first-child){flex:0 0 auto;padding-left:.9rem;padding-right:.9rem}
   /* 触摸目标放大到 44px，清空按钮用内边距撑高、负外边距抵消占位 */
   .kw,.sort-btn{min-height:44px;padding-left:.85rem;padding-right:.85rem}
+  /* 快捷词收窄左右留白，375px 宽时六个词一行放得下，不再把「广告」挤到第二行 */
+  .kw{padding-left:.62rem;padding-right:.62rem}
   .clear-q{display:inline-flex;align-items:center;min-height:44px;padding:0 .45rem;margin:0 -.45rem}
   .readme-retry{display:inline-flex;align-items:center;min-height:44px;padding:0 .35rem;margin:0 -.35rem}
 }
