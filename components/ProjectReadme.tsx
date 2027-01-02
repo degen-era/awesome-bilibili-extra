@@ -20,6 +20,17 @@ function adaptReadmeHtml(html: string, repo: string, knownPath?: string): string
   root.querySelectorAll(STRIP_TAGS).forEach((el) => el.remove());
   // 标题旁的锚点图标链接在站内没意义，去掉。
   root.querySelectorAll('a.anchor').forEach((el) => el.remove());
+  // README 常写 <a name="readme-top"></a> 或 <a id="xxx"></a> 当锚点，正文里的
+  // 「回到顶部」「跳到某节」靠它定位。这类空 a 会被后面的空链接清理删掉，先把
+  // 它的 name/id 挪到空 span 上保住跳转目标（链接重写时按 user-content- 前缀对齐）。
+  root.querySelectorAll('a[name], a[id]').forEach((a) => {
+    if ((a.textContent || '').trim() || a.querySelector('img, svg, picture, video')) return;
+    const id = a.getAttribute('name') || a.getAttribute('id') || '';
+    if (!id) return;
+    const span = doc.createElement('span');
+    span.id = `user-content-${id}`;
+    a.replaceWith(span);
+  });
   // 给标题生成 GitHub 风格的锚点 id，文内目录里的 #锚点 才能跳转。
   const slugify = (text: string) =>
     (text || '')
@@ -34,7 +45,10 @@ function adaptReadmeHtml(html: string, repo: string, knownPath?: string): string
   root.querySelectorAll('h1, h2, h3, h4, h5, h6').forEach((h) => {
     const base = slugify(h.textContent || '');
     if (!base) return;
-    const n = slugCount.get(base) || 0;
+    // 上面挪过来的锚点 span 已经占了某个 id 时，标题顺延编号，避免重复 id。
+    let n = slugCount.get(base) || 0;
+    while (root.querySelector(`[id="user-content-${CSS.escape(n ? `${base}-${n}` : base)}"]`))
+      n += 1;
     slugCount.set(base, n + 1);
     const id = `user-content-${n ? `${base}-${n}` : base}`;
     h.id = id;
@@ -223,7 +237,7 @@ const RAW_CANDIDATES = [
   '.github/README.md',
   'docs/README.md',
 ];
-const CACHE_PREFIX = 'readme:v9:';
+const CACHE_PREFIX = 'readme:v10:';
 const CACHE_TTL = 7 * 86400e3;
 
 function readCache(repo: string): string | null {
