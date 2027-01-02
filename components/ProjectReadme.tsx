@@ -99,6 +99,28 @@ function adaptReadmeHtml(html: string, repo: string, knownPath?: string): string
     img.removeAttribute('srcset');
     img.setAttribute('loading', 'lazy');
     img.setAttribute('decoding', 'async');
+    // 原 README 里常见的无 alt 图片（徽章、头像、logo）补上空 alt，避免屏幕阅读器读出文件名。
+    if (!img.hasAttribute('alt')) img.setAttribute('alt', '');
+  });
+  // 只包了一张图片、又没有文字的链接（如作者头像墙）需要可读名称。
+  root.querySelectorAll('a[href]').forEach((a) => {
+    if (a.getAttribute('aria-label') || (a.textContent || '').trim()) return;
+    const img = a.querySelector('img');
+    if (!img) return;
+    const alt = (img.getAttribute('alt') || '').trim();
+    if (alt) return;
+    const href = a.getAttribute('href') || '';
+    const ghUser = href.match(/^https?:\/\/github\.com\/([\w.-]+)\/?$/i);
+    if (ghUser) a.setAttribute('aria-label', `@${ghUser[1]}`);
+    else a.setAttribute('aria-label', '查看图片');
+  });
+  // 任务列表的勾选框是只读的，补上名称，屏幕阅读器才知道勾的是哪一项。
+  root.querySelectorAll('input[type="checkbox"]').forEach((box) => {
+    if (box.hasAttribute('aria-label') || box.hasAttribute('aria-labelledby')) return;
+    const li = box.closest('li');
+    const text = (li?.textContent || '').replace(/\s+/g, ' ').trim();
+    box.setAttribute('aria-label', text || '任务项');
+    box.setAttribute('disabled', '');
   });
   root.querySelectorAll('source').forEach((s) => s.removeAttribute('srcset'));
   root.querySelectorAll('video[src]').forEach((v) => {
@@ -147,7 +169,7 @@ const RAW_CANDIDATES = [
   '.github/README.md',
   'docs/README.md',
 ];
-const CACHE_PREFIX = 'readme:v5:';
+const CACHE_PREFIX = 'readme:v6:';
 const CACHE_TTL = 7 * 86400e3;
 
 function readCache(repo: string): string | null {
