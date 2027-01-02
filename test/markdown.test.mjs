@@ -26,7 +26,7 @@ test('被压成一行的 GFM 表格能拆回多行并包滚动容器', async () 
     '点击下方表格安装： | Github min（推荐） | Github | GreasyFork | | --- | --- | --- | | 安装 | 安装 | 前往安装 |';
   const html = await renderMarkdown(raw);
   assert.ok(html.includes('<div class="md-table-wrap" tabindex="0"><table>'));
-  assert.ok(html.includes('<th>Github min（推荐）</th>'));
+  assert.ok(html.includes('<th scope="col">Github min（推荐）</th>'));
   assert.ok(html.includes('<td>前往安装</td>'));
   assert.ok(!html.includes('| ---'));
 });
@@ -38,7 +38,7 @@ test('表格里的空单元格不会让列错位', async () => {
   const rows = html.match(/<tr>[\s\S]*?<\/tr>/g) || [];
   assert.equal(rows.length, 4);
   for (const row of rows) {
-    assert.equal((row.match(/<t[dh]>/g) || []).length, 4);
+    assert.equal((row.match(/<t[dh][\s>]/g) || []).length, 4);
   }
   assert.ok(rows[2].includes('<td>Firefox</td>'));
   assert.ok(rows[3].includes('<td>Safari</td>'));
@@ -119,8 +119,13 @@ test('不保留任何事件属性或 style 属性', async () => {
 test('空表头改成普通单元格，避免屏幕阅读器念出空白列名', async () => {
   const html = await renderMarkdown('| | 2.x | 3.0 | | --- | --- | --- | | 核心 | 旧 | 新 |');
   assert.ok(html.includes('<td></td>'));
-  assert.ok(!/<th>\s*<\/th>/.test(html));
-  assert.ok(html.includes('<th>2.x</th>'));
+  assert.ok(!/<th[^>]*>\s*<\/th>/.test(html));
+  assert.ok(html.includes('<th scope="col">2.x</th>'));
+});
+test('表格列标题带 scope=col，屏幕阅读器能报出列名', async () => {
+  const html = await renderMarkdown('| 平台 | 安装 | | --- | --- | | macOS | DMG |');
+  assert.ok(html.includes('<th scope="col">平台</th>'));
+  assert.ok(html.includes('<th scope="col">安装</th>'));
 });
 test('代码块与表格滚动容器可用键盘聚焦', async () => {
   const html = await renderMarkdown('```bash\ndocker run --restart=always -v ~/config.yml:/etc/bililive-go/config.yml ghcr.io/chigusa/bililive-go\n```');

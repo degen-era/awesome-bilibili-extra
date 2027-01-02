@@ -177,6 +177,7 @@ figure.media-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:.55re
 .readme-body table{border-collapse:collapse;font-size:.92rem;line-height:1.6}
 .readme-body th,.readme-body td{border:1px solid var(--border);padding:.45rem .7rem;text-align:left;vertical-align:top}
 .readme-body th{background:var(--color-background-muted,var(--bg))}
+.readme-body th:first-child,.readme-body td:first-child{min-width:6.2em}
 .readme-body details{margin:.7rem 0}
 .readme-body summary{cursor:pointer;font-weight:600}
 .readme-body video{max-width:100%;height:auto}

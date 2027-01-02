@@ -25,12 +25,12 @@ export const metadata: Metadata = {
     title: 'Awesome Bilibili Extra · 在线清单',
     description: listDesc,
     url: `${SITE}/`,
-    images: [`${SITE}/og.png`],
+    images: [{ url: `${SITE}/og.png`, alt: 'Awesome Bilibili Extra：哔哩哔哩第三方工具清单' }],
   },
   twitter: {
     title: 'Awesome Bilibili Extra · 在线清单',
     description: listDesc,
-    images: [`${SITE}/og.png`],
+    images: [{ url: `${SITE}/og.png`, alt: 'Awesome Bilibili Extra：哔哩哔哩第三方工具清单' }],
   },
 };
 

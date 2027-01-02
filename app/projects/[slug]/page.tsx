@@ -43,8 +43,13 @@ export async function generateMetadata({
     description: p.description,
     alternates: { canonical: pageUrl },
     robots: p.stale ? { index: false } : undefined,
-    openGraph: { title, description: p.description, url: pageUrl, images: [ogImage] },
-    twitter: { title, description: p.description, images: [ogImage] },
+    openGraph: {
+      title,
+      description: p.description,
+      url: pageUrl,
+      images: [{ url: ogImage, alt: `${p.name} 预览图` }],
+    },
+    twitter: { title, description: p.description, images: [{ url: ogImage, alt: `${p.name} 预览图` }] },
   };
 }
 
