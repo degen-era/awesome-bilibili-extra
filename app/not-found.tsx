@@ -17,15 +17,25 @@ export const metadata: Metadata = {
 
 export default function NotFound() {
   return (
-    <header>
-      <p className="eyebrow">404</p>
-      <Heading level={1}>没找到这个页面</Heading>
-      <p className="lede">
-        这个地址没有对应的项目，可能已经删掉、归档清掉，或者改名了。回清单搜一下试试。
-      </p>
-      <p style={{ marginTop: '1.4rem' }}>
-        <Button label="回清单" href="/" variant="primary" size="lg" />
-      </p>
-    </header>
+    <>
+      <div className="topbar">
+        <a className="brand" href="/">
+          Awesome <em>Bilibili</em> Extra
+        </a>
+        <a className="gh" href="/">
+          ← 全部项目
+        </a>
+      </div>
+      <header>
+        <p className="eyebrow">404</p>
+        <Heading level={1}>没找到这个页面</Heading>
+        <p className="lede">
+          这个地址没有对应的项目，可能已经删掉、归档清掉，或者改名了。回清单搜一下试试。
+        </p>
+        <p style={{ marginTop: '1.4rem' }}>
+          <Button label="回清单" href="/" variant="primary" size="lg" />
+        </p>
+      </header>
+    </>
   );
 }

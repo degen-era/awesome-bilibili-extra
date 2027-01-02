@@ -16,7 +16,7 @@ const ICON_SVG: Record<string, string> = {
   rust: 'rust', dart: 'dart', sh: 'shell', shell: 'shell', kotlin: 'kotlin', vue: 'vue',
   svelte: 'svelte', swift: 'swift', flutter: 'flutter', exe: 'windows', cli: 'terminal',
   docker: 'docker', go: 'go', golang: 'go', web: 'edge', android: 'android',
-  linux: 'linux', apple: 'apple', mac: 'apple', ios: 'apple',
+  linux: 'linux', apple: 'apple', mac: 'apple', ios: 'apple', css: 'css3',
 };
 
 export const iconSvg = (icon: string) => ICON_SVG[icon.toLowerCase()] || null;
