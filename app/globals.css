@@ -137,7 +137,7 @@ figure.media-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:.55re
 .thumbs img.contain{object-fit:contain;background:var(--color-background-muted,var(--bg))}
 .article h2.chap{font-size:1.35rem;margin:2.2rem 0 .9rem;padding-top:1.4rem;border-top:1px solid var(--border)}
 .article p{line-height:1.85}
-.article ul.feat{margin:.4rem 0;padding-left:1.2rem;line-height:1.9}
+.article ul.feat{margin:.4rem 0;padding-left:1.2rem;line-height:1.9;list-style:disc}
 /* ---- 详情页 README（GitHub 渲染 HTML 的站内版式） ---- */
 .readme-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 .article h2.chap.readme-title{margin-bottom:.4rem}
@@ -161,6 +161,9 @@ figure.media-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:.55re
 .readme-body a{color:var(--accent-ink)}
 .readme-body img{max-width:100%;height:auto;vertical-align:middle}
 .readme-body ul,.readme-body ol{padding-left:1.4rem;margin:.6rem 0}
+.readme-body ul{list-style:disc}
+.readme-body ol{list-style:decimal}
+.readme-body ul.contains-task-list{list-style:none}
 .readme-body li{margin:.25rem 0}
 .readme-body li>ul,.readme-body li>ol{margin:.25rem 0}
 .readme-body blockquote{margin:.8rem 0;padding:.2rem 1rem;border-left:4px solid var(--border-strong);color:var(--muted)}
@@ -287,6 +290,8 @@ header h1{color:var(--fg)}
 .md>*:last-child{margin-bottom:0}
 .md p{margin:.65rem 0}
 .md ul,.md ol{padding-left:1.35rem;margin:.6rem 0}
+.md ul{list-style:disc}
+.md ol{list-style:decimal}
 .md li{margin:.25rem 0}
 .md li>ul,.md li>ol{margin:.25rem 0}
 .md a{color:var(--accent-ink)}
