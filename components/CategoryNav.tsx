@@ -149,10 +149,9 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
     };
   }, [openGroup]);
 
-  const activeLabel =
-    active == null
-      ? ''
-      : groups.flatMap((g) => g.items).find((i) => i.idx === active)?.label || '';
+  // 移动端按钮宽度有限，只显示当前分类的短名（如「全站扩展」），分组名在下方标题里已有。
+  const activeItem = active == null ? null : groups.flatMap((g) => g.items).find((i) => i.idx === active);
+  const activeLabel = activeItem ? activeItem.sub : '';
 
   const countOf = (item: NavItem) => (live ? (live[item.idx] ?? 0) : item.count);
   const enabledItems = (gi: number) => groups[gi].items.filter((i) => countOf(i) > 0);
@@ -177,8 +176,9 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
           if (panelOpen) setOpenGroup(null);
         }}
       >
-        <span>
-          分类 {activeLabel && <span className="cur">· {activeLabel}</span>}
+        <span className="tt">
+          <span className="tt-k">分类</span>
+          {activeLabel && <span className="cur">{activeLabel}</span>}
         </span>
         <span className="caret" aria-hidden="true">
           ▾

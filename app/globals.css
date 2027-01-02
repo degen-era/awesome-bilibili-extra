@@ -86,12 +86,15 @@ footer a{display:inline-block;padding:.4rem .35rem;margin:0}
 @media(max-width:860px){
   .topbar{flex-wrap:wrap;row-gap:.45rem}
   .topbar:has(#catNav) .gh{display:none}
-  .nav-wrap{position:static}
+  .nav-wrap{position:static;flex:1;min-width:0}
   .cat-toggle{display:flex;align-items:center;justify-content:space-between;gap:.5rem;
-    width:100%;min-height:48px;margin-top:.45rem;padding:.55rem 1rem;
+    width:100%;max-width:420px;min-height:48px;margin-left:auto;padding:.55rem 1rem;
     border:1px solid var(--border);border-radius:999px;background:var(--card);
     color:var(--fg);font-size:1rem;cursor:pointer}
+  .cat-toggle .tt{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .cat-toggle .caret{flex:none}
   .cat-toggle .cur{color:var(--accent-ink);font-weight:700}
+  .cat-toggle .cur::before{content:'· ';color:var(--muted);font-weight:400}
   .cat-toggle .caret{font-size:.75rem;transition:transform .15s}
   .cat-toggle[aria-expanded="true"] .caret{transform:rotate(180deg)}
   nav{display:none;position:absolute;top:calc(100% + 4px);left:.5rem;right:.5rem;z-index:20;
@@ -360,9 +363,17 @@ figure.media-fig img.main-img.contain{object-fit:contain;padding:1.5rem;backgrou
   .readme-retry{display:inline-flex;align-items:center;min-height:44px;padding:0 .35rem;margin:0 -.35rem}
 }
 @media(max-width:420px){
+  .topbar{gap:.5rem}
+  .cat-toggle{font-size:.92rem;padding:.5rem .75rem;gap:.35rem}
+  /* 很窄的屏幕上按钮只显示当前分类名，省掉「分类」两字，避免被截成省略号 */
+  .cat-toggle:has(.cur) .tt-k{display:none}
+  .cat-toggle:has(.cur) .cur::before{content:''}
   .mobile-cta .astryx-button:last-child:not(:first-child){flex:0 0 auto;max-width:38%;min-width:0;padding-left:.7rem;padding-right:.7rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 }
 
+@media(max-width:360px){
+  .cat-toggle{font-size:.85rem;padding:.5rem .6rem}
+}
 /* ---- 打印：去掉界面外壳，只留正文与卡片 ---- */
 @media print{
   .topbar,.toolbar,.mobile-cta,.head-actions,.skip,.readme-toggle,.clear-q,.next-list .arr,.copy-btn{display:none!important}
