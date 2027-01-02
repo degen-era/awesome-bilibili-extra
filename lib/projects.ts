@@ -2,7 +2,7 @@
 // 只在服务端（构建时）运行，不进浏览器 bundle；列表页只把在架项目的
 // 精简字段传给客户端搜索组件，详情数据留在各自的静态页里。
 import fs from 'node:fs';
-export { fmtNum, iconSvg } from './format';
+export { fmtNum, iconSvg, isLogoLike } from './format';
 import path from 'node:path';
 
 export const SITE = 'https://bilibili.devs.dev';
@@ -198,9 +198,13 @@ export interface ListItem {
   link: string;
   from: string;
   category: string;
+  categoryLabel: string;
   icons: string[];
   tags: string[];
   stars: number | null;
+  lang: string | null;
+  author: string | null;
+  updated: string | null;
   hero: string | null;
 }
 
@@ -211,8 +215,12 @@ export const listItems: ListItem[] = visible.map((p) => ({
   link: p.link,
   from: p.from,
   category: p.category,
+  categoryLabel: p.categoryLabel,
   icons: p.icons || [],
   tags: p.tags || [],
   stars: p.detail?.stats?.stars ?? null,
+  lang: p.detail?.stats?.language ?? null,
+  author: p.detail?.stats?.author ?? null,
+  updated: p.lastUpdate,
   hero: heroOf(p),
 }));

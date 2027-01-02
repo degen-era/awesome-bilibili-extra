@@ -1,11 +1,10 @@
 'use client';
 
 // 详情页「项目 README」：展开时才从源 GitHub 仓库拉取 README 站内查看。
-// 首选 GitHub API 的 HTML 渲染（Accept: application/vnd.github.html），
-// Markdown 渲染与 HTML 消毒由 GitHub 服务端完成；API 限流/失败时退回
-// raw 原文 + marked 渲染 + DOMPurify 消毒（动态 import，不拖首屏）。
-// 这里只做相对图片/链接重写与版式适配。都拉不到时降级为原文链接，
-// 不报错、不白屏。
+// 直接走 raw.githubusercontent.com 拿原文（无限流），marked 渲染 + DOMPurify
+// 消毒（动态 import，不拖首屏），不再先打 60 次/时的 GitHub 匿名 API。
+// 渲染结果按仓库缓存在 localStorage，7 天内不重复拉取。这里只做相对图片/
+// 链接重写与版式适配；都拉不到时降级为原文链接，不报错、不白屏。
 import { useRef, useState } from 'react';
 
 type State = 'idle' | 'loading' | 'done' | 'error';
@@ -102,18 +101,29 @@ const RAW_CANDIDATES = [
   '.github/README.md',
   'docs/README.md',
 ];
+const CACHE_PREFIX = 'readme:v2:';
+const CACHE_TTL = 7 * 86400e3;
 
-// 首选 GitHub 服务端渲染的 HTML；未认证 API 有 60 次/时/IP 限流，
-// 共享出口 IP 容易撞上，失败时退回 raw 原文本地渲染+消毒。
-async function fetchReadme(repo: string): Promise<string> {
+function readCache(repo: string): string | null {
   try {
-    const res = await fetch(`https://api.github.com/repos/${repo}/readme`, {
-      headers: { Accept: 'application/vnd.github.html' },
-    });
-    if (res.ok) return adaptReadmeHtml(await res.text(), repo);
+    const raw = localStorage.getItem(CACHE_PREFIX + repo);
+    if (!raw) return null;
+    const hit = JSON.parse(raw) as { at: number; html: string };
+    if (!hit || typeof hit.html !== 'string' || Date.now() - hit.at > CACHE_TTL) return null;
+    return hit.html;
   } catch {
-    /* 落到 raw 兜底 */
+    return null;
   }
+}
+function writeCache(repo: string, html: string) {
+  try {
+    localStorage.setItem(CACHE_PREFIX + repo, JSON.stringify({ at: Date.now(), html }));
+  } catch {
+    /* 配额满或隐私模式写不进去，不影响显示 */
+  }
+}
+
+async function fetchReadme(repo: string): Promise<string> {
   for (const path of RAW_CANDIDATES) {
     let res: Response;
     try {
@@ -128,12 +138,16 @@ async function fetchReadme(repo: string): Promise<string> {
       import('marked'),
       import('dompurify'),
     ]);
-    const clean = DOMPurify.sanitize(await marked.parse(md));
-    return adaptReadmeHtml(
+    // GitHub 渲染的 README HTML 约定：包一层 article.markdown-body 供适配函数处理。
+    const clean = DOMPurify.sanitize(await marked.parse(md), {
+      ADD_ATTR: ['target'],
+    });
+    const adapted = adaptReadmeHtml(
       `<article class="markdown-body">${clean}</article>`,
       repo,
       path,
     );
+    if (adapted.trim()) return adapted;
   }
   throw new Error('README not found');
 }
@@ -146,16 +160,11 @@ export default function ProjectReadme({ repo, url }: { repo: string; url: string
 
   async function load() {
     if (loadingRef.current || state === 'done') return;
-    const cacheKey = `readme:${repo}`;
-    try {
-      const cached = sessionStorage.getItem(cacheKey);
-      if (cached) {
-        setHtml(cached);
-        setState('done');
-        return;
-      }
-    } catch {
-      /* sessionStorage 不可用就直接拉 */
+    const cached = readCache(repo);
+    if (cached) {
+      setHtml(cached);
+      setState('done');
+      return;
     }
     loadingRef.current = true;
     setState('loading');
@@ -164,11 +173,7 @@ export default function ProjectReadme({ repo, url }: { repo: string; url: string
       if (!adapted.trim()) throw new Error('empty README');
       setHtml(adapted);
       setState('done');
-      try {
-        sessionStorage.setItem(cacheKey, adapted);
-      } catch {
-        /* 缓存写不进去不影响显示 */
-      }
+      writeCache(repo, adapted);
     } catch {
       setState('error');
     } finally {
@@ -205,7 +210,7 @@ export default function ProjectReadme({ repo, url }: { repo: string; url: string
       )}
       {open && state === 'error' && (
         <p className="readme-note" role="status">
-          暂时拉不到这份 README（可能没有 README，或 GitHub 接口限流）。可以直接
+          暂时拉不到这份 README（可能没有 README，或网络被挡住）。可以直接
           <a href={url} target="_blank" rel="noopener noreferrer">
             去原仓库看
           </a>

@@ -3,6 +3,7 @@
 // 详情页预览图 + 缩略图切换；无图时占位头图。图片加载失败自动隐藏，
 // 不留裂图（外链截图可能失效）。
 import { useState } from 'react';
+import { isLogoLike } from '../lib/format';
 
 export default function DetailGallery({
   name,
@@ -18,11 +19,14 @@ export default function DetailGallery({
   const alive = media.map((m, i) => ({ m, i })).filter(({ i }) => !dead.has(i));
   const shown = alive.find(({ i }) => i === current) || alive[0];
 
+  // 没有可用图片时只留一块紧凑的占位，不再重复展示简介。
   if (!shown)
     return (
-      <div className="ph">
-        <div className="big">{name.slice(0, 1).toUpperCase()}</div>
-        <div className="sub">{description}</div>
+      <div className="ph ph-compact">
+        <span className="big" aria-hidden="true">
+          {name.slice(0, 1).toUpperCase()}
+        </span>
+        <span className="ph-note">这个项目没有提供截图，点上面的按钮去原项目看吧。</span>
       </div>
     );
 
@@ -30,7 +34,7 @@ export default function DetailGallery({
     <>
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        className="main-img"
+        className={`main-img${isLogoLike(shown.m) ? ' contain' : ''}`}
         src={shown.m}
         alt={`${name} 预览图`}
         fetchPriority="high"

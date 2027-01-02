@@ -10,6 +10,8 @@ fs.mkdirSync(pub, { recursive: true });
 
 const og = path.join(root, 'assets', 'og.png');
 if (fs.existsSync(og)) fs.copyFileSync(og, path.join(pub, 'og.png'));
+const icons = path.join(root, 'assets', 'icons');
+if (fs.existsSync(icons)) fs.cpSync(icons, pub, { recursive: true });
 const svg = path.join(root, 'svg');
 if (fs.existsSync(svg)) fs.cpSync(svg, path.join(pub, 'svg'), { recursive: true });
 fs.writeFileSync(path.join(pub, 'CNAME'), 'bilibili.devs.dev\n');
@@ -28,4 +30,4 @@ for (const entry of fs.readdirSync(path.join(root, 'projects'), { withFileTypes:
     copied++;
   }
 }
-console.log(`prepared public/: og.png, svg/, CNAME, ${copied} project asset files`);
+console.log(`prepared public/: og.png, icons, svg/, CNAME, ${copied} project asset files`);

@@ -20,3 +20,17 @@ const ICON_SVG: Record<string, string> = {
 };
 
 export const iconSvg = (icon: string) => ICON_SVG[icon.toLowerCase()] || null;
+
+// 封面图是否更像 logo/图标而不是截图：这类图放进 16:7 的封面框会被裁掉一半，
+// 展示时改用 contain 完整留白显示。
+export const isLogoLike = (src?: string | null) => {
+  if (!src) return false;
+  const path = src.split(/[?#]/)[0].toLowerCase();
+  if (path.endsWith('.svg')) return true;
+  if (/\/icons?\//.test(path)) return true;
+  const base = path.split('/').pop() || '';
+  return (
+    /(^|[-_.])(logo|icon|avatar|favicon|appicon|mark|badge)\d*([-_.]|$)/.test(base) ||
+    /(^|[-_.])(32|48|64|96|128|180|192|256|512)([-_.]|$)/.test(base)
+  );
+};

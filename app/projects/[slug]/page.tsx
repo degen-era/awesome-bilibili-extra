@@ -5,6 +5,7 @@ import { Heading } from '@astryxdesign/core/Heading';
 import DetailGallery, { GalleryImages } from '../../../components/DetailGallery';
 import IconChips from '../../../components/IconChips';
 import ProjectReadme from '../../../components/ProjectReadme';
+import { renderMarkdown } from '../../../lib/markdown.mjs';
 import {
   SITE,
   STALE_DAYS,
@@ -92,6 +93,9 @@ export default async function ProjectPage({
   const install: ProjectDetail['install'] = showcase
     ? { title: '下载与安装', text: showcase.install }
     : d.install;
+  // 简介与安装说明里混着 README 的 Markdown 残留，构建期统一渲染成干净 HTML。
+  const summaryHtml = showcase ? '' : await renderMarkdown(d.summary);
+  const installHtml = await renderMarkdown(install?.text);
   const st = d.stats || {};
   // 静态快照可能落后于实际发布，提供固定下载入口时不展示版本号。
   const release = showcase?.downloadUrl ? undefined : st.latestRelease;
@@ -115,7 +119,6 @@ export default async function ProjectPage({
         ];
   const topics = [...(st.topics || []), ...(p.tags || [])];
   const buttons = extButtons(p);
-  const summaryParas = showcase ? [] : (d.summary || '').split(/\n{2,}/).filter(Boolean);
   const related = relatedProjects(p);
   const links = (
     <div className="ext-links">
@@ -197,7 +200,6 @@ export default async function ProjectPage({
         <p className="crumb">
           <a href="/">全部项目</a> / {p.categoryLabel}
         </p>
-        {!showcase && <p className="eyebrow">{p.categoryLabel}</p>}
         {showcase && p.assets?.icon && (
           <img
             className="project-icon"
@@ -219,20 +221,20 @@ export default async function ProjectPage({
           <p className="lbl">干什么的</p>
           <p>{showcase?.intro ?? p.description}</p>
         </div>
-        {summaryParas.length > 0 && (
-          <div className="lede-def">
-            {summaryParas.map((t, i) => (
-              <p key={i}>{t}</p>
-            ))}
-          </div>
+        {summaryHtml && (
+          <div
+            className="lede-def md"
+            // 构建期由 lib/markdown.mjs 解析并做标签白名单消毒，这里只注入结果。
+            dangerouslySetInnerHTML={{ __html: summaryHtml }}
+          />
         )}
         {!showcase && facts}
         {showcase ? (
-          <Screenshot src={media[0]} caption={showcase.captions[0]} primary />
+          media[0] && <Screenshot src={media[0]} caption={showcase.captions[0]} primary />
         ) : (
           <figure className="media-fig">
             <DetailGallery name={p.name} description={p.description} media={media} />
-            <figcaption>{p.name} 的截图</figcaption>
+            {media.length > 0 && <figcaption>{p.name} 的截图</figcaption>}
           </figure>
         )}
         {features.length > 0 && (
@@ -259,7 +261,13 @@ export default async function ProjectPage({
             <Heading level={2} className="chap">
               {install.title || '怎么装'}
             </Heading>
-            {install.text && <p>{install.text}</p>}
+            {installHtml && (
+              <div
+                className="install-text md"
+                // 同上：lib/markdown.mjs 渲染并消毒后的 HTML。
+                dangerouslySetInnerHTML={{ __html: installHtml }}
+              />
+            )}
             {install.code && <pre>{install.code}</pre>}
             {showcase ? links : (
               <p>
@@ -268,7 +276,7 @@ export default async function ProjectPage({
             )}
           </div>
         )}
-        {!showcase && media.length > 1 && (
+        {!showcase && media.length > 0 && (
           <div className="chap-block gallery">
             <Heading level={2} className="chap">
               截图
@@ -319,16 +327,19 @@ export default async function ProjectPage({
           </>
         )}
       </article>
-      {buttons[0] && (
+      {buttons.length > 0 && (
         <div className="mobile-cta">
-          <Button
-            label={buttons[0].label}
-            href={buttons[0].href}
-            target="_blank"
-            rel="noopener"
-            variant="primary"
-            size="lg"
-          />
+          {buttons.slice(0, 2).map((b, i) => (
+            <Button
+              key={b.href + b.label}
+              label={b.label}
+              href={b.href}
+              target="_blank"
+              rel="noopener"
+              variant={i === 0 ? 'primary' : 'secondary'}
+              size="lg"
+            />
+          ))}
         </div>
       )}
       <footer>
@@ -347,15 +358,20 @@ function Screenshot({
   primary = false,
 }: {
   src: string;
-  caption: string;
+  caption?: string;
   primary?: boolean;
 }) {
   return (
     <figure className="showcase-shot">
-      <a href={src} target="_blank" rel="noopener" aria-label={`查看原图 · ${caption}`}>
-        <img src={src} alt={caption} loading={primary ? 'eager' : 'lazy'} />
+      <a
+        href={src}
+        target="_blank"
+        rel="noopener"
+        aria-label={caption ? `查看原图 · ${caption}` : '查看原图'}
+      >
+        <img src={src} alt={caption || '截图'} loading={primary ? 'eager' : 'lazy'} />
       </a>
-      <figcaption>{caption}</figcaption>
+      {caption && <figcaption>{caption}</figcaption>}
     </figure>
   );
 }
