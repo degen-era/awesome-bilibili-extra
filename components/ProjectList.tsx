@@ -229,7 +229,7 @@ export default function ProjectList({
                 type="button"
                 className={`kw${q === k.toLowerCase() ? ' on' : ''}`}
                 aria-pressed={q === k.toLowerCase()}
-                onClick={() => setQuery((cur) => (cur === k ? '' : k))}
+                onClick={() => setQuery((cur) => (cur.trim().toLowerCase() === k.toLowerCase() ? '' : k))}
               >
                 {k}
               </button>
