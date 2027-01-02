@@ -122,6 +122,26 @@ function adaptReadmeHtml(html: string, repo: string, knownPath?: string): string
     box.setAttribute('aria-label', text || '任务项');
     box.setAttribute('disabled', '');
   });
+  // 图片的 alt 如果和所在段落/列表项的文字重复，屏幕阅读器会念两遍；这种图改成装饰图。
+  root.querySelectorAll('img').forEach((img) => {
+    const alt = (img.getAttribute('alt') || '').replace(/\s+/g, ' ').trim().toLowerCase();
+    if (!alt) return;
+    const link = img.closest('a');
+    if (link && !(link.textContent || '').trim()) return;
+    const block = img.closest('li, p, td, th, figcaption, blockquote');
+    if (!block) return;
+    const copy = block.cloneNode(true) as HTMLElement;
+    copy.querySelectorAll('img, svg, video').forEach((n) => n.remove());
+    const text = (copy.textContent || '').replace(/\s+/g, ' ').trim().toLowerCase();
+    if (text && text.includes(alt)) img.setAttribute('alt', '');
+  });
+  // 空表头没有可读文字，留作表头只会让屏幕阅读器念出空白列名；改成普通单元格。
+  root.querySelectorAll('th').forEach((th) => {
+    if ((th.textContent || '').trim()) return;
+    const td = doc.createElement('td');
+    td.innerHTML = th.innerHTML;
+    th.replaceWith(td);
+  });
   root.querySelectorAll('source').forEach((s) => s.removeAttribute('srcset'));
   root.querySelectorAll('video[src]').forEach((v) => {
     const src = v.getAttribute('src') || '';
@@ -169,7 +189,7 @@ const RAW_CANDIDATES = [
   '.github/README.md',
   'docs/README.md',
 ];
-const CACHE_PREFIX = 'readme:v6:';
+const CACHE_PREFIX = 'readme:v7:';
 const CACHE_TTL = 7 * 86400e3;
 
 function readCache(repo: string): string | null {

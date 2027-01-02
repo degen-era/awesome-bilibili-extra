@@ -222,7 +222,7 @@ export default function ProjectList({
           />
         </div>
         <div className="filter-row">
-          <div className="keywords" aria-label="快捷搜索">
+          <div className="keywords" role="group" aria-label="快捷搜索">
             {KEYWORDS.map((k) => (
               <button
                 key={k}

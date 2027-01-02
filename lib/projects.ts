@@ -148,11 +148,13 @@ export function relatedProjects(p: Project): Project[] {
 
 // 头图：资产图 > detail 抓取的 hero/截图 > 无（占位）。本地资产走
 // public/projects/<slug>/assets/（scripts/prepare-public.mjs 构建前拷贝）。
+// 站点走 HTTPS，明文 http 图片会被浏览器当混合内容拦掉，直接跳过。
+const secureMedia = (u?: string | null): u is string => !!u && !/^http:\/\//i.test(u);
 export function heroOf(p: Project): string | null {
   if (p.assets?.screenshots?.[0])
     return `/projects/${p.slug}/assets/${p.assets.screenshots[0]}`;
-  if (p.detail?.images?.[0]) return p.detail.images[0];
-  if (p.detail?.hero) return p.detail.hero;
+  if (secureMedia(p.detail?.images?.[0])) return p.detail.images[0];
+  if (secureMedia(p.detail?.hero)) return p.detail.hero;
   if (p.assets?.icon) return `/projects/${p.slug}/assets/${p.assets.icon}`;
   return null;
 }
@@ -165,9 +167,9 @@ export function mediaOf(p: Project): string[] {
   if (p.showcase) return localShots;
   return [
     ...new Set([
-      ...(p.detail?.images || []),
+      ...(p.detail?.images || []).filter(secureMedia),
       ...localShots,
-      ...(p.detail?.hero ? [p.detail.hero] : []),
+      ...(secureMedia(p.detail?.hero) ? [p.detail.hero] : []),
     ]),
   ];
 }
