@@ -67,26 +67,3 @@ export default function DetailGallery({
     </>
   );
 }
-
-// 详情页「截图」区：失效的外链图自动移除，不留裂图。
-export function GalleryImages({ name, media }: { name: string; media: string[] }) {
-  const [dead, setDead] = useState<Set<number>>(new Set());
-  return (
-    <>
-      {media.map(
-        (m, i) =>
-          !dead.has(i) && (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
-              key={i}
-              src={m}
-              alt={`${name} 预览图`}
-              loading="lazy"
-              decoding="async"
-              onError={() => setDead((d) => new Set(d).add(i))}
-            />
-          ),
-      )}
-    </>
-  );
-}
