@@ -21,7 +21,7 @@ export default function NotFound() {
       <a className="skip" href="#main">
         跳到正文
       </a>
-      <div className="topbar">
+      <div className="topbar" role="banner">
         <a className="brand" href="/">
           Awesome <em>Bilibili</em> Extra
         </a>
@@ -29,7 +29,8 @@ export default function NotFound() {
           ← 全部项目
         </a>
       </div>
-      <header id="main">
+      <main id="main" className="nf-main">
+        <header>
         <p className="eyebrow">404</p>
         <Heading level={1}>没找到这个页面</Heading>
         <p className="lede">
@@ -38,7 +39,8 @@ export default function NotFound() {
         <p style={{ marginTop: '1.4rem' }}>
           <Button label="回清单" href="/" variant="primary" size="lg" />
         </p>
-      </header>
+        </header>
+      </main>
       <footer>
         <a href="/">← 回清单</a> · 数据在{' '}
         <a href="https://github.com/degen-era/awesome-bilibili-extra">GitHub 仓库</a>{' '}

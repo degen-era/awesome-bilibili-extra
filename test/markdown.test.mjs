@@ -25,7 +25,7 @@ test('被压成一行的 GFM 表格能拆回多行并包滚动容器', async () 
   const raw =
     '点击下方表格安装： | Github min（推荐） | Github | GreasyFork | | --- | --- | --- | | 安装 | 安装 | 前往安装 |';
   const html = await renderMarkdown(raw);
-  assert.ok(html.includes('<div class="md-table-wrap"><table>'));
+  assert.ok(html.includes('<div class="md-table-wrap" tabindex="0"><table>'));
   assert.ok(html.includes('<th>Github min（推荐）</th>'));
   assert.ok(html.includes('<td>前往安装</td>'));
   assert.ok(!html.includes('| ---'));
@@ -114,4 +114,11 @@ test('不保留任何事件属性或 style 属性', async () => {
   const html = await renderMarkdown('[x](https://example.com "t\\" onmouseover=alert(1)")');
   assert.ok(!/onmouseover=/i.test(html));
   assert.ok(!/\sstyle=/i.test(html));
+});
+
+test('代码块与表格滚动容器可用键盘聚焦', async () => {
+  const html = await renderMarkdown('```bash\ndocker run --restart=always -v ~/config.yml:/etc/bililive-go/config.yml ghcr.io/chigusa/bililive-go\n```');
+  assert.ok(html.includes('<pre tabindex="0"><code>'));
+  const table = await renderMarkdown('| 平台 | 安装 | | --- | --- | | macOS | DMG |');
+  assert.ok(table.includes('md-table-wrap" tabindex="0"'));
 });
