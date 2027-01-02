@@ -201,19 +201,36 @@ export default async function ProjectPage({
     ...(d.fetchedAt ? [['数据更新', d.fetchedAt] as [string, React.ReactNode]] : []),
   ];
 
+  // 头部的标签块会同时收到语言/平台图标、仓库 topics 和统计项，三处常有重复：
+  // 比如 kotlin 既在图标里又在 topics 里，「主要语言 Kotlin」又重复一遍；
+  // 按不区分大小写去重，只保留第一次出现的那枚标签。
+  const chipSeen = new Set<string>();
+  const addChip = (v?: string | null) => {
+    const t = (v || '').trim().toLowerCase();
+    if (!t || chipSeen.has(t)) return false;
+    chipSeen.add(t);
+    return true;
+  };
+  const iconChips = (p.icons || []).filter((icon) => addChip(icon));
+  const topicChips = topics.filter((topic) => addChip(topic)).slice(0, 8);
+  const statChips = statItems.filter(
+    ([key, value]) =>
+      value !== '—' &&
+      !(showcase && rows.some(([label]) => label === key)) &&
+      // 语言已经以图标或 topic 标签出现时，「主要语言 xx」不再重复一遍。
+      (key !== '主要语言' || addChip(value)),
+  );
   const facts = (
     <div className="know">
       {!showcase && <p className="lbl">基本情况</p>}
       <div>
-        {!showcase && <IconChips icons={p.icons} />}
-        {topics.slice(0, 8).map((topic) => (
+        {!showcase && <IconChips icons={iconChips} />}
+        {topicChips.map((topic) => (
           <span key={topic} className="chip">{topic}</span>
         ))}
-        {statItems
-          .filter(([key, value]) => value !== '—' && !(showcase && rows.some(([label]) => label === key)))
-          .map(([key, value]) => (
-            <span key={key} className="chip">{key} {value}</span>
-          ))}
+        {statChips.map(([key, value]) => (
+          <span key={key} className="chip">{key} {value}</span>
+        ))}
       </div>
     </div>
   );
