@@ -358,7 +358,8 @@ figure.media-fig img.main-img.contain{object-fit:contain;padding:1.5rem;backgrou
 
 /* ---- 打印：去掉界面外壳，只留正文与卡片 ---- */
 @media print{
-  .topbar,.toolbar,.mobile-cta,.skip,.readme-toggle,.clear-q,.next-list .arr{display:none!important}
+  .topbar,.toolbar,.mobile-cta,.skip,.readme-toggle,.clear-q,.next-list .arr,.copy-btn{display:none!important}
+  .code-bar{display:none}
   .topbar,.toolbar{position:static}
   body{background:#fff}
   section{content-visibility:visible;contain-intrinsic-size:auto;scroll-margin-top:0}

@@ -235,8 +235,14 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
                   if (e.key === 'ArrowDown') {
                     e.preventDefault();
                     hoverOpened.current = null;
-                    pendingFocus.current = gi;
-                    setOpenGroup(gi);
+                    // 分组已经展开（Enter/点击/悬停打开）时，菜单可见，直接把焦点送进第一项。
+                    if (openGroup === gi) {
+                      pendingFocus.current = null;
+                      focusItem(gi, 0);
+                    } else {
+                      pendingFocus.current = gi;
+                      setOpenGroup(gi);
+                    }
                   }
                   if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
                     e.preventDefault();
