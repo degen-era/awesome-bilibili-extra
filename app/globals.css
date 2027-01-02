@@ -152,10 +152,10 @@ figure.media-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:.55re
   padding:1.1rem 1.25rem;line-height:1.8;overflow-wrap:break-word;min-width:0}
 .readme-body>*:first-child{margin-top:0}
 .readme-body>*:last-child{margin-bottom:0}
-.readme-body h1{font-size:1.6rem;line-height:1.3;margin:1.4rem 0 .7rem;padding-bottom:.4rem;border-bottom:1px solid var(--border);word-break:break-word}
-.readme-body h2{font-size:1.3rem;line-height:1.35;margin:1.5rem 0 .6rem;padding-bottom:.35rem;border-bottom:1px solid var(--border)}
-.readme-body h3{font-size:1.12rem;margin:1.3rem 0 .5rem}
-.readme-body h4,.readme-body h5,.readme-body h6{font-size:1rem;margin:1.1rem 0 .45rem}
+.readme-body h3{font-size:1.45rem;line-height:1.3;margin:1.4rem 0 .7rem;padding-bottom:.4rem;border-bottom:1px solid var(--border);word-break:break-word}
+.readme-body h4{font-size:1.22rem;line-height:1.35;margin:1.3rem 0 .55rem;padding-bottom:.3rem;border-bottom:1px solid var(--border)}
+.readme-body h5{font-size:1.08rem;margin:1.2rem 0 .5rem}
+.readme-body h6{font-size:1rem;margin:1.1rem 0 .45rem;color:var(--muted)}
 .readme-body p{margin:.65rem 0}
 .readme-body a{color:var(--accent-ink)}
 .readme-body img{max-width:100%;height:auto;vertical-align:middle}
@@ -297,6 +297,7 @@ header h1{color:var(--fg)}
 .chap-block > pre{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.85rem 1rem;
   overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:.85rem;line-height:1.6;max-width:100%;
   font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;margin:.8rem 0}
+.chap-block > pre:focus-visible,.md pre:focus-visible,.md-table-wrap:focus-visible,.readme-body pre:focus-visible,.readme-table-wrap:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:10px}
 .md-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:.9rem 0;max-width:100%}
 .md table{border-collapse:collapse;font-size:.92rem;line-height:1.6;min-width:60%}
 .md th,.md td{border:1px solid var(--border);padding:.45rem .7rem;text-align:left;vertical-align:top}

@@ -92,6 +92,17 @@ function adaptReadmeHtml(html: string, repo: string, knownPath?: string): string
   root.querySelectorAll('pre').forEach((pre) => pre.setAttribute('tabindex', '0'));
   root.querySelectorAll('.readme-table-wrap').forEach((wrap) => wrap.setAttribute('tabindex', '0'));
 
+  // README 标题整体降两级（从 h3 起），并顺次修正跳级，避免与站点 h1/h2 冲突。
+  let prev = 2;
+  root.querySelectorAll('h1, h2, h3, h4, h5, h6').forEach((h) => {
+    const orig = Number(h.tagName[1]);
+    const level = Math.max(3, Math.min(orig + 2, prev + 1, 6));
+    const next = doc.createElement(`h${level}`);
+    next.innerHTML = h.innerHTML;
+    if (h.className) next.className = h.className;
+    h.replaceWith(next);
+    prev = level;
+  });
   return root.innerHTML;
 }
 
@@ -104,7 +115,7 @@ const RAW_CANDIDATES = [
   '.github/README.md',
   'docs/README.md',
 ];
-const CACHE_PREFIX = 'readme:v3:';
+const CACHE_PREFIX = 'readme:v4:';
 const CACHE_TTL = 7 * 86400e3;
 
 function readCache(repo: string): string | null {
