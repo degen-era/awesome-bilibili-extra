@@ -100,7 +100,7 @@ function ProjectCard({ item, eager = false }: { item: ListItem; eager?: boolean 
               <span key={icon} className="chip">
                 {svg && (
                   // eslint-disable-next-line @next/next/no-img-element
-                  <img src={`/svg/${svg}.svg`} alt={icon} width={14} height={14} loading="lazy" decoding="async" />
+                  <img src={`/svg/${svg}.svg`} alt="" width={14} height={14} loading="lazy" decoding="async" />
                 )}{' '}
                 {icon}
               </span>
