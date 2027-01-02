@@ -10,8 +10,12 @@ export const metadata: Metadata = {
   title: 'Awesome Bilibili Extra · 在线清单',
   manifest: '/manifest.webmanifest',
   appleWebApp: { title: 'Awesome Bilibili Extra', capable: true },
-  openGraph: { type: 'website', siteName: 'Awesome Bilibili Extra' },
-  twitter: { card: 'summary_large_image' },
+  openGraph: {
+    type: 'website',
+    siteName: 'Awesome Bilibili Extra',
+    images: [{ url: '/og.png', alt: 'Awesome Bilibili Extra：哔哩哔哩第三方工具清单' }],
+  },
+  twitter: { card: 'summary_large_image', images: ['/og.png'] },
 };
 
 export const viewport: Viewport = {

@@ -184,6 +184,10 @@ function adaptReadmeHtml(html: string, repo: string, knownPath?: string): string
     }
   });
 
+  // 列标题补上 scope="col"，屏幕阅读器逐格朗读时能报出所在列名。
+  root.querySelectorAll('thead th').forEach((th) => {
+    if (!th.getAttribute('scope')) th.setAttribute('scope', 'col');
+  });
   // 表格包一层横向滚动容器，移动端不撑破版面。
   root.querySelectorAll('table').forEach((table) => {
     const wrap = doc.createElement('div');
@@ -219,7 +223,7 @@ const RAW_CANDIDATES = [
   '.github/README.md',
   'docs/README.md',
 ];
-const CACHE_PREFIX = 'readme:v8:';
+const CACHE_PREFIX = 'readme:v9:';
 const CACHE_TTL = 7 * 86400e3;
 
 function readCache(repo: string): string | null {

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     title: '没找到这个页面 · Awesome Bilibili Extra',
     description: '这个地址没有对应的项目，可能已经删掉或改名了。',
     url: `${SITE}/404.html`,
-    images: [`${SITE}/og.png`],
+    images: [{ url: `${SITE}/og.png`, alt: 'Awesome Bilibili Extra：哔哩哔哩第三方工具清单' }],
   },
 };
 
