@@ -70,8 +70,26 @@ function navGroups(): NavGroup[] {
 }
 
 export default function HomePage() {
+  const ldJson = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'Awesome Bilibili Extra',
+    url: `${SITE}/`,
+    description: listDesc,
+    inLanguage: 'zh-CN',
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: `${SITE}/?q={search_term_string}`,
+      'query-input': 'required name=search_term_string',
+    },
+  }).replace(/</g, '\\u003c');
   return (
     <>
+      <script
+        type="application/ld+json"
+        // 构建期生成的站点结构化数据
+        dangerouslySetInnerHTML={{ __html: ldJson }}
+      />
       <a className="skip" href="#main">
         跳到项目列表
       </a>

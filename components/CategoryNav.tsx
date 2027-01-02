@@ -1,7 +1,7 @@
 'use client';
 
 // 分类导航：下拉级联（一级分组按钮 + 二级分类菜单），单行不换行不横滚；
-// ≤768px 收成「分类」按钮 + 下拉面板（分组手风琴）。桌面悬停/点击展开，
+// ≤860px 收成「分类」按钮 + 下拉面板（分组手风琴）。桌面悬停/点击展开，
 // 键盘可达，scrollspy 高亮当前分类。
 import { useEffect, useRef, useState } from 'react';
 
@@ -26,7 +26,7 @@ export default function CategoryNav({ groups }: { groups: NavGroup[] }) {
   const itemRefs = useRef<Map<string, HTMLAnchorElement>>(new Map());
 
   const isMobile = () =>
-    typeof window !== 'undefined' && window.matchMedia('(max-width:768px)').matches;
+    typeof window !== 'undefined' && window.matchMedia('(max-width:860px)').matches;
 
   // 锚点偏移跟随粘性顶栏实际高度
   useEffect(() => {
