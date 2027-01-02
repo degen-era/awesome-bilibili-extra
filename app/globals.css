@@ -30,7 +30,7 @@ header p.lede{color:var(--muted);margin:0;font-size:1.08rem;line-height:1.75;max
 .hero-stats div span{font-size:.85rem;color:var(--muted)}
 .toolbar{max-width:1100px;margin:0 auto;padding:.4rem 1.25rem .2rem}
 #search{display:block;width:100%;min-height:56px;padding:.8rem 1.2rem;font-size:1.05rem;border:1px solid var(--border-strong);border-radius:var(--radius-el);background:var(--card);color:var(--fg);appearance:none;-webkit-appearance:none;box-shadow:var(--shadow-hover)}
-#search:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 28%,transparent)}
+#search:focus{outline:2px solid var(--accent);outline-offset:2px;border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 28%,transparent)}
 /* 分类导航：下拉级联选项器（一级分组按钮 + 二级分类菜单），单行不换行不横滚；
    ≤860px 收成「分类」按钮 + 下拉面板（分组手风琴） */
 .nav-wrap{position:relative;max-width:1100px;margin:0 auto}
@@ -334,6 +334,7 @@ figure.media-fig img.main-img.contain{object-fit:contain;padding:1.5rem;backgrou
   /* 触摸目标放大到 44px，清空按钮用内边距撑高、负外边距抵消占位 */
   .kw,.sort-btn{min-height:44px;padding-left:.85rem;padding-right:.85rem}
   .clear-q{display:inline-flex;align-items:center;min-height:44px;padding:0 .45rem;margin:0 -.45rem}
+  .readme-retry{display:inline-flex;align-items:center;min-height:44px;padding:0 .35rem;margin:0 -.35rem}
 }
 @media(max-width:420px){
   .mobile-cta .astryx-button:last-child:not(:first-child){flex:0 0 auto;max-width:38%;min-width:0;padding-left:.7rem;padding-right:.7rem;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
