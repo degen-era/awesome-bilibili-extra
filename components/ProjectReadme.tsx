@@ -352,6 +352,24 @@ export default function ProjectReadme({ repo, url }: { repo: string; url: string
             className="readme-body"
             // 内容由 GitHub 服务端渲染并消毒，这里只做链接重写后注入。
             dangerouslySetInnerHTML={{ __html: html }}
+            // 外链图片可能已经失效（如第三方徽章服务停摆），加载失败时隐藏它和只剩这张图的链接/段落，不留裂图。
+            onErrorCapture={(e) => {
+              const t = e.target;
+              if (!(t instanceof HTMLImageElement)) return;
+              t.hidden = true;
+              const link = t.closest('a');
+              if (link && !(link.textContent || '').trim() && link.querySelectorAll('img').length === 1) {
+                link.hidden = true;
+              }
+              const block = (link && link.hidden ? link : t).closest('p');
+              if (
+                block &&
+                !(block.textContent || '').trim() &&
+                !block.querySelector('img:not([hidden]), video, svg, iframe')
+              ) {
+                block.hidden = true;
+              }
+            }}
           />
           <p className="readme-note">内容直接来自原仓库 README。</p>
         </>
