@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { Button } from '@astryxdesign/core/Button';
 import { Heading } from '@astryxdesign/core/Heading';
+import CopyCode from '../../../components/CopyCode';
 import DetailGallery from '../../../components/DetailGallery';
 import IconChips from '../../../components/IconChips';
 import ProjectReadme from '../../../components/ProjectReadme';
@@ -299,11 +300,7 @@ export default async function ProjectPage({
                 dangerouslySetInnerHTML={{ __html: installHtml }}
               />
             )}
-            {install.code && (
-              <pre className="install-code" tabIndex={0}>
-                {install.code}
-              </pre>
-            )}
+            {install.code && <CopyCode code={install.code} />}
             {showcase ? links : (
               <p>
                 细节看 <a href={p.url} target="_blank" rel="noopener">原项目的说明</a>。

@@ -302,10 +302,17 @@ header h1{color:var(--fg)}
   overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:.85rem;line-height:1.6;max-width:100%}
 .md pre code{background:none;border:none;padding:0}
 /* 详情页安装命令：和 md 代码块同样式，长行横向滚动不撑破页面 */
-.chap-block > pre{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.85rem 1rem;
+.chap-block > pre,.code-wrap > pre{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.85rem 1rem;
   overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:.85rem;line-height:1.6;max-width:100%;
   font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;margin:.8rem 0}
-.chap-block > pre:focus-visible,.md pre:focus-visible,.md-table-wrap:focus-visible,.readme-body pre:focus-visible,.readme-table-wrap:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:10px}
+.code-wrap{margin:.8rem 0;border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--bg)}
+.code-bar{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.3rem .45rem .3rem .85rem;border-bottom:1px solid var(--border);background:var(--color-background-muted,var(--bg))}
+.code-lang{font-size:.78rem;color:var(--muted)}
+.copy-btn{min-height:32px;padding:.2rem .8rem;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--muted);font:inherit;font-size:.8rem;cursor:pointer;flex:none}
+.copy-btn:hover{border-color:var(--accent);color:var(--accent-ink)}
+@media(max-width:768px){.copy-btn{min-height:44px;padding-left:.95rem;padding-right:.95rem}}
+.code-wrap > pre{margin:0;border:none;border-radius:0}
+.chap-block > pre:focus-visible,.code-wrap > pre:focus-visible,.md pre:focus-visible,.md-table-wrap:focus-visible,.readme-body pre:focus-visible,.readme-table-wrap:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:10px}
 .md-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:.9rem 0;max-width:100%}
 .md table{border-collapse:collapse;font-size:.92rem;line-height:1.6;min-width:60%}
 .md th,.md td{border:1px solid var(--border);padding:.45rem .7rem;text-align:left;vertical-align:top}
