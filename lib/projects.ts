@@ -138,6 +138,17 @@ export const visibleCats = categories.filter((c) => (byCat.get(c.id) || []).leng
 export function getProject(slug: string): Project | undefined {
   return projects.find((p) => p.slug === slug);
 }
+// 同名项目（比如好几个都叫 bilibili-downloader）在标题里补上作者，搜索结果才分得清。
+const dupNames = new Set(
+  [...projects.reduce((m, p) => m.set(p.name, (m.get(p.name) || 0) + 1), new Map<string, number>())]
+    .filter(([, n]) => n > 1)
+    .map(([name]) => name),
+);
+export function pageTitle(p: Project): string {
+  const owner = p.from === 'github' && p.link.includes('/') ? p.link.split('/')[0] : '';
+  const mid = owner && dupNames.has(p.name) ? ` · ${owner}` : '';
+  return `${p.name}${mid} · Awesome Bilibili Extra`;
+}
 
 export function relatedProjects(p: Project): Project[] {
   return (byCat.get(p.category) || [])
@@ -150,11 +161,15 @@ export function relatedProjects(p: Project): Project[] {
 // public/projects/<slug>/assets/（scripts/prepare-public.mjs 构建前拷贝）。
 // 站点走 HTTPS，明文 http 图片会被浏览器当混合内容拦掉，直接跳过。
 const secureMedia = (u?: string | null): u is string => !!u && !/^http:\/\//i.test(u);
+// npm 下载量、CI 状态这类小徽章不是截图，放进 16:9 封面会被裁得只剩几个字。
+const isBadge = (u: string) =>
+  /(?:nodei\.co|shields\.io|badgen\.net|badge\.fury\.io)/i.test(u);
+const usableMedia = (u?: string | null): u is string => secureMedia(u) && !isBadge(u);
 export function heroOf(p: Project): string | null {
   if (p.assets?.screenshots?.[0])
     return `/projects/${p.slug}/assets/${p.assets.screenshots[0]}`;
-  if (secureMedia(p.detail?.images?.[0])) return p.detail.images[0];
-  if (secureMedia(p.detail?.hero)) return p.detail.hero;
+  if (usableMedia(p.detail?.images?.[0])) return p.detail.images[0];
+  if (usableMedia(p.detail?.hero)) return p.detail.hero;
   if (p.assets?.icon) return `/projects/${p.slug}/assets/${p.assets.icon}`;
   return null;
 }
@@ -167,9 +182,9 @@ export function mediaOf(p: Project): string[] {
   if (p.showcase) return localShots;
   return [
     ...new Set([
-      ...(p.detail?.images || []).filter(secureMedia),
+      ...(p.detail?.images || []).filter(usableMedia),
       ...localShots,
-      ...(secureMedia(p.detail?.hero) ? [p.detail.hero] : []),
+      ...(usableMedia(p.detail?.hero) ? [p.detail.hero] : []),
     ]),
   ];
 }

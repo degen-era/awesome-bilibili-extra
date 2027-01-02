@@ -12,6 +12,7 @@ import {
   fmtNum,
   getProject,
   mediaOf,
+  pageTitle,
   projects,
   relatedProjects,
   relDate,
@@ -36,7 +37,7 @@ export async function generateMetadata({
   const ogImage =
     media.find((m) => m.startsWith('http')) ||
     (media[0] ? SITE + media[0] : `${SITE}/og.png`);
-  const title = `${p.name} · Awesome Bilibili Extra`;
+  const title = pageTitle(p);
   return {
     title,
     description: p.description,
