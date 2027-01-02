@@ -200,7 +200,6 @@ export interface ListItem {
   category: string;
   categoryLabel: string;
   icons: string[];
-  tags: string[];
   stars: number | null;
   lang: string | null;
   author: string | null;
@@ -217,7 +216,6 @@ export const listItems: ListItem[] = visible.map((p) => ({
   category: p.category,
   categoryLabel: p.categoryLabel,
   icons: p.icons || [],
-  tags: p.tags || [],
   stars: p.detail?.stats?.stars ?? null,
   lang: p.detail?.stats?.language ?? null,
   author: p.detail?.stats?.author ?? null,

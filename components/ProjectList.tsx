@@ -28,7 +28,6 @@ function searchText(item: ListItem) {
     item.categoryLabel,
     item.lang,
     item.author,
-    ...(item.tags || []),
     ...(item.icons || []),
   ]
     .filter(Boolean)
@@ -92,7 +91,7 @@ function ProjectCard({ item }: { item: ListItem }) {
               <span key={icon} className="chip">
                 {svg && (
                   // eslint-disable-next-line @next/next/no-img-element
-                  <img src={`/svg/${svg}.svg`} alt={icon} width={14} height={14} />
+                  <img src={`/svg/${svg}.svg`} alt={icon} width={14} height={14} loading="lazy" decoding="async" />
                 )}{' '}
                 {icon}
               </span>
@@ -193,7 +192,7 @@ export default function ProjectList({
         {sections.map(
           ({ cat, idx, entries }) =>
             entries.length > 0 && (
-              <section key={cat.id} id={`cat-${idx}`} data-title={cat.label}>
+              <section key={cat.id} id={`cat-${idx}`}>
                 <h2>
                   {cat.label} <small>{entries.length} 个</small>
                 </h2>
