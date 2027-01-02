@@ -5,7 +5,7 @@
 // 消毒（动态 import，不拖首屏），不再先打 60 次/时的 GitHub 匿名 API。
 // 渲染结果按仓库缓存在 localStorage，7 天内不重复拉取。这里只做相对图片/
 // 链接重写与版式适配；都拉不到时降级为原文链接，不报错、不白屏。
-import { useRef, useState } from 'react';
+import { useId, useRef, useState } from 'react';
 
 type State = 'idle' | 'loading' | 'done' | 'error';
 
@@ -157,6 +157,7 @@ export default function ProjectReadme({ repo, url }: { repo: string; url: string
   const [state, setState] = useState<State>('idle');
   const [html, setHtml] = useState('');
   const loadingRef = useRef(false);
+  const panelId = useId();
 
   async function load() {
     if (loadingRef.current || state === 'done') return;
@@ -199,10 +200,12 @@ export default function ProjectReadme({ repo, url }: { repo: string; url: string
         type="button"
         className="readme-toggle"
         aria-expanded={open}
+        aria-controls={panelId}
         onClick={toggle}
       >
         {open ? '收起 README' : '展开 README，在站内直接看'}
       </button>
+      <div id={panelId}>
       {open && state === 'loading' && (
         <p className="readme-note" role="status">
           正在从 GitHub 拉取 README…
@@ -231,6 +234,7 @@ export default function ProjectReadme({ repo, url }: { repo: string; url: string
           <p className="readme-note">内容直接来自原仓库 README。</p>
         </>
       )}
+      </div>
     </div>
   );
 }
