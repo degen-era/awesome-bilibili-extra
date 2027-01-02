@@ -118,6 +118,26 @@ export default async function ProjectPage({
           ['最新版本', release?.tag || '—'],
         ];
   const topics = [...(st.topics || []), ...(p.tags || [])];
+  const pageUrl = `${SITE}/projects/${p.slug}/`;
+  const ld: Record<string, unknown> = {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: p.name,
+    description: p.description,
+    url: pageUrl,
+    applicationCategory: p.categoryLabel,
+    operatingSystem: p.icons?.length ? p.icons.join(', ') : 'Web',
+    ...(p.link ? { identifier: p.link } : {}),
+    ...(st.author ? { author: { '@type': 'Person', name: st.author } } : {}),
+    ...(st.license ? { license: st.license } : {}),
+    ...(st.language ? { programmingLanguage: st.language } : {}),
+    ...(typeof st.stars === 'number'
+      ? { interactionStatistic: { '@type': 'InteractionCounter', interactionType: 'https://schema.org/LikeAction', userInteractionCount: st.stars } }
+      : {}),
+    ...(media[0] ? { image: media[0].startsWith('http') ? media[0] : SITE + media[0] } : {}),
+    ...(p.url ? { sameAs: p.url } : {}),
+  };
+  const ldJson = JSON.stringify(ld).replace(/</g, '\\u003c');
   const buttons = extButtons(p);
   const related = relatedProjects(p);
   const links = (
@@ -196,6 +216,11 @@ export default async function ProjectPage({
           ← 全部项目
         </a>
       </div>
+      <script
+        type="application/ld+json"
+        // 构建期由项目数据生成的结构化数据
+        dangerouslySetInnerHTML={{ __html: ldJson }}
+      />
       <article className="article" id="main">
         <p className="crumb">
           <a href="/">全部项目</a> / {p.categoryLabel}

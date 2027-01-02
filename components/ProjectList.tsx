@@ -2,7 +2,7 @@
 
 // 列表页搜索 + 分类分组卡片。数据只含在架项目的精简字段（构建期传入），
 // 首屏由静态导出预渲染全部卡片，hydration 后搜索即时过滤、分类内可切换排序。
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Card } from '@astryxdesign/core/Card';
 import { Badge } from '@astryxdesign/core/Badge';
 import type { Category, ListItem } from '../lib/projects';
@@ -114,6 +114,29 @@ export default function ProjectList({
 }) {
   const [query, setQuery] = useState('');
   const [sort, setSort] = useState<SortKey>('default');
+  const restored = useRef(false);
+  // 首屏从 ?q= 与 ?sort= 恢复筛选，刷新、分享链接、后退都能回到同一结果。
+  useEffect(() => {
+    const sp = new URLSearchParams(window.location.search);
+    const q0 = sp.get('q');
+    const s0 = sp.get('sort');
+    if (q0) setQuery(q0);
+    if (s0 && SORTS.some(([k]) => k === s0)) setSort(s0 as SortKey);
+    restored.current = true;
+  }, []);
+  useEffect(() => {
+    if (!restored.current) return;
+    const sp = new URLSearchParams(window.location.search);
+    const cur = query.trim();
+    if (cur) sp.set('q', cur);
+    else sp.delete('q');
+    if (sort !== 'default') sp.set('sort', sort);
+    else sp.delete('sort');
+    const qs = sp.toString();
+    const next = window.location.pathname + (qs ? `?${qs}` : '') + window.location.hash;
+    if (next !== window.location.pathname + window.location.search + window.location.hash)
+      window.history.replaceState(null, '', next);
+  }, [query, sort]);
   const q = query.trim().toLowerCase();
 
   const indexed = useMemo(
@@ -179,8 +202,11 @@ export default function ProjectList({
             ))}
           </div>
         </div>
+        <p className="sr-only" role="status" aria-live="polite">
+          {q ? `找到 ${shown} 个和「${query.trim()}」相关的项目` : ''}
+        </p>
         {q && (
-          <p className="search-stat" role="status">
+          <p className="search-stat">
             找到 {shown} 个和「{query.trim()}」相关的项目
             <button type="button" className="clear-q" onClick={() => setQuery('')}>
               清空
