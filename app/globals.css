@@ -156,6 +156,7 @@ figure.media-fig figcaption{color:var(--muted);font-size:.88rem;margin-top:.55re
 .readme-body h4{font-size:1.22rem;line-height:1.35;margin:1.3rem 0 .55rem;padding-bottom:.3rem;border-bottom:1px solid var(--border)}
 .readme-body h5{font-size:1.08rem;margin:1.2rem 0 .5rem}
 .readme-body h6{font-size:1rem;margin:1.1rem 0 .45rem;color:var(--muted)}
+.readme-body [id]{scroll-margin-top:calc(var(--topbar-h,54px) + 12px)}
 .readme-body p{margin:.65rem 0}
 .readme-body a{color:var(--accent-ink)}
 .readme-body img{max-width:100%;height:auto;vertical-align:middle}
